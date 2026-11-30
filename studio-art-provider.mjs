@@ -18,10 +18,15 @@ export function normalizeArtIndex(items){
 let published=[],loaded=false,pending=null,state='idle',hostIndex=0;
 const resolved=new Map(),checking=new Map();
 export function artIndexState(){return {state,loaded,count:published.length};}
+const emptyLocal=[];
+let cache=null,cachePublished=null,cacheLocal=null;
 export function artInventory(){
-  const local=typeof window!=='undefined'?window.MA_ART_VARIANTS||[]:[];
+  const local=typeof window!=='undefined'?window.MA_ART_VARIANTS||emptyLocal:emptyLocal;
+  if(cache&&cachePublished===published&&cacheLocal===local)return cache;
   const seen=new Set(published.map(x=>x.path));
-  return published.concat(normalizeArtIndex(local).filter(x=>!seen.has(x.path)));
+  cache=published.concat(normalizeArtIndex(local).filter(x=>!seen.has(x.path)));
+  cachePublished=published;cacheLocal=local;
+  return cache;
 }
 function timeoutSignal(ms){
   return typeof AbortSignal!=='undefined'&&typeof AbortSignal.timeout==='function'?AbortSignal.timeout(ms):undefined;
@@ -90,7 +95,7 @@ export function relatedArt(cover,inventory,kind){
   return inventory.find(x=>x.kind===kind&&x.pair===cover.pair&&x.key===cover.key&&x.group===cover.group)||null;
 }
 export function folderArtChoices(inventory,folder,baseline={},group=''){
-  const choices=archivedChoices(inventory,folder,baseline,'cover');
+  const choices=archivedChoices(inventory,{...folder,label:folder?.label||folder?.name||folder?.title},baseline,'cover');
   // Quand un nom est partagé (acteur/réalisateur, chaîne/studio), préférer la catégorie exacte.
   const scoped=group?choices.filter(x=>x.group===group):[];
   return scoped.length?scoped:choices;
