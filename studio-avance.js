@@ -510,10 +510,19 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
           existing.selectedKeys=(findFolder(sec.id,existing.id)?.sources||[]).map(sourceKey);
         }
         const requestedCover=String(folder.cover||'');
-        if(requestedCover&&requestedCover!==existing.artwork.coverImageUrl){
+        if(requestedCover&&(requestedCover!==existing.artwork.coverImageUrl||folder.artPack)){
           try{
             const url=assetUrl(requestedCover);
             existing.artwork.coverImageUrl=url;artTouched++;
+            // Un pack déjà validé côté profil doit garder sa vidéo, son format et son logo.
+            const p=folder.artPack;
+            if(p&&typeof p==='object'&&assetUrl(p.coverImageUrl||'')===url){
+              const pack={coverImageUrl:url,focusGifUrl:assetUrl(p.focusGifUrl||''),
+                heroBackdropUrl:assetUrl(p.heroBackdropUrl||''),titleLogoUrl:assetUrl(p.titleLogoUrl||''),
+                shape:STUDIO_SHAPES.includes(p.shape)?p.shape:'',
+                hideTitle:p.hideTitle===true,focusGifEnabled:p.focusGifEnabled===true&&!!p.focusGifUrl};
+              applyArtPack(existing,pack);
+            }
           }catch{
             // Ignorer les images inaccessibles, actives ou liées à Kaptain.
             // Aucun URL refusé ne doit empêcher la mise à jour des rangées.
@@ -528,6 +537,14 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     pickSection();tab='modifications';
     message='Brouillon reçu : '+sectionsTouched+' rangées, '+foldersTouched+
       ' dossiers et '+artTouched+' affiches. Vérifie les changements puis clique sur Appliquer.';
+    if(payload.artTarget){
+      const target=draft.sections.find(s=>s.id===payload.artTarget.sectionId);
+      if(target?.folders.some(f=>f.id===payload.artTarget.folderId)){
+        pickSection(target.id);selectedFolder=payload.artTarget.folderId;
+        archiveAll=true;archiveKind='cover';archiveStyle='all';archiveShape='all';archiveQuery='';archivePage=0;
+        artLookIndex=0;tab='bibliotheque';
+      }
+    }
     draw();
     return true;
   }
