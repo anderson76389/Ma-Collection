@@ -3,11 +3,11 @@ import {
   sanitizeSuiteState,suiteLocalState,migrateLegacyStudioProfiles,suiteSharePayload,suiteRestoreShared,
   moveSuiteItem,profileSuiteStats,applySuitePreset,suiteProfileChanges,cleanSuiteArtwork
 } from './profile-suite-model.mjs?v=3';
-import {renderSuiteScreen} from './profile-suite-view.mjs?v=2';
+import {renderSuiteScreen} from './profile-suite-view.mjs?v=3';
 import {captureDraft} from './studio-avance-core.mjs';
 import {isGeneratedFolderArt} from './studio-art-generator.mjs';
-import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,alternateArtUrl,folderArtChoices,matchingStyle,prepareArtPack} from './studio-art-provider.mjs?v=2';
-import {vaultStyle,vaultMotion,isMotionVideo} from './studio-archived-art.mjs?v=4';
+import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,alternateArtUrl,folderArtChoices,matchingStyle,prepareArtPack} from './studio-art-provider.mjs?v=3';
+import {vaultStyle,vaultMotion,isMotionVideo} from './studio-archived-art.mjs?v=5';
 import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from './profile-picker-core.mjs';
 
 /* Espace de travail indépendant. Les paramètres du lecteur non pris en charge

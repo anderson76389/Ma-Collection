@@ -633,12 +633,14 @@ try {
     const download=await wait;
     assert(download.suggestedFilename().endsWith(".json"));
     const {readFile}=await import("node:fs/promises");
+    await page.waitForFunction(()=>!document.querySelector("#popup-overlay")?.classList.contains("open"));
     const payload=JSON.parse(await readFile(await download.path(),"utf8"));
     assert(Array.isArray(payload)&&payload.length>=10, "L'export doit contenir les catégories du site");
     assert(payload.every(c=>c.id&&Array.isArray(c.folders)));
   });
   await run("Kovelyx Cloud : Bttr avant compte et mêmes réglages depuis les deux entrées",async()=>{
-    await page.locator("#btn-import-kovelyx").click();
+    const preview=await page.locator("#preview-send").isVisible();
+    await page.locator(preview?"#preview-send":"#btn-import-kovelyx").click();
     await page.locator("#mc-choice-kovelyx-cloud").click();
     assert.equal(await page.locator("#mc-import-studio").evaluate(n=>n.hidden),false);
     assert((await page.locator("#mc-import-title").textContent()).includes("Kovelyx Cloud"));
@@ -662,6 +664,7 @@ try {
     assert.equal(await page.locator("#mc-kovelyx-cloud-bttr-lang").inputValue(),"en");
     assert(!((await page.locator("#mc-kovelyx-cloud").innerText()).includes("qa-kovelyx-tmdb")));
     await page.locator("#mc-kovelyx-cloud-cancel").click();
+    await page.evaluate(()=>{isPreviewActive=false;isGuideActive=false;switchCategory(0);});
     await page.locator("#btn-export-kovelyx").click();
     for(let step=0;step<6;step++)await page.locator("#mc-import-next").click();
     assert.equal(await page.locator("#kovelyx-export-overlay").evaluate(n=>n.hidden),false);
@@ -672,7 +675,8 @@ try {
     await page.locator("#mc-import-close").click();
   });
   await run("choix Nuvio : copie et téléchargement réels sans transmettre de clé API",async()=>{
-    await page.locator("#btn-import-kovelyx").click();
+    const preview=await page.locator("#preview-send").isVisible();
+    await page.locator(preview?"#preview-send":"#btn-import-kovelyx").click();
     assert.equal(await page.locator("#mc-destinations").evaluate(n=>n.hidden),false);
     assert.equal(await page.locator("#mc-choice-nuvio").count(),1);
     await page.locator("#mc-choice-nuvio").click();

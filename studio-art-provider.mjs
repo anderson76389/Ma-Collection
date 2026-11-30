@@ -1,5 +1,5 @@
 // Catalogue partagé par les deux éditeurs. Aucun appel vers le site source.
-import {ART_HOSTS,archivedUrl,isArchivedSelection,isMotionVideo,archivedChoices,vaultStyle,vaultShape,vaultMotion} from './studio-archived-art.mjs?v=4';
+import {ART_HOSTS,archivedUrl,isArchivedSelection,isMotionVideo,archivedChoices,vaultStyle,vaultShape,vaultMotion} from './studio-archived-art.mjs?v=5';
 const KINDS=new Set(['cover','animation','logo','backdrop']);
 const MAX_ITEMS=20000;
 const clean=(value,max=160)=>typeof value==='string'?value.trim().slice(0,max):'';

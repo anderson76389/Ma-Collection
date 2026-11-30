@@ -50,13 +50,13 @@ export const VAULT_STYLES=Object.freeze([
  ['all','Tous les styles'],['kaptain','Lueur V2'],['kaptain_v1','Classique V1'],
  ['ghost-v2','Ghost'],['echo','Echo'],['cinema','Cinema'],['aurora','Aurora'],
  ['nocturne','Nocturne'],['obsidian-v2','Obsidian'],['concrete','Concrete'],
- ['tonal','Tonal'],['ivory','Ivory'],['poster-hd','Poster HD'],['studio','Thèmes Studio']
+ ['tonal','Tonal'],['ivory','Ivory'],['glass','Glass'],['prism','Prism'],['legacy','Archives'],['live','Visuels dynamiques'],['poster-hd','Poster HD'],['studio','Thèmes Studio']
 ]);
 export function vaultStyle(entry){
  const s=artKey(entry?.style||entry?.styleId||entry?.label);
  if(/(?:^| )ghost(?: |$)/.test(s))return 'ghost-v2';
  if(/(?:^| )obsidian(?: |$)/.test(s))return 'obsidian-v2';
- for(const k of ['echo','cinema','aurora','nocturne','concrete','tonal','ivory'])
+ for(const k of ['echo','cinema','aurora','nocturne','concrete','tonal','ivory','glass','prism','legacy','live'])
    if(s===k||s===k+' v2'||s===k+' v1')return k;
  if(/poster hd/.test(s))return 'poster-hd';
  if(/^(?:studio|themes studio)$/.test(s))return 'studio';

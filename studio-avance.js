@@ -13,8 +13,8 @@ import {
 import {createStudioBackupStore,makeStudioBackup} from './studio-backups.mjs';
 import {studioFolderKey,studioTidy,studioApplyBatch} from './studio-workshop-core.mjs';
 import {ARTWORK_KINDS,listStudioArtworks,searchStudioArtworks,useStudioArtwork} from './studio-art-library.mjs?v=2';
-import {archivedChoices,archivedUrl,isArchivedSelection,isMotionVideo,VAULT_STYLES,vaultStyle,vaultShape,filterVault,vaultMotion} from './studio-archived-art.mjs?v=4';
-import {artInventory,loadArtIndex,artPreviewUrl,rememberArt,folderArtChoices,matchingStyle,prepareArtPack,applyArtPack} from './studio-art-provider.mjs?v=1';
+import {archivedChoices,archivedUrl,isArchivedSelection,isMotionVideo,VAULT_STYLES,vaultStyle,vaultShape,filterVault,vaultMotion} from './studio-archived-art.mjs?v=5';
+import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,folderArtChoices,matchingStyle,prepareArtPack,applyArtPack} from './studio-art-provider.mjs?v=3';
 import {enrichMaArtLogos,searchMaArtLogos,applyMaArtLogo} from './studio-ma-art-logos.mjs';
 import {frenchPackTemplate,validateFrenchPack,planFrenchPack,applyFrenchPack} from './studio-fr-art.mjs';
 import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './studio-recovery-core.mjs';
@@ -751,10 +751,10 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
         (motion?button('Animer','archive-motion-preview','data-path="'+esc(motion.path)+'" disabled'):'')+
         button(chosen?'Sélectionné':'Changer le visuel','archive-use','data-path="'+esc(x.path)+'" data-kind="'+esc(x.kind)+'" disabled')+'</div></article>';
     }).join('');
-    const status=archiveIndexState==='ready'?'Inventaire du serveur Ma-Art chargé.':archiveIndexState==='loading'?'Chargement de l’inventaire Ma-Art…':archiveIndexState==='unavailable'?'Le nouvel inventaire Ma-Art n’est pas accessible. Les anciennes références restent visibles.':'Inventaire local.';
+    const status=archiveIndexState==='ready'?('Inventaire Ma-Art : '+artIndexState().count+' références. La disponibilité des médias est vérifiée séparément.'):archiveIndexState==='loading'?'Chargement de l’inventaire Ma-Art…':archiveIndexState==='unavailable'?'Le nouvel inventaire Ma-Art n’est pas accessible. Les anciennes références restent visibles.':'Inventaire local.';
     return '<section class="mc-archive-picker"><div class="mc-archive-heading"><div><h3>Bibliothèque d’illustrations · '+esc(f.label)+'</h3><p>'+esc(status)+'</p></div>'+
       '<div class="mc-vault-heading-actions">'+button(archiveMotion?'Animations : activées':'Animations : désactivées','archive-motion','aria-pressed="'+archiveMotion+'"')+button(archiveAll?'Ce dossier seulement':'Toute la bibliothèque','archive-toggle')+
-      (archiveIndexState==='unavailable'?button('Réessayer','archive-retry'):'')+'</div></div>'+
+      (archiveIndexState!=='loading'?button(archiveIndexState==='unavailable'?'Réessayer':'Actualiser Ma-Art','archive-retry'):'')+'</div></div>'+
       '<div class="mc-archive-tabs">'+tabs+'</div>'+
       '<div class="mc-vault-styles" aria-label="Styles disponibles">'+styles+'</div>'+
       '<div class="mc-vault-filters"><label>Rechercher<input type="search" data-archive-query value="'+esc(archiveQuery)+'" placeholder="Netflix, Ghost, acteurs…"></label><div class="mc-vault-shapes" aria-label="Format">'+shapes+'</div></div>'+
