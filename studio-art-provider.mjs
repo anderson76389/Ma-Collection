@@ -1,0 +1,128 @@
+// Catalogue partagé par les deux éditeurs. Aucun appel vers le site source.
+import {ART_HOSTS,archivedUrl,isArchivedSelection,isMotionVideo,archivedChoices,vaultStyle,vaultShape,vaultMotion} from './studio-archived-art.mjs?v=4';
+const KINDS=new Set(['cover','animation','logo','backdrop']);
+const MAX_ITEMS=20000;
+const clean=(value,max=160)=>typeof value==='string'?value.trim().slice(0,max):'';
+export function normalizeArtIndex(items){
+  const out=[],seen=new Set();
+  for(const x of Array.isArray(items)?items.slice(0,MAX_ITEMS):[]){
+    if(!x||!archivedUrl(x.path)||!KINDS.has(x.kind)||!clean(x.key)||seen.has(x.path))continue;
+    seen.add(x.path);
+    out.push({path:x.path,kind:x.kind,key:clean(x.key),label:clean(x.label)||clean(x.key),
+      group:clean(x.group),pair:clean(x.pair,300),style:clean(x.style),shape:clean(x.shape),
+      width:Number(x.width)||0,height:Number(x.height)||0,
+      aliases:Array.isArray(x.aliases)?x.aliases.slice(0,30).map(a=>clean(a)).filter(Boolean):[]});
+  }
+  return out;
+}
+let published=[],loaded=false,pending=null,state='idle',hostIndex=0;
+const resolved=new Map(),checking=new Map();
+export function artIndexState(){return {state,loaded,count:published.length};}
+export function artInventory(){
+  const local=typeof window!=='undefined'?window.MA_ART_VARIANTS||[]:[];
+  const seen=new Set(published.map(x=>x.path));
+  return published.concat(normalizeArtIndex(local).filter(x=>!seen.has(x.path)));
+}
+function timeoutSignal(ms){
+  return typeof AbortSignal!=='undefined'&&typeof AbortSignal.timeout==='function'?AbortSignal.timeout(ms):undefined;
+}
+export async function loadArtIndex({refresh=false,fetcher=globalThis.fetch}={}){
+  if(pending)return pending;
+  if(loaded&&!refresh)return artIndexState();
+  state='loading';
+  pending=(async()=>{
+    for(let i=0;i<ART_HOSTS.length;i++){
+      try{
+        const response=await fetcher(ART_HOSTS[i]+'studio-variants.json',{cache:'no-cache',signal:timeoutSignal(12000)});
+        if(!response.ok)continue;
+        const json=await response.json();
+        if(json.schema!==1||!Array.isArray(json.items))continue;
+        const valid=normalizeArtIndex(json.items);
+        if(!valid.length)continue;
+        published=valid;hostIndex=i;loaded=true;state='ready';
+        return artIndexState();
+      }catch{}
+    }
+    state=loaded?'ready':'unavailable';
+    return artIndexState();
+  })();
+  try{return await pending;}finally{pending=null;}
+}
+export function artPreviewUrl(path){return resolved.get(path)||archivedUrl(path,hostIndex);}
+export function rememberArt(path,url){if(isArchivedSelection(url,path))resolved.set(path,url);}
+export function alternateArtUrl(path,url){return ART_HOSTS.map((_,i)=>archivedUrl(path,i)).find(u=>u&&u!==url)||'';}
+export function probeMedia(url){
+  if(!url)return Promise.resolve(false);
+  return new Promise(resolve=>{
+    const video=isMotionVideo(url);
+    const media=video?document.createElement('video'):new Image();
+    let done=false;
+    const finish=ok=>{
+      if(done)return;done=true;clearTimeout(timer);
+      media.onload=null;media.onerror=null;media.onloadedmetadata=null;
+      if(video){media.removeAttribute('src');media.load();}
+      resolve(ok);
+    };
+    const timer=setTimeout(()=>finish(false),12000);
+    media.onerror=()=>finish(false);
+    if(video){media.preload='metadata';media.onloadedmetadata=()=>finish(true);}
+    else media.onload=()=>finish(media.naturalWidth>0);
+    media.src=url;
+  });
+}
+export async function resolveArt(entry,probe=probeMedia){
+  const path=entry?.path;
+  if(!archivedUrl(path))return '';
+  if(resolved.has(path))return resolved.get(path);
+  if(checking.has(path))return checking.get(path);
+  const promise=(async()=>{
+    const first=artPreviewUrl(path),urls=[first,alternateArtUrl(path,first)].filter(Boolean);
+    for(const url of urls){
+      try{if(await probe(url)){rememberArt(path,url);return url;}}catch{}
+    }
+    return '';
+  })();
+  checking.set(path,promise);
+  try{return await promise;}finally{checking.delete(path);}
+}
+export function relatedArt(cover,inventory,kind){
+  if(!cover?.pair)return null;
+  return inventory.find(x=>x.kind===kind&&x.pair===cover.pair&&x.key===cover.key&&x.group===cover.group)||null;
+}
+export function folderArtChoices(inventory,folder,baseline={},group=''){
+  const choices=archivedChoices(inventory,folder,baseline,'cover');
+  // Quand un nom est partagé (acteur/réalisateur, chaîne/studio), préférer la catégorie exacte.
+  const scoped=group?choices.filter(x=>x.group===group):[];
+  return scoped.length?scoped:choices;
+}
+export function matchingStyle(inventory,folder,baseline,reference,group=''){
+  const style=vaultStyle(reference);
+  if(!style)return null;
+  const choices=folderArtChoices(inventory,folder,baseline,group).filter(x=>vaultStyle(x)===style);
+  const shape=vaultShape(reference);
+  return choices.find(x=>shape&&vaultShape(x)===shape)||choices[0]||null;
+}
+export async function prepareArtPack(cover,inventory,{probe=probeMedia,motion=true}={}){
+  if(cover?.kind!=='cover')return null;
+  const url=await resolveArt(cover,probe);
+  if(!url)return null;
+  const [animation,backdrop,logo]=await Promise.all([
+    motion?resolveArt(vaultMotion(cover,inventory),probe):Promise.resolve(''),
+    resolveArt(relatedArt(cover,inventory,'backdrop'),probe),
+    resolveArt(relatedArt(cover,inventory,'logo'),probe)
+  ]);
+  return {coverImageUrl:url,focusGifUrl:animation,heroBackdropUrl:backdrop,titleLogoUrl:logo,
+    shape:vaultShape(cover)==='poster'?'POSTER':vaultShape(cover)==='landscape'?'LANDSCAPE':'',
+    hideTitle:!logo,focusGifEnabled:!!animation};
+}
+export function applyArtPack(folder,pack){
+  if(!folder||!pack?.coverImageUrl)return false;
+  folder.artwork={...(folder.artwork||{}),coverImageUrl:pack.coverImageUrl,focusGifUrl:pack.focusGifUrl||''};
+  // Ne pas effacer un fond indépendant si le style n'en fournit pas.
+  if(pack.heroBackdropUrl)folder.artwork.heroBackdropUrl=pack.heroBackdropUrl;
+  // Une ancienne superposition de logo ne doit pas recouvrir une illustration déjà titrée.
+  folder.artwork.titleLogoUrl=pack.titleLogoUrl||'';
+  if(pack.shape)folder.shape=pack.shape;
+  folder.hideTitle=pack.hideTitle;folder.focusGifEnabled=pack.focusGifEnabled;
+  return true;
+}
