@@ -177,15 +177,26 @@ export function renderSuiteQuick(ctx){
 }
 export function renderSuiteArtwork(ctx){
   const images=ctx.artVariants||[];
-  const item=images[ctx.artIndex]||images[0]||{};
-  const peek=(offset,layer)=>{
-    if(images.length<2)return '';
-    const candidate=images[(ctx.artIndex+offset+images.length)%images.length];
+  const idx=Math.min(Math.max(0,ctx.artIndex),Math.max(0,images.length-1));
+  const item=images[idx]||{},status=ctx.artIndexState||{};
+  const ready=!item.archive||ctx.artReady?.has(item.archive.path);
+  const motion=ctx.vaultMotion?.(item.archive,ctx.artInventory||[]);
+  const pathAttr=entry=>entry?' data-suite-art-path="'+attr(entry.path)+'"':'';
+  const picture=(candidate,alt='')=>{
     const url=ctx.coverFor(candidate?.url||'');
-    if(!url)return '';
-    return '<div class="mcps-art-peek mcps-art-peek-'+layer+'" aria-hidden="true">'+
-      '<img src="'+attr(url)+'" alt=""><small>'+h(candidate.label||'Variante')+'</small></div>';
+    return url?'<img src="'+attr(url)+'" alt="'+attr(alt)+'" decoding="async"'+pathAttr(candidate.archive)+'>':'';
   };
+  const peek=(offset,layer)=>{
+    if(images.length<Math.abs(offset)+1)return '';
+    const n=(idx+offset+images.length)%images.length,candidate=images[n];
+    const media=picture(candidate);
+    return media?'<button type="button" class="mcps-art-peek mcps-art-peek-'+layer+'" data-suite-art-index="'+n+'" aria-label="Voir '+attr(candidate.label)+'">'+media+'<small>'+h(candidate.label||'Variante')+'</small></button>':'';
+  };
+  const motionUrl=motion&&ctx.artAnimate?ctx.artPreviewUrl(motion.path):'';
+  const animated=motionUrl?(ctx.isMotionVideo(motionUrl)?'<video muted autoplay loop playsinline preload="metadata" src="'+attr(motionUrl)+'"'+pathAttr(motion)+'></video>':'<img src="'+attr(motionUrl)+'" alt="Animation de l’affiche"'+pathAttr(motion)+'>'):'';
+  const current=animated||picture(item,ctx.artFolder?.name||'');
+  const statusText=status.state==='ready'?status.count+' fichiers disponibles dans l’index Ma-Art':status.state==='loading'?'Chargement de Ma-Art…':status.state==='unavailable'?'Index Ma-Art distant indisponible : affiches déjà connues seulement.':'Catalogue Ma-Art';
+  const disabled=ctx.artBusy||!item.url||(!ready&&!animated);
   return '<section class="mcps-artwork">'+
     '<div class="mcps-art-tools">'+
     '<input type="search" data-suite-art-search placeholder="Trouver un dossier…" value="'+attr(ctx.artSearch)+'">'+
@@ -193,18 +204,21 @@ export function renderSuiteArtwork(ctx){
     action('art-prev-folder','‹ Dossier','mcps-small')+action('art-next-folder','Dossier ›','mcps-small')+
     go('layout','Voir les rangées','mcps-small')+'</div>'+
     '<div class="mcps-art-stage"><div class="mcps-art-heading"><h1>'+h(ctx.artFolder?.name||'Affiches')+'</h1>'+
-    '<p>'+h(ctx.artRow?.name||'')+' · Variante '+(ctx.artIndex+1)+' sur '+images.length+' · '+h(item.label||'')+'</p></div>'+
-    '<div class="mcps-art-theatre">'+action('art-prev','‹','mcps-art-arrow')+
-    peek(2,'far')+peek(1,'next')+
-    '<div class="mcps-art-main">'+(item.url?'<img src="'+attr(ctx.coverFor(item.url))+'" alt="Aperçu de '+attr(ctx.artFolder?.name)+'">':
-    '<div class="mcps-art-missing">Choisis une image</div>')+'</div>'+
-    action('art-next','›','mcps-art-arrow')+'</div>'+
-    '<div class="mcps-art-dots">'+images.map((x,i)=>'<button type="button" data-suite-art-index="'+i+'" class="'+(i===ctx.artIndex?'active':'')+'" aria-label="Voir le style '+attr(x.label)+'"></button>').join('')+'</div>'+
-    '<div class="mcps-art-buttons">'+action('art-own','Utiliser mon image','mcps-small')+
-    action('art-apply-row','Appliquer à toute la rangée','mcps-small')+
-    action('art-use','Utiliser cette affiche','mcps-primary')+'</div></div>'+
-    '<div class="mcps-sticky-actions"><span>Les affiches choisies sont ajoutées au brouillon local.</span>'+
-    action('review-layout','Vérifier et appliquer au site','mcps-primary')+'</div></section>';
+    '<p>'+h(ctx.artRow?.name||'')+' · Variante '+(images.length?idx+1:0)+' sur '+images.length+' · '+h(item.label||'')+'</p>'+
+    '<small role="status">'+h(statusText)+'</small></div>'+
+    '<div class="mcps-art-theatre">'+action('art-prev','‹','mcps-art-arrow',images.length<2?'disabled':'')+
+    peek(-2,'far')+peek(-1,'next')+
+    '<div class="mcps-art-main">'+(current||'<div class="mcps-art-missing">Aucune image disponible</div>')+'</div>'+
+    action('art-next','›','mcps-art-arrow',images.length<2?'disabled':'')+'</div>'+
+    '<div class="mcps-art-dots">'+images.map((x,i)=>'<button type="button" data-suite-art-index="'+i+'" class="'+(i===idx?'active':'')+'" aria-label="Voir le style '+attr(x.label)+'"></button>').join('')+'</div>'+
+    '<div class="mcps-art-buttons">'+action('art-browse','Explorer toute la bibliothèque','mcps-small')+
+    action('art-refresh','Actualiser Ma-Art','mcps-small',status.state==='loading'?'disabled':'')+
+    (motion?action('art-animate',ctx.artAnimate?'Affiche fixe':'Aperçu animé','mcps-small'):'')+
+    action('art-own','Utiliser mon image','mcps-small')+
+    action('art-apply-row','Appliquer le style à la rangée','mcps-small',ctx.artBusy||!item.archive||!ctx.vaultStyle(item.archive)?'disabled':'')+
+    action('art-use','Utiliser cette affiche','mcps-primary',disabled?'disabled':'')+'</div></div>'+
+    '<div class="mcps-sticky-actions"><span>Les vrais visuels et animations restent dans le brouillon local.</span>'+
+    action('review-layout','Vérifier et appliquer au site','mcps-primary',ctx.artBusy?'disabled':'')+'</div></section>';
 }
 export function renderSuitePresets(ctx){
   return title('Configuration rapide','Choisis le profil de lecture qui te correspond. Tu verras précisément les réglages avant de les enregistrer.')+
