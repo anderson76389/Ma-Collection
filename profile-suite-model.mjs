@@ -112,6 +112,17 @@ export function captureSuiteProfile(studioDraft,name='Mon profil'){
     updatedAt:new Date().toISOString(),settings:clone(SUITE_SETTINGS),rows
   };
 }
+// Optional patch: older saved profiles keep their original covers and settings.
+function sanitizeSuiteArtPack(pack){
+  return {
+    coverImageUrl:cleanCover(pack.coverImageUrl),
+    focusGifUrl:cleanCover(pack.focusGifUrl),
+    heroBackdropUrl:cleanCover(pack.heroBackdropUrl),
+    titleLogoUrl:cleanCover(pack.titleLogoUrl),
+    shape:['POSTER','LANDSCAPE'].includes(pack.shape)?pack.shape:'',
+    hideTitle:pack.hideTitle===true,focusGifEnabled:pack.focusGifEnabled===true&&!!cleanCover(pack.focusGifUrl)
+  };
+}
 export function validateSuiteProfile(input){
   if(!input||typeof input!=='object'||input.schema!==SUITE_SCHEMA)
     throw Error('Ce fichier ne contient pas un profil Ma-Collection compatible.');
@@ -128,7 +139,9 @@ export function validateSuiteProfile(input){
         if(!folderId||seen.has(folderId))throw Error('Identifiant de dossier invalide ou dupliqué.');
         seen.add(folderId);
         return {id:folderId,name:safeString(f.name,85)||'Dossier',enabled:f.enabled!==false,
-          cover:cleanCover(f.cover),sourceCount:Math.max(0,Math.min(1000,Math.trunc(Number(f.sourceCount)||0)))};
+          cover:cleanCover(f.cover),
+          ...(f.artPack&&typeof f.artPack==='object'?{artPack:sanitizeSuiteArtPack(f.artPack)}:{}),
+          sourceCount:Math.max(0,Math.min(1000,Math.trunc(Number(f.sourceCount)||0)))};
       })
     };
   });
@@ -164,7 +177,7 @@ export function suiteProfileChanges(original,modified){
     const byFolder=new Map(previous.folders.map(f=>[f.id,f]));
     for(const f of row.folders){
       const old=byFolder.get(f.id);
-      if(!old||old.name!==f.name||old.enabled!==f.enabled||old.cover!==f.cover)layoutChanges++;
+      if(!old||old.name!==f.name||old.enabled!==f.enabled||old.cover!==f.cover||JSON.stringify(old.artPack||null)!==JSON.stringify(f.artPack||null))layoutChanges++;
     }
   }
   return {settings,layoutChanges,count:settings.length+layoutChanges};
