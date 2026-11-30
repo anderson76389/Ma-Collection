@@ -1,0 +1,57 @@
+name: Vérifier les nouvelles illustrations Studio en ligne
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'collections/art-index/**'
+      - '.github/workflows/qa-studio-art-public.yml'
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  public-art:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Comparer le véritable index public et tester les illustrations
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs/promises';
+          const base='https://ma-art-images-static.mailpromahe.workers.dev/';
+          const root='collections/art-index/';
+          const manifest=JSON.parse(await fs.readFile(root+'index.json','utf8'));
+          const items=(await Promise.all(manifest.parts.map(async p=>JSON.parse(await fs.readFile(root+p.file,'utf8')).items))).flat();
+          const keys=new Set(items.map(x=>x.path));
+          let remoteCount=0,missingIndex=keys.size;
+          try {
+            const response=await fetch(base+'studio-variants.json',{redirect:'manual',signal:AbortSignal.timeout(20000)});
+            if(response.status!==200)throw Error('HTTP '+response.status);
+            const json=await response.json();
+            const publicKeys=new Set(json.items.map(x=>x.path));
+            remoteCount=publicKeys.size;missingIndex=items.filter(x=>!publicKeys.has(x.path)).length;
+          } catch(e){console.log('Index public inaccessible : '+e.message);}
+          const sample=new Map();
+          for(const row of items.filter(x=>x.key==='netflix'))sample.set(row.path,row);
+          for(const group of new Set(items.map(x=>x.group)))for(const kind of ['cover','animation','backdrop','logo']){
+            const row=items.find(x=>x.group===group&&x.kind===kind);
+            if(row)sample.set(row.path,row);
+          }
+          let failures=0,valid=0;
+          const rows=[...sample.values()];
+          for(let offset=0;offset<rows.length;offset+=8)await Promise.all(rows.slice(offset,offset+8).map(async row=>{
+            try{
+              const response=await fetch(base+row.path,{method:'HEAD',redirect:'manual',signal:AbortSignal.timeout(12000)});
+              const mime=response.headers.get('content-type')||'';
+              if(response.status!==200||!(/^(image|video)\//i.test(mime)))throw Error(response.status+' '+mime);
+              valid++;
+            }catch(e){failures++;console.log('INDISPONIBLE '+row.group+' / '+row.key+' / '+row.kind+' / '+e.message);}
+          }));
+          console.log(JSON.stringify({archive:items.length,publicIndex:remoteCount,missingIndex,sampleChecked:rows.length,sampleValid:valid,sampleMissing:failures},null,2));
+          if(missingIndex||failures){console.error('Ma-Art doit être redéployé avant de déclarer les variantes accessibles.');process.exitCode=1;}
+          JS
