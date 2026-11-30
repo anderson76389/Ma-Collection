@@ -20,17 +20,17 @@ const aliases={
 export function archivedChoices(inventory,folder,baseline={},kind='cover'){
   const list=(Array.isArray(inventory)?inventory:[]).filter(x=>x&&pathPattern.test(x.path)&&kinds.has(x.kind));
   const keys=new Set();
-  for(const title of [folder?.label,folder?.title,baseline?.title]){
+  for(const title of [folder?.label,folder?.title,folder?.name,folder?.slug,baseline?.title,baseline?.label,baseline?.name,baseline?.slug]){
     const key=artKey(title);
     if(key){keys.add(key);if(aliases[key])keys.add(aliases[key]);}
   }
   // Match the source's archived path as well as its translated name.
   const paths=new Set();
-  for(const val of [...Object.values(folder?.artwork||{}),...Object.values(baseline||{})]){
+  for(const val of [...Object.values(folder?.artwork||{}),...Object.values(baseline?.artwork||{}),...Object.values(baseline||{}),folder?.cover,folder?.coverImageUrl]){
     if(typeof val!=='string')continue;
-    try{const u=new URL(val);const p=u.pathname.replace(/^\/+/,'');if(pathPattern.test(p))paths.add(p);}catch{}
+    try{const u=new URL(val);const p=u.pathname.replace(/^\/+/,'');if(ART_HOSTS.some(h=>u.origin===new URL(h).origin)&&pathPattern.test(p))paths.add(p);}catch{}
   }
-  for(const item of list)if(paths.has(item.path)&&item.key)keys.add(item.key);
+  for(const item of list)if(paths.has(item.path)&&item.key){keys.add(artKey(item.key));for(const alias of Array.isArray(item.aliases)?item.aliases:[])keys.add(artKey(alias));}
   return list.filter(x=>x.kind===kind&&(
     keys.has(artKey(x.key))||(Array.isArray(x.aliases)&&x.aliases.some(a=>keys.has(artKey(a))))
   )).sort((a,b)=>a.label.localeCompare(b.label,'fr'));
@@ -61,7 +61,7 @@ export function vaultStyle(entry){
  if(/poster hd/.test(s))return 'poster-hd';
  if(/^(?:studio|themes studio)$/.test(s))return 'studio';
  if(/classic|classique|(?:^| )v1(?: |$)/.test(s))return 'kaptain_v1';
- if(/modern glow|lueur dynamique|^kaptain$|^v2$|^glow$/.test(s))return 'kaptain';
+ if(/modern glow|lueur dynamique|^kaptain(?: v2)?$|^v2$|^glow$|(?:^| )base dynamic$/.test(s))return 'kaptain';
  return '';
 }
 export function vaultShape(entry){
@@ -76,7 +76,7 @@ export function filterVault(entries,{query='',style='all',shape='all'}={}){
  const words=artKey(query).split(' ').filter(Boolean);
  return entries.filter(x=>(style==='all'||vaultStyle(x)===style)&&
   (shape==='all'||vaultShape(x)===shape)&&
-  words.every(w=>artKey([x.key,x.label,x.group,VAULT_STYLES.find(([k])=>k===vaultStyle(x))?.[1]].join(' ')).includes(w)));
+  words.every(w=>artKey([x.key,x.label,x.group,...(Array.isArray(x.aliases)?x.aliases:[]),VAULT_STYLES.find(([k])=>k===vaultStyle(x))?.[1]].join(' ')).includes(w)));
 }
 export function vaultMotion(entry,inventory){
  if(!entry||entry.kind!=='cover'||!entry.pair)return null;
