@@ -328,7 +328,9 @@ test('Bibliothèque visuelle : choisir une affiche sans écraser fonds, GIF ou s
   assert.equal(actual.artwork.heroBackdropUrl,original.artwork.heroBackdropUrl);
   assert(actual.looks.some(v=>v.url===original.artwork.coverImageUrl));
   assert.throws(()=>useStudioArtwork(draft,'section-a','absent',alternative),/introuvable/);
-  assert.throws(()=>useStudioArtwork(draft,'section-a','folder-a',{url:'https://kaptain.stream/c.png'}),/Kaptain/);
+  assert.throws(()=>useStudioArtwork(draft,'section-a','folder-a',{kind:'cover',url:'https://kaptain.stream/c.png'}),/Kaptain/);
+  assert.throws(()=>useStudioArtwork(draft,'section-a','folder-a',{url:'https://kaptain.stream/c.png'}),/Type de visuel inconnu/);
+  assert.equal(actual.artwork.coverImageUrl,alternative.url,'Les deux refus préservent la sélection.');
 });
 
 
