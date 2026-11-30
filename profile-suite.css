@@ -598,3 +598,17 @@
  #mc-profile-suite .mcps-picker-card{transition:none}
  #mc-profile-suite .mcps-picker-card:hover{transform:none}
 }
+
+/* Visuels de Ma-Art : conserver le ratio original, y compris les affiches portrait. */
+#mc-profile-suite .mcps-art-main :is(img,video){display:block;width:100%;height:100%;object-fit:contain;background:rgba(10,8,18,.75)}
+#mc-profile-suite .mcps-art-peek{padding:0;cursor:pointer;border:1px solid rgba(173,146,255,.22)}
+#mc-profile-suite .mcps-art-peek img{object-fit:contain}
+#mc-profile-suite .mcps-art-heading small{display:block;color:var(--mcps-muted,#b6aec9);font-size:.77rem;margin-top:5px}
+#mc-profile-suite .mcps-art-unavailable{opacity:.55}
+#mc-profile-suite .mcps-art-unavailable img{visibility:hidden}
+#mc-profile-suite .mcps-art-unavailable::after{content:"Visuel indisponible sur Ma-Art";position:absolute;inset:0;display:grid;place-items:center;padding:12px;text-align:center;color:#e0d8f6;font-size:.8rem}
+#mc-profile-suite .mcps-art-buttons button:disabled{opacity:.45;cursor:not-allowed}
+@media(max-width:600px){
+ #mc-profile-suite .mcps-art-buttons button{flex:1 1 43%;min-width:0;min-height:44px;white-space:normal}
+ #mc-profile-suite .mcps-art-heading small{line-height:1.4}
+}
