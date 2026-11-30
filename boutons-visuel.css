@@ -1037,7 +1037,10 @@ html[data-theme="high-contrast"]{
   border-color:var(--kap-ui-stroke);border-radius:12px;
 }
 #mc-studio-root .mc-studio-workspace .mc-studio-logo-card button{
-  min-height:40px;
+  min-height:44px;
+}
+@media (max-width:800px){
+  #mc-studio-root .mc-studio-workspace .mc-studio-logo-card button{min-height:46px;touch-action:manipulation}
 }
 #mc-studio-root .mc-studio-workspace .mc-studio-check input,
 #mc-studio-root .mc-studio-workspace input[type="checkbox"],

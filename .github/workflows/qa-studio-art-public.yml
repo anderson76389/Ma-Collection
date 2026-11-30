@@ -11,7 +11,7 @@ permissions:
 jobs:
   public-art:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -55,3 +55,10 @@ jobs:
           console.log(JSON.stringify({archive:items.length,publicIndex:remoteCount,missingIndex,sampleChecked:rows.length,sampleValid:valid,sampleMissing:failures},null,2));
           if(missingIndex||failures){console.error('Ma-Art doit être redéployé avant de déclarer les variantes accessibles.');process.exitCode=1;}
           JS
+      - name: Tester le choix réel des variantes Netflix sur PC et téléphone
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8877 --bind 127.0.0.1 >/tmp/qa-studio-art-http.log 2>&1 &
+          sleep 2
+          node .github/scripts/qa-studio-art-browser.mjs
