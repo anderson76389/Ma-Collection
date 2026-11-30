@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tmdb:1611767",
+      "type": "movie",
+      "name": "Noël à la page",
+      "poster": "https://image.tmdb.org/t/p/w500/8KKRRkvbIFrvwFzvg8026PquZWv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+      "description": "Coincés par une tempête de neige durant les fêtes de fin d'année, Ryan Mitchell et Hannah Hendricks, deux éditeurs que tout oppose, doivent se rendre en voiture à New York, où chacun espère sauver sa carrière. Après un parcours semé d'embuches et de détours dans des petites villes, l'esprit des fêtes transforme leur rivalité farouche en une chose inattendue.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1400336",
+      "type": "movie",
+      "name": "Mon beau-père, ma belle-fille et moi",
+      "poster": "https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "description": "Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1551025",
       "type": "movie",
       "name": "Protection (très) rapprochée",
@@ -28,12 +46,12 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1600653",
+      "id": "tmdb:1567605",
       "type": "movie",
-      "name": "The 12 Dates of Christmas",
-      "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
-      "description": "Christina Walker, une commerçante prospère qui a consacré toute son énergie à sa carrière au détriment de sa vie amoureuse, enchaîne 12 rendez-vous amoureux au cours des 12 semaines précédant Noël dans l'espoir de trouver l'homme idéal.",
+      "name": "Scrooge",
+      "poster": "https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "description": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que par les esprits de Noëls du passé, du présent et du futur.",
       "releaseInfo": "2026"
     },
     {
@@ -41,7 +59,7 @@
       "type": "movie",
       "name": "Club Kid",
       "poster": "https://image.tmdb.org/t/p/w500/lfznSwfaXWLxW5TR09IoNV9OwhM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
       "description": "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête.",
       "releaseInfo": "2026"
     },
@@ -67,8 +85,9 @@
       "id": "tmdb:1643567",
       "type": "movie",
       "name": "Ghosts: The Possession of Button House",
-      "poster": "https://image.tmdb.org/t/p/w500/vdRbC8masrQDyhFHLOGECEMllPV.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
       "background": "https://image.tmdb.org/t/p/w780/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
+      "description": "Long métrage adapté de la série à succès de la BBC « GHOSTS ».  Les résidents fantomatiques de Button House s’adaptent peu à peu à la vie sans Alison et Mike, mais lorsque des manifestants viennent perturber la construction de l’hôtel prévu, les fantômes doivent trouver un moyen de joindre leurs amis vivants.  Lorsqu’une séance de spiritisme amateur tourne mal, Julian saisit l’occasion de quitter les lieux en prenant possession du corps de Jack, un adolescent chasseur de fantômes. Tandis que Julian découvre le monde extérieur pour la première fois depuis des décennies, Jack suit un cours accéléré sur l’au-delà dispensé par les fantômes. Mais ce qui devait n’être qu’un échange temporaire révèle bientôt le risque de conséquences définitives…",
       "releaseInfo": "2026"
     },
     {
@@ -85,8 +104,16 @@
       "type": "movie",
       "name": "Wicker",
       "poster": "https://image.tmdb.org/t/p/w500/fjoHeK9kmoN46dUPGVpZA5rD27g.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xVh1ypMoVkMf5IB7y3hnRplJ14c.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "description": "Mise au ban de son village, une pêcheuse solitaire commande au vannier local un mari en osier. Cet époux improbable se révèle doté d’une sensibilité et de talents qui dépassent toutes ses attentes. À son contact, elle découvre un désir insoupçonné et, peu à peu, s’éprend véritablement de lui. Mais bientôt, son étrange mari attise les convoitises, la jalousie et les fantasmes des villageois, faisant vaciller les certitudes d’une communauté jusque-là bien ordonnée.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1783629",
+      "type": "movie",
+      "name": "Michael Che: Shot in Minnesota",
+      "poster": "https://image.tmdb.org/t/p/w500/1DbNbV9zWT29yAUr45qSbCGCtFz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jfAvD40XLlFvDrvJx1yY2Bfkuyb.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -96,15 +123,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/cY78RP8wjO7Kct4dFiYOYLg2Rxw.jpg",
       "background": "https://image.tmdb.org/t/p/w780/dtOHrO67PmcU8foXQIt3vHhNpX7.jpg",
       "description": "Les amies d'enfance Emma et Phoebe ont le pacte de tomber enceintes en même temps, persuadées de pouvoir affronter la maternité ensemble. Mais quand leur plan plonge dans le chaos, ce qui devait les rapprocher menace de les séparer. Alors que leurs vies s'éloignent, elles doivent lutter pour protéger l'amitié qui les a fait traverser toutes les épreuves.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1153576",
-      "type": "movie",
-      "name": "Street Fighter",
-      "poster": "https://image.tmdb.org/t/p/w500/k53HHxQ4rQG0dME6nsofii3QNS7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zDE9hd1SG9695YncbZGjSf7Z9Jk.jpg",
-      "description": "En 1993, Ryu et Ken Masters, deux Street Fighters autrefois inséparables, sont replongés dans l’arène lorsque la mystérieuse Chun-Li les recrute pour le prochain World Warrior Tournament : un affrontement brutal où se mêlent poings, destin et fureur. Mais derrière cette battle royale se cache une conspiration mortelle qui les oblige à s’affronter, tout en faisant face aux démons de leur passé… Et s’ils échouent, c’est GAME OVER.",
       "releaseInfo": "2026"
     },
     {
@@ -147,7 +165,7 @@
       "type": "movie",
       "name": "Digger",
       "poster": "https://image.tmdb.org/t/p/w500/gPCCGMQCrrMNM3mR3vqIdbdJxJ5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4A3r1AjJg9Wa6ms3MGOScetCY0o.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
       "description": "L’homme le plus puissant du monde se lance dans une mission frénétique pour prouver qu’il est le sauveur de l’humanité avant que le désastre qu’il a déclenché ne détruise tout.",
       "releaseInfo": "2026"
     },
@@ -157,23 +175,6 @@
       "name": "Buzzkill",
       "poster": "https://image.tmdb.org/t/p/w500/uLftvCgy9WFGRnrGbMer7i61Zkn.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ul0nXmrjwg73ZfL9l6F7ABsRp1z.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1032863",
-      "type": "movie",
-      "name": "The Love Hypothesis",
-      "poster": "https://image.tmdb.org/t/p/w500/6hfjkMZIsAOVdNC4NAAmCYthC7r.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg",
-      "description": "Tiré du best-seller cité par le New York Times, The Love Hypothesis suit Olive (Lili Reinhart), une doctorante qui embrasse sur un coup de tête Adam Carlsen (Tom Bateman), le professeur le plus intimidant de son département à la fac. Leur besoin mutuel d'une fausse relation se transforme en une expérience de chimie capable, contre toute attente, de résoudre l'équation de l'amour.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1579941",
-      "type": "movie",
-      "name": "The Musical",
-      "poster": "https://image.tmdb.org/t/p/w500/paoRPVNta4eYyPO1vsdHTK8dUYa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/475EwwQP3Lg0kqhSC0xnZC4XBBd.jpg",
       "releaseInfo": "2026"
     }
   ]

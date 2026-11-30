@@ -1,13 +1,20 @@
 {
   "metas": [
     {
-      "id": "tmdb:231034",
+      "id": "tmdb:343245",
       "type": "series",
-      "name": "Un mort au sous-sol",
-      "poster": "https://image.tmdb.org/t/p/w500/nNH7bdHp6oEfqQLbpKqJTKz0yAj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/m4XRxZu4c0ImDwpRB2vPtsMdypd.jpg",
-      "description": "Découvrez des enquêtes pour meurtres qui ont toutes un point commun : chacun des cadavres a été retrouvé au sous-sol d’une habitation. Descendons ensemble.",
-      "releaseInfo": "2023"
+      "name": "Andrew Tate: Toxic Empire",
+      "poster": "https://image.tmdb.org/t/p/w500/2WiOzg59SvGveBuZFTnfXdALcdv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/j6DK0WDzRkUBMCUeWS4SEXAjKZy.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:343244",
+      "type": "series",
+      "name": "I Want To Kill My Boss",
+      "poster": "https://image.tmdb.org/t/p/w500/7fglRzOmgptsQlzqYHaFkG50Bqs.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/naXQzzeKTff6hSKXe4KhfqFoGjo.jpg",
+      "releaseInfo": "2026"
     }
   ]
 }

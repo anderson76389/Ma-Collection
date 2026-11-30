@@ -5,7 +5,7 @@
       "type": "series",
       "name": "The Voice (États-Unis)",
       "poster": "https://image.tmdb.org/t/p/w500/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/x8pSFa3BXyVpkjHyn7YxmLyhjoh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
       "description": "Les meilleurs chanteurs du pays s’affrontent dans un grand concours de chant, dont le gagnant est couronné « The Voice ». Le programme repose sur un format innovant en quatre étapes : les auditions à l’aveugle, les battles, les épreuves éliminatoires et, les prestations en direct.",
       "releaseInfo": "2011"
     },
@@ -26,15 +26,6 @@
       "background": "https://image.tmdb.org/t/p/w780/mSkisNewxu55Ivar5EubhcIuoqn.jpg",
       "description": "Cette compétition de réalité voit les équipes se lancer dans une randonnée autour du monde vers des destinations incroyables où elles doivent s'affronter dans une série de défis, certains mentaux et d'autres physiques. Ce n'est que lorsque les tâches sont terminées qu'ils apprendront leur prochain emplacement. Les équipes les plus en retard seront progressivement éliminées au fur et à mesure que le concours progresse, la première équipe à arriver à la destination finale remportant la course et le prix de 1 million de dollars.",
       "releaseInfo": "2001"
-    },
-    {
-      "id": "tmdb:215943",
-      "type": "series",
-      "name": "Les Traîtres (États-Unis)",
-      "poster": "https://image.tmdb.org/t/p/w500/ulYR2NMKwnWoRWiw3KnFpaT2qjj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sCn3qAUCbDOcPJcNvjdq7z06Eg2.jpg",
-      "description": "Présentée par Alan Cumming, cette émission de téléréalité réunit des personnalités du monde du divertissement dans un château situé au cœur des Highlands écossais pour un jeu de stratégie inspiré d'une enquête criminelle. Les candidats participent à une série d'épreuves afin de constituer une cagnotte pouvant atteindre 250 000 dollars, tandis que des « traîtres », secrètement désignés parmi les « loyaux », éliminent progressivement les autres participants dans l'espoir de remporter l'intégralité des gains.",
-      "releaseInfo": "2023"
     },
     {
       "id": "tmdb:87012",
@@ -63,13 +54,21 @@
       "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:336592",
+      "id": "tmdb:75817",
       "type": "series",
-      "name": "La conquête des boutiques",
-      "poster": "https://image.tmdb.org/t/p/w500/awZejt5KgmNzqlQIReQa4vJelx4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9qKkdHizmDOXwABJx6LP6MdbWiO.jpg",
-      "description": "Dans cette téléréalité, dix équipes s'installent dans un centre commercial pour obtenir des boutiques, forger des alliances, déjouer les rivaux… et gagner 1 000 000 $.",
-      "releaseInfo": "2026"
+      "name": "The Great Canadian Baking Show",
+      "poster": "https://image.tmdb.org/t/p/w500/x6A8MzTrd7x2LVv90zFHUZTOHrv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2YPyaKoBFrxqR8g6f4J5TOvHJaE.jpg",
+      "description": "Version canadienne de la compétition de pâtisserie britannique à succès. 10 boulangers amateurs de partout au Canada s'affrontent dans une série de défis culinaires thématiques.",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tmdb:92301",
+      "type": "series",
+      "name": "The Last Cowboy",
+      "poster": "https://image.tmdb.org/t/p/w500/cfuLF7Kg4jiJHlejnQsNsWWE33S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tLLKdlawWsTeWoQNYLxETrJigVA.jpg",
+      "releaseInfo": "2019"
     }
   ]
 }

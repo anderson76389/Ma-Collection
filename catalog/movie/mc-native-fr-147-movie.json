@@ -36,7 +36,7 @@
       "id": "tmdb:1678731",
       "type": "movie",
       "name": "Un p'tit truc en plus, bien plus qu'un film",
-      "poster": "https://image.tmdb.org/t/p/w500/7x6LXbwjrDvWQumsA3DrqLqCzot.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/cvODvL0LBXGaub3JxQFD4274nZm.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7bY85O4yBZEsm2FzSLNN66FrUGU.jpg",
       "description": "À l’occasion des 2 ans de la sortie en salle de « Un p’tit truc en plus », et des premières actions concrètes menées par la Fondation créée par Artus, découvrez les coulisses de ce projet fou auquel peu de personnes croyaient. En quoi « Un p'tit truc en plus », et ses 11 millions d’entrées, est-il devenu un phénomène qui a fait évoluer le regard de la société sur le handicap ? Comment ces comédiens en situation de handicap ont-ils vécu cette aventure hors-normes ? Comment leur vie a-t-elle changé depuis le film ?",
       "releaseInfo": "2026"
@@ -47,6 +47,13 @@
       "name": "Quando Ninguém Vê",
       "poster": "https://image.tmdb.org/t/p/w500/cYStZJ1MbO4gsIf5XJI6O6UqAVL.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mQYE46TBYzD8wAT78pWqiBpFpPv.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1686726",
+      "type": "movie",
+      "name": "FJ Aventures : Costa Rica",
+      "poster": "https://image.tmdb.org/t/p/w500/g6TEiAKBK1eJxEcNYwg9a1XLMXz.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -163,15 +170,6 @@
       "name": "Santé mentale, nos ados en danger !",
       "poster": "https://image.tmdb.org/t/p/w500/p54RQq0ejbftzhODuamR31n00uJ.jpg",
       "description": "Que se passe-t-il dans la tête de nos ados ? Un jeune Français sur deux souffre d’anxiété ou de symptômes dépressifs. Pendant plus d’un an, nous avons enquêté sur le mal-être de cette génération, en recueillant des témoignages rares. À l’âge où l’on rompt souvent le dialogue avec les adultes, des adolescents ont accepté de se livrer. Invités dans leur chambre d’ados, nous nous sommes plongés dans leur quotidien : une vie hyperconnectée où les écrans et les réseaux sociaux sont devenus incontournables.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1455920",
-      "type": "movie",
-      "name": "Ma version de l'histoire",
-      "poster": "https://image.tmdb.org/t/p/w500/hwRKesvhy25UuovjYlz4EAVjbyB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qK0kXbm3iUhcW9lBUnZwPbH5h3g.jpg",
-      "description": "Ils ont vécu ensemble pendant 20 ans mais ils n’ont pas vécu la même histoire. Valentine et Sam font une thérapie de couple. Sam n’a pas du tout envie d’être là. Valentine pense que c’est essentiel. Elle raconte leur vie. Mais Sam s’insurge : ça ne s’est pas passé comme ça ! Et il se met à raconter sa version de l’histoire. Alors qui a tort ? Qui a raison? À vous de juger...",
       "releaseInfo": "2025"
     }
   ]

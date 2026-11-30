@@ -5,7 +5,7 @@
       "type": "series",
       "name": "The Voice (États-Unis)",
       "poster": "https://image.tmdb.org/t/p/w500/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/x8pSFa3BXyVpkjHyn7YxmLyhjoh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
       "description": "Les meilleurs chanteurs du pays s’affrontent dans un grand concours de chant, dont le gagnant est couronné « The Voice ». Le programme repose sur un format innovant en quatre étapes : les auditions à l’aveugle, les battles, les épreuves éliminatoires et, les prestations en direct.",
       "releaseInfo": "2011"
     },
@@ -22,36 +22,9 @@
       "id": "tmdb:61818",
       "type": "series",
       "name": "Late Night with Seth Meyers",
-      "poster": "https://image.tmdb.org/t/p/w500/9T7nQYH98nwha0oj3rVIDe1gTiZ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg",
       "releaseInfo": "2014"
-    },
-    {
-      "id": "tmdb:44006",
-      "type": "series",
-      "name": "Chicago Fire",
-      "poster": "https://image.tmdb.org/t/p/w500/h4CBBtjbGBhgpulhoQvoEaOG8yf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/otaBZzLIqrKdXcovbAvVONJCnb4.jpg",
-      "description": "Un aperçu captivant de la vie de héros du quotidien engagés dans l'une des professions les plus nobles des États-Unis. Pour les pompiers, les secouristes et les ambulanciers de la caserne 51 de Chicago, aucun métier n'est plus stressant ni plus dangereux, mais en même temps aussi gratifiant et exaltant. Ces hommes et ces femmes courageux font partie de cette élite qui se jette tête la première dans le danger alors que tout le monde s'enfuit dans la direction opposée, et dont les actions font la différence entre la vie et la mort.",
-      "releaseInfo": "2012"
-    },
-    {
-      "id": "tmdb:58841",
-      "type": "series",
-      "name": "Chicago Police Department",
-      "poster": "https://image.tmdb.org/t/p/w500/sfBiloE6J9rFEnpvckdeHZ06SSl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg",
-      "description": "Des officiers en uniforme qui patrouillent et combattent le crime dans la rue, aux membres de l'unité des renseignements affectés à des affaires majeures (crime organisé, trafic de drogue, homicides...), toutes les recrues du poste de police du district 21 de Chicago risquent quotidiennement leurs vies. Ces énormes responsabilités dépassent souvent le simple cadre professionnel et entâchent la sphère privée de ces hommes et de ces femmes d'exception.\n\nSpin-off de Chicago Fire centré sur une brigade de police de la ville.",
-      "releaseInfo": "2014"
-    },
-    {
-      "id": "tmdb:62650",
-      "type": "series",
-      "name": "Chicago Med",
-      "poster": "https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fFgVoJuSBewZWlzgaoUWGm8MvD4.jpg",
-      "description": "Le quotidien mouvementé du personnel d'un des plus importants hôpitaux de Chicago. Leur mission : sauver des vies, en se confrontant aux cas médicaux les plus critiques. Seuls leur courage et leur compassion leur permet au quotidien de faire face aux challenges parfois insurmontables de la médecine, ainsi qu'aux dilemmes éthiques propres à leur noble discipline.",
-      "releaseInfo": "2015"
     },
     {
       "id": "tmdb:4496",
@@ -63,12 +36,13 @@
       "releaseInfo": "1947"
     },
     {
-      "id": "tmdb:78",
+      "id": "tmdb:881",
       "type": "series",
-      "name": "Dateline",
-      "poster": "https://image.tmdb.org/t/p/w500/xj9zonhdomfBpEhZQmAON5u3CiB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4m8QH2C6hBQQ08EgwaOtOv7ATFh.jpg",
-      "releaseInfo": "1992"
+      "name": "Des jours et des vies",
+      "poster": "https://image.tmdb.org/t/p/w500/7Zm7epVFEovMEVLpM6FvrjhaNXn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/e7MSbwYRVqd4rZQQWcNuJvOSHLC.jpg",
+      "description": "A Salem, deux familles, les Horton et les Brady, vivent paisiblement. Derrière ce calme relatif, de multiples passions couvent et des intrigues se nouent…",
+      "releaseInfo": "1965"
     },
     {
       "id": "tmdb:2778",
@@ -80,24 +54,6 @@
       "releaseInfo": "1983"
     },
     {
-      "id": "tmdb:881",
-      "type": "series",
-      "name": "Des jours et des vies",
-      "poster": "https://image.tmdb.org/t/p/w500/7Zm7epVFEovMEVLpM6FvrjhaNXn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/e7MSbwYRVqd4rZQQWcNuJvOSHLC.jpg",
-      "description": "A Salem, deux familles, les Horton et les Brady, vivent paisiblement. Derrière ce calme relatif, de multiples passions couvent et des intrigues se nouent…",
-      "releaseInfo": "1965"
-    },
-    {
-      "id": "tmdb:215943",
-      "type": "series",
-      "name": "Les Traîtres (États-Unis)",
-      "poster": "https://image.tmdb.org/t/p/w500/ulYR2NMKwnWoRWiw3KnFpaT2qjj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sCn3qAUCbDOcPJcNvjdq7z06Eg2.jpg",
-      "description": "Présentée par Alan Cumming, cette émission de téléréalité réunit des personnalités du monde du divertissement dans un château situé au cœur des Highlands écossais pour un jeu de stratégie inspiré d'une enquête criminelle. Les candidats participent à une série d'épreuves afin de constituer une cagnotte pouvant atteindre 250 000 dollars, tandis que des « traîtres », secrètement désignés parmi les « loyaux », éliminent progressivement les autres participants dans l'espoir de remporter l'intégralité des gains.",
-      "releaseInfo": "2023"
-    },
-    {
       "id": "tmdb:251941",
       "type": "series",
       "name": "St. Denis Medical",
@@ -105,6 +61,13 @@
       "background": "https://image.tmdb.org/t/p/w780/u698B6dIpdoPz1CXmESuELHS9wr.jpg",
       "description": "Dans un hôpital de l'Oregon, un groupe hétéroclite de médecins et d'infirmières dévoués, malgré un manque de moyens, s'efforce de soigner les patients — et de s'entraider — tout en assurant la cohésion de l'ensemble du service.",
       "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:42402",
+      "type": "series",
+      "name": "Miss Universe",
+      "poster": "https://image.tmdb.org/t/p/w500/vzEfMwbEfdW6nMo0DmhIUh1lLS4.jpg",
+      "releaseInfo": "1955"
     },
     {
       "id": "tmdb:321958",
@@ -116,36 +79,36 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:253896",
+      "id": "tmdb:5730",
       "type": "series",
-      "name": "Happy's Place",
-      "poster": "https://image.tmdb.org/t/p/w500/3dehoKPCwLwKTWATfzGqoJ2Psdl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
-      "releaseInfo": "2024"
+      "name": "Macy's Thanksgiving Day Parade",
+      "poster": "https://image.tmdb.org/t/p/w500/ssk5SmXK4jHANKH6bvboGP4N1up.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/w2e8vh4tXkIOmOfMoAhHQuUxXRw.jpg",
+      "releaseInfo": "1948"
     },
     {
-      "id": "tmdb:96499",
+      "id": "tmdb:259599",
       "type": "series",
-      "name": "CMA Awards",
-      "poster": "https://image.tmdb.org/t/p/w500/uAEAgDb2LW691aHP7fJoWqoYi9O.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cBCVF34FR9fbL0s0HH92ZuLyZ19.jpg",
-      "releaseInfo": "1967"
+      "name": "Late Night with Seth Meyers: Corrections",
+      "poster": "https://image.tmdb.org/t/p/w500/tgBrlWdajFI1gKafu9ZjoEbMdG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/AlB8nnbP2Q2EOvyMeTI5xYhRhkL.jpg",
+      "releaseInfo": "2021"
     },
     {
       "id": "tmdb:291334",
       "type": "series",
       "name": "The Fall and Rise of Reggie Dinkins",
       "poster": "https://image.tmdb.org/t/p/w500/tqWQdIdzDj9gBgVg5Sd50mpcx65.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sxgF5j8ZCzDzRr6H7qalL8u7TyR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a3wwjBj06LtkUuWsiLU1W8VIIIY.jpg",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:322267",
+      "id": "tmdb:31758",
       "type": "series",
-      "name": "Newlyweds",
-      "poster": "https://image.tmdb.org/t/p/w500/9ZAPU2IRSdI9xdVb42z2F1momJc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/n0RJ41WxoROYkKOdJP0NU1hEktJ.jpg",
-      "releaseInfo": "2026"
+      "name": "The National Dog Show",
+      "poster": "https://image.tmdb.org/t/p/w500/qXeCHlQ8TidyBAnj8yVdWdOBrrf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/n2jUduvVw88mH0DY9HV8B4XaOzt.jpg",
+      "releaseInfo": "2002"
     }
   ]
 }

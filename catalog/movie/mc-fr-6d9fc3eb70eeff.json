@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1458300",
+      "type": "movie",
+      "name": "The Mosquito Bowl",
+      "poster": "https://image.tmdb.org/t/p/w500/9vqBni5nflDX9CmvftTB08Q9kca.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "description": "Après Pearl Harbor, quatre stars de football américain universitaire s'engagent dans les Marines, découvrant la force de la fraternité et le prix de la guerre.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1308767",
       "type": "movie",
       "name": "Young Washington",
@@ -69,7 +78,7 @@
       "name": "Primitive War",
       "poster": "https://image.tmdb.org/t/p/w500/noujgznyJIaurEinZhcSVzTmkLo.jpg",
       "background": "https://image.tmdb.org/t/p/w780/bWF5ImUscXXYia8owpm8coadR4m.jpg",
-      "description": "En 1968, pendant la guerre du Vietnam, une unité de reconnaissance connue sous le nom de Vulture Squad est envoyée dans une vallée isolée de la jungle pour sauver un peloton de bérets verts disparu. Ils découvrent bientôt que des dinosaures habitent la jungle. Ils sont le résultat d’une expérience soviétique qui a mal tourné.",
+      "description": "En 1968, au plus fort de la guerre du Viêt Nam, une unité de reconnaissance d'élite connue sous le nom de Vulture Squad est envoyée dans une vallée isolée de la jungle pour découvrir le sort d'une section de Bérets verts disparue. Ils découvrent rapidement qu'ils ne sont pas seuls. Des dinosaures ont été lâchés dans la jungle.",
       "releaseInfo": "2025"
     },
     {

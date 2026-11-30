@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tmdb:1773727",
+      "type": "movie",
+      "name": "The JLO Show",
+      "poster": "https://image.tmdb.org/t/p/w500/6uc4X6ytnytrZ9cWP9NI6mihqdb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qBSWU70e99BH6t06DsNjzQovyyK.jpg",
+      "description": "Retraçant son parcours, du Bronx au statut d’icône mondiale, Jennifer Lopez propose un spectacle à la fois intime et spectaculaire, accompagnée d’un orchestre complet, d’un ensemble vocal et de 16 danseurs. Le spectacle mêle ses plus grands succès à des récits personnels, mettant à l’honneur les artistes et les chansons qui l’ont influencée. Le résultat est un spectacle à la fois moderne, nostalgique et intemporel.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1723884",
+      "type": "movie",
+      "name": "Joyeux Noël, Plankton",
+      "poster": "https://image.tmdb.org/t/p/w500/eChQaIEzlGBOfOtbsrFTeZmWqp1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/at3ipqB0F1ES2viO6sdH97RO9Kq.jpg",
+      "description": "Quand Plankton prend le contrôle du pôle Nord, Bob l'éponge, Monsieur Krabs et d'autres compagnons s'unissent pour sauver Noël.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1448970",
       "type": "movie",
       "name": "Disturbia",
@@ -24,6 +42,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/gBZIjh69mhy0hcmYk4TJ8UcPH3v.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
       "description": "Avatar Aang, le dernier Maître de l'Air, apprend l'existence d'un pouvoir ancestral qui pourrait sauver sa culture. Avec ses amis, il se lance dans une quête mondiale pour le trouver avant qu'il ne tombe entre de mauvaises mains.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1245859",
+      "type": "movie",
+      "name": "Savage House",
+      "poster": "https://image.tmdb.org/t/p/w500/eeZk9aehDJuKxWQE1ckhkFMp7FP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9ZzJxEg9zyyGIZx3eplHojYsZ5k.jpg",
+      "description": "Dans l’Angleterre du 18e siècle, Savage House suit Sir Chauncey Savage, un arriviste sans scrupules, motivé par ses dettes et son audace. Lorsqu’on l’invite à accueillir le duc et la duchesse du Devonshire, Chauncey et son épouse, Lady Savage, lancent des enchères pour les impressionner. Les préparatifs virent aux duels, à la décadence et au bain de sang, une satire sombre et comique des classes, du spectacle et de l’art de paraître important.",
       "releaseInfo": "2026"
     },
     {
@@ -126,8 +153,8 @@
     {
       "id": "tmdb:1354518",
       "type": "movie",
-      "name": "Les 100 nuits de héro",
-      "poster": "https://image.tmdb.org/t/p/w500/bbl0zDeehb0DDuoN9RvBA1yqGFZ.jpg",
+      "name": "Les 100 nuits de Héro",
+      "poster": "https://image.tmdb.org/t/p/w500/rKfNT2iIQIWUE9FhBmtwEqwb9qE.jpg",
       "background": "https://image.tmdb.org/t/p/w780/skmFqH67nh8zJacf7WcR204Kgvl.jpg",
       "description": "Manfred parie avec son ami Jérôme qu'il peut séduire sa femme, Cherry, en 100 nuits. S'il gagne, il obtiendra le château de Jérôme et toutes ses richesses, tandis que Cherry sera exécutée.",
       "releaseInfo": "2025"
@@ -148,32 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/sGo5ti82LlydAZrvcsaj31iPuEI.jpg",
       "background": "https://image.tmdb.org/t/p/w780/168dp7vy3kwOehcMpFaLOfB52NV.jpg",
       "description": "Les vacances romantiques d'un couple dans une propriété isolée au bord d'un lac sont bouleversées lorsqu'ils sont contraints de partager le manoir avec un couple mystérieux et séduisant. Dans cette histoire d'horreur sombre, hilarante et séduisante, une escapade de rêve se transforme en un labyrinthe cauchemardesque de sexe, de mensonges et de manipulation, révélant des secrets terrifiants et déclenchant une bataille sanglante pour la survie.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1485539",
-      "type": "movie",
-      "name": "Dora the Explorer: Mermaid Adventures",
-      "poster": "https://image.tmdb.org/t/p/w500/kHtgX0FEeRvxFWdV8iWXZuEYTJ5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pFFLGNUz6sld3KqgwAIj2jVFhQe.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1161617",
-      "type": "movie",
-      "name": "Code 3",
-      "poster": "https://image.tmdb.org/t/p/w500/4PeJrEYkngzkksUCGHr1b6bEAa0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/b4uAD5kqB3cJ9Wdka5qlod5BHwW.jpg",
-      "description": "Lors de son dernier jour de travail, un ambulancier paramédical épuisé est chargé de former son remplaçant enthousiaste mais inexpérimenté. Ce qui commence comme une nuit de routine se transforme rapidement en une odyssée chaotique.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1543542",
-      "type": "movie",
-      "name": "PAW PATROL, LA PAT’PATROUILLE VALIENTE : TRACKER DANS LA JUNGLE DES OMBRES",
-      "poster": "https://image.tmdb.org/t/p/w500/9BYv5epSgxgl293IlB8PsRVhd5a.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6n9TvXnU9dbooBf0CIynTWyDPgV.jpg",
-      "description": "Il se passe quelque chose d’étrange dans la Jungle des Ombres : les animaux nocturnes qui la peuplent s’enfuient en masse ! Etonnés par cette migration soudaine, Tracker et Carlos sont bien décidés à débusquer le responsable de cette fuite. Mais lorsque le pont menant à la jungle cède sous le poids des opossums, tapirs et autres pumas, seule la Pat’ Patrouille peut les aider !  Après un sauvetage in extremis, nos chiens préférés s’enfoncent dans la mystérieuse Jungle des Ombres, au grand dam de Tracker, qui déteste le noir. Dans l’obscurité, ils feront la rencontre de Lucita Mala, convaincue que ces terres lui appartiennent et déterminée à en chasser tous les animaux.  Aidé de ses amis, Tracker parviendra-t-il à surmonter sa peur ? La Pat’ Patrouille permettra-t-elle aux animaux nocturnes de retourner chez eux sains et saufs ?",
       "releaseInfo": "2025"
     }
   ]

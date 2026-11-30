@@ -13,7 +13,7 @@
       "id": "tmdb:1286656",
       "type": "movie",
       "name": "I Play Rocky",
-      "poster": "https://image.tmdb.org/t/p/w500/jKW6b89n5EGbJXtxTZYBcDHLpYg.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
       "background": "https://image.tmdb.org/t/p/w780/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
       "description": "Un acteur en difficulté avec un visage partiellement paralysé et un trouble de l’élocution écrit un scénario qu’un grand studio de cinéma veut acheter. Mais l’acteur refuse de le vendre à moins de pouvoir jouer le rôle principal. Refusant une offre d’argent qui pourrait changer sa vie, il travaille pour des centimes afin que le film soit réalisé avec lui dans le rôle principal.",
       "releaseInfo": "2026"
@@ -25,6 +25,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/9Wi0fxpo1e7Wn2cGVNu7niwdEP2.jpg",
       "background": "https://image.tmdb.org/t/p/w780/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
       "description": "Débrouillarde, défiant l'autorité et fatiguée d'être traitée comme un fardeau, Judy Heumann transforme son indignation en révolution. En 1977, cette dernière et plus de 100 manifestants luttant pour les droits des personnes handicapées envoient un message très clair : le système est défaillant, pas nous.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1458300",
+      "type": "movie",
+      "name": "The Mosquito Bowl",
+      "poster": "https://image.tmdb.org/t/p/w500/9vqBni5nflDX9CmvftTB08Q9kca.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "description": "Après Pearl Harbor, quatre stars de football américain universitaire s'engagent dans les Marines, découvrant la force de la fraternité et le prix de la guerre.",
       "releaseInfo": "2026"
     },
     {
@@ -40,9 +49,9 @@
       "id": "tmdb:1281331",
       "type": "movie",
       "name": "The Social Reckoning",
-      "poster": "https://image.tmdb.org/t/p/w500/tF1P9HZEBJQ8w1KyBlS3zMS2Ogp.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tT7zUMxr0guYP3GnKsFjINjLkiE.jpg",
       "background": "https://image.tmdb.org/t/p/w780/wXTaGcqX3jvdXSKCJAkl5jZyrKp.jpg",
-      "description": "L'histoire s'inspire de \"The Facebook Files\" du Wall Street Journal, une série d'articles publiés en octobre 2021 par Jeff Horowitz, qui ont révélé les rouages internes ainsi que les nombreux dommages causés par le plus grand réseau social au monde.",
+      "description": "Frances Haugen, une jeune ingénieure chez Facebook, qui sollicite l'aide de Jeff Horwitz, journaliste au Wall Street Journal. Ensemble, ils se lancent dans une enquête pleine de dangers qui les mènera à révéler au grand jour les secrets les mieux gardés du puissant réseau social.",
       "releaseInfo": "2026"
     },
     {
@@ -50,7 +59,7 @@
       "type": "movie",
       "name": "UNABOMBER",
       "poster": "https://image.tmdb.org/t/p/w500/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/XohTvvPXiGhUKhiQSvmoMTnj2z.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/58D9nalUYW5L5K0guw7hcpsEJBH.jpg",
       "description": "Ted Kaczynski, un jeune prodige qui intègre Harvard à 16 ans avant de basculer dans le terrorisme. Soumis à des expériences psychologiques discutables menées par le docteur Henry Murray, le passé tourmenté de Kaczynski refait surface des décennies plus tard, lorsque la traque d'Unabomber menée par l'agente du FBI Joanne Miller met en lumière les conséquences terrifiantes de l'ambition et de l'isolement.",
       "releaseInfo": "2026"
     },
@@ -169,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/ixSfQghbdfZGDptzdqttZy00B6V.jpg",
       "background": "https://image.tmdb.org/t/p/w780/cRhOM5UDUpBV7EdpdXxkstpli86.jpg",
       "description": "Inspiré par l'histoire vraie d'Amanda Ogle, Tow - Le prix à payer raconte l'histoire d'une sans-abri de Seattle qui vit dans sa voiture. Amanda tente de renouer avec sa fille et de remettre de l'ordre dans sa vie, mais lorsque sa voiture est enlevée par la fourrière, et qu'elle se retrouve avec une facture exorbitante de 21 634 $, son monde s'effondre. Elle se reconstruit dans un foyer pour femmes, et, alliée à un jeune avocat, s'attaque à une puissante société de remorquage. Avec une sincérité émouvante, le film raconte la cruauté de la bureaucratie et le combat d'une femme pour récupérer sa voiture et retrouver sa dignité.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1439660",
-      "type": "movie",
-      "name": "Fukushima, un cauchemar nucléaire",
-      "poster": "https://image.tmdb.org/t/p/w500/lmcJpVfdXHgmgTOB0uohY6kDxSw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/olz73f1yVWu5JlLDi8lI98Yekvl.jpg",
-      "description": "Les ingénieurs, techniciens, soldats et pompiers qui sont entrés dans les réacteurs de Fukushima pour stabiliser le combustible nucléaire en fusion le 11 mars 2011 racontent.",
       "releaseInfo": "2026"
     }
   ]

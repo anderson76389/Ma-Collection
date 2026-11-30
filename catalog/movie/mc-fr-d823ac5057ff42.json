@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:1571766",
-      "type": "movie",
-      "name": "Kraken",
-      "poster": "https://image.tmdb.org/t/p/w500/mQZaeZAiDBredbH19WHZx8sLZbo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jKlt1kxBAbCpPv8qOBXOdE1UAPy.jpg",
-      "description": "Dans une cité, une tour abandonnée alimente les rumeurs. Alors que des disparitions étranges s'enchaînent, 5 jeunes n’ont plus le choix : y entrer à nouveau. Pris dans un piège mortel, ils vont bientôt comprendre que s'échapper leur sera impossible…",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1110034",
       "type": "movie",
       "name": "Kraken",
@@ -25,6 +16,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/5s33v65FEzVtt9X6G5EuHP9dbwx.jpg",
       "background": "https://image.tmdb.org/t/p/w780/lZYMXx74pWmbj5Q5jp1QaMvmuuR.jpg",
       "description": "Lorsqu'un nouveau troll sème la dévastation dans le pays, Nora, Andreas et le major Kris se lancent dans la plus périlleuse des missions.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1471537",
+      "type": "movie",
+      "name": "Solo Mamma",
+      "poster": "https://image.tmdb.org/t/p/w500/l57DviQNrx9p23vGwDmpAkUZKIo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4BNEdfmgM2cZF1yNeE6bT0tIK63.jpg",
+      "description": "Édith, journaliste et mère célibataire, voit son quotidien bouleversé lorsqu'elle découvre l'identité du donneur à l'origine de la naissance de son fils : Niels, créateur de jeux vidéo à succès. Troublée par les comportements de son enfant et ce qu'il pourrait avoir hérité, elle provoque une rencontre sous prétexte d'une interview. Rapidement, des liens intimes se tissent, mais plus Édith s'enfonce dans le mensonge, plus elle menace l'équilibre fragile de sa vie.",
       "releaseInfo": "2025"
     },
     {

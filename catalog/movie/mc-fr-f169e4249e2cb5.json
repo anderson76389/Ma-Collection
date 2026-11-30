@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1458300",
+      "type": "movie",
+      "name": "The Mosquito Bowl",
+      "poster": "https://image.tmdb.org/t/p/w500/9vqBni5nflDX9CmvftTB08Q9kca.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "description": "Après Pearl Harbor, quatre stars de football américain universitaire s'engagent dans les Marines, découvrant la force de la fraternité et le prix de la guerre.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1762506",
       "type": "movie",
       "name": "Frères d'Armes : l'héritage",
@@ -65,10 +74,10 @@
     {
       "id": "tmdb:1207162",
       "type": "movie",
-      "name": "Rise of the Conqueror",
-      "poster": "https://image.tmdb.org/t/p/w500/9cRE0DsM6CNIiY9Ah3cd8oc3n1Y.jpg",
+      "name": "Le Dernier Conquérant",
+      "poster": "https://image.tmdb.org/t/p/w500/jTlKpe3GKFF2y6pFx8ieq8ogeHP.jpg",
       "background": "https://image.tmdb.org/t/p/w780/9gWrxuOJeArUbvnqrZALSjhPv9Y.jpg",
-      "description": "Au XIVe siècle, alors que la Route de la Soie s'effondre et que des factions rivales déchirent le pays, Tamerlan, guerrier intrépide, sort de l'exil. Dépouillé de tout, il se bat pour unifier les royaumes divisés, utilisant la stratégie et sa volonté de fer pour forger un empire à partir du chaos. Invaincu au combat et largement considéré comme l’un des plus grands chefs militaires et tacticiens de l’histoire, sans parler de l’un des plus brutaux, Tamerlan fonda l’Empire timouride, qui régnait sur l’Afghanistan, l’Iran et l’Asie centrale actuels",
+      "description": "Au XIVe siècle, alors que l'Empire mongol s'effondre, un guerrier trahi nommé Timur renaît de l'exil. Il se lance dans une conquête implacable pour unifier les royaumes brisés et reprendre son destin. Guidé par ses talents de stratège et d'une volonté redoutable, il forge un empire au cœur du chaos.",
       "releaseInfo": "2026"
     },
     {
@@ -121,7 +130,7 @@
       "name": "Primitive War",
       "poster": "https://image.tmdb.org/t/p/w500/noujgznyJIaurEinZhcSVzTmkLo.jpg",
       "background": "https://image.tmdb.org/t/p/w780/bWF5ImUscXXYia8owpm8coadR4m.jpg",
-      "description": "En 1968, pendant la guerre du Vietnam, une unité de reconnaissance connue sous le nom de Vulture Squad est envoyée dans une vallée isolée de la jungle pour sauver un peloton de bérets verts disparu. Ils découvrent bientôt que des dinosaures habitent la jungle. Ils sont le résultat d’une expérience soviétique qui a mal tourné.",
+      "description": "En 1968, au plus fort de la guerre du Viêt Nam, une unité de reconnaissance d'élite connue sous le nom de Vulture Squad est envoyée dans une vallée isolée de la jungle pour découvrir le sort d'une section de Bérets verts disparue. Ils découvrent rapidement qu'ils ne sont pas seuls. Des dinosaures ont été lâchés dans la jungle.",
       "releaseInfo": "2025"
     },
     {
@@ -166,15 +175,6 @@
       "background": "https://image.tmdb.org/t/p/w780/wPSZXVqe84X8SINvJGiKYZhkSG1.jpg",
       "description": "En raison des tensions entre la Corée du Nord et la Corée du Sud, un hélicoptère américain s'écrase du côté nord-coréen. Les survivants doivent maintenant lutter ensemble pour protéger un spécialiste civil de la technologie et trouver le moyen de s'en sortir sans l'aide du soutien militaire américain.",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1043905",
-      "type": "movie",
-      "name": "Anges du chaos",
-      "poster": "https://image.tmdb.org/t/p/w500/3tZWfZ3n46MGKqUeVgyK0zEIXMV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yBMGM7x8lPXUlmTNfCLZvHbpJmk.jpg",
-      "description": "Lorsque des étudiantes sont prises en otage en Afghanistan, Jake, une combattante des forces spéciales américaines, rejoint un commando composé uniquement de femmes pour les libérer. Le plan : gagner la confiance des terroristes en se faisant passer pour les membres d’une organisation humanitaire. Mais les fantômes du passé de Jake la trahissent et mettent en péril le succès de cette mission sans retour.",
-      "releaseInfo": "2024"
     }
   ]
 }

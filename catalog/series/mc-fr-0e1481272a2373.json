@@ -64,6 +64,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:318634",
+      "type": "series",
+      "name": "비틀린 넥타이",
+      "poster": "https://image.tmdb.org/t/p/w500/etZ2mRnlt4Rip1011nlb6zm3HoS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4AK4wvNoBtqkpJ7oC3EZlYn96td.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:307106",
       "type": "series",
       "name": "연애박사",
@@ -167,15 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/snVma1wanEn9p4hWgQxZ211vQdG.jpg",
       "background": "https://image.tmdb.org/t/p/w780/j9AqsMJxuq7NEYJX4Q1vSfKb5CG.jpg",
       "description": "Une mère de famille apparemment ordinaire mène secrètement une double vie : elle est en réalité une tireuse d’élite légendaire qui rend justice là où la loi échoue. Après trois années de retraite, elle reprend du service et doit désormais jongler entre la protection de sa famille et l’élimination de dangereux criminels, tandis qu’un journaliste déterminé et un détective tenace se rapprochent dangereusement de son identité secrète.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:298610",
-      "type": "series",
-      "name": "Spooky in Love",
-      "poster": "https://image.tmdb.org/t/p/w500/sFFVXWLH2zmNFuk8NPLt0YBsJ3K.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/p9tpGftvG18M5y5wsBmPrQpVBsd.jpg",
-      "description": "Découvrant qu'un simple contact fait d'eux un duo étrangement efficace, une héritière capable de voir les fantômes et un procureur coopèrent pour élucider des meurtres non résolus.",
       "releaseInfo": "2026"
     }
   ]

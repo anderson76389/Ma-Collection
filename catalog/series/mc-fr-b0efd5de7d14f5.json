@@ -27,14 +27,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:299764",
-      "type": "series",
-      "name": "뜨거운 안녕",
-      "poster": "https://image.tmdb.org/t/p/w500/dJa6CReOqtLDsYdwBS0hW8NgDlD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uh1RVXu8o2nQ1WP5Gnl5pO8p6nF.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:292569",
       "type": "series",
       "name": "남겨서 뭐하게",
@@ -43,35 +35,35 @@
       "releaseInfo": "2025"
     },
     {
-      "id": "tmdb:334553",
+      "id": "tmdb:270746",
       "type": "series",
-      "name": "식스센스: B사이드",
-      "poster": "https://image.tmdb.org/t/p/w500/mGCQQlLobyKPianz2gU0vtVcnvT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9oiHk75ouFejI5G3gBHq4oYZWBc.jpg",
+      "name": "무쇠소녀단",
+      "poster": "https://image.tmdb.org/t/p/w500/26DCkXEg4JnuAtesOrBvmsVGBAo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xWrOWzGUaJ24gmEQTbCSWx8PCZ6.jpg",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:299764",
+      "type": "series",
+      "name": "뜨거운 안녕",
+      "poster": "https://image.tmdb.org/t/p/w500/dJa6CReOqtLDsYdwBS0hW8NgDlD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uh1RVXu8o2nQ1WP5Gnl5pO8p6nF.jpg",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:323204",
+      "id": "tmdb:340978",
       "type": "series",
-      "name": "언더커버 셰프",
-      "poster": "https://image.tmdb.org/t/p/w500/cbRSIJW19zLIoq9y15i1RAV4QyB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tBe0NxZDFAsNftfhdT6O3SOR53K.jpg",
+      "name": "그냥사람친구",
+      "poster": "https://image.tmdb.org/t/p/w500/m7tPU2jmjL58RTWeEIfl0TxNWtP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gMZYYxr9HEj5xgXRfanVXwq0qxt.jpg",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:339750",
+      "id": "tmdb:312826",
       "type": "series",
-      "name": "맛따라 길따라 대명이따라",
-      "poster": "https://image.tmdb.org/t/p/w500/inCENRzpem4qMMlxXuw7sSGMMEB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/loT9DjbIWXi8NcUzh1GSHXZISmF.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:340373",
-      "type": "series",
-      "name": "언더커버 셰프: 멀리서 찾아온 벗",
-      "poster": "https://image.tmdb.org/t/p/w500/dMig74i3wfPDWE9kJNYWRDqtJxc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/a20lPObehOh4swZioem1QAaLgh.jpg",
+      "name": "보검 매직컬",
+      "poster": "https://image.tmdb.org/t/p/w500/ccBj5dmZW02PnSfHfWA6dzbRoq6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/52Cd1W7mrwlQNsCVCV5pabGmtoS.jpg",
       "releaseInfo": "2026"
     }
   ]

@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:1567605",
-      "type": "movie",
-      "name": "Scrooge",
-      "poster": "https://image.tmdb.org/t/p/w500/9RCnWkVOevfAVuSkYkQOg1k8QvO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "description": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que par les esprits de Noëls du passé, du présent et du futur.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1642568",
       "type": "movie",
       "name": "The Last Temptation of Becky",
@@ -40,14 +31,15 @@
       "type": "movie",
       "name": "Breeder",
       "poster": "https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jcM2nzRn8lIi3q3mQPxoWsqOUa8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
+      "description": "Une éleveuse de caniches excentrique attire un étudiant fauché dans son ranch isolé en lui promettant de financer ses recherches. Mais, comme il s'en rend vite compte, il y a un hic.",
       "releaseInfo": "2026"
     },
     {
       "id": "tmdb:1400940",
       "type": "movie",
       "name": "Clayface",
-      "poster": "https://image.tmdb.org/t/p/w500/5RzUMLAYw2xHsd98UKcMC9s0ZQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg",
       "background": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
       "description": "L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant plus rien à perdre, Matt se tourne vers un traitement expérimental qui lui rend miraculeusement son apparence... mais altère profondément sa perception de la réalité. Il sombre alors dans une spirale destructrice, consumé par un irrépressible désir de vengeance.",
       "releaseInfo": "2026"
@@ -124,7 +116,7 @@
       "type": "movie",
       "name": "Beware Boiúna",
       "poster": "https://image.tmdb.org/t/p/w500/zvDKEHLhr6bk4Gxa9oj0DIkWNJh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9nU0FKNefmhbgi2xXlvZchZsqwm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lQNmDca1jbDtjo7WunEiqhWYtFA.jpg",
       "description": "Au cœur de l'Amazonie, une mission médicale se transforme en une lutte pour la survie lorsque Boiúna, un prédateur ancestral colossal, se réveille pour reconquérir son territoire. Dans cette jungle où la nature règne en maître, c'est elle qui décide qui vivra et qui mourra.",
       "releaseInfo": "2026"
     },
@@ -155,6 +147,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1229906",
+      "type": "movie",
+      "name": "Family",
+      "poster": "https://image.tmdb.org/t/p/w500/cTXGUz1Mle56A6vAK2GAf1j8Wtn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zC6PVkXlTKDhThohbLl2qycCcjI.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1376400",
       "type": "movie",
       "name": "Crawlers",
@@ -164,12 +164,11 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1290418",
+      "id": "tmdb:1314122",
       "type": "movie",
-      "name": "The Cycle",
-      "poster": "https://image.tmdb.org/t/p/w500/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
-      "description": "Une fille découvre le sombre passé de son père après la découverte de son corps, disparu depuis 36 ans, sur une scène de crime horrible.",
+      "name": "Bloody Tennis",
+      "poster": "https://image.tmdb.org/t/p/w500/3lc1DsvKGUEtAcd8Od0viYk327Y.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8dFWk2VWYKFnujoDWibTdFpnVmd.jpg",
       "releaseInfo": "2026"
     }
   ]

@@ -1,10 +1,72 @@
 {
   "metas": [
     {
+      "id": "tmdb:1822084",
+      "type": "movie",
+      "name": "Marseille, la révolution Tapie",
+      "poster": "https://image.tmdb.org/t/p/w500/wc749KaH8MSZ3DxRrGsiT82GIwL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ecK8xV7RKeJETMoGznfENxaLYRl.jpg",
+      "description": "En 1986, alors que l'Olympique de Marseille est à nouveau en faillite, Gaston Deferre rencontre Bernard Tapie à l'ambassade de Russie. Tout va très vite : une révolution va bouleverser l'OM et l'ensemble du football français. Trois ans plus tard il réalise le doublé coupe de France et Championnat, avec Gérard Gili, Eric Di Meco et Jean-Pierre Papin.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1820024",
+      "type": "movie",
+      "name": "Kimi Antonelli: La nouvelle étoile",
+      "poster": "https://image.tmdb.org/t/p/w500/6osbuwExSglOOFAwL53TfM31cLw.jpg",
+      "description": "À 20 ans, Kimi Antonelli est devenu en 2026 le plus jeune champion du monde de l’histoire de la Formule 1, après seulement deux saisons. Retour sur la trajectoire exceptionnelle et fulgurante de ce gamin italien, couvé par Mercedes, aussi rapide que rayonnant.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1809022",
+      "type": "movie",
+      "name": "Plastic Odyssey : Nouveaux Horizons",
+      "poster": "https://image.tmdb.org/t/p/w500/pwBYVSfDPgjer53K4Ht9m9uWckb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/x3rqFrtDyLTixuTnA9ydmKZNZlJ.jpg",
+      "description": "De l'Indonésie à la France, en passant par l'Inde, le Mozambique et le Cap-Vert, le navire Plastic Odyssey et son équipage achèvent leur incroyable épopée. Trois ans de lutte contre la pollution plastique, et de partage de solutions de recyclage, et une volonté d'inspirer les générations actuelles et futures.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1793867",
+      "type": "movie",
+      "name": "Violences dans le football - Et si on se calmait ?",
+      "poster": "https://image.tmdb.org/t/p/w500/f6qFZKc1y4NS1hFB2Hvdsr8Isc8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ynnc7tq8eAy9mKeNGhOc9mLukFl.jpg",
+      "description": "L'ancienne joueuse du PSG Laure Boulleau a consacré l'essentiel de sa vie au football. Il lui a offert ses plus belles satisfactions mais, aujourd'hui, elle fait le constat qu'il est gangrené de toute part par la violence. Elle a donc décidé d'en faire son combat. Dans ce documentaire, elle rencontre les auteurs de violences, comme les acteurs tentant d'apporter des remèdes.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1801656",
+      "type": "movie",
+      "name": "Des bulles à l'écran",
+      "poster": "https://image.tmdb.org/t/p/w500/bx9UyML2f0O3RfjQHbILbfFTym1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uiGMnFLZ0pG9kyIx3Vc5xXKVjjb.jpg",
+      "description": "La bande-dessinée franco-belge connait un nouvel âge d'or au cinéma. Ce documentaire révèle les coulisses de leurs adaptations sur grand écran, entre fidélité aux oeuvres originales, innovations technologiques et réinvention. Des auteurs de BD comme et des réalisateurs racontent les défis de cette transformation. Une plongée au coeur d'un phénomène qui redéfinit le cinéma populaire.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1776129",
       "type": "movie",
       "name": "Gloria",
       "poster": "https://image.tmdb.org/t/p/w500/30rONXlNTT1K9u5NbKkFCOeEXvh.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1776617",
+      "type": "movie",
+      "name": "Artus – Le Show XXL",
+      "poster": "https://image.tmdb.org/t/p/w500/yPVQ9t4AuVqEqYJ7odmQlXV6rps.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pk8A8bTrK68odyKCOaHKyG3N9Nn.jpg",
+      "description": "Artus relève un défi inédit : devenir le premier humoriste à jouer son spectacle à La Plénitude Arena, la plus grande salle couverte d'Europe. Une soirée hors normes, entre rire XXL et communion géante avec le public. Un événement à la croisée du stand-up et du show à l'américaine, qui prouve que l'humour français n'a plus peur des très grands formats.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1624363",
+      "type": "movie",
+      "name": "Lomu",
+      "poster": "https://image.tmdb.org/t/p/w500/6uWYzJjf6ycj13wUU6OtWV5Xgf4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5QXoUPua6NSjzaEbsfXidHNSei1.jpg",
+      "description": "Un long métrage documentaire consacré au légendaire All Black Jonah Lomu. Ce portrait intime et émouvant retrace son enfance à Tonga, son ascension fulgurante vers la gloire, ainsi que les difficultés personnelles et les problèmes de santé auxquels il a dû faire face au sommet du rugby mondial.",
       "releaseInfo": "2026"
     },
     {
@@ -23,6 +85,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/lopYXdAxHiP83EZSblCcJSY8cI3.jpg",
       "background": "https://image.tmdb.org/t/p/w780/yx1qsLknkzXlnvgodWPAGT3RstN.jpg",
       "description": "Clara, catalane, 31 ans, accouche de son premier enfant à Paris et subit une importante déchirure au périnée. Dépassée, elle cherche à surmonter le post partum.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1458215",
+      "type": "movie",
+      "name": "Cash Out 3 - The Gentleman Thief",
+      "poster": "https://image.tmdb.org/t/p/w500/t8dT2sEzre41i6zgQFyY7RHbORY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iar5GAkSX1LswFFxMTbHHR3zxMf.jpg",
+      "description": "L'incorrigible Shawn réussit, non sans mal, à sortir son frère Mason Goddard de sa retraite pour l'embarquer dans un ultime casse. Mais Mason et son équipe d'experts en cambriolage vont, sans le savoir, s'attaquer au redoutable Abel Salazar qui vient de s'évader de prison. Ce casse de haut vol, apparemment à leur portée, a en réalité été imaginé par Salazar lui-même...",
       "releaseInfo": "2026"
     },
     {
@@ -50,6 +121,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/nEWsCyE488tG85P8Cg3HbVbMvqQ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/fXUxAL8w724dI9yT5UbwJuk29K9.jpg",
       "description": "Plongez dans les coulisses de *L'Odyssée*, l'épopée d'action légendaire de Christopher Nolan. Ce documentaire exceptionnel explore le défi monumental que représentait l'adaptation pour le grand écran de la saga fondatrice d'Homère, en retraçant un tournage principal éprouvant de 91 jours à travers six pays. De l'utilisation révolutionnaire d'une technologie de tournage IMAX inédite à la coordination colossale de plus de 5 300 costumes créés sur mesure, découvrez comment une distribution prestigieuse — emmenée par Matt Damon, Tom Holland et Anne Hathaway — a donné vie à l'univers périlleux et intemporel des dieux et monstres de la Grèce antique.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1723037",
+      "type": "movie",
+      "name": "Le Prophète de l'Ecstasy",
+      "poster": "https://image.tmdb.org/t/p/w500/3KBXdIkHeqxdrOSBP9Yyf5VA60O.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zV8bnIlSUs06LiCnIBTCbaf4DpA.jpg",
+      "description": "Prêtre catholique, Michael Clegg quitte le séminaire pour rejoindre le plus vaste réseau de distribution clandestin d'ecstasy aux Etats-Unis. Il est arrêté en 1992. Autour de lui gravitaient une chimiste et un chercheur américain, défenseur des drogues psychédéliques dans le cadre de thérapies innovantes.",
       "releaseInfo": "2026"
     },
     {
@@ -95,86 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/rIA7VMg9bDSQkxN8H1YThfVzWZY.jpg",
       "background": "https://image.tmdb.org/t/p/w780/kdaa8SW16Bk8JzJCROa19VROP0W.jpg",
       "description": "Ce soir-là, au bout du suspense et de 120 minutes indécises, le Paris-SG de Luis Enrique est entré dans la légende. Une deuxième victoire consécutive en finale de Ligue des Champions qui propulse le club parisien dans une autre dimension. De la Puskas Arena au Parc des Princes, en passant par la Géorgie sur les traces de Kvaratskhelia, l’Espagne dans la ville d’Enrique, le Portugal chez João Neves, le Brésil avec l’ancien attaquant de Paris Lucas Moura, les rues de Budapest en compagnie de la famille Zaïre-Emery… les caméras de Canal+ vous font revivre l’histoire de ce « Back 2 back » de façon inédite !",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1705489",
-      "type": "movie",
-      "name": "Le pacte des Louves",
-      "poster": "https://image.tmdb.org/t/p/w500/zEcX134wPnJJOWnChxrf3e4EpKy.jpg",
-      "description": "Elles sont agent de sécurité à la RATP, chargée de communication dans une ONG ou encore professeure d’E.P.S. le jour… Mais aussi joueuses de rugby en première division le soir et le week-end ! Bobigny, en Seine-Saint-Denis, n’est pas un nom qui sonne « rugby ». Et pourtant… Sa section féminine évolue au plus haut niveau national depuis 2009.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1701805",
-      "type": "movie",
-      "name": "Arsenal, la quête",
-      "poster": "https://image.tmdb.org/t/p/w500/mZCxtQoPdsQwPg3LlrjzygJwYFJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/P3y2j91qAwDYldi6Es4TUXJvVP.jpg",
-      "description": "Vingt-deux ans après le titre légendaire des Invincibles en 2004, les Gunners de Mikel Arteta se retrouvent en ce printemps 2026 en position de décrocher la Premier League. « Arsenal, la quête » retrace le sprint final d’un club mythique, vice-champion d’Angleterre les trois années passées, confronté à son histoire au moment où elle exige les plus grands sacrifices pour briser la malédiction du « perdant magnifique ».",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1686112",
-      "type": "movie",
-      "name": "IA, au cœur du cinéma",
-      "poster": "https://image.tmdb.org/t/p/w500/1TnB4BUs0YXpwuCjSQ61LgWV30z.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tZr9c3A4aNbXtUYhBj0tsKwXZwi.jpg",
-      "description": "Le cinéma a toujours raconté des histoires d'intelligence artificielle, qu'il s'agisse de machines capables de penser comme des humains ou de sociétés contrôlées par des algorithmes. Aujourd'hui, ces fictions deviennent réalité et bouleversent en profondeur l'industrie. À travers les témoignages de réalisateurs, acteurs et techniciens, se dessine une industrie tiraillée entre fascination et inquiétude.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1127384",
-      "type": "movie",
-      "name": "Deep Water",
-      "poster": "https://image.tmdb.org/t/p/w500/MYnja0ditOENAOWB8R7dW19wO9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/szKv713FcUXx6hcfdY369vtkmzr.jpg",
-      "description": "Alors qu'il survole les Îles Mariannes, en mer des Philippines, le vol 140 de la compagnie Northeastern Airlines, qui devait relier Los Angeles à Shanghai avec 257 passagers à bord, connait une avarie dramatique quand un incendie se déclare dans la soute. Après un amerrissage d'urgence, les rescapés découvrent qu'ils dérivent dans des eaux infestées de requins...",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1747657",
-      "type": "movie",
-      "name": "Aucun signe de faiblesse",
-      "poster": "https://image.tmdb.org/t/p/w500/tHfsU9sKuD3vRpUvPeEkweR5ekQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lPv5N3AyVS6UMnFreOQtkwwPZwP.jpg",
-      "description": "Des sous-sols des Mureaux, en banlieue parisienne, aux rings de Monaco, l'entraîneur Abadila Hallab guide le destin de jeunes boxeurs en quête de reconnaissance mondiale grâce à son enseignement. Alors qu'il est évincé du club dans un climat social hostile aux populations immigrées, il poursuit sa mission en entraînant ceux qu'il appelle ses « soldats ». Son engagement indéfectible envers ses « gamins » reflète un combat plus intime et personnel : la quête, tout au long de sa vie, de l'admiration de son père.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1670792",
-      "type": "movie",
-      "name": "Fanny Ruwet : On disait qu'on faisait la fête",
-      "poster": "https://image.tmdb.org/t/p/w500/zqXBkKHzu3rw4agKtKmcnOQDvSN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wFF2dEpNKtVvnKXWQwiRgziDDl5.jpg",
-      "description": "Fidèle à son style sans tabou et désabusé, Fanny Ruwet dit qu'on fait la fête pour mieux aborder des tonnes de petites questions que l'on se pose tous les jours sans forcément avoir les réponses. Dans ce show, elle aborde ainsi en toile de fond les interrogations des vies d'adultes souvent passées sous silence.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1649993",
-      "type": "movie",
-      "name": "Oreka, au-delà du possible",
-      "poster": "https://image.tmdb.org/t/p/w500/oOxad3oZFTE84SCz59E6U3mrVjq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/j6zWFuUNr5ocmgmLhwWgA6nEl3s.jpg",
-      "description": "Depuis son accident jusqu’aux podiums de grandes compétitions handisportives, Michel García a suivi pendant plus de dix ans l’ascension de l’athlète Maxime Cabanne. Une histoire d’amitié, de sport et de résilience couronnée par un défi : une expédition polaire dans le grand nord.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1318335",
-      "type": "movie",
-      "name": "Les Rayons et les Ombres",
-      "poster": "https://image.tmdb.org/t/p/w500/TPo1gsNCswrgyxrqdGN44OmPuH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lRi60HBL9fDd3MlouxJU0OUgR2j.jpg",
-      "description": "Jean et Otto, un homme de presse français et un jeune francophile allemand, se battent pour la paix en Europe. La fille de Jean, Corinne, démarre une brillante carrière d'actrice de cinéma. Mais la guerre éclate et la France est occupée. Les deux amis ont un rôle majeur dans cette nouvelle France. Jean trouve la stature d'un grand patron de presse, ardent promoteur de la Collaboration avec l'occupant, Otto devient l'ambassadeur du Reich à Paris. Corinne, se trouve jetée dans la fosse aux lions…",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1658459",
-      "type": "movie",
-      "name": "La voix de Madame Aude",
-      "poster": "https://image.tmdb.org/t/p/w500/wMBVsNMs7xOLzTL2gxT4oKb67yQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/h4CqPxhf68bcoqsj8R9CNcwqVtl.jpg",
-      "description": "Il existe, depuis près de 40 ans, un lien unique entre les habitants de l’île de la Réunion et une voix de radio. Cette voix rauque arpente tous les jours les villages isolés du Piton des Neiges, sillonne les côtes sauvages de Saint-Joseph, se faufile sur les marchés de Saint-Denis. Ils sont plus de 200 000 auditeurs à l’écouter, tous considèrent cette voix comme une amie, c’est à elle qu’ils vont raconter en priorité le combat de leurs vies ordinaires.  Cette voix, c’est celle de Madame Aude. Madame Aude est animatrice radio. Elle a 87 ans et ne laisse personne indifférent.",
       "releaseInfo": "2026"
     }
   ]

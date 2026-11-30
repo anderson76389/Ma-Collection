@@ -27,6 +27,14 @@
       "releaseInfo": "2015"
     },
     {
+      "id": "tmdb:99748",
+      "type": "series",
+      "name": "日向坂で会いましょう",
+      "poster": "https://image.tmdb.org/t/p/w500/10JBHKcQkhO9upveCfrClhMEbeF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uSr2zmE9sMDiiLurYgpsPQcpQCS.jpg",
+      "releaseInfo": "2019"
+    },
+    {
       "id": "tmdb:73223",
       "type": "series",
       "name": "Black Clover",
@@ -40,26 +48,25 @@
       "type": "series",
       "name": "BEYBLADE X",
       "poster": "https://image.tmdb.org/t/p/w500/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qAq9RBeHZoTMDFqQZ2o4cE5CJIQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/t1OnKzqQDTBZKD0KrUCIIu9PlRp.jpg",
       "description": "Robin Kazami, blader débutant, s'associe à l'influenceuse Multi Nana-iro et à l'ancien champion Jaxon Cross pour former ce trio improbable, prêt à gravir les échelons du classement The X et à remporter le titre de champion blader !",
       "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:99748",
+      "id": "tmdb:221725",
       "type": "series",
-      "name": "日向坂で会いましょう",
-      "poster": "https://image.tmdb.org/t/p/w500/10JBHKcQkhO9upveCfrClhMEbeF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uSr2zmE9sMDiiLurYgpsPQcpQCS.jpg",
-      "releaseInfo": "2019"
+      "name": "ちびゴジラの逆襲",
+      "poster": "https://image.tmdb.org/t/p/w500/be7uDWl2vWMX5OeAA8S6FNCT5Ei.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hOhHzMu6R1sVs80gLfaMSJ8jGgg.jpg",
+      "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:106301",
+      "id": "tmdb:207553",
       "type": "series",
-      "name": "Cardfight!! Vanguard : Over Dress",
-      "poster": "https://image.tmdb.org/t/p/w500/mjKtwfnz1X7ehbFgHqRoVoDT8DR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1uuWlEEAZHnPX1VnwqJc7pfo2YM.jpg",
-      "description": "Yûyu Kondô, élève en troisième année de collège, est capable de lire dans le cœur des autres. Mais ceux qui connaissent son don, notamment sa famille, ont tendance à profiter de lui. Cherchant à fuir cet environnement, Yûyu fait un jour la connaissance de Megumi. Elle l’entraîne dans un endroit où se réunissent des joueurs Vanguard, notamment le groupe Team Blackout. L’adolescent est alors fasciné par ce jeu de cartes et la manière dont chaque équipe défend ses couleurs. Il se laisse convaincre de rejoindre ces nouveaux camarades...",
-      "releaseInfo": "2021"
+      "name": "そこ曲がったら、櫻坂？",
+      "poster": "https://image.tmdb.org/t/p/w500/7S5jOnC05iezRKSaevmSYitkaKN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/k2R3VPIcmxBkGZR4b2ECmwCNtzP.jpg",
+      "releaseInfo": "2020"
     },
     {
       "id": "tmdb:205493",
@@ -68,6 +75,23 @@
       "poster": "https://image.tmdb.org/t/p/w500/etVlxcNUsJLE4qhJON3VwZSzwFW.jpg",
       "background": "https://image.tmdb.org/t/p/w780/x3kTIGpx66VUTlUsPASyfjAlp98.jpg",
       "description": "Lorsque le prodige du tennis, Ryoma Echizen, est expulsé du camp d'entraînement de l'élite des moins de 17 ans du Japon pour avoir enfreint les règles, il est désemparé. Mais la chance lui sourit quand il apprend qu’il peut tenter sa chance dans l'équipe américaine. Faire ses preuves face à leurs vétérans endurcis ne sera pas facile et, s'il est accepté, il devra jouer contre ses anciens amis. Pourra-t-il aider ses nouveaux équipiers à se frayer un chemin vers la victoire ?",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tmdb:202396",
+      "type": "series",
+      "name": "Evening Drink Style",
+      "poster": "https://image.tmdb.org/t/p/w500/nNS1j8CEeHMcbmCpBwnEcWjFOrY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kw27dh1b0jtqLTsMrMoLAxm8Tsf.jpg",
+      "description": "Izawa Miyuki est une agente immobilière aussi consciencieuse qu’efficace. Si ses collègues la considèrent comme une employée modèle, ils ignorent qu’une fois sa journée terminée, elle s’adonne à son rituel favori : déguster un bon repas accompagné d’un verre soigneusement choisi.",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tmdb:196267",
+      "type": "series",
+      "name": "ポケモンとどこいく！？",
+      "poster": "https://image.tmdb.org/t/p/w500/v21T8T1xmoXjfywqwZg4v3UMSWY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bnrqbZ3YNphDO748D8P8TKqCLEj.jpg",
       "releaseInfo": "2022"
     },
     {
@@ -80,23 +104,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:207553",
-      "type": "series",
-      "name": "そこ曲がったら、櫻坂？",
-      "poster": "https://image.tmdb.org/t/p/w500/7S5jOnC05iezRKSaevmSYitkaKN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/k2R3VPIcmxBkGZR4b2ECmwCNtzP.jpg",
-      "releaseInfo": "2020"
-    },
-    {
-      "id": "tmdb:202396",
-      "type": "series",
-      "name": "Evening Drink Style",
-      "poster": "https://image.tmdb.org/t/p/w500/nNS1j8CEeHMcbmCpBwnEcWjFOrY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kw27dh1b0jtqLTsMrMoLAxm8Tsf.jpg",
-      "description": "Izawa Miyuki est une agente immobilière aussi consciencieuse qu’efficace. Si ses collègues la considèrent comme une employée modèle, ils ignorent qu’une fois sa journée terminée, elle s’adonne à son rituel favori : déguster un bon repas accompagné d’un verre soigneusement choisi.",
-      "releaseInfo": "2022"
-    },
-    {
       "id": "tmdb:276288",
       "type": "series",
       "name": "HOTEL INHUMANS",
@@ -106,27 +113,11 @@
       "releaseInfo": "2025"
     },
     {
-      "id": "tmdb:196267",
-      "type": "series",
-      "name": "ポケモンとどこいく！？",
-      "poster": "https://image.tmdb.org/t/p/w500/v21T8T1xmoXjfywqwZg4v3UMSWY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bnrqbZ3YNphDO748D8P8TKqCLEj.jpg",
-      "releaseInfo": "2022"
-    },
-    {
       "id": "tmdb:308216",
       "type": "series",
       "name": "ウルトラマンテオ",
       "poster": "https://image.tmdb.org/t/p/w500/hopGvshpcVNJLok4PEiwmigbkav.jpg",
       "background": "https://image.tmdb.org/t/p/w780/r1AdjOSOUBZiy9GWABVvvZHNOGY.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:337277",
-      "type": "series",
-      "name": "魔法少女育成計画restart",
-      "poster": "https://image.tmdb.org/t/p/w500/s7WJ5gQSLwk5vVxwhzJDx94mMf6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/a5ibYt8Ri2w74TR99lbP2aHyFMY.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -146,6 +137,22 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:337277",
+      "type": "series",
+      "name": "魔法少女育成計画restart",
+      "poster": "https://image.tmdb.org/t/p/w500/s7WJ5gQSLwk5vVxwhzJDx94mMf6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a5ibYt8Ri2w74TR99lbP2aHyFMY.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:333359",
+      "type": "series",
+      "name": "ライフトレード",
+      "poster": "https://image.tmdb.org/t/p/w500/wQxziim1O4577TaKOF6zUN5ccI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6oGPrA82ioCLQq9Jtg6SSGdYfNw.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:111353",
       "type": "series",
       "name": "出没！アド街ック天国",
@@ -154,20 +161,12 @@
       "releaseInfo": "1995"
     },
     {
-      "id": "tmdb:334103",
+      "id": "tmdb:250824",
       "type": "series",
-      "name": "ごーすと・みーつ・ぎゃる！",
-      "poster": "https://image.tmdb.org/t/p/w500/lmckivRH2w5KDzCaX3jc9EWAFPj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tRKExfBgUi4LzZ4z1bZ0W7RRg6w.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:332635",
-      "type": "series",
-      "name": "赤灯えれじい",
-      "poster": "https://image.tmdb.org/t/p/w500/aPmUvJi2OJNJy632zohALjB2gui.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hcbJIOv31UPuHlJjcVN5RwP9ZXZ.jpg",
-      "releaseInfo": "2026"
+      "name": "東京パソコンクラブ 〜プログラミング女子のゼロからゲーム作り〜",
+      "poster": "https://image.tmdb.org/t/p/w500/bw2rmaP1wWaMV3tlw7GGAXKGL9G.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nr6iZDrtnPrac3mP77JfedIqrHD.jpg",
+      "releaseInfo": "2022"
     }
   ]
 }

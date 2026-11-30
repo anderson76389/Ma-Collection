@@ -10,22 +10,13 @@
       "releaseInfo": "1993"
     },
     {
-      "id": "tmdb:65334",
+      "id": "tmdb:45140",
       "type": "series",
-      "name": "Miraculous, les aventures de Ladybug et Chat Noir",
-      "poster": "https://image.tmdb.org/t/p/w500/585lHpUQ75NvprAuSpAvJaNJya5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lH22EnM0ofC7GsVGU8dAA2RXV1c.jpg",
-      "description": "Paris, aujourd'hui. Marinette et Adrien sont deux collégiens comme les autres, à la différence près qu’ils ont été choisis pour sauver Paris ! Leur mission : capturer les Akumas du mystérieux Papillon qui transforment les parisiens en super vilains. Grâce à leur kwami, nos deux collégiens se métamorphosent en superhéros : Ladybug, et Chat Noir.",
-      "releaseInfo": "2015"
-    },
-    {
-      "id": "tmdb:65701",
-      "type": "series",
-      "name": "Good Mythical Morning",
-      "poster": "https://image.tmdb.org/t/p/w500/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hvFCS0dMeC3ffiF4uYTKzUAkvYL.jpg",
-      "description": "Good Mythical Morning est une série YouTube de comédie, de discussion et de variétés américaine créée par Rhett McLaughlin et Link Neal. L'émission a été diffusée pour la première fois sur YouTube le 9 janvier 2012. De nombreuses célébrités et personnalités d'Internet, dont Daniel Radcliffe, Felix Kjellberg, Hank Green, Kobe Bryant et Linkin Park ont participé au show. L'émission se concentre sur Rhett et Link alors qu'ils racontent des histoires, chantent des chansons, relèvent des défis, etc...",
-      "releaseInfo": "2012"
+      "name": "Teen Titans Go!",
+      "poster": "https://image.tmdb.org/t/p/w500/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bIHCUqaapZdRjd2kzSDiwzYyrpC.jpg",
+      "description": "Découvrez les toutes nouvelles aventures de Robin, Cyborg, Starfire, Raven et Changelin dans Teen Titans Go! Que font ces super héros quand ils ne combattent pas le crime ? Rejoins les Teen Titans et découvre leur quotidien dans une comédie hilarante !",
+      "releaseInfo": "2013"
     },
     {
       "id": "tmdb:502",
@@ -37,13 +28,13 @@
       "releaseInfo": "1969"
     },
     {
-      "id": "tmdb:58841",
+      "id": "tmdb:31991",
       "type": "series",
-      "name": "Chicago Police Department",
-      "poster": "https://image.tmdb.org/t/p/w500/sfBiloE6J9rFEnpvckdeHZ06SSl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg",
-      "description": "Des officiers en uniforme qui patrouillent et combattent le crime dans la rue, aux membres de l'unité des renseignements affectés à des affaires majeures (crime organisé, trafic de drogue, homicides...), toutes les recrues du poste de police du district 21 de Chicago risquent quotidiennement leurs vies. Ces énormes responsabilités dépassent souvent le simple cadre professionnel et entâchent la sphère privée de ces hommes et de ces femmes d'exception.\n\nSpin-off de Chicago Fire centré sur une brigade de police de la ville.",
-      "releaseInfo": "2014"
+      "name": "WWE NXT",
+      "poster": "https://image.tmdb.org/t/p/w500/9nLBX5Bf7PW4FAaWJLXpFFdeTlV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2ugy3IP3yvdRdEepHDOml82TKFT.jpg",
+      "description": "WWE NXT est une émission et une académie de catch de la World Wrestling Entertainment (WWE), devenue depuis le 20 juin 2012, la troisième division de la WWE avec Raw et SmackDown. Cette nouvelle division met en avant des nouveaux catcheurs, d'abord sélectionnés dans l'ancien club-école de la WWE, la Florida Championship Wrestling, puis sur la scène indépendante internationale.",
+      "releaseInfo": "2010"
     },
     {
       "id": "tmdb:45790",
@@ -55,13 +46,31 @@
       "releaseInfo": "2012"
     },
     {
+      "id": "tmdb:65334",
+      "type": "series",
+      "name": "Miraculous, les aventures de Ladybug et Chat Noir",
+      "poster": "https://image.tmdb.org/t/p/w500/585lHpUQ75NvprAuSpAvJaNJya5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lH22EnM0ofC7GsVGU8dAA2RXV1c.jpg",
+      "description": "Paris, aujourd'hui. Marinette et Adrien sont deux collégiens comme les autres, à la différence près qu’ils ont été choisis pour sauver Paris ! Leur mission : capturer les Akumas du mystérieux Papillon qui transforment les parisiens en super vilains. Grâce à leur kwami, nos deux collégiens se métamorphosent en superhéros : Ladybug, et Chat Noir.",
+      "releaseInfo": "2015"
+    },
+    {
       "id": "tmdb:85077",
       "type": "series",
       "name": "The Chosen",
-      "poster": "https://image.tmdb.org/t/p/w500/gtC9ufiOLQ2Q856Eh2clHpDb1nf.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/9VkMSEuGQd5dofUS1SLPzk1ykb1.jpg",
       "background": "https://image.tmdb.org/t/p/w780/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
       "description": "Un pêcheur charismatique aux prises avec des dettes. Une femme troublée aux prises avec ses démons. Un comptable doué, mis au ban de sa famille et de son peuple. Voyez comment Jésus atteint chacun d'entre eux et bien plus encore, alors qu'il accomplit ses premiers miracles et se lance dans son ministère pour changer le monde. Découvrez-le à travers les yeux de ceux qui l'ont connu.",
       "releaseInfo": "2019"
+    },
+    {
+      "id": "tmdb:1549",
+      "type": "series",
+      "name": "WWE SmackDown",
+      "poster": "https://image.tmdb.org/t/p/w500/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mWIyoSdVQxdr1bA423tObJwJSR.jpg",
+      "description": "WWE SmackDown (appelé aussi WWE SmackDown Live) est une émission de télévision de catch et de divertissement sportif produite par la WWE. Depuis la création de la WWE Brand Extension en 2002, SmackDown était une division distincte de la WWE avec son propre roster (voir aussi WWE draft), et était l'équivalent de WWE Raw (et ECW de 2006 à 2010) jusqu'à ce que la Brand Extension soit supprimée par la WWE en 2011.",
+      "releaseInfo": "1999"
     },
     {
       "id": "tmdb:103540",
@@ -82,40 +91,13 @@
       "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:312359",
+      "id": "tmdb:244447",
       "type": "series",
-      "name": "Dragon Ball Super : Beerus",
-      "poster": "https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8phLVFEXOe02JgFmH9ldn3j4tXW.jpg",
-      "description": "Des années après la défaite de Majin Buu, la paix est revenue sur Terre. Mais lorsque Beerus, le Dieu de la Destruction, se réveille, cette tranquillité vole en éclats. Attiré sur Terre par des rumeurs concernant le Saiyan qui a vaincu Freezer, Beerus cherche à défier Goku en déployant une puissance capable de détruire des planètes entières. Goku et ses alliés doivent désormais affronter Beerus dans un combat qui fera trembler l'univers.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:31991",
-      "type": "series",
-      "name": "WWE NXT",
-      "poster": "https://image.tmdb.org/t/p/w500/9nLBX5Bf7PW4FAaWJLXpFFdeTlV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2ugy3IP3yvdRdEepHDOml82TKFT.jpg",
-      "description": "WWE NXT est une émission et une académie de catch de la World Wrestling Entertainment (WWE), devenue depuis le 20 juin 2012, la troisième division de la WWE avec Raw et SmackDown. Cette nouvelle division met en avant des nouveaux catcheurs, d'abord sélectionnés dans l'ancien club-école de la WWE, la Florida Championship Wrestling, puis sur la scène indépendante internationale.",
-      "releaseInfo": "2010"
-    },
-    {
-      "id": "tmdb:1549",
-      "type": "series",
-      "name": "WWE SmackDown",
-      "poster": "https://image.tmdb.org/t/p/w500/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mWIyoSdVQxdr1bA423tObJwJSR.jpg",
-      "description": "WWE SmackDown (appelé aussi WWE SmackDown Live) est une émission de télévision de catch et de divertissement sportif produite par la WWE. Depuis la création de la WWE Brand Extension en 2002, SmackDown était une division distincte de la WWE avec son propre roster (voir aussi WWE draft), et était l'équivalent de WWE Raw (et ECW de 2006 à 2010) jusqu'à ce que la Brand Extension soit supprimée par la WWE en 2011.",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "tmdb:300523",
-      "type": "series",
-      "name": "The Blue Road",
-      "poster": "https://image.tmdb.org/t/p/w500/lHWdz8ZOEhtuzaZFg81oYUTP7Bx.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg",
-      "description": "À Tokyo, un corps disloqué est découvert, accompagné d'une inscription en coréen. Ce message sidérant en lettres de sang permet à la police japonaise de faire le lien avec un fait troublant : un meurtre identique a été commis en Corée. Les autorités coréennes et japonaises lancent alors une enquête conjointe pour arrêter le tueur en série qui opère dans leurs deux pays et laisse des indices dans chaque langue. Pour ce faire, les inspecteurs suivent une piste mystérieuse qui s'étend au-delà de Séoul et de Tokyo.",
-      "releaseInfo": "2026"
+      "name": "The Hunting Wives",
+      "poster": "https://image.tmdb.org/t/p/w500/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
+      "description": "La citadine Sophie déménage dans une petite ville du Texas, où elle rencontre la charismatique Margot Banks. Elle rejoint rapidement un club géré par cette dernière, les Hunting Wives, où d'autres riches épouses font plus que tirer au fusil pour s'amuser. Bientôt, une jeune fille de la région est retrouvée morte dans les bois où se réunissent les épouses.",
+      "releaseInfo": "2025"
     },
     {
       "id": "tmdb:14929",
@@ -127,24 +109,6 @@
       "releaseInfo": "2007"
     },
     {
-      "id": "tmdb:283428",
-      "type": "series",
-      "name": "The Ramparts of Ice",
-      "poster": "https://image.tmdb.org/t/p/w500/spPKOGhjNrOZuCUoTOzg0Q05Mum.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
-      "description": "Hantée par des souvenirs envahissants, Koyuki Hikawa préfère rester dans sa bulle jusqu'au jour où trois camarades de lycée décident de l'aider à s'ouvrir aux autres.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:308007",
-      "type": "series",
-      "name": "The Altruists",
-      "poster": "https://image.tmdb.org/t/p/w500/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg",
-      "description": "Jeunes, idéalistes et soudain milliardaires, ils voulaient faire le bien... avant de se pousser au pire. Un amour toxique sur fond d'escroquerie réelle.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:293607",
       "type": "series",
       "name": "100 jours en espionne",
@@ -154,31 +118,67 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:326247",
+      "type": "series",
+      "name": "Fool Night",
+      "poster": "https://image.tmdb.org/t/p/w500/nsrIlQY7ivvIChG5GFDEkxpEvA2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+      "description": "Dans un futur sans soleil où les humains deviennent des plantes pour produire de l'oxygène, un jeune homme désespéré commence sa mutation et déterre un dangereux complot.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:312359",
+      "type": "series",
+      "name": "Dragon Ball Super : Beerus",
+      "poster": "https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
+      "description": "Des années après la défaite de Majin Buu, la paix est revenue sur Terre. Mais lorsque Beerus, le Dieu de la Destruction, se réveille, cette tranquillité vole en éclats. Attiré sur Terre par des rumeurs concernant le Saiyan qui a vaincu Freezer, Beerus cherche à défier Goku en déployant une puissance capable de détruire des planètes entières. Goku et ses alliés doivent désormais affronter Beerus dans un combat qui fera trembler l'univers.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:226688",
       "type": "series",
       "name": "BEYBLADE X",
       "poster": "https://image.tmdb.org/t/p/w500/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qAq9RBeHZoTMDFqQZ2o4cE5CJIQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/t1OnKzqQDTBZKD0KrUCIIu9PlRp.jpg",
       "description": "Robin Kazami, blader débutant, s'associe à l'influenceuse Multi Nana-iro et à l'ancien champion Jaxon Cross pour former ce trio improbable, prêt à gravir les échelons du classement The X et à remporter le titre de champion blader !",
       "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:332839",
+      "id": "tmdb:283428",
       "type": "series",
-      "name": "La loi de la bête",
-      "poster": "https://image.tmdb.org/t/p/w500/ihKzBXYrK3uZWmdTIwgNWXTZBG9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iMvGSFcxzvwLWyHDOLqwDX9JQ27.jpg",
-      "description": "Lorsque l'affaire d'un tueur en série d'enfants refait surface après 25 ans, devenant un problème juridique et social non résolu, deux anciens amis sont contraints de se confronter aux choix qui ont brisé leur amitié et façonné leurs vies.",
+      "name": "The Ramparts of Ice",
+      "poster": "https://image.tmdb.org/t/p/w500/spPKOGhjNrOZuCUoTOzg0Q05Mum.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+      "description": "Hantée par des souvenirs envahissants, Koyuki Hikawa préfère rester dans sa bulle jusqu'au jour où trois camarades de lycée décident de l'aider à s'ouvrir aux autres.",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:214582",
+      "id": "tmdb:207347",
       "type": "series",
-      "name": "À l'épreuve du diable",
-      "poster": "https://image.tmdb.org/t/p/w500/8NSZFgguZxvDnJBGZNM1neefzmJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ofFMb0hf4Ve0UPMTzYyFtBRBHEF.jpg",
-      "description": "Dans ce jeu de survie à énigmes présenté par \"le diable\", les participants mettent leur ingéniosité à l'épreuve pendant une semaine pour espérer remporter le gros lot.",
-      "releaseInfo": "2023"
+      "name": "Blue Box",
+      "poster": "https://image.tmdb.org/t/p/w500/shXf4cTKUbMpx5AVBKi4V0dMwY3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
+      "description": "Le joueur de badminton Taiki a toujours admiré de loin la star du basket Chinatsu. Jusqu'à un beau jour de printemps, où la vie les rapproche de façon inattendue.",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:259140",
+      "type": "series",
+      "name": "Ranma1/2",
+      "poster": "https://image.tmdb.org/t/p/w500/paz1BKuMqwOW7FGMe5xqcTEstgx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg",
+      "description": "Akane Tendo fait la connaissance de son nouveau fiancé, Ranma Saotomé, prodige des arts martiaux qui possède une particularité : il se transforme en fille au contact de l'eau froide.",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:155780",
+      "type": "series",
+      "name": "Batwheels",
+      "poster": "https://image.tmdb.org/t/p/w500/nDNUuNNoFaZFNjSwWCG5XwaOf9f.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tRo9pMhE2OOrePz4Pw3eirPBnxr.jpg",
+      "description": "Les Batwheels sont une équipe de véhicules de lutte contre le crime super puissants qui aident Batman, Robin et Batgirl, ainsi qu'une foule de super-héros DC supplémentaires, à protéger Gotham City. Créés récemment par le Batcomputer, nos héros mécanisés doivent gérer les difficultés de croissance d'une super-équipe nouvellement formée ainsi que les difficultés de croissance qui accompagnent le simple fait d'être un enfant.",
+      "releaseInfo": "2022"
     }
   ]
 }

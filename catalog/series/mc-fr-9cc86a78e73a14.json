@@ -63,8 +63,8 @@
     {
       "id": "tmdb:273266",
       "type": "series",
-      "name": "Mickey's Spooky Stories",
-      "poster": "https://image.tmdb.org/t/p/w500/61lEIt68ysrMMP28WCdCO0t457N.jpg",
+      "name": "Les histoires effrayantes de Mickey",
+      "poster": "https://image.tmdb.org/t/p/w500/ccJ9IKRQsN7WJmCAiHfNSrF21zW.jpg",
       "background": "https://image.tmdb.org/t/p/w780/kwrJwEobAvFMyPhrdheQCIvVxMh.jpg",
       "description": "Mickey et la bande partagent des histoires d'Halloween autour du feu de camp.",
       "releaseInfo": "2024"
@@ -94,15 +94,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/aw0yy0E9UNrm7lyWEQAuNCq3u2o.jpg",
       "background": "https://image.tmdb.org/t/p/w780/6nIEtouESBlYgICuXBA4UniOI02.jpg",
       "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:234560",
-      "type": "series",
-      "name": "Les contes de Noël de Mickey",
-      "poster": "https://image.tmdb.org/t/p/w500/iDYAn21aqiNwMSu99ORi1R1zC26.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/khsGl7O4k95hoO48clmB5ykhzg6.jpg",
-      "description": "Reprenant là où l'aventure de Mickey sauve Noël s'était arrêtée, Les contes de Noël de Mickey nous permettent de retrouver Mickey, Minnie et leurs amis, ainsi que le Père Noël, la Mère Noël et les bébés rennes Jingle et Jolly, pour encore plus d'émotions. Ces courts métrages suivent Mickey  et ses amis dans les aventures classiques des fêtes de fin d'année : Dingo apprend à faire un bonhomme de neige, le petit groupe tente de faire un voeu en plaçant une étoile au sommet du sapin de Noël de la place de la ville, les amis veulent surprendre le Père Noël, et bien plus encore.",
-      "releaseInfo": "2023"
     }
   ]
 }

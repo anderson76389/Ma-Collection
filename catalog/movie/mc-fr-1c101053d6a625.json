@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:1783629",
+      "type": "movie",
+      "name": "Michael Che: Shot in Minnesota",
+      "poster": "https://image.tmdb.org/t/p/w500/1DbNbV9zWT29yAUr45qSbCGCtFz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jfAvD40XLlFvDrvJx1yY2Bfkuyb.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1664003",
       "type": "movie",
       "name": "Stavros Halkias: Uncle Stav",
@@ -163,15 +171,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/89HPieER8jX9sGKKzhagGIGkMxi.jpg",
       "background": "https://image.tmdb.org/t/p/w780/24UcTCeD1zjZgk5uLF72i5p1kl7.jpg",
       "description": "Plus âgé, plus sage, toujours aussi drôle. Kevin Hart se confie sur les tribulations de la quarantaine, des pilules revigorantes aux dangers des blessures inattendues.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1564232",
-      "type": "movie",
-      "name": "Sebastian Maniscalco: It Ain't Right",
-      "poster": "https://image.tmdb.org/t/p/w500/AmbvVjDFXR9ATykIA4jXe9rtkL6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3GoZeiFgbG17rDdF1ZXevYLbbz3.jpg",
-      "description": "Tourné en direct du légendaire United Center de Chicago, Sebastian Maniscalco met le paquet dans \"It Ain't Right\". Au programme : le chaos familial, la vieillesse et les petites choses qui nous rendent dingues, le tout servi avec son humour mordant inimitable.",
       "releaseInfo": "2025"
     }
   ]

@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1280115",
+      "type": "movie",
+      "name": "Warrior Kid",
+      "poster": "https://image.tmdb.org/t/p/w500/1HG5zdKArZMrfk782vMs39JAnEQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+      "description": "Jake, un commando de la Marine blessé en mission, aide son neveu Marc, un ado timide et tourmenté, à devenir un jeune guerrier grâce à des principes militaires.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1780407",
       "type": "movie",
       "name": "Snoopy présente : les 12 jours de Noël",
@@ -136,6 +145,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tmdb:911430",
+      "type": "movie",
+      "name": "F1® Le Film",
+      "poster": "https://image.tmdb.org/t/p/w500/up0kyZZlLX24dE9SzDuTjXe6HFl.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
+      "description": "Sonny Hayes était le prodige de la F1 des années 90 jusqu’à son terrible accident. Trente ans plus tard, devenu un pilote indépendant, il est contacté par Ruben Cervantes, patron d’une écurie en faillite qui le convainc de revenir pour sauver l’équipe et prouver qu’il est toujours le meilleur. Aux côtés de Joshua Pearce, diamant brut prêt à devenir le numéro 1, Sonny réalise vite qu'en F1, son coéquipier est aussi son plus grand rival, que le danger est partout et qu'il risque de tout perdre.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:1097311",
       "type": "movie",
       "name": "Echo Valley",
@@ -160,23 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/lU8UHihpQVVzyynfNaVsNjCxDXM.jpg",
       "background": "https://image.tmdb.org/t/p/w780/arGs8D4RfUfsk7vMiMjDi6Mtabv.jpg",
       "description": "Un chasseur de trésors chevronné rassemble une équipe pour une aventure qui bouleversera sa vie. Mais pour déjouer les pièges qui se dresseront sur sa route, il aura besoin de quelqu'un d'encore plus intelligent que lui : sa sœur dont il s'est éloigné.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:950396",
-      "type": "movie",
-      "name": "The Gorge",
-      "poster": "https://image.tmdb.org/t/p/w500/1Np511QIqSs0s3iDpWXPbuY4o5o.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9nhjGaFLKtddDPtPaX5EmKqsWdH.jpg",
-      "description": "Deux agents hautement entraînés se rapprochent malgré la distance lorsqu'ils sont envoyés garder deux côtés opposés d'une mystérieuse gorge. Quand un mal surgit des profondeurs, ils doivent faire équipe pour survivre à ce qui est tapi sous la surface.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1423632",
-      "type": "movie",
-      "name": "A Charlie Brown Christmas",
-      "poster": "https://image.tmdb.org/t/p/w500/wbxlTiuzz3akzjVKU3QfN7Y4kn9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3qwyNSouBps6PRdSNxLo1aUH35y.jpg",
       "releaseInfo": "2025"
     }
   ]

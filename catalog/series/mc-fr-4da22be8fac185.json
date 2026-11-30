@@ -10,21 +10,37 @@
       "releaseInfo": "1969"
     },
     {
-      "id": "tmdb:10029",
+      "id": "tmdb:4384",
       "type": "series",
-      "name": "Great Performances",
-      "poster": "https://image.tmdb.org/t/p/w500/1RD6s6KEbX36Cb99pAoWmU8gkwh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/agKG106qEyccmflyi3zwHywuOtR.jpg",
-      "releaseInfo": "1971"
+      "name": "Frontline",
+      "poster": "https://image.tmdb.org/t/p/w500/9hlfC6LHVRJ2ekIWYG8FTttIYmQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4Nbq8ARdNjZsurfuPjnCBRRXKnA.jpg",
+      "releaseInfo": "1983"
     },
     {
-      "id": "tmdb:2394",
+      "id": "tmdb:14951",
       "type": "series",
-      "name": "This Old House",
-      "poster": "https://image.tmdb.org/t/p/w500/eKLaK1pivbX2z9aLev8IG2I9WG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zBTKswHgCoQ58SUreY1qh94fhFE.jpg",
-      "description": "Émission originale de rénovation domiciliaire de la télévision, après une rénovation complète de la maison sur plusieurs épisodes.",
-      "releaseInfo": "1979"
+      "name": "Nature",
+      "poster": "https://image.tmdb.org/t/p/w500/dmsnC5rDVGeBvjCUGPXhvoGw5Qx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cg5mTWpFagPzHMG887GPKe1kskM.jpg",
+      "description": "Des documentaires époustouflants transportent les téléspectateurs vers des endroits éloignés allant des plaines africaines torrides aux splendeurs glaciales de l'Antarctique glacial. L'émission se concentre principalement sur les animaux et les écosystèmes du monde entier.",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "tmdb:14976",
+      "type": "series",
+      "name": "Independent Lens",
+      "poster": "https://image.tmdb.org/t/p/w500/3yIu0tVO1ybCUU1ySwbW8DVyxLL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qbqXeZ8M7ZjZn0OMdlfopOLTBhV.jpg",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "tmdb:15069",
+      "type": "series",
+      "name": "American Masters",
+      "poster": "https://image.tmdb.org/t/p/w500/orhckEZ9DR4uqsMwHDwKFtQ2jNw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jZGxKCxDbepPaARnSu74Df9UE5Y.jpg",
+      "releaseInfo": "1986"
     },
     {
       "id": "tmdb:10478",
@@ -35,37 +51,12 @@
       "releaseInfo": "1967"
     },
     {
-      "id": "tmdb:10472",
-      "type": "series",
-      "name": "Tracy Chapman - Austin City Limits Live",
-      "poster": "https://image.tmdb.org/t/p/w500/q5jxpBFJvwMeqMI7Rg5cqZPdE7V.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6wfNpk7St2cfGZVSWPmjZehuSYH.jpg",
-      "description": "Devenue aujourd'hui la série musicale la plus ancienne de l'histoire de la télévision américaine, ACL met à l'honneur des légendes et des pionniers de la musique populaire de tous les genres.",
-      "releaseInfo": "1975"
-    },
-    {
-      "id": "tmdb:80715",
-      "type": "series",
-      "name": "Firing Line with Margaret Hoover",
-      "poster": "https://image.tmdb.org/t/p/w500/mlQw5tYmmwJlKWbcrp6En5FKCKp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qtrGIULBsMXXtXP8pyDIKAgIfIh.jpg",
-      "releaseInfo": "2018"
-    },
-    {
       "id": "tmdb:4591",
       "type": "series",
       "name": "America's Test Kitchen From Cook's Illustrated",
       "poster": "https://image.tmdb.org/t/p/w500/g7SsdjJ2RJUu9WpRcg7iNedCqVh.jpg",
       "background": "https://image.tmdb.org/t/p/w780/dXSZzDVE6bQ6Y8fwDRijYYaOrob.jpg",
       "releaseInfo": "2001"
-    },
-    {
-      "id": "tmdb:23545",
-      "type": "series",
-      "name": "Ask This Old House",
-      "poster": "https://image.tmdb.org/t/p/w500/tvvHwtz3ryijKwvfJ48zulr88lb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sT8edKbevYX2MTLEWkVjUbTmjG2.jpg",
-      "releaseInfo": "2002"
     },
     {
       "id": "tmdb:18940",
@@ -84,27 +75,12 @@
       "releaseInfo": "2017"
     },
     {
-      "id": "tmdb:271051",
-      "type": "series",
-      "name": "Maigret",
-      "poster": "https://image.tmdb.org/t/p/w500/myQGcaQv25MibpD9urqjYrSSzPv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9uigyTXv7OZKeyEm0ZNMxTc6IW.jpg",
-      "description": "Etoile montante de la police judiciaire implacable dans ses enquêtes, Maigret a une capacité surprenante à se mettre dans la peau des criminels et une connaissance inégalée de Paris et de ses habitants.",
-      "releaseInfo": "2025"
-    },
-    {
       "id": "tmdb:5467",
       "type": "series",
       "name": "MotorWeek",
       "poster": "https://image.tmdb.org/t/p/w500/9Ag4e9AaUsXQ9i04gq8m6lq06IM.jpg",
       "background": "https://image.tmdb.org/t/p/w780/t0t0TrDohzJt87BJipfgOsUKsYK.jpg",
       "releaseInfo": "1981"
-    },
-    {
-      "id": "tmdb:68317",
-      "type": "series",
-      "name": "Texas Parks and Wildlife",
-      "poster": "https://image.tmdb.org/t/p/w500/yQpRwhKoE5KGovG2Ngclo5J1YRz.jpg"
     },
     {
       "id": "tmdb:17693",
@@ -114,12 +90,10 @@
       "background": "https://image.tmdb.org/t/p/w780/rkXSvS6qjevaqzJJbYVGVCpPXuD.jpg"
     },
     {
-      "id": "tmdb:336199",
+      "id": "tmdb:68317",
       "type": "series",
-      "name": "Crime and Punishment in America",
-      "poster": "https://image.tmdb.org/t/p/w500/acfpMRRWRgVrsyA2Rb2gxV3BDgQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2n9v3fBXyb0aId224d8Y4GIFqJK.jpg",
-      "releaseInfo": "2026"
+      "name": "Texas Parks and Wildlife",
+      "poster": "https://image.tmdb.org/t/p/w500/yQpRwhKoE5KGovG2Ngclo5J1YRz.jpg"
     },
     {
       "id": "tmdb:52129",

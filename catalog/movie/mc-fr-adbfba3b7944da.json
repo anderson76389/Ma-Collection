@@ -10,6 +10,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1697911",
+      "type": "movie",
+      "name": "Drummer Boy",
+      "poster": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5KF459N6jOfRV7kV9XV7ZQdCLKK.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1742441",
       "type": "movie",
       "name": "V/H/S/MIXTAPE",
@@ -158,15 +166,6 @@
       "background": "https://image.tmdb.org/t/p/w780/juj498fB0FRZHRKrirHL61gMqUs.jpg",
       "description": "Chito, un musicien en devenir, est déterminé à percer. Quand une vidéo de lui devient virale, il saisit sa chance pour se faire une place dans la nouvelle vague de musique mexicano-américaine. Mais il se retrouve vite pris dans un jeu dangereux. Une histoire d'ambition, de tradition et de découverte de soi, où il doit affronter les choix faits pour atteindre son rêve.",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1401281",
-      "type": "movie",
-      "name": "Le Testament d'Ann Lee",
-      "poster": "https://image.tmdb.org/t/p/w500/kVa32BHWeXU52ov8obUUTbt7Ltm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jZNR5onRZijwyGr5iWbs3J9QcYr.jpg",
-      "description": "Au XVIIIe siècle, à Manchester, Ann Lee devient la mère spirituelle des Shakers, un mouvement religieux prônant la chasteté et l'égalité entre les sexes, et dont les prières s'expriment par la danse. Persécutée en Angleterre, la jeune femme charismatique part s'établir avec ses disciples dans le Nouveau Monde, quelques années avant la révolution américaine.",
-      "releaseInfo": "2025"
     },
     {
       "id": "tmdb:1371185",

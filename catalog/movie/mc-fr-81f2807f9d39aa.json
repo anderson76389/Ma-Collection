@@ -56,7 +56,8 @@
       "type": "movie",
       "name": "7 كلاب",
       "poster": "https://image.tmdb.org/t/p/w500/sqtFKaktHBb52pR3jygsjDAPJ1o.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7cHPvy3aF1mDMX1zqmZRt8YE7Vr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
+      "description": "L'agent d'Interpol Khalid Al-Azzazi s'associe à Ghali Abu Dawood, membre du syndicat du crime « 7 Dogs », pour lutter contre le trafic de drogue.",
       "releaseInfo": "2026"
     },
     {
@@ -110,15 +111,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1608982",
-      "type": "movie",
-      "name": "L'Alarme : Sous les décombres",
-      "poster": "https://image.tmdb.org/t/p/w500/3OBRXbnlhZxMPpfLMLzQwF29IMC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uiSaYXR0jLLWma0EPA1tcBhX6wT.jpg",
-      "description": "Coincées sous terre pendant une tempête, trois élèves d'une école pour filles doivent surmonter leurs conflits personnels pour survivre.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1369661",
       "type": "movie",
       "name": "كولونيا",
@@ -167,6 +159,15 @@
       "name": "الست",
       "poster": "https://image.tmdb.org/t/p/w500/rRBB5LOq7RBeIocv7HMh1kPCSBL.jpg",
       "background": "https://image.tmdb.org/t/p/w780/132H5ZPmuIbULbZCESvqmPw29eB.jpg",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1580353",
+      "type": "movie",
+      "name": "Kidnapping maison",
+      "poster": "https://image.tmdb.org/t/p/w500/eU1iuYCeba88kNYv9KxOFqBE3io.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/Ae00E0rpUIihDrJ1C0HvhufYa5d.jpg",
+      "description": "Entrepreneur raté et père fauché, Sattam se lance dans un plan complètement fou : rembourser ses dettes en enlevant son propre père.",
       "releaseInfo": "2025"
     }
   ]

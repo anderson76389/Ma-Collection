@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Menteurs Parfaits",
       "poster": "https://image.tmdb.org/t/p/w500/sOlqGOWwHgasYT2tyd9qXKLZCJ0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/m4i6oWU1LoAkYVuV37L7UyI2tcy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
       "description": "Dans cette adaptation du roman d'Alex Mírez, Jude Derry infiltre l'université privée de Tagus et le cercle des frères Cash afin de découvrir la vérité sur la mort de son frère. Ce qui commence comme une quête de vengeance se transforme en un dangereux triangle de séduction, d'attirance interdite et de mensonges, la rapprochant d'une vérité qu'elle n'est peut-être pas prête à affronter.",
       "releaseInfo": "2026"
     },
@@ -60,6 +60,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/hQaxPNX2He3K8bupE0JSX48XNY8.jpg",
       "background": "https://image.tmdb.org/t/p/w780/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
       "description": "Depuis l'apparition du virus TSJ, les îles Canaries sont devenues le dernier refuge en Europe. Alors qu'une unité part chercher du ravitaillement à Madrid, Roberto se joint à elle avec des intentions troubles. Cernés par les infectés et partagés entre des loyautés contradictoires, ils doivent survivre tout en affrontant un dilemme : suivre les ordres ou tout risquer pour ce qui reste d'humanité.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1791526",
+      "type": "movie",
+      "name": "Pacifico",
+      "poster": "https://image.tmdb.org/t/p/w500/2cyYr8nWZ4CaWhpDttOm82ghr9M.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/u7QQMcfzis1UWEVrT239pJoP0hn.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -160,18 +168,10 @@
     {
       "id": "tmdb:1536433",
       "type": "movie",
-      "name": "Chicas Tristes",
+      "name": "Chicas tristes",
       "poster": "https://image.tmdb.org/t/p/w500/tBmuURPrzxck9wAe6sRbuGe7kPn.jpg",
       "background": "https://image.tmdb.org/t/p/w780/57cJShfnln2CkL4tBNpYGtxFDn4.jpg",
       "description": "La Maestra et Paula, deux amies inséparables, sont les meilleures nageuses de leur équipe. Jusqu’à ce qu’un évènement traumatique, survenu au cours d’une soirée, les oblige à choisir entre garder le silence et prendre la parole, quitte à mettre leur amitié à rude épreuve…",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:772506",
-      "type": "movie",
-      "name": "Amor es amor",
-      "poster": "https://image.tmdb.org/t/p/w500/5ae4v1W4hyAclTJw97aIAmr6OAE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8fN4YSYUOAlYmUcqzGCuztaXms6.jpg",
       "releaseInfo": "2026"
     }
   ]

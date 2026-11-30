@@ -91,7 +91,7 @@
     {
       "id": "tmdb:1546963",
       "type": "movie",
-      "name": "Yan Yana",
+      "name": "Soyut Dışavurumcu Bir Dostluğun Anatomisi Veyahut Yan Yana",
       "poster": "https://image.tmdb.org/t/p/w500/hykA5yq9tHCKR7WENSgavrNdFeS.jpg",
       "background": "https://image.tmdb.org/t/p/w780/438YXcPF7bkEjJUEktMn2GocS6Q.jpg",
       "releaseInfo": "2025"
@@ -103,6 +103,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/wXsZq6xT4HzRlJVBuHMPNqLADqU.jpg",
       "background": "https://image.tmdb.org/t/p/w780/8ECv9LSLwRnisxoTAmCZBBl8E6k.jpg",
       "description": "Un prodige du football accède à la gloire, luttant contre les préjugés et ses propres tourments dans sa quête de grandeur. Inspiré de la vie de Lefter, légende du football turque.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1549551",
+      "type": "movie",
+      "name": "Dehşet Bey",
+      "poster": "https://image.tmdb.org/t/p/w500/9Mg9q8hsv7aaUspAW2taRHXNkmC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8iDHK0FctZVvpEjUpCz6iEXntNK.jpg",
       "releaseInfo": "2025"
     },
     {
@@ -165,15 +173,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/zR15QwfJmC5nVczX95cXmnCl4x.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mnrqxJaBMLGmqJKlq2UfFZFDdSr.jpg",
       "description": "Sina Bora, chef et propriétaire de l'un des restaurants les plus fréquentés d'Istanbul, vit une nuit pleine de défis personnels et professionnels. Avant l'ouverture, Sina apprend que son père doit être opéré d'urgence. Tiraillé entre sa famille et son restaurant en difficulté, Sina doit aussi gérer des problèmes d’approvisionnement, un personnel sous tension et une inspection inattendue. La situation empire avec l’offre de rachat de Renzo, son ancien mentor. Au fil de la nuit, Sina va devoir jongler entre sa famille et son travail, entre son côté humain et son rôle de chef. « Umami » est un film captivant qui plonge les spectateurs dans le dur univers de la cuisine, à travers les épreuves d’un chef talentueux poussé dans ses retranchements.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1318917",
-      "type": "movie",
-      "name": "Au gré du vent",
-      "poster": "https://image.tmdb.org/t/p/w500/pg6sFi0pv8cPelkJGLZqmUxh24F.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qAJqYEz0utqsaPsMQvgjbUatUwv.jpg",
-      "description": "Héritiers de la même entreprise, une citadine déterminée et un surfeur décontracté se trouvent de nombreux points communs lorsqu'ils unissent leurs forces au sein du conseil.",
       "releaseInfo": "2025"
     }
   ]

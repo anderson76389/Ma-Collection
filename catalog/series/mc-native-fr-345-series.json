@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:252721",
+      "type": "series",
+      "name": "Singapura",
+      "poster": "https://image.tmdb.org/t/p/w500/yPoy5Exmd9P2JSJya0inyYzIU7n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/peIH5qDOzW4b0wEw2C6rOF6ulVK.jpg",
+      "description": "Justine débarque à Singapour bien décidée à se réinventer. Dans cette cité ultramoderne où les buildings côtoient la mangrove, elle découvre la communauté uniformisée des expatriés français et Élisa, un électron libre qui la fascine instantanément. Lorsqu’un meurtre frappe ce cercle hautement fermé, Justine et Adam Wong, l’inspecteur en charge du dossier, se retrouvent plongés dans un monde de secrets et de faux-semblants.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:250220",
       "type": "series",
       "name": "The Miniature Wife",
@@ -168,15 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/qO81X9r0KNnhhou6RsxkLlqFPW2.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ypaWCdqdflurkzndNrqZFXvO7Dr.jpg",
       "description": "Un maire et une criminologue, persuadés que le monde serait meilleur sans prisons, lancent un projet de réinsertion révolutionnaire et controversé.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:242706",
-      "type": "series",
-      "name": "Playing Nice",
-      "poster": "https://image.tmdb.org/t/p/w500/4I7kKCA9J3VNzjMeTIglYghUeVD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/onyRwgQBQ6fOiBIEByHQpaO6o8P.jpg",
-      "description": "Cornouailles. Deux couples découvrent que leurs fils ont été échangés à la naissance et doivent faire face à un dilemme insurmontable : garder l’enfant qu’ils ont élevé et aimé ou reprendre leur enfant biologique ? Dans ce cauchemar éveillé, chaque couple se retrouve propulsé dans le monde de l’autre. Les deux couples semblent dans un premier temps s’accorder sur une solution, mais il devient vite évident qu’il existe d’autres motivations cachées. Jusqu’où chaque couple peut-il faire confiance aux vrais parents de leur enfant - ou même l’un à l’autre ? Poussés à bout, Pete et Maddie réalisent qu’ils ne reculeront devant rien pour garder leur famille unie.",
       "releaseInfo": "2025"
     }
   ]

@@ -13,7 +13,7 @@
       "id": "tmdb:1286656",
       "type": "movie",
       "name": "I Play Rocky",
-      "poster": "https://image.tmdb.org/t/p/w500/jKW6b89n5EGbJXtxTZYBcDHLpYg.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
       "background": "https://image.tmdb.org/t/p/w780/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
       "description": "Un acteur en difficulté avec un visage partiellement paralysé et un trouble de l’élocution écrit un scénario qu’un grand studio de cinéma veut acheter. Mais l’acteur refuse de le vendre à moins de pouvoir jouer le rôle principal. Refusant une offre d’argent qui pourrait changer sa vie, il travaille pour des centimes afin que le film soit réalisé avec lui dans le rôle principal.",
       "releaseInfo": "2026"
@@ -99,15 +99,6 @@
       "releaseInfo": "2025"
     },
     {
-      "id": "tmdb:1516391",
-      "type": "movie",
-      "name": "Cover-Up : Un journaliste face au pouvoir",
-      "poster": "https://image.tmdb.org/t/p/w500/3kVAkwPrNNw3kxe2yJVatj86QKo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/e0z1lFuOLuQibEKtodWbUdI9jL5.jpg",
-      "description": "Il a consacré sa vie à révéler des histoires que les puissants veulent étouffer. De My Lai à Abou Ghraib, plongez au cœur de l'œuvre de toute une vie du journaliste Seymour Hersh.",
-      "releaseInfo": "2025"
-    },
-    {
       "id": "tmdb:1167307",
       "type": "movie",
       "name": "David",
@@ -177,6 +168,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/tHu3sZLLDuNOFo9UjFGl1ejnUJM.jpg",
       "background": "https://image.tmdb.org/t/p/w780/4mKczHAW4XPDXGk7V5k7Ui3dgUk.jpg",
       "description": "Dans les années 1980, John Davidson grandit avec le syndrome de Gilles de la Tourette, une pathologie encore largement méconnue. Entre incompréhension, stigmatisation et détermination, son parcours d’abord semé d'embûches se transforme en combat pour être reconnu tel qu’il est, au-delà des préjugés.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1328803",
+      "type": "movie",
+      "name": "Prisoner of War",
+      "poster": "https://image.tmdb.org/t/p/w500/rAbqDQ5yPkC4C9VBnShcFLNZ8fo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dztZteSrSSt5Po1w1PUdsY8P9yw.jpg",
+      "description": "Philippines, 1942. Envoyé en mission au cœur de la bataille de Bataan, James Wright, pilote britannique, est capturé et envoyé dans un camp de prisonniers japonais. Forcé de combattre chaque jour pour survivre, il découvre que l'armée japonaise prépare la redoutable « marche de la mort ». Face à cette menace, il élabore un plan d'évasion pour prévenir les forces alliées…",
       "releaseInfo": "2025"
     }
   ]

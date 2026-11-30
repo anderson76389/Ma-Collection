@@ -5,8 +5,17 @@
       "type": "movie",
       "name": "La fille indigne",
       "poster": "https://image.tmdb.org/t/p/w500/jWH2UAaQX0vONTqOgFTr87tvnNn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bjdgmMhTKcxqFO7RdXYhTlGzffB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4gPxmumqXNcNXTLxbGqqPWR3aCC.jpg",
       "description": "Des décennies après les crimes qui ont secoué le Brésil, Suzane von Richthofen s'exprime dans des entrevues exclusives sur le meurtre de ses parents et ce qui en a découlé.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1307474",
+      "type": "movie",
+      "name": "Vicentina demande pardon",
+      "poster": "https://image.tmdb.org/t/p/w500/j3jheqT8incVBBtB9dTXdvavu2i.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tTevcc0y0EQLeEyg4aMsrGyy7NO.jpg",
+      "description": "Un accident mortel. Une mère rongée par la culpabilité. Des familles en deuil. Vicentina veut réparer le mal causé par son fils. Mais est-il trop tard pour obtenir le pardon ?",
       "releaseInfo": "2026"
     },
     {
@@ -90,10 +99,10 @@
     {
       "id": "tmdb:1362786",
       "type": "movie",
-      "name": "Velhos Bandidos",
+      "name": "Old bandits",
       "poster": "https://image.tmdb.org/t/p/w500/eYZUzJMumKoUPX5Q40xBsgFs6dY.jpg",
       "background": "https://image.tmdb.org/t/p/w780/nqYTmfzyOSDVihUDnW0skBIFytp.jpg",
-      "description": "Un nouveau film avec Fernanda Montenegro et Ary Fontoura",
+      "description": "Vieux Bandits est une comédie d'action réalisée par Cláudio Torres. Marta et Rodolfo planifient un audacieux braquage de banque avec Nancy et Sid, mais font face à Oswaldo, un enquêteur implacable.",
       "releaseInfo": "2026"
     },
     {
@@ -164,14 +173,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/4GOFS58cGUvlymotE0qduKoFf0O.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7jiOCYtxAzaac6OXruH59QcoEjM.jpg",
       "description": "Dans un petit village, un pêcheur solitaire qui rêve d’avoir un fils est attiré par une lumière éthérée qui le relie à d’autres âmes et à leurs secrets enfouis de longue date.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1280234",
-      "type": "movie",
-      "name": "#SalveRosa",
-      "poster": "https://image.tmdb.org/t/p/w500/cSLQCG8f0NIlZkYcryPg6t8VZHU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zSMwzgkGzAGsu8JnnGvOIodBLdN.jpg",
       "releaseInfo": "2025"
     }
   ]

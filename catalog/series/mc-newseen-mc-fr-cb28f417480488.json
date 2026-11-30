@@ -1,40 +1,40 @@
 {
   "metas": [
     {
-      "id": "tmdb:155537",
+      "id": "tmdb:117303",
       "type": "series",
-      "name": "Black Bird",
-      "poster": "https://image.tmdb.org/t/p/w500/qxDOHCeuxcPdT5W0IrX5c7cj7lt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o2C222QdW4dmoyd2dgPlnCcI3cW.jpg",
-      "description": "Alors que Jimmy Keene commence à purger une peine de dix ans de prison, on lui propose un marché étonnant : s'il peut obtenir les aveux du tueur présumé Larry Hall, il sera libéré. Accomplir cette mission devient le défi d'une vie.",
-      "releaseInfo": "2022"
+      "name": "Lessons in Chemistry",
+      "poster": "https://image.tmdb.org/t/p/w500/2WlMsIe7e42S9PbnlWCRfVyb66P.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sPE6RlcIdK7i5Z991cQQkoO2R6t.jpg",
+      "description": "Dans les années 1950, Elizabeth Zott rêve de devenir scientifique. Elle est remise en question par une société qui considère que les femmes n'appartiennent qu'à la sphère domestique. Elle accepte un emploi dans une émission de cuisine télévisée et entreprend d'enseigner bien plus que des recettes à une nation de femmes au foyer négligées.",
+      "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:156933",
+      "id": "tmdb:201289",
       "type": "series",
-      "name": "Présumé innocent",
-      "poster": "https://image.tmdb.org/t/p/w500/W7BbPGtyaHSJpobiQONjdUroJi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qzi8rTS2KpkrYNWxC1tt7xkRlTY.jpg",
-      "description": "Un horrible meurtre bouleverse le bureau du procureur de Chicago quand un de ses membres est suspecté dans cette affaire, obligeant l’accusé à se battre pour garder sa famille unie.",
+      "name": "La Dernière Chose qu'il m'a dite",
+      "poster": "https://image.tmdb.org/t/p/w500/hqCWg3mE5bPsHc1QDsYSUg3mAlv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hUdsZNxl8zIekBVZOSNFoiVIpiR.jpg",
+      "description": "Une femme doit forger une relation avec sa belle-fille pour retrouver son mari, mystérieusement disparu.",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:157367",
+      "type": "series",
+      "name": "Palm Royale",
+      "poster": "https://image.tmdb.org/t/p/w500/z0hR9C6IhojVf46rSYWi9lLvDP9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4dUTs2xkExkG3yKPNzxgGwRX6NF.jpg",
+      "description": "En 1969, une femme ambitieuse aspire à franchir la frontière entre les modestes et les nantis pour se faire une place à la table la plus huppée, la plus sélect, et la plus impitoyable des Etats-Unis : la haute société de Palm Beach.",
       "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:252107",
+      "id": "tmdb:112211",
       "type": "series",
-      "name": "Star City",
-      "poster": "https://image.tmdb.org/t/p/w500/nx33iPxIWH5uNGyvfWabKH0v3Ak.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rhJAGhOvkR8270bdXSSCzQSPY1a.jpg",
-      "description": "Dans une réalité alternative dans laquelle l'Union soviétique est la première nation à mettre un pied sur la lune, la course à l'espace est retracée de derrière le rideau de fer, montrant la vie des cosmonautes, des ingénieurs et des officiers du renseignement du programme spatial soviétique, ainsi que les risques que chacun d'eux a pris pour propulser l'humanité vers une nouvelle ère.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:106454",
-      "type": "series",
-      "name": "The Afterparty",
-      "poster": "https://image.tmdb.org/t/p/w500/d61hIZkkwY2dnIiTZEoabLjYPyv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kbehRFMpW7VHsoLB0FM2wsdZsyd.jpg",
-      "description": "Les apparences sont trompeuses dans cette comédie policière hilarante, où l'histoire de chaque suspect reflète un genre cinématographique différent.",
-      "releaseInfo": "2022"
+      "name": "Platonic",
+      "poster": "https://image.tmdb.org/t/p/w500/kdE8GU9Gc5CEcWn3zqzCFxmp0Kd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aZerXLRyZMuGjQXI61f2CmSig7o.jpg",
+      "description": "Deux anciens meilleurs amis se retrouvent après de nombreuses années. L'amitié dévorante des deux quadragénaires chamboule leurs vies de façon hilarante.",
+      "releaseInfo": "2023"
     }
   ]
 }

@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tmdb:171802",
+      "type": "series",
+      "name": "Blade Runner 2099",
+      "poster": "https://image.tmdb.org/t/p/w500/w5ORXfoCNFVI2wbkgObzLjpq9kY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+      "description": "Cora, une fugitive devenue Blade Runner, fait équipe avec Olwen, une Réplicante mourante, pour traquer un fugitif dans un Los Angeles qui a retrouvé un nouveau souffle. Ensemble, elles découvrent une vérité qui menace de détruire leur fragile cité.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:290826",
+      "type": "series",
+      "name": "DIG",
+      "poster": "https://image.tmdb.org/t/p/w500/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/apHJDHRa0LMtZlcMvKK74InRMfc.jpg",
+      "description": "Sur un site de fouilles archéologiques en Grèce, quatre femmes traversent chacune un moment décisif de leur existence. La découverte d’un secret ancestral capable de bouleverser l’Histoire les propulse malgré elles au centre d’une dangereuse conspiration internationale.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:308007",
       "type": "series",
       "name": "The Altruists",
@@ -23,7 +41,7 @@
       "type": "series",
       "name": "12 12 12",
       "poster": "https://image.tmdb.org/t/p/w500/awWRxpVXFJGbumYp7OM0slCjzRG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tjy25xpiFeo2gahl7N0hoxbRtG7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
       "description": "Un braquage prend 12 mois à préparer, 12 heures à mettre à exécution, et un braqueur qui n'est pas arrêté dans les 12 jours ne le sera jamais. Dans un chassé-croisé haletant de trois temporalités, un agent du FBI et un criminel de carrière se livrent à un jeu dangereux du chat et de la souris, à travers l'Europe.",
       "releaseInfo": "2026"
     },
@@ -160,23 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/bWPktguPGslrdM79SNQt4OWYyJS.jpg",
       "background": "https://image.tmdb.org/t/p/w780/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
       "description": "Une nouvelle version de Vision ayant échappé à ceux qui cherchaient à faire de lui une arme, vit dans la clandestinité. En quête d’un nouveau sens à sa vie, il consulte les IA intégrées à son programme, notamment Friday, Edith, Jarvis et le tristement célèbre Ultron. Son existence discrète prend fin lorsque sa tête est mise à prix, le contraignant à prendre la fuite avec Thomas Shepherd, un garçon mystérieux qui pourrait bien être la réincarnation du fils de Vision. Tout en échappant à ses poursuivants, Vision doit se confronter à sa propre nature, résister à l’influence d’Ultron et percer le mystère qui entoure son jeune compagnon s’il veut survivre.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:336418",
-      "type": "series",
-      "name": "Meurtre au cimetière",
-      "poster": "https://image.tmdb.org/t/p/w500/aSD3YkLuTBnoYgyTCXtZRAxezNP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/Ag8tSoa5uLQ6W9m3YR1qS0FAUyh.jpg",
-      "description": "Lorsqu'un policier de la Nouvelle-Orléans tente d'élucider le meurtre du propriétaire d'un cimetière pour animaux, il découvre un sombre passé.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:333101",
-      "type": "series",
-      "name": "Treasure Island",
-      "poster": "https://image.tmdb.org/t/p/w500/xZQ5ABJF1iLjGq9xR4MthpgQEFF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5vq3s6js8xkKKa8dudCclr9Xs6z.jpg",
       "releaseInfo": "2026"
     }
   ]

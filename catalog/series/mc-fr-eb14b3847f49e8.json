@@ -10,15 +10,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:254630",
-      "type": "series",
-      "name": "12 12 12",
-      "poster": "https://image.tmdb.org/t/p/w500/awWRxpVXFJGbumYp7OM0slCjzRG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tjy25xpiFeo2gahl7N0hoxbRtG7.jpg",
-      "description": "Un braquage prend 12 mois à préparer, 12 heures à mettre à exécution, et un braqueur qui n'est pas arrêté dans les 12 jours ne le sera jamais. Dans un chassé-croisé haletant de trois temporalités, un agent du FBI et un criminel de carrière se livrent à un jeu dangereux du chat et de la souris, à travers l'Europe.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:248830",
       "type": "series",
       "name": "Stick",
@@ -26,6 +17,15 @@
       "background": "https://image.tmdb.org/t/p/w780/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
       "description": "Pryce Cahill se destinait à une grande carrière dans le golf avant qu’un dérapage y mette fin. Au bord de la banqueroute, il mise tout sur un jeune prodige dans l’espoir de se reconstruire.",
       "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:254630",
+      "type": "series",
+      "name": "12 12 12",
+      "poster": "https://image.tmdb.org/t/p/w500/awWRxpVXFJGbumYp7OM0slCjzRG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+      "description": "Un braquage prend 12 mois à préparer, 12 heures à mettre à exécution, et un braqueur qui n'est pas arrêté dans les 12 jours ne le sera jamais. Dans un chassé-croisé haletant de trois temporalités, un agent du FBI et un criminel de carrière se livrent à un jeu dangereux du chat et de la souris, à travers l'Europe.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:234310",

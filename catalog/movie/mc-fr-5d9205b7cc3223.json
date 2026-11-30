@@ -1,11 +1,38 @@
 {
   "metas": [
     {
+      "id": "tmdb:1791730",
+      "type": "movie",
+      "name": "Primetime Preacher$",
+      "poster": "https://image.tmdb.org/t/p/w500/pnMVyfJevpBCpElzKglYb8pD3hf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kWuGqljCzwqRm36qDXU85Yh6VhM.jpg",
+      "description": "Ce livre relate l'âge d'or des années 1980 pour la radiodiffusion chrétienne, en détaillant comment trois des télévangélistes les plus en vue d'Amérique ont transformé le christianisme évangélique en une force politique massive.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1823907",
+      "type": "movie",
+      "name": "Russell Brand: Open Secret",
+      "poster": "https://image.tmdb.org/t/p/w500/rYhOUFkNRwD4ETV7BFcsID53yyi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sdYU5S9SMWk9Wr3IMP0538k341l.jpg",
+      "description": "De la gloire comique au procès pénal, des témoignages et des images d'archives retracent l'ascension fulgurante et la chute brutale du comédien britannique Russell Brand suite à des allégations d'agressions sexuelles.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1798383",
       "type": "movie",
       "name": "Wolves Up Close with Bertie Gregory",
       "poster": "https://image.tmdb.org/t/p/w500/fopmDU345HPkMC9iUaNQEY0uRkk.jpg",
       "background": "https://image.tmdb.org/t/p/w780/8uRYkZe2pbQ3m0l7pwb52I2dJyB.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1756307",
+      "type": "movie",
+      "name": "SCTV: The Greatest Show You've Never Heard Of",
+      "poster": "https://image.tmdb.org/t/p/w500/vBqVyTpzv5RzHSsQdu8ECxAqSvd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4EKa1ordKkch7bAYlV4e3fwsVCj.jpg",
+      "description": "Les membres légendaires de la distribution de \"SCTV\" se réunissent dans ce documentaire pour une célébration drôle et touchante de la façon dont une émission de sketches canadienne sans fioritures a marqué l'histoire de la comédie.",
       "releaseInfo": "2026"
     },
     {
@@ -21,9 +48,9 @@
       "id": "tmdb:1765072",
       "type": "movie",
       "name": "You Can See Everything",
-      "poster": "https://image.tmdb.org/t/p/w500/7nG1AFxnrh5KtgH3jA4uIsWmX95.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
-      "description": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, fondatrice tristement célèbre de la Silicon Valley, invite une équipe de tournage — d’abord sceptique — à documenter chacun de ses faits et gestes. Ce qui commence comme le portrait intime d’une criminelle énigmatique se transforme en une odyssée vertigineuse de trois ans, une plongée dans les abysses.",
+      "poster": "https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "description": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite une équipe à filmer son quotidien.Mais ce qui devait être le portrait intime d’une figure aussi énigmatique que controversée se transforme en une odyssée vertigineuse de trois ans, où les frontières entre vérité, illusion et manipulation se brouillent dangereusement. Avec YOU CAN SEE EVERYTHING, Nathan Fielder et Lance Oppenheim repoussent les frontières du cinéma et nous entraînent dans une expérience aussi troublante qu’imprévisible",
       "releaseInfo": "2026"
     },
     {
@@ -78,6 +105,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/IJm4pjhXoE3xYHlEvHw8wIQVY8.jpg",
       "background": "https://image.tmdb.org/t/p/w780/uL1HCc4wmcFcSr1zS3kXX3CNUeE.jpg",
       "description": "Après une pause de sept ans, marquée par la perte tragique de leur cher compagnon de groupe, les membres restants de LINKIN PARK cherchent à retrouver leur chemin. Leur histoire commune, leur amitié indéfectible, ainsi que l’arrivée de deux nouveaux membres insufflent une nouvelle énergie créative qui les entraîne dans un voyage de réinvention artistique. Suivant le groupe depuis ses sessions studio intimistes de 2022 jusqu’à la sortie explosive de leur album le 15 novembre 2024 et leur concert à São Paulo, le film mêle images d’archives inédites, performances électrisantes issues de concerts à guichets fermés et témoignages sincères des membres du groupe et de leurs fans. Un récit brut et authentique sur ce que signifie recommencer, se réinventer et avancer.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1757386",
+      "type": "movie",
+      "name": "Funny Money: The Dane Cook Story",
+      "poster": "https://image.tmdb.org/t/p/w500/5oKnnzzoOJk8v1wR4Qal8iRgllg.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uK74mGQvWIWE08jxOvSCb64RAj6.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -141,42 +176,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/pgZoTGXmkQXoO7F8wgBmlyy6zxy.jpg",
       "background": "https://image.tmdb.org/t/p/w780/iBik58vWTbO3s9GgUW86v7fYqfZ.jpg",
       "description": "Lorsque la performance de Raygun aux Jeux olympiques de Paris 2024 est devenue virale du jour au lendemain, une avalanche de mèmes, de fausses informations et de théories du complot a suivi, tous remettant en question la manière dont elle avait réussi à atteindre la scène olympique.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1739186",
-      "type": "movie",
-      "name": "L'Envers du sport : Le témoignage de Vince Young",
-      "poster": "https://image.tmdb.org/t/p/w500/kNcfuoLIVZmjiG0G5AvuVNF2siP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eVOuDbCLElehZr1U5aZtK1yAU3f.jpg",
-      "description": "Vince Young évoque dans ce documentaire sa victoire mythique au Rose Bowl 2006, un grand moment de l'histoire du football américain universitaire, et la rançon de la gloire en NFL.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1626188",
-      "type": "movie",
-      "name": "Novak Djoković : Le loup en hiver",
-      "poster": "https://image.tmdb.org/t/p/w500/AwqWDUbbO2WH8yQetXjxMlgwsn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1upwdMUTDkEI5vm22d4D09cFWkU.jpg",
-      "description": "Il a remporté tous les titres possibles en tennis, y compris une médaille d'or olympique. Alors pourquoi Novak Djokovic continue-t-il à jouer ? Le documentaire Le Loup en hiver suit le plus grand joueur de tennis de tous les temps lors de son retour à l'Open d'Australie en 2025, capturant son obsession, sa préparation et cette flamme qui ne s'éteint pas, alors qu'il n'a plus rien à prouver.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1688804",
-      "type": "movie",
-      "name": "Freefall : Boeing au banc des accusés",
-      "poster": "https://image.tmdb.org/t/p/w500/oadqt3V5c8j5ZIbYkdfQLcWzI4C.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dYOH6BTxKmf1LTnQPZR3XxRvLrc.jpg",
-      "description": "Après le décès très médiatisé du lanceur d'alerte de Boeing, John Barnett, l'enquête se poursuit sur le géant de l'aviation autrefois emblématique, révélant de nouvelles révélations surprenantes et des témoignages d'initiés dans le sillage d'une crise d'entreprise qui s'aggrave.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1596332",
-      "type": "movie",
-      "name": "American Doctor",
-      "poster": "https://image.tmdb.org/t/p/w500/sOSrlaXvItVdwU1P5Qpttcl12sd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yzNoanH2Jfn5bj7d6reKeaAbd4S.jpg",
-      "description": "Le documentaire suit Mark Perlmutter, médecin juif américain, et deux autres médecins, l’un américano-palestinien et l’autre zoroastrien (religion prédominante dans Iran pré-islamique) non pratiquant, face à l’indicible brutalité infligée à une population majoritairement civile à Gaza depuis qu’Israël a répondu à l’attaque du Hamas, le 7 octobre 2023. Le film montre les médecins travaillant avec leurs collègues palestiniens, portant secours à des blessés aux membres sectionnés et souffrant de plaies ouvertes. On les voit également en d’autres occasions dans les couloirs du pouvoir à Washington et dans les médias israéliens et américains.  Le documentaire montre aussi les difficultés pratiques auxquelles ils sont confrontés, les blouses chirurgicales et les antibiotiques qu’ils doivent faire passer en contrebande à travers la frontière pour contourner le blocus israélien. Et les refus de dernière minute des autorités israéliennes de les laisser entrer.",
       "releaseInfo": "2026"
     }
   ]

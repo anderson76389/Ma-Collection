@@ -1,11 +1,20 @@
 {
   "metas": [
     {
+      "id": "tmdb:1611767",
+      "type": "movie",
+      "name": "Noël à la page",
+      "poster": "https://image.tmdb.org/t/p/w500/8KKRRkvbIFrvwFzvg8026PquZWv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+      "description": "Coincés par une tempête de neige durant les fêtes de fin d'année, Ryan Mitchell et Hannah Hendricks, deux éditeurs que tout oppose, doivent se rendre en voiture à New York, où chacun espère sauver sa carrière. Après un parcours semé d'embuches et de détours dans des petites villes, l'esprit des fêtes transforme leur rivalité farouche en une chose inattendue.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1568060",
       "type": "movie",
       "name": "Menteurs Parfaits",
       "poster": "https://image.tmdb.org/t/p/w500/sOlqGOWwHgasYT2tyd9qXKLZCJ0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/m4i6oWU1LoAkYVuV37L7UyI2tcy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
       "description": "Dans cette adaptation du roman d'Alex Mírez, Jude Derry infiltre l'université privée de Tagus et le cercle des frères Cash afin de découvrir la vérité sur la mort de son frère. Ce qui commence comme une quête de vengeance se transforme en un dangereux triangle de séduction, d'attirance interdite et de mensonges, la rapprochant d'une vérité qu'elle n'est peut-être pas prête à affronter.",
       "releaseInfo": "2026"
     },
@@ -43,6 +52,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/jfn9ZvydiUyvMqgImwTvJ2WqN2d.jpg",
       "background": "https://image.tmdb.org/t/p/w780/tFZfk5SejDKxWcU46094G0Wuw4w.jpg",
       "description": "Un navire d'une colonie coloniale fait escale sur une planète pour trouver du carburant, mais un passager clandestin amène à bord une terrible menace qui commence à détruire l'équipage déjà dysfonctionnel.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1815857",
+      "type": "movie",
+      "name": "Amazon Music Live: Doja Cat",
+      "poster": "https://image.tmdb.org/t/p/w500/qp45mlBNr3brxjjymVG8GGhQJkI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rM6GrS4cq6mKI97iZQgR61esRKU.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -147,35 +164,16 @@
       "id": "tmdb:1654566",
       "type": "movie",
       "name": "वाइब",
-      "poster": "https://image.tmdb.org/t/p/w500/1K2cYaK42vcQkg1iITxF6xcbJrs.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/paZuQDNYwuD0WBwZERfvgSNQZDz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/y6S1EYJvM8r2kz11RmPa72XLe8S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/40Ta26H37lc67c5HXjD8TyDo3CM.jpg",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1440098",
+      "id": "tmdb:1666464",
       "type": "movie",
-      "name": "Attirés malgré nous",
-      "poster": "https://image.tmdb.org/t/p/w500/fWCEAgqwVgSqelrDS48F843ZHx7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/i65y7cMae36K0giN0GRaMjAHUru.jpg",
-      "description": "Marfil, fille d'un homme d'affaires espagnol, voit sa vie new-yorkaise basculer lorsqu'elle est enlevée puis mystérieusement relâchée. Son père engage un garde du corps, Sebastian Moore, et, contraints de passer tout leur temps ensemble, une attirance inévitable naît entre eux, dans un monde où les apparences sont trompeuses. Adapté du roman de Mercedes Ron, autrice de la saga À Contre-sens.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1718834",
-      "type": "movie",
-      "name": "26F Seeking Friend",
-      "poster": "https://image.tmdb.org/t/p/w500/zVqsRvE2TSmm7Sn6ErBOoOyh9I2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dbl5oTCN8ks86PJrHa7PtVcN0g8.jpg",
-      "description": "Après avoir publié une annonce sur Reddit pour trouver une meilleure amie, une femme solitaire et peu à l'aise en société passe des entretiens avec plusieurs candidates potentielles.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1386315",
-      "type": "movie",
-      "name": "The Runner",
-      "poster": "https://image.tmdb.org/t/p/w500/m2FaGlQUKMMFE6nUMwFTcIWbnEi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jzBWExXacS33rMQ2zLBrqIVweyG.jpg",
-      "description": "Maia Marten, une brillante avocate londonienne, voit sa vie basculer quand un appel durant son jogging lui annonce que son fils a été enlevé. Pour le récupérer, elle ne doit pas cesser de courir et suivre les ordres, aussi cruels soient-ils, sans se fier à personne. Chaque seconde est une épreuve qui repousse les limites d'une mère prête à tout pour sauver son enfant.",
+      "name": "Poon",
+      "poster": "https://image.tmdb.org/t/p/w500/cqywht2FTmWYnnIFfRuP2oW6bZL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9uFOHMOEH4VPEQib5RbNGJsRxJm.jpg",
       "releaseInfo": "2026"
     }
   ]

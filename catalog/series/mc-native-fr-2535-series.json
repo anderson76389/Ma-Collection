@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:342714",
+      "type": "series",
+      "name": "La tragédie du sang contaminé",
+      "poster": "https://image.tmdb.org/t/p/w500/73IiBY7APd3VHWSBFYl5PBsXEEj.jpg",
+      "description": "Entre 1980 et 1985, des milliers de personnes sont contaminées en France par le virus du sida à travers des transfusions et des produits sanguins : hémophiles, transfusés, puis leurs conjoints et leurs enfants. Médecins, hauts fonctionnaires et ministres ont dû en répondre devant la justice. Une formule est restée dans toutes les mémoires : « responsable mais pas coupable ». Mais comment un système transfusionnel fondé sur le don bénévole et la solidarité a-t-il pu devenir le vecteur d’une telle catastrophe ?",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:341340",
       "type": "series",
       "name": "Verdun : 300 jours, 300 nuits",
@@ -16,6 +24,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/7FfddTLaRDNI91W6uhrdlUURis2.jpg",
       "background": "https://image.tmdb.org/t/p/w780/4xXazUotfm3Hotm4pi3ELC8fOfS.jpg",
       "description": "Le combat de Jocelyne Veyrades, une mère de famille modeste dont le fils, Gilles, disparaît en 1981 lors d’une permission pendant son service militaire. Les autorités évoquent une désertion, mais Jocelyne refuse de croire à cette explication. Elle pense que quelque chose de beaucoup plus grave s’est produit. Au fil des années, d’autres jeunes appelés disparaissent dans des circonstances similaires. Face au silence de l’institution militaire et à l’inaction de la justice, Jocelyne rejoint d'autres familles frappées par le même drame. Ensemble, elles brisent le mur de l’indifférence et mènent une lutte acharnée pour faire entendre leur voix.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:342716",
+      "type": "series",
+      "name": "Il faut de nous pour faire un monde - Les voyages de Nicky",
+      "background": "https://image.tmdb.org/t/p/w780/kd9QdQZJaf7rzJpkAimbfD5leeI.jpg",
+      "description": "Karl Sanchez, plus connu sous son nom de drag queen Nicky Doll, explore la richesse humaine et culturelle de chaque pays.",
       "releaseInfo": "2026"
     },
     {
@@ -157,24 +173,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/4mLrwXYxM5FKFvx3ngOvoQS5eJh.jpg",
       "background": "https://image.tmdb.org/t/p/w780/1rDawQyxubof5DB1ZdSLptH1xkn.jpg",
       "description": "Quelques secondes de chaos, des semaines d'improvisation, des mois de mensonges, et une catastrophe dont l’ombre continuera de hanter le monde pour des siècles. 40 ans après l'explosion qui a changé le monde, Tchernobyl reste une menace. Cette série documentaire plonge au cœur de la plus grande catastrophe nucléaire de l'Histoire, une tragédie qui resurgit dramatiquement aujourd'hui en pleine guerre russo-ukrainienne, alors que la centrale est devenue un territoire stratégique et un lieu d'affrontement. Un thriller du réel en quatre épisodes qui mêle archives spectaculaires, témoignages de survivants, documents déclassifiés du KGB, images tournées dans la zone interdite et reconstitutions en 3D. Entre passé radioactif et présent sous tension, Tchernobyl raconte une histoire inachevée. Une menace qui concerne toute l'Europe.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:294235",
-      "type": "series",
-      "name": "Haute saison",
-      "poster": "https://image.tmdb.org/t/p/w500/LOYdGRtPCVrqkqP5R8O3gW5f3J.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9AnqM0TJpscv1nXJbtlWExRQtgz.jpg",
-      "description": "L’été s’annonce brûlant à Biarritz ! Le capitaine Alex Cerutti, flic à la PJ parisienne et ancien GO au Club Med, débarque en renfort pour la Haute Saison. La mer est bleue, le sable est chaud, pourtant ce ne sont pas des vacances. Chaque été, les crimes se multiplient par dix, transformant la côte en vaste terrain d’enquête.\n\nAux côtés de Lisa, Pascal, Mélusine et Timothée, une équipe venue d’un peu partout en France avec laquelle il vit en colocation dans un club de vacances, Alex va devoir résoudre des affaires inédites : un parapente saboté, un nudiste étranglé, quand ce ne sont pas des joueurs de pétanque suspects… Que ce soit la journée sur le terrain ou le soir au barbecue, pas une seconde de répit pour cette brigade hétéroclite mais complémentaire. La haute saison, ce ne sont pas les vacances !",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:320494",
-      "type": "series",
-      "name": "Les Enquêtes de Lady Grace",
-      "poster": "https://image.tmdb.org/t/p/w500/gFuywgTzxCB5fHkLcVFXm6o3IA2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tscWaivOYe22wlbvMecIFXY1nG0.jpg",
-      "description": "L'histoire de Lady Grace Cavendish, la première détective adolescente, travaillant comme espionne privée pour la reine Elizabeth I et naviguant dans les eaux dangereuses de la politique royale, dans une cour anglaise pleine de complots, de menaces et de mystères.",
       "releaseInfo": "2026"
     }
   ]

@@ -1,9 +1,45 @@
 {
   "metas": [
     {
+      "id": "tmdb:338930",
+      "type": "series",
+      "name": "Toujours sur la brèche",
+      "poster": "https://image.tmdb.org/t/p/w500/lGOtqZchpjsJNM0SkUfyUSud4y4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7JBjCdmH8kddW41YoipVVwQJllm.jpg",
+      "description": "Une équipe de soignants dévoués jongle entre problèmes personnels, pressions politiques et arrivée d'une recrue imprévisible dans un service d'urgences débordé à Oslo.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:313701",
+      "type": "series",
+      "name": "Un Noël philippin",
+      "poster": "https://image.tmdb.org/t/p/w500/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/f4ocST2EI5HDUPVB2FyQ7pkk7Ns.jpg",
+      "description": "Retrouvailles à Boracay, histoire d'amour au bureau, quiproquos et querelle entre sœurs : quatre récits qui célèbrent l'amour, la famille et la magie d'un Noël philippin.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:302837",
+      "type": "series",
+      "name": "L'Enlèvement de Toos van der Valk",
+      "poster": "https://image.tmdb.org/t/p/w500/gfpPknqv2IBDtnSz9Btm5rIDYl9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6k5dug3eriqHf1kgJeLHXrfBROc.jpg",
+      "description": "En 1982, la matriarche d'un empire hôtelier hollandais est kidnappée contre rançon. Sa famille cherche alors désespérément à la faire libérer. Inspiré d'une histoire vraie.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:340615",
+      "type": "series",
+      "name": "Les Procès de Karen Read",
+      "poster": "https://image.tmdb.org/t/p/w500/zK0FwkvFhDUXOIZiZ9vgwExjQLa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg",
+      "description": "Un accident, une bagarre mortelle ou une mise en scène minutieusement orchestrée ? Cette série documentaire sur des faits réels se penche sur les procès pour meurtre de Karen Read, qui ont suscité des théories du complot devenues virales.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:300523",
       "type": "series",
-      "name": "The Blue Road",
+      "name": "Le Chemin des Larmes",
       "poster": "https://image.tmdb.org/t/p/w500/lHWdz8ZOEhtuzaZFg81oYUTP7Bx.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg",
       "description": "À Tokyo, un corps disloqué est découvert, accompagné d'une inscription en coréen. Ce message sidérant en lettres de sang permet à la police japonaise de faire le lien avec un fait troublant : un meurtre identique a été commis en Corée. Les autorités coréennes et japonaises lancent alors une enquête conjointe pour arrêter le tueur en série qui opère dans leurs deux pays et laisse des indices dans chaque langue. Pour ce faire, les inspecteurs suivent une piste mystérieuse qui s'étend au-delà de Séoul et de Tokyo.",
@@ -32,7 +68,7 @@
       "type": "series",
       "name": "La loi de la bête",
       "poster": "https://image.tmdb.org/t/p/w500/ihKzBXYrK3uZWmdTIwgNWXTZBG9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iMvGSFcxzvwLWyHDOLqwDX9JQ27.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9ims6WUxFggBrlmgA9Rew1Co5MD.jpg",
       "description": "Lorsque l'affaire d'un tueur en série d'enfants refait surface après 25 ans, devenant un problème juridique et social non résolu, deux anciens amis sont contraints de se confronter aux choix qui ont brisé leur amitié et façonné leurs vies.",
       "releaseInfo": "2026"
     },
@@ -49,8 +85,8 @@
       "id": "tmdb:271338",
       "type": "series",
       "name": "La Comtesse de Monte-Cristo",
-      "poster": "https://image.tmdb.org/t/p/w500/2NH9iAVr1xLCDNmBoaqvW5XXQbG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bDLoOJkM2yixZWRC68YYg4YXWzb.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/iKvhbjkUsliowVAsg2Yy0i0QmF8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/VxxzdXXBaGz46UKehYn0jwQynM.jpg",
       "description": "Marseille, 1815. Mercédès Herrera est prête à tout pour l’homme qu’elle aime, Edmond Dantès, un marin promis à un avenir brillant. Mais leur bonheur est cruellement brisé par une trahison impitoyable. Edmond, accusé à tort, est arraché à Mercédès et jeté dans les profondeurs du Château d'If, sans espoir de retour. Dévastée mais déterminée, Mercédès se lance dans une course effrénée pour le sauver, mais Edmond est tué lors de leur tentative d’évasion et elle-même se retrouve enfermée, condamnée à languir dans une cellule voisine de celle qui a abrité l’amour de sa vie. Dans ce gouffre de douleur, tout semble perdu. Mercédès n'a désormais plus qu'un but, prendre sa revanche sur ceux qui ont détruit sa vie : Fernand, son propre cousin, secrètement amoureux d’elle; Danglars, un manipulateur ambitieux; et surtout Héloïse de Villefort, la femme implacable du procureur de la ville.",
       "releaseInfo": "2026"
     },
@@ -141,42 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/h11NvlBzbTF6P2boA65ITdFSSo4.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7T59rrJSmQoJatZdq5ytboMsuLI.jpg",
       "description": "Après une opération audacieuse qui a échoué, un médecin de talent quitte une prestigieuse clinique pour exercer dans un petit hôpital, tout en essayant de reprendre sa vie en main.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:336241",
-      "type": "series",
-      "name": "How to Ruin Diwali: Meet the Parents",
-      "poster": "https://image.tmdb.org/t/p/w500/n92BvPrVHN4P1FTmByer7ZO9pA9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qFiTEcD4jZ8uN90FxOfBo0Um9eL.jpg",
-      "description": "Le premier Diwali que Mmabatho et Varshen passent ensemble déclenche un choc des cultures — et des personnalités — aux conséquences explosives.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:336240",
-      "type": "series",
-      "name": "Trouble échange",
-      "poster": "https://image.tmdb.org/t/p/w500/eRf5F1RtOcAvThZra9cIT5AvxZq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wzbO83x1CJqhoKYciDNa3aC37qT.jpg",
-      "description": "Un échange de maisons de rêve entre la Sicile et Stockholm tourne mal quand deux couples fortunés sont soudain prêts à tout pour se protéger. Et pour protéger leurs secrets.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:311853",
-      "type": "series",
-      "name": "Obsess",
-      "poster": "https://image.tmdb.org/t/p/w500/ThhNhFCIFsYrOtJ2jXkb1ulOd0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zs166WTY4CE2Rr35PANP0Od90iu.jpg",
-      "description": "De retour au Koweït pour faire le deuil de son père, Talal se retrouve malgré lui hanté par des souvenirs enfouis et de nouveau pris au piège des griffes maudites d'une ancienne relation obsessionnelle infernale. Entre culpabilité, secrets de famille et ombres sinistres, la frontière entre le désir et l'illusion se brouille.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:307478",
-      "type": "series",
-      "name": "라이어",
-      "poster": "https://image.tmdb.org/t/p/w500/up1YBgPq6lC0ut2JvjguNwLiXw4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg",
-      "description": "Deux personnes se souviennent de cette même nuit fatidique, mais leurs récits ne concordent pas. Alors qu’une enseignante et un chirurgien cardiaque s’affrontent pour savoir ce qui s’est réellement passé, la vérité se transforme en un jeu dangereux mêlant souvenirs et mensonges.",
       "releaseInfo": "2026"
     }
   ]

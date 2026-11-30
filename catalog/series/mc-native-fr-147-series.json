@@ -45,6 +45,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:331443",
+      "type": "series",
+      "name": "Quel est l'âge de votre cerveau ?",
+      "poster": "https://image.tmdb.org/t/p/w500/7h0BJ8jsoA6Aga78sOXXShQXbtH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5Mb2q5ggm1eGtbXr8S0KWmptene.jpg",
+      "description": "Dans ce quiz familial, 100 candidats et 4 célébrités relèvent le défi : répondre à 40 questions ludiques et scientifiques pour calculer leur âge cérébral.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:331212",
       "type": "series",
       "name": "Clara de O Outro Lado do Paraíso",
@@ -167,15 +176,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/nwKTabKMfOPJ2zMdz8Lo8PhZklz.jpg",
       "background": "https://image.tmdb.org/t/p/w780/8AtUFNsaB5BxaGU7UOwi96fW9Uh.jpg",
       "description": "Ills ont entre 20 et 24 ans et sont alternants dans l’industrie française. Ils s'apprêtent à relever un défi inédit : participer au prix du meilleur apprenti de l'industrie française. Pour cette épreuve unique en son genre, les candidats vont devoir concevoir et construire une pièce, une machine ou un objet innovant, fabriqué en France et qui répond aux défis écologiques de notre époque qu’ils présenteront à un jury d’exception.\n\nDeux mentors les accompagnent : Julia Cattin, PDG de FIMM, spécialiste des solutions de manutention ergonomiques, et Guillaume Gibault, fondateur du Slip Français.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:304426",
-      "type": "series",
-      "name": "Rendez-vous chez Cyril Lignac",
-      "poster": "https://image.tmdb.org/t/p/w500/9jnnruZiEIjTf2edu4iPuE1Ckfr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8FpOIi0EES5UnJziidIrFDlGEml.jpg",
-      "description": "Cyril Lignac accueille chez lui trois personnalités. Avec sa chaleur aveyronnaise, il les embarque pour une soirée conviviale, placée sous le signe de la cuisine et des confidences.\n\nÀ travers des plats qui ont marqué leur enfance ou leur parcours, Cyril découvre ses invités autrement : plus intimes, plus vrais, comme on ne les a jamais vus. Entrée, plat, dessert : chacun prend son tour aux fourneaux. Puis vient le moment tant attendu de la dégustation où le chef livrera son avis d’expert… mais surtout partagera un vrai moment de complicité avec ses invités.\n\nEn se prêtant au jeu de la recette, les personnalités se dévoilent avec sincérité, qu’elles soient expertes ou débutantes. Et si c’était autour d’un plat que les célébrités se montraient les plus authentiques ?",
       "releaseInfo": "2025"
     }
   ]

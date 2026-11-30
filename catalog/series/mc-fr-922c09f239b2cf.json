@@ -18,14 +18,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:335481",
-      "type": "series",
-      "name": "A Course Called Ireland",
-      "poster": "https://image.tmdb.org/t/p/w500/fqry4uxJuyFcSR3locllFwxES3K.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zh55w8Z9uYzLlaquhhrwmsgf6tT.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:334657",
       "type": "series",
       "name": "Finding Britain’s Slave Traders with David Olusoga",
@@ -163,6 +155,14 @@
       "name": "Lucy Worsley: Victorian Murder Club",
       "poster": "https://image.tmdb.org/t/p/w500/yCcSg608Whxdnexs0y6zvNjRxJG.jpg",
       "background": "https://image.tmdb.org/t/p/w780/leJGEqoL74j8evd84NfBtKhGYw7.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:308652",
+      "type": "series",
+      "name": "The Million Pound Shaman Scam",
+      "poster": "https://image.tmdb.org/t/p/w500/bYYw7XPNRGUk9wuDiH1W99JfdBg.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gu3CJ3mYh0hg8r3vetJq1o71d8A.jpg",
       "releaseInfo": "2026"
     }
   ]

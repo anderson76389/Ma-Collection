@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:1416",
-      "type": "series",
-      "name": "Grey's Anatomy",
-      "poster": "https://image.tmdb.org/t/p/w500/meLc14IucQOzlqRn3ERCWjt5BEC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
-      "description": "Meredith Grey, fille d'un chirurgien très réputé, commence son internat de première année en médecine chirurgicale dans un hôpital de Seattle. La jeune femme s'efforce de maintenir de bonnes relations avec ses camarades internes, mais dans ce métier difficile la compétition fait rage.",
-      "releaseInfo": "2005"
-    },
-    {
       "id": "tmdb:456",
       "type": "series",
       "name": "Les Simpson",
@@ -17,15 +8,6 @@
       "background": "https://image.tmdb.org/t/p/w780/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
       "description": "Située à Springfield, ville américaine moyenne, la série se concentre sur les singeries et les aventures quotidiennes de la famille Simpson : Homer, Marge, Bart, Lisa et Maggie, ainsi que des milliers d'autres personnages.",
       "releaseInfo": "1989"
-    },
-    {
-      "id": "tmdb:4614",
-      "type": "series",
-      "name": "NCIS : Enquêtes Spéciales",
-      "poster": "https://image.tmdb.org/t/p/w500/salC1Yhi3QW8DW5iIJGFQOzPWVQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
-      "description": "L'agent spécial Leroy Jethro Gibbs, de la Section criminelle de la Gendarmerie maritime, dirige un groupe de personnes aux personnalités colorées qui enquête sur les crimes. Ceux-ci vont du meurtre et de l'espionnage au terrorisme, et sont reliés de manière assurée au personnel du corps de la Marine. L'équipe est composée d'Anthony DiNozzo, un ex-inspecteur plein d'esprit spécialisé en homicides, d'Abby Sciuto, l'excentrique spécialiste d'enquête en technique de laboratoire, de Timothy McGee, brillant lorsqu'inquiet, et de Ziva David, ex-officier de liaison du Mossad. Le Dr Donald \"Ducky\" Mallard contribue à la résolution de cas grâce à sa grande expérience dans le domaine de la médecine légale.",
-      "releaseInfo": "2003"
     },
     {
       "id": "tmdb:279246",
@@ -46,24 +28,6 @@
       "releaseInfo": "2015"
     },
     {
-      "id": "tmdb:103540",
-      "type": "series",
-      "name": "Percy Jackson et les Olympiens",
-      "poster": "https://image.tmdb.org/t/p/w500/mAX4KE8ewwuDAIzwv3WTpqE3yh7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-      "description": "À 12 ans, Percy Jackson découvre qu’il est le fils de Poséidon, le dieu des mers et des tremblements de terre. Étant un demi-dieu, il se rend à la colonie des Sang-Mêlé, où tous les demi-dieux peuvent s’entraîner à survivre. Il apprend par la suite que les dieux grecs ont installés l’Olympe au sommet de l’Empire State Building, aux États-Unis. Il rencontre à la colonie Annabeth Chase, fille d’Athéna, et retrouve son ami Grover Underwood, un Satyre (créature mi homme mi bouc) . Il se verra confier plusieurs quêtes, liées à une grande prophétie, au cours desquelles il affrontera tromperies, manipulations et monstres, pour sauver l’Olympe en compagnie de nombreux alliés, car il se trouvera au centre d’une guerre opposant les dieux grecs et les Titans pour la seconde fois de l’histoire de l’Olympe.",
-      "releaseInfo": "2023"
-    },
-    {
-      "id": "tmdb:75219",
-      "type": "series",
-      "name": "9-1-1",
-      "poster": "https://image.tmdb.org/t/p/w500/u6HuWWohheyzAj5PUn4rBd0eH92.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5QJtEzMR7NxRxBBEdB7JfM1l7Oj.jpg",
-      "description": "Du service d'appels d'urgences 911 aux pompiers, secouristes ou policiers, tous ces intervenants sont constamment sous pression, confrontés quotidiennement à des situations stupéfiantes, effrayantes, et parfois même choquantes. S'ils ont pour mission de voler au secours des personnes en danger, ces héros de l'ombre doivent aussi trouver le temps de résoudre les problèmes de leurs propres vies…",
-      "releaseInfo": "2018"
-    },
-    {
       "id": "tmdb:55216",
       "type": "series",
       "name": "Scènes de ménages",
@@ -73,13 +37,13 @@
       "releaseInfo": "2009"
     },
     {
-      "id": "tmdb:312359",
+      "id": "tmdb:103540",
       "type": "series",
-      "name": "Dragon Ball Super : Beerus",
-      "poster": "https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8phLVFEXOe02JgFmH9ldn3j4tXW.jpg",
-      "description": "Des années après la défaite de Majin Buu, la paix est revenue sur Terre. Mais lorsque Beerus, le Dieu de la Destruction, se réveille, cette tranquillité vole en éclats. Attiré sur Terre par des rumeurs concernant le Saiyan qui a vaincu Freezer, Beerus cherche à défier Goku en déployant une puissance capable de détruire des planètes entières. Goku et ses alliés doivent désormais affronter Beerus dans un combat qui fera trembler l'univers.",
-      "releaseInfo": "2026"
+      "name": "Percy Jackson et les Olympiens",
+      "poster": "https://image.tmdb.org/t/p/w500/mAX4KE8ewwuDAIzwv3WTpqE3yh7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+      "description": "À 12 ans, Percy Jackson découvre qu’il est le fils de Poséidon, le dieu des mers et des tremblements de terre. Étant un demi-dieu, il se rend à la colonie des Sang-Mêlé, où tous les demi-dieux peuvent s’entraîner à survivre. Il apprend par la suite que les dieux grecs ont installés l’Olympe au sommet de l’Empire State Building, aux États-Unis. Il rencontre à la colonie Annabeth Chase, fille d’Athéna, et retrouve son ami Grover Underwood, un Satyre (créature mi homme mi bouc) . Il se verra confier plusieurs quêtes, liées à une grande prophétie, au cours desquelles il affrontera tromperies, manipulations et monstres, pour sauver l’Olympe en compagnie de nombreux alliés, car il se trouvera au centre d’une guerre opposant les dieux grecs et les Titans pour la seconde fois de l’histoire de l’Olympe.",
+      "releaseInfo": "2023"
     },
     {
       "id": "tmdb:211288",
@@ -109,6 +73,24 @@
       "releaseInfo": "2021"
     },
     {
+      "id": "tmdb:312359",
+      "type": "series",
+      "name": "Dragon Ball Super : Beerus",
+      "poster": "https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
+      "description": "Des années après la défaite de Majin Buu, la paix est revenue sur Terre. Mais lorsque Beerus, le Dieu de la Destruction, se réveille, cette tranquillité vole en éclats. Attiré sur Terre par des rumeurs concernant le Saiyan qui a vaincu Freezer, Beerus cherche à défier Goku en déployant une puissance capable de détruire des planètes entières. Goku et ses alliés doivent désormais affronter Beerus dans un combat qui fera trembler l'univers.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:226688",
+      "type": "series",
+      "name": "BEYBLADE X",
+      "poster": "https://image.tmdb.org/t/p/w500/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/t1OnKzqQDTBZKD0KrUCIIu9PlRp.jpg",
+      "description": "Robin Kazami, blader débutant, s'associe à l'influenceuse Multi Nana-iro et à l'ancien champion Jaxon Cross pour former ce trio improbable, prêt à gravir les échelons du classement The X et à remporter le titre de champion blader !",
+      "releaseInfo": "2023"
+    },
+    {
       "id": "tmdb:216467",
       "type": "series",
       "name": "Mission: Yozakura Family",
@@ -118,39 +100,12 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:226688",
-      "type": "series",
-      "name": "BEYBLADE X",
-      "poster": "https://image.tmdb.org/t/p/w500/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qAq9RBeHZoTMDFqQZ2o4cE5CJIQ.jpg",
-      "description": "Robin Kazami, blader débutant, s'associe à l'influenceuse Multi Nana-iro et à l'ancien champion Jaxon Cross pour former ce trio improbable, prêt à gravir les échelons du classement The X et à remporter le titre de champion blader !",
-      "releaseInfo": "2023"
-    },
-    {
-      "id": "tmdb:284838",
-      "type": "series",
-      "name": "9-1-1: Nashville",
-      "poster": "https://image.tmdb.org/t/p/w500/63JFLM8L8H1Jlp62kZGPvSKc50j.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ubqZEVCDp86myrZwJpyNwocLrce.jpg",
-      "description": "A Nashville, capitale de l'État du Tennessee et coeur de la musique country, pompiers, secouristes et policiers unissent leurs forces pour gérer des urgences parfois spectaculaires, tout en affrontant les défis de leur propre vie.",
-      "releaseInfo": "2025"
-    },
-    {
       "id": "tmdb:154521",
       "type": "series",
       "name": "Les Kardashian",
       "poster": "https://image.tmdb.org/t/p/w500/ybAUSnGl7rNPx7PWRnhPeeUEXgB.jpg",
       "background": "https://image.tmdb.org/t/p/w780/oUHVXnV7x5Lr3jxEQTedkFvXv2b.jpg",
       "description": "La famille que vous connaissez et aimez est ici avec une toute nouvelle série, donnant un accès complet à leur vie.  Kris, Kourtney, Kim, Khloé, Kendall et Kylie ramènent les caméras pour révéler la vérité derrière les gros titres.  Des pressions intenses de la gestion d'entreprises d'un milliard de dollars aux joies hilarantes de la récréation et des abandons scolaires, cette série amène les téléspectateurs dans le giron avec une histoire d'une honnêteté fascinante sur l'amour et la vie sous les projecteurs.",
-      "releaseInfo": "2022"
-    },
-    {
-      "id": "tmdb:205272",
-      "type": "series",
-      "name": "Reasonable Doubt",
-      "poster": "https://image.tmdb.org/t/p/w500/v9p9VbljJdJ9GjLqp3l5YpWJ8HO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5Nu95w2oWsbmDeAjG2NJF4x33Ud.jpg",
-      "description": "Vous trouverez peut-être que Jax Stewart possède une éthique douteuse et interprète parfois la loi de façon détournée… jusqu'à ce que vous ayez des ennuis. Alors, vous la verrez pour ce qu'elle est : la plus brillante et intrépide avocate de Los Angeles, qui défie le système judiciaire à la moindre occasion.",
       "releaseInfo": "2022"
     },
     {
@@ -172,6 +127,24 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tmdb:205272",
+      "type": "series",
+      "name": "Reasonable Doubt",
+      "poster": "https://image.tmdb.org/t/p/w500/v9p9VbljJdJ9GjLqp3l5YpWJ8HO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5Nu95w2oWsbmDeAjG2NJF4x33Ud.jpg",
+      "description": "Vous trouverez peut-être que Jax Stewart possède une éthique douteuse et interprète parfois la loi de façon détournée… jusqu'à ce que vous ayez des ennuis. Alors, vous la verrez pour ce qu'elle est : la plus brillante et intrépide avocate de Los Angeles, qui défie le système judiciaire à la moindre occasion.",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tmdb:274388",
+      "type": "series",
+      "name": "Iron Man et ses amis incroyables",
+      "poster": "https://image.tmdb.org/t/p/w500/3NlFaIdOkBg2VC3Imi1kbeeGynw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tHWW3xDD49UZuoirqzUQT046dWi.jpg",
+      "description": "Suivez les aventures (et mésaventures) de Tony Stark, Riri Williams et Amadeus Cho, trois meilleurs amis et super génies, qui travaillent ensemble pour résoudre des problèmes, petits et grands, et protéger leur ville.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:305551",
       "type": "series",
       "name": "Merry Berry Love",
@@ -179,6 +152,33 @@
       "background": "https://image.tmdb.org/t/p/w780/vPDVee1j6w0hJ2xMJ2bU5HVBA0Z.jpg",
       "description": "\"Après avoir tout perdu du jour au lendemain, Lee Yubin, architecte d'intérieur coréen à succès, met le cap sur une sublime petite île japonaise. Sur Chora, il rencontre Shirahama Karin, une agricultrice déterminée à cultiver des fraises malgré sa mystérieuse maladie. Issus de deux mondes différents, ils se retrouvent au cœur d'un quiproquo inattendu. En parallèle, une autre idylle voit le jour sur l'île. Park Kunam, en visa vacances-travail, décide de rester après être tombé sous le charme de Mizuno Mari, une cartomancienne incapable de prédire son propre avenir sentimental. Au fil de leur relation, ils deviennent de précieux alliés pour Yubin et Karin.",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:275139",
+      "type": "series",
+      "name": "Phony",
+      "poster": "https://image.tmdb.org/t/p/w500/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/roUD5m2nj6k88azMFsiqBae29cr.jpg",
+      "description": "À son réveil après un accident de voiture, le lycéen Sonny Cooke trouve sa mère, Ellen, légèrement changée. Le problème, c'est qu'il est le seul à le remarquer et que personne ne le croit. Coincé avec cette femme qu'il soupçonne d'être un dangereux imposteur, Sonny tente de prouver qu'il n'est pas fou.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:261647",
+      "type": "series",
+      "name": "Princesse Sofia : Apprentie magicienne",
+      "poster": "https://image.tmdb.org/t/p/w500/3DcMKYKcJxO3q3AS38Fw75CTPcj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wGeYd7lVxOzZsbJV7iipK8298hT.jpg",
+      "description": "La princesse Sofia d'Enchancia fait sa rentrée à l'Ecole Royale de Magie de Charmswell. Entourée de ses amis, les princesses Layla et Camila, le prince Zane et Pepper la mini-licorne, Sofia s'apprête à devenir la princesse la plus magique de Tous les Royaumes. Un monde enchanté l'attend, ainsi que de nouvelles aventures passionnantes avec ses amis, sa famille royale et ses fidèles animaux.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:87994",
+      "type": "series",
+      "name": "Les Trésors Perdus de la Vallée des Rois",
+      "poster": "https://image.tmdb.org/t/p/w500/nG87xwxwO80s0wQ4Ei1ihHxW39y.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gHMifsvnNIVAHlEDzPpcXiI1mHm.jpg",
+      "description": "Pourquoi les grands pharaons égyptiens ont-ils donc abandonné les pyramides de Guizèh au profit d'un cimetière secret de la vallée des rois pour leur servir de lieu de sépulture ? À l'ombre des pyramides, un rare tombeau abrite une incroyable découverte. À 100 mètres sous terre, nous explorerons le premier tombeau bâti dans la vallée, pendant qu'une équipe de chercheurs de l'université de Bâle traque les indices permettant d'identifier les restes humains découverts au sein de tombes pillées",
+      "releaseInfo": "2019"
     }
   ]
 }

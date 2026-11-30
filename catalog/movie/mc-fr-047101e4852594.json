@@ -1,10 +1,46 @@
 {
   "metas": [
     {
+      "id": "tmdb:1300104",
+      "type": "movie",
+      "name": "Toutes en danger sur le campus",
+      "poster": "https://image.tmdb.org/t/p/w500/b0aEawu1LVgGIx9yMovKvFZkq7J.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vJJT4WxNaL8jSLPSNeEcqJ5EBUO.jpg",
+      "description": "Après le meurtre de sa meilleure amie d'enfance et camarade de classe, Kathleen doit attraper un tueur qui s'en prend aux jeunes filles du campus.",
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:1547917",
+      "type": "movie",
+      "name": "Un Noël à couper le souffle",
+      "poster": "https://image.tmdb.org/t/p/w500/10RrWFTCWL01PG2cDOQBEY0GojR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3JfxTr2JW8UOaTHXsyUGKItpt92.jpg",
+      "description": "Quand Holly, une souffleuse de verre, a la chance inespérée d'aider son idole sur un célèbre marché de Noël, elle n'hésite pas. Mais elle doit rapidement faire face à l'attitude glaciale de Jack, le responsable des lieux.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1480665",
+      "type": "movie",
+      "name": "Quasimodo, l'âme de Paris",
+      "poster": "https://image.tmdb.org/t/p/w500/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "description": "Alors que le choléra menace de ravager Paris en 1830, un tailleur de pierres bossu que l’on prend pour un monstre pourrait être la clé du remède et devient la cible de la police. Prêt à tout pour protéger Agnès, une danseuse libre dont il est épris, il se retrouve au cœur du chaos révolutionnaire.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1786829",
+      "type": "movie",
+      "name": "Une nounou en cadeau",
+      "poster": "https://image.tmdb.org/t/p/w500/gG14F6TIydzRXQB9yOKDV0t1R23.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jIkHqDc4jWKfDaf1T6YHmNqhKoG.jpg",
+      "description": "Jen, une cadre d'entreprise qui déteste Noël, se voit confier à contrecœur la garde des deux enfants de sa sœur. Heureusement, son séduisant voisin Adam l'aide à surmonter les catastrophes des fêtes et à redécouvrir les liens familiaux.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1595124",
       "type": "movie",
       "name": "Sœurs de sort",
-      "poster": "https://image.tmdb.org/t/p/w500/2rOCe6L9qwFoakYrWFVnICSbmLK.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/s8xI6eNVf1xImxccXzRCuy3DN7d.jpg",
       "background": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
       "description": "Dans cette comédie d'action décalée, Lilith, la \"méchante\" demi-sœur de Cendrillon, vole la baguette de Marraine la bonne fée et bouleverse le conte tel que nous le connaissons.",
       "releaseInfo": "2026"
@@ -49,9 +85,18 @@
       "id": "tmdb:1543469",
       "type": "movie",
       "name": "Heartland",
-      "poster": "https://image.tmdb.org/t/p/w500/zhxlzxBlO1sWB1rPn7RmAoeQ2na.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg",
       "background": "https://image.tmdb.org/t/p/w780/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
       "description": "Misty Jones, ancienne légende de la musique country, sort de sa retraite après la disparition de sa nièce, une chanteuse en pleine ascension. Son enquête va la conduire à affronter son propre passé et découvrir les bas-fonds de Nashville, où les apparences sont trompeuses, et où Misty elle-même n'est pas celle qu'elle semble être.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1506401",
+      "type": "movie",
+      "name": "Le Petit",
+      "poster": "https://image.tmdb.org/t/p/w500/8Gcdl3XhM1CvEafZ9NBLdYaUk7t.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kkierrbus8z4QpsexmSg8QSKqak.jpg",
+      "description": "L'histoire de Mariaje et Nicasio, la mère et le grand-père de l'un des enfants décédés dans une explosion de gaz en octobre 1980, dans une ville du Pays basque. La tragédie a secoué la communauté locale ainsi que toute la nation espagnole, marquant la vie des habitants à jamais. Au fil d'un périple émotionnel imprévisible, Mariaje et Nicasio découvrent peu à peu, chacun à sa manière, comment surmonter cette perte.",
       "releaseInfo": "2026"
     },
     {
@@ -59,7 +104,7 @@
       "type": "movie",
       "name": "Noël dans ta peau",
       "poster": "https://image.tmdb.org/t/p/w500/5u3H664XvI8bylp0yi8uGSq895n.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tNoB9ptCmp8bzdanndxswxrOfG6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tiwSeVdbQSEb1FgjQbZvIGrYvLo.jpg",
       "description": "Deux sœurs aux personnalités complètement différentes se voient contraintes d'échanger leurs vies quelques semaines avant Noël. Dans leurs nouveaux environnements, elles font face à leurs choix et trouvent l'amour au moment où elles s'y attendaient le moins.",
       "releaseInfo": "2026"
     },
@@ -77,7 +122,7 @@
       "type": "movie",
       "name": "Never Surrender",
       "poster": "https://image.tmdb.org/t/p/w500/nkE9esa0p8vBmY38jQasmVVRqoc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bjt53Hjqwl9VrtJkDv39GwmE1QN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
       "description": "Quand un gang meurtrier prend d'assaut sa maison isolée, un vétéran rongé par le remords et ses petits-enfants qu'il connaît à peine unissent leurs forces pour survivre.",
       "releaseInfo": "2026"
     },
@@ -129,50 +174,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/j3jheqT8incVBBtB9dTXdvavu2i.jpg",
       "background": "https://image.tmdb.org/t/p/w780/tTevcc0y0EQLeEyg4aMsrGyy7NO.jpg",
       "description": "Un accident mortel. Une mère rongée par la culpabilité. Des familles en deuil. Vicentina veut réparer le mal causé par son fils. Mais est-il trop tard pour obtenir le pardon ?",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1630420",
-      "type": "movie",
-      "name": "Overacting",
-      "poster": "https://image.tmdb.org/t/p/w500/bA9gZIKZURHgOnQnE3UNVgv8JkR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5pMZA0EdgE66jcSCkfDCAtWiizk.jpg",
-      "description": "Quand son père ex-flic se réveille persuadé d'être encore en service, Nuch fait ce que tout le monde ferait : recruter ses amis déjantés pour monter une fausse unité de police !",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1570488",
-      "type": "movie",
-      "name": "Mon beau Noël de chien",
-      "poster": "https://image.tmdb.org/t/p/w500/wuFfq29NUhaksIIxg5EV24J3n2b.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
-      "description": "Winstead est un chien déterminé. Quand une urgence médicale déchire la famille Goss, il est prêt à tout pour rétablir l'harmonie avant le réveillon de Noël.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1760311",
-      "type": "movie",
-      "name": "Barbie dans Casse-Noisette",
-      "poster": "https://image.tmdb.org/t/p/w500/suSGUJNCgdVVjCXcJBDtjKxWTlg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aDc3Kd0nvII9feQjV0464jIO0ra.jpg",
-      "description": "Dans une réinterprétation de \"Casse-Noisette\", Barbie traverse des contrées enchantées pour sauver Ken des griffes du Roi des Rats et découvrir la magie qui est en elle.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1802464",
-      "type": "movie",
-      "name": "मीठे में क्या है",
-      "poster": "https://image.tmdb.org/t/p/w500/xTJYIPjyuCbkc7zEtfAFJfVDSV5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5UkQUYXkG4iJH5Ova55lkxDPiCB.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1789549",
-      "type": "movie",
-      "name": "Le Cadeau D'anniversaire",
-      "poster": "https://image.tmdb.org/t/p/w500/jks3cfCwBFkAxq2rj2SENF6OiDE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eBtITrrdFo1EG7t6TSG5U5c4P2e.jpg",
-      "description": "Marlene Frischmann, mère célibataire, organise la fête d'anniversaire parfaite pour son fils Theo dans la superbe maison de campagne de son frère : ballons, gâteau sans gluten, piñata et même quelques animaux sauvages devraient rendre cette journée inoubliable. Mais cette célébration préparée avec amour ne tarde pas à virer au cauchemar, entre débats enflammés sur l'éducation, la masculinité et les principes parentaux. Un drôle de désordre en partie engendré par Timo, le frère de Marlene, banquier turbulent, Hans, son père excentrique à la dérive, Jenny, sa collègue idéaliste qui rêve de sauver le monde, et un cadeau très spécial. Entre structures familiales dysfonctionnelles, mères surprotectrices prétentieuses et anarchie enfantine, la fête sombre peu à peu dans le chaos.",
       "releaseInfo": "2026"
     }
   ]

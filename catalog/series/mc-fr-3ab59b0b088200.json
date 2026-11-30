@@ -1,24 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:4419",
-      "type": "series",
-      "name": "Real Time with Bill Maher",
-      "poster": "https://image.tmdb.org/t/p/w500/pbpoLLp4kvnYVfnEGiEhagpJuVZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/njEGYHyq58q94ZPJlSGs6bGrepv.jpg",
-      "description": "Chaque semaine, Bill Maher s'entoure d'un panel d'invités qui comprend des politiciens, des acteurs, des comédiens, des musiciens et autres, pour discuter de ce qui se passe dans le monde.",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "tmdb:298852",
-      "type": "series",
-      "name": "WAR",
-      "poster": "https://image.tmdb.org/t/p/w500/pTHgCWSuv8m5bBFsL1EXu0zftg7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/muPKymUvvBqjLCyGSacxKgjrhxN.jpg",
-      "description": "Cathcarts & Sons et Taylor & Byrne s’affrontent dans ce qui s’annonce comme le divorce du siècle : celui du magnat de la tech Morgan Henderson et de la superstar du cinéma Carla Duval. Une affaire retentissante qui pousse les deux cabinets à franchir toutes les limites pour remporter la victoire",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:81723",
       "type": "series",
       "name": "The Gilded Age",
@@ -28,40 +10,40 @@
       "releaseInfo": "2022"
     },
     {
-      "id": "tmdb:243875",
+      "id": "tmdb:45140",
       "type": "series",
-      "name": "Georgie & Mandy's First Marriage",
-      "poster": "https://image.tmdb.org/t/p/w500/vonR5GlaCJpSqIQMUcBm6VQYYuu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg",
-      "description": "Cette suite de Young Sheldon suit Georgie et Mandy alors qu'ils élèvent leur jeune famille au Texas.",
-      "releaseInfo": "2024"
+      "name": "Teen Titans Go!",
+      "poster": "https://image.tmdb.org/t/p/w500/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bIHCUqaapZdRjd2kzSDiwzYyrpC.jpg",
+      "description": "Découvrez les toutes nouvelles aventures de Robin, Cyborg, Starfire, Raven et Changelin dans Teen Titans Go! Que font ces super héros quand ils ne combattent pas le crime ? Rejoins les Teen Titans et découvre leur quotidien dans une comédie hilarante !",
+      "releaseInfo": "2013"
     },
     {
       "id": "tmdb:34634",
       "type": "series",
       "name": "Alaska : La ruée vers l'or",
       "poster": "https://image.tmdb.org/t/p/w500/wzsQetFAT5pIMF98MWwE7sq9Hf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ReSSC77upQRIZgvaJaPQPCbWaK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7phPrvswZeLQDc0n381q6xmgJGw.jpg",
       "description": "Des passionnés sont prêts à tout, et surtout à mener une sérieuse compétition, afin d'arriver à extraire et amasser la plus grande quantité d'or possible, au coeur de sites miniers parmi les plus riches en Amérique.",
       "releaseInfo": "2010"
+    },
+    {
+      "id": "tmdb:155780",
+      "type": "series",
+      "name": "Batwheels",
+      "poster": "https://image.tmdb.org/t/p/w500/nDNUuNNoFaZFNjSwWCG5XwaOf9f.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tRo9pMhE2OOrePz4Pw3eirPBnxr.jpg",
+      "description": "Les Batwheels sont une équipe de véhicules de lutte contre le crime super puissants qui aident Batman, Robin et Batgirl, ainsi qu'une foule de super-héros DC supplémentaires, à protéger Gotham City. Créés récemment par le Batcomputer, nos héros mécanisés doivent gérer les difficultés de croissance d'une super-équipe nouvellement formée ainsi que les difficultés de croissance qui accompagnent le simple fait d'être un enfant.",
+      "releaseInfo": "2022"
     },
     {
       "id": "tmdb:253372",
       "type": "series",
       "name": "L'Institut",
       "poster": "https://image.tmdb.org/t/p/w500/gtQr27iHwBrK0dzDguL1okLmZLK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wWleS7DxsoGCkOPisNf8OZ2udiD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
       "description": "\"L'Institut\" nous plonge dans les mystères d'une organisation secrète qui enlève des enfants dotés de pouvoirs psychiques et les utilise pour des missions ultrasecrètes dans le but de \"sauver le monde\". Luke Ellis, un surdoué qui a le pouvoir de télékinésie, est le dernier kidnappé. Il est déterminé à s'échapper avec ses nouveaux amis et espère trouver un moyen de faire tomber l'organisation.",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:2808",
-      "type": "series",
-      "name": "Totally Spies !",
-      "poster": "https://image.tmdb.org/t/p/w500/zvEit6c2zC2PosXROb85jZwb0gx.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gbmN2y9Dqm6XKEev1kd8GkGLLn.jpg",
-      "description": "Cette série raconte les aventures de trois amies adolescentes : Alex, Clover et Sam. Étudiantes dans la vie de tous les jours, elles sont en réalité agents secrets ; c'est-à-dire des espionnes professionnelles qui travaillent pour le WOOHP, une organisation secrète de protection de l'humanité. Lorsque leur patron Jerry a besoin de leurs services, il les envoie en mission, après leur avoir fait revêtir des combinaisons intégrales moulantes en latex coloré (jaune pour Alex, rouge pour Clover et verte pour Sam) et fourni des gadgets, qui les aideront à mener à bien leurs enquêtes.",
-      "releaseInfo": "2002"
     },
     {
       "id": "tmdb:207484",
@@ -82,15 +64,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:223397",
-      "type": "series",
-      "name": "La Cité de Dieu : La Lutte Continue",
-      "poster": "https://image.tmdb.org/t/p/w500/5Cz5vmuxlAK66Zr80D1R546LeDp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/KvlbwzWi5ldhfPFRzOZy67rsKz.jpg",
-      "description": "Vingt ans après La Cité de Dieu, Buscapé raconte comment les conflits entre la police, les trafiquants et les milices ont affecté la communauté.",
-      "releaseInfo": "2024"
-    },
-    {
       "id": "tmdb:231801",
       "type": "series",
       "name": "GET JIRO",
@@ -109,22 +82,31 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:62543",
+      "id": "tmdb:223397",
       "type": "series",
-      "name": "7 Little Johnstons",
-      "poster": "https://image.tmdb.org/t/p/w500/aJnlmiE9JlKhEKYcpkoLg2WO64j.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zAKM6hRSA4gigcrseamge38kVCX.jpg",
-      "description": "\"7 Little Johnstons\" est une série de téléréalité américaine créée le 31 mars 2015 et diffusée sur TLC. La série s'articule autour des Johnston, une famille de sept personnes, toutes atteintes de nanisme. Les Johnston doivent jongler avec les problèmes familiaux et les problèmes de santé en plus de la rénovation de leur maison.",
-      "releaseInfo": "2015"
+      "name": "La Cité de Dieu : La Lutte Continue",
+      "poster": "https://image.tmdb.org/t/p/w500/5Cz5vmuxlAK66Zr80D1R546LeDp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/KvlbwzWi5ldhfPFRzOZy67rsKz.jpg",
+      "description": "Vingt ans après La Cité de Dieu, Buscapé raconte comment les conflits entre la police, les trafiquants et les milices ont affecté la communauté.",
+      "releaseInfo": "2024"
     },
     {
       "id": "tmdb:339697",
       "type": "series",
       "name": "Melania Rea",
       "poster": "https://image.tmdb.org/t/p/w500/ygSSmy0cyhscPppiFmZcZzDl19C.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/r5ecc4Wjejsp6B507GdZXOPTNMo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/faXrlRw7jWiYGubfkFXzYW9S29A.jpg",
       "description": "Melania, une jeune mère de vingt-neuf ans, est retrouvée morte poignardée dans une forêt après avoir mystérieusement disparu lors d'une sortie familiale en Italie. L'enquête policière se concentre rapidement sur son mari, Salvatore, un caporal-chef de l'armée dont la double vie sentimentale et les mensonges finissent par être exposés au grand jour.",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:280880",
+      "type": "series",
+      "name": "Furia",
+      "poster": "https://image.tmdb.org/t/p/w500/36fswf4kFqCTgPtx2ZSFCBPpkbH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xWTgLbS1HLr2sqwZH9sD6zO16Jj.jpg",
+      "description": "Cinq femmes border-Line déchaînent leur rage dans une comédie audacieuse et sombre sur la colère, la sororité et la vengeance. Cité par le New-York Times comme « brillant et drôle », Rage est un parcours sauvage et nécessaire que vous n’oublierez pas.\n\nMarga est une artiste snob. Roberto son mari est en couple avec Tina, la femme de ménage, et l'a mise enceinte.  Vera, l'amie de Marga, est une cuisinière médiatique qui doit fermer son commerce à cause de la maladie d'un critique incisif.  Nat est vendeuse dans une boutique de haute couture. Marga et Vera sont ses clientes.  Adela, mère de Tina, est sans emploi et risque d'être mise à la rue avec sa vieille mère par son propriétaire impitoyable.  Victoria, la voisine d'Adela et Nat, est une actrice délaissée du cinéma érotique des années 70.",
+      "releaseInfo": "2025"
     },
     {
       "id": "tmdb:254514",
@@ -136,13 +118,13 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:280880",
+      "id": "tmdb:62543",
       "type": "series",
-      "name": "Furia",
-      "poster": "https://image.tmdb.org/t/p/w500/36fswf4kFqCTgPtx2ZSFCBPpkbH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xWTgLbS1HLr2sqwZH9sD6zO16Jj.jpg",
-      "description": "Cinq femmes border-Line déchaînent leur rage dans une comédie audacieuse et sombre sur la colère, la sororité et la vengeance. Cité par le New-York Times comme « brillant et drôle », Rage est un parcours sauvage et nécessaire que vous n’oublierez pas.\n\nMarga est une artiste snob. Roberto son mari est en couple avec Tina, la femme de ménage, et l'a mise enceinte.  Vera, l'amie de Marga, est une cuisinière médiatique qui doit fermer son commerce à cause de la maladie d'un critique incisif.  Nat est vendeuse dans une boutique de haute couture. Marga et Vera sont ses clientes.  Adela, mère de Tina, est sans emploi et risque d'être mise à la rue avec sa vieille mère par son propriétaire impitoyable.  Victoria, la voisine d'Adela et Nat, est une actrice délaissée du cinéma érotique des années 70.",
-      "releaseInfo": "2025"
+      "name": "7 Little Johnstons",
+      "poster": "https://image.tmdb.org/t/p/w500/aJnlmiE9JlKhEKYcpkoLg2WO64j.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zAKM6hRSA4gigcrseamge38kVCX.jpg",
+      "description": "\"7 Little Johnstons\" est une série de téléréalité américaine créée le 31 mars 2015 et diffusée sur TLC. La série s'articule autour des Johnston, une famille de sept personnes, toutes atteintes de nanisme. Les Johnston doivent jongler avec les problèmes familiaux et les problèmes de santé en plus de la rénovation de leur maison.",
+      "releaseInfo": "2015"
     },
     {
       "id": "tmdb:90046",
@@ -157,25 +139,34 @@
       "type": "series",
       "name": "Tuzlu Kahve",
       "poster": "https://image.tmdb.org/t/p/w500/8vjlsis5m7xJSDikg5YbijNgngf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kE9deMn2l3czaLEjAZJRyNHGsRX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tSngS6hIxyT8Sab0NWvk6byT6T5.jpg",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:333400",
+      "id": "tmdb:341164",
       "type": "series",
-      "name": "The Howard Stern Show",
-      "poster": "https://image.tmdb.org/t/p/w500/2aTAQGOIjr2MmdQTIrAOHl8sYGS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gg06gfnRxgYiE6bfNdha4BXf0Qz.jpg",
+      "name": "OOBAH: Scams for a Better Tomorrow",
+      "poster": "https://image.tmdb.org/t/p/w500/nvGXjSSyrYEdJqIwt7Kn7bjKCUz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cS2L6mz6PcebS9deAJ1LrCMjZch.jpg",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:137940",
+      "id": "tmdb:335251",
       "type": "series",
-      "name": "Retour à l'instinct primaire : Brésil",
-      "poster": "https://image.tmdb.org/t/p/w500/yzkimx62Packx4PK5nFFdLU8lmd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/k2ag5yV3TsmPjQILesOPiQmg8UY.jpg",
-      "description": "Pour la première fois, dix Brésiliens relèvent le défi le plus extrême au monde. Par équipe d'une femme et d'un homme, ils doivent survivre 21 jours dans une savane colombienne sombre et brûlante, peuplée de couguars, de jaguars, d'alligators et d'anacondas.",
-      "releaseInfo": "2021"
+      "name": "L'art de l'arnaque",
+      "poster": "https://image.tmdb.org/t/p/w500/sJZ4s8Bgum6c4aI8O5rcP4SoV8q.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/veDby1jiMvHKml9kdjCtgvjrM80.jpg",
+      "description": "Une série documentaire consacrée aux crimes de Joanna et Mikael Segelstrom qui dirigeaient un système de vente pyramidale rapportant des millions.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:210062",
+      "type": "series",
+      "name": "Au cœur des douanes : Suède",
+      "poster": "https://image.tmdb.org/t/p/w500/iN1FIDH2ELsuISR4Ggwa5Mx3ViH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pPmETt0honNWgqtmNNUSq9t10fx.jpg",
+      "description": "Chaque jour, des milliers de personnes franchissent les frontières de la Suède. Nous suivons les douaniers, les enquêteurs, les agents et les maîtres-chiens qui assurent quotidiennement la sécurité des frontières, des ports et des aéroports de la Suède.",
+      "releaseInfo": "2022"
     }
   ]
 }

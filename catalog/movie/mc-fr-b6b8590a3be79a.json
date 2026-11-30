@@ -4,7 +4,7 @@
       "id": "tmdb:1108427",
       "type": "movie",
       "name": "Vaiana, la légende du bout du monde",
-      "poster": "https://image.tmdb.org/t/p/w500/fN4YJFr6d1Zx2fNBlzGLyShO6sc.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/cJ49cTq8TCkoXUqEd9lMDP1INBC.jpg",
       "background": "https://image.tmdb.org/t/p/w780/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
       "description": "Répondant à l'appel de l'océan, Vaiana s'aventure pour la première fois par-delà le récif de son île de Motunui. Accompagnée du célèbre demi-dieu Maui, elle embarque pour un voyage inoubliable destiné à permettre à son peuple de retrouver sa prospérité.",
       "releaseInfo": "2026"
@@ -116,15 +116,6 @@
       "releaseInfo": "2025"
     },
     {
-      "id": "tmdb:1243341",
-      "type": "movie",
-      "name": "Zombies 4 : L'aube des vampires",
-      "poster": "https://image.tmdb.org/t/p/w500/1jLnjDT6eyI0dTqucvTaTpUJVsY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/68TGPnvmZ21NBOoV5IUZ4fQDyvZ.jpg",
-      "description": "Le couple de Zombie et Cheerleader, Zed et Addison, part en road trip estival qui prend un tournant inattendu et les entraîne au cœur d’une rivalité entre monstres : les Demi-Vampires contre les Vampires. Les tensions s’accentuent tandis que Zed et Addison jouent les moniteurs d’un camp de vacances réunissant les deux factions surnaturelles. Avec l’aide de leurs amies Eliza et Willa, ils doivent convaincre deux ennemis jurés, Nova, une flamboyante Demi-Vampire, et Victor, un Vampire ténébreux,d’unir leurs peuples en guerre avant qu’une menace plus grande ne les mette tous en danger.",
-      "releaseInfo": "2025"
-    },
-    {
       "id": "tmdb:1287536",
       "type": "movie",
       "name": "Dora à la recherche du Sol Dorado",
@@ -177,6 +168,15 @@
       "background": "https://image.tmdb.org/t/p/w780/x8Kdi1OJbewkeGuijcSmUWrYyk2.jpg",
       "description": "Après avoir quitté Swellview, Henry devient le héros local de Dystopia. Alors que la célébrité commence à peser sur lui, il rencontre Missy Martin, une superfan enthousiaste désireuse de combattre le crime à ses côtés. Missy entre en possession d'un appareil capable d'ouvrir des réalités alternatives, entraînant Henry et son meilleur ami Jasper dans une aventure à travers différentes dimensions. Ils doivent trouver un moyen de revenir à Dystopia, sous peine de rester coincés dans une autre dimension pour toujours.",
       "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:939243",
+      "type": "movie",
+      "name": "Sonic 3, le film",
+      "poster": "https://image.tmdb.org/t/p/w500/gERwLGTa6JGN4qXjkip13eDaxy1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
+      "description": "Sonic, Knuckles et Tails sont à nouveau réunis face à un puissant nouvel adversaire, Shadow, un mystérieux vilain doté de pouvoirs comme ils n'en ont encore jamais vu. Leurs habiletés étant toutes surclassées, l'Équipe Sonic doit tenter une alliance improbable dans l'espoir d'arrêter Shadow et de protéger la planète.",
+      "releaseInfo": "2024"
     }
   ]
 }

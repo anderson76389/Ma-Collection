@@ -23,7 +23,7 @@
       "type": "movie",
       "name": "空枪",
       "poster": "https://image.tmdb.org/t/p/w500/rNqQQ3hFknhKpy8OTyGfzk7FY20.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mm8VecTY7YxWevgS8F2ygqLMAiv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dKtAOxVC79Y5SkYaMJFe6qRINFI.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -71,8 +71,16 @@
       "id": "tmdb:1633056",
       "type": "movie",
       "name": "八仙！",
-      "poster": "https://image.tmdb.org/t/p/w500/ds5F1KKB1co55NXqS5rpioWA4z1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/a5jFcSRxnZoibVbHsO8okpTtcvK.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aazqIVNIqgRp3YwUNv5nEhdJE0T.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1424435",
+      "type": "movie",
+      "name": "万米危机",
+      "poster": "https://image.tmdb.org/t/p/w500/5qBa6YATIfl5fCiiThHExbrQdeD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5UyBYHMCZg7kSll8YzUDIRI44SO.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -156,14 +164,6 @@
       "name": "惊蛰无声",
       "poster": "https://image.tmdb.org/t/p/w500/pKvogvxeYK0OhseQyLCmjcRRcWG.jpg",
       "background": "https://image.tmdb.org/t/p/w780/nN3RRsmNcxXIH10gcKuBjQXeyo9.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1421552",
-      "type": "movie",
-      "name": "熊猫计划之部落奇遇记",
-      "poster": "https://image.tmdb.org/t/p/w500/kGpQnDKsOxkhhn8Q0D0KEkDWrvA.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jmWgUSrqvlLytWgBHvNuRyKq0WZ.jpg",
       "releaseInfo": "2026"
     }
   ]

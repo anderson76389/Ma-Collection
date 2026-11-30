@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:171802",
+      "type": "series",
+      "name": "Blade Runner 2099",
+      "poster": "https://image.tmdb.org/t/p/w500/w5ORXfoCNFVI2wbkgObzLjpq9kY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+      "description": "Cora, une fugitive devenue Blade Runner, fait équipe avec Olwen, une Réplicante mourante, pour traquer un fugitif dans un Los Angeles qui a retrouvé un nouveau souffle. Ensemble, elles découvrent une vérité qui menace de détruire leur fragile cité.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:314360",
       "type": "series",
       "name": "YAGA",
@@ -169,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/sXheST2GHQge5S20iisnXlbROea.jpg",
       "background": "https://image.tmdb.org/t/p/w780/vk7AdYfhmCuWsRrTPMg7Yif8AAt.jpg",
       "description": "Shah Latif, un acteur en galère qui joue sa dernière carte lors de l'audition de sa vie. En quatre jours mouvementés, sa famille, son ex et le monde entier se mêlent de son destin : est-il vraiment l'homme de la situation ? Un compte à rebours hilarant où sa vie part totalement en vrille.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:259819",
-      "type": "series",
-      "name": "Rooster Fighter",
-      "poster": "https://image.tmdb.org/t/p/w500/iCtbr0sIdaKZjhQH3Wr7hW6A1IU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nTDL4UmMLDBCeMtYh8F1LZtgmLV.jpg",
-      "description": "D'étranges créatures attaquent, mais Keiji les affronte en poussant son cri de guerre : Kokekokko !",
       "releaseInfo": "2026"
     }
   ]

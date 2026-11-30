@@ -1,33 +1,43 @@
 {
   "metas": [
     {
-      "id": "tmdb:65691",
+      "id": "tmdb:198252",
       "type": "series",
-      "name": "The Amazing World of War Machines",
-      "releaseInfo": "2008"
+      "name": "4th and Forever",
+      "poster": "https://image.tmdb.org/t/p/w500/6KnunzhvHcmPwCgrQ1iEdxlMNfz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xpUQjZTAfn6s5WUawwfvQG0KD1e.jpg",
+      "releaseInfo": "2011"
     },
     {
-      "id": "tmdb:99653",
+      "id": "tmdb:13744",
       "type": "series",
-      "name": "Inside The Mind of a Serial Killer",
-      "poster": "https://image.tmdb.org/t/p/w500/shbO6EFLbh6QjdsXdMLeXL2O1qj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bYnsVPfeeg3yYIEqDAZgkNPmdKm.jpg",
-      "releaseInfo": "2015"
+      "name": "Creepy Crawlies",
+      "poster": "https://image.tmdb.org/t/p/w500/dlYPRo0HHemn3aXF4yHCq33ZBHT.jpg",
+      "releaseInfo": "1987"
     },
     {
-      "id": "tmdb:67538",
+      "id": "tmdb:77915",
       "type": "series",
-      "name": "The Sun",
-      "background": "https://image.tmdb.org/t/p/w780/coQb3llQWmjfjw2LrXrav75nMnF.jpg",
+      "name": "Destination: Moon",
+      "poster": "https://image.tmdb.org/t/p/w500/sODJm8LbxgEtkVoZGk3fepXF1rX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kH6mGGifPOQpUauckkHNo74EFSC.jpg",
       "releaseInfo": "2016"
     },
     {
-      "id": "tmdb:28412",
+      "id": "tmdb:87034",
       "type": "series",
-      "name": "Primal Grill with Steven Raichlen",
-      "poster": "https://image.tmdb.org/t/p/w500/nOPQkCVyK8UWJBmkYwYg2PqQQux.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/siq6eKmGlPr1ftVQeyZizBeWimO.jpg",
-      "releaseInfo": "2009"
+      "name": "Steven Raichlen's Project Smoke",
+      "poster": "https://image.tmdb.org/t/p/w500/rsuIac7AphN37v1qymu1IF0GW4S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/o4A7vUTuZMaHDkfcO5BaWOHVOZK.jpg",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tmdb:222516",
+      "type": "series",
+      "name": "Truth & Lies",
+      "poster": "https://image.tmdb.org/t/p/w500/rVlqt2VYUvQQvNgVATYnQJQ1I5u.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/r9Tm9VN1ggofZEvA32wW5p4xGjI.jpg",
+      "releaseInfo": "2023"
     }
   ]
 }

@@ -68,7 +68,8 @@
       "type": "movie",
       "name": "7 كلاب",
       "poster": "https://image.tmdb.org/t/p/w500/sqtFKaktHBb52pR3jygsjDAPJ1o.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7cHPvy3aF1mDMX1zqmZRt8YE7Vr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
+      "description": "L'agent d'Interpol Khalid Al-Azzazi s'associe à Ghali Abu Dawood, membre du syndicat du crime « 7 Dogs », pour lutter contre le trafic de drogue.",
       "releaseInfo": "2026"
     },
     {
@@ -132,15 +133,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1608982",
-      "type": "movie",
-      "name": "L'Alarme : Sous les décombres",
-      "poster": "https://image.tmdb.org/t/p/w500/3OBRXbnlhZxMPpfLMLzQwF29IMC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uiSaYXR0jLLWma0EPA1tcBhX6wT.jpg",
-      "description": "Coincées sous terre pendant une tempête, trois élèves d'une école pour filles doivent surmonter leurs conflits personnels pour survivre.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1555331",
       "type": "movie",
       "name": "D.I.S.C.O.",
@@ -173,6 +165,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/eU1iuYCeba88kNYv9KxOFqBE3io.jpg",
       "background": "https://image.tmdb.org/t/p/w780/Ae00E0rpUIihDrJ1C0HvhufYa5d.jpg",
       "description": "Entrepreneur raté et père fauché, Sattam se lance dans un plan complètement fou : rembourser ses dettes en enlevant son propre père.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1522377",
+      "type": "movie",
+      "name": "Deux mondes pour un vœu",
+      "poster": "https://image.tmdb.org/t/p/w500/eGbg4mz8rj7y7ZztPJH4AppIGy1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2yZmwuXiQw58GiXwJwGNYtsDrEL.jpg",
+      "description": "Vingt et un ans après leur rencontre magique à l'hôpital pour enfants, Bilge et Can commencent à s'entendre parler de façon télépathique. Ce qui semble être un miracle révèle bientôt un secret, car le destin, qui les a réunis après des décennies, leur réserve bien des surprises. Une aventure palpitante et une histoire d'amour épique les attendent.",
       "releaseInfo": "2025"
     }
   ]

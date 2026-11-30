@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:34971",
+      "type": "series",
+      "name": "Storage Wars : Enchères surprises",
+      "poster": "https://image.tmdb.org/t/p/w500/AsQxyERBwsjK3nAp9cEALG3QlZm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wVuVvxpp1ljzlhBrFW22xktyaFL.jpg",
+      "description": "L'émission se déroule en Californie et montre les ventes aux enchères du contenu des unités de stockage lorsque les loyers de ces dernières sont impayées depuis plusieurs mois. Le programme suit plus précisément Dan et Laura Dotson, propriétaires d'une société de mise aux enchères, et d'un certain nombre d'acheteurs habitués se livrant des guerres d'enchères.",
+      "releaseInfo": "2010"
+    },
+    {
       "id": "tmdb:214132",
       "type": "series",
       "name": "Clients en colère",
@@ -19,27 +28,19 @@
       "releaseInfo": "2022"
     },
     {
+      "id": "tmdb:38183",
+      "type": "series",
+      "name": "After the First 48",
+      "poster": "https://image.tmdb.org/t/p/w500/pHwKIKugzP5cHiJRTQjIrm9Fq5C.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pi2ILxOuBxKmLoyYoQtHdpFYANY.jpg",
+      "releaseInfo": "2008"
+    },
+    {
       "id": "tmdb:280685",
       "type": "series",
       "name": "Ozark Law",
       "poster": "https://image.tmdb.org/t/p/w500/tmUSbU7Tz8G6OooJoO8V4yqQws1.jpg",
       "background": "https://image.tmdb.org/t/p/w780/gJinaXMDVPStjPthSReaMrptbZH.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:304172",
-      "type": "series",
-      "name": "Murder on Trial",
-      "poster": "https://image.tmdb.org/t/p/w500/SsUdC6oBlhr1DAlgS6dnxuM1of.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jcrn60BZS9OuULulth6ipXdsJ1D.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:323133",
-      "type": "series",
-      "name": "Killer Investigations",
-      "poster": "https://image.tmdb.org/t/p/w500/oBNJRIhszV2yMZUadiXtQ9NOEBj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cGjMEAyrXM3LXxFSMgW95d4CiYB.jpg",
       "releaseInfo": "2025"
     }
   ]

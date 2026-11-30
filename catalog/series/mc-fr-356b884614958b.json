@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:270603",
-      "type": "series",
-      "name": "The Exiled Heavy Knight Knows How to Game the System",
-      "poster": "https://image.tmdb.org/t/p/w500/flcyEjfwHECnqgXMGNZsajLg1rv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rQmzx7qyoK5YiXJHnv0jdgVlKyl.jpg",
-      "description": "Issu d’une prestigieuse famille de maîtres épéistes, Elymas Edvaughn est renié et banni lorsqu’il s’affirme en tant que “Chevalier Lourd”, une classe inférieure et complètement dénigrée. En réalité, le monde d’Elymas est similaire à celui d’un jeu qu’il maîtrisait dans une autre vie. Et il sait parfaitement que les Chevaliers Lourds sont en fait les plus puissants…",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:237150",
       "type": "series",
       "name": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
@@ -19,6 +10,15 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tmdb:270603",
+      "type": "series",
+      "name": "The Exiled Heavy Knight Knows How to Game the System",
+      "poster": "https://image.tmdb.org/t/p/w500/flcyEjfwHECnqgXMGNZsajLg1rv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rQmzx7qyoK5YiXJHnv0jdgVlKyl.jpg",
+      "description": "Issu d’une prestigieuse famille de maîtres épéistes, Elymas Edvaughn est renié et banni lorsqu’il s’affirme en tant que “Chevalier Lourd”, une classe inférieure et complètement dénigrée. En réalité, le monde d’Elymas est similaire à celui d’un jeu qu’il maîtrisait dans une autre vie. Et il sait parfaitement que les Chevaliers Lourds sont en fait les plus puissants…",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:134667",
       "type": "series",
       "name": "Moi quand je me réincarne en épée",
@@ -26,6 +26,33 @@
       "background": "https://image.tmdb.org/t/p/w780/fo5qwDAVqY7j2jmL350WKjk6kmi.jpg",
       "description": "Bien qu’elle soit une jeune fille-chat fougueuse, Fran, orpheline, mène une vie de labeur depuis qu’elle a été réduite en esclavage. Pensant que ses derniers jours sont arrivés à la suite d’une attaque d’un monstre, son chemin croise alors celui d’une mystérieuse épée qui lui permet d’abattre son adversaire. Il s’avère que celle-ci était auparavant un jeune homme qui, à la suite d’un tragique accident de voiture, s’est réincarné dans un nouveau monde. Liés désormais par un pacte, nos deux héros sont fin prêts à se frayer un chemin vers la liberté et à vivre une vie d’aventure !",
       "releaseInfo": "2022"
+    },
+    {
+      "id": "tmdb:206630",
+      "type": "series",
+      "name": "Sasaki and Peeps",
+      "poster": "https://image.tmdb.org/t/p/w500/r9RT4YtQ6buH7anDT2ZbM6xBFUm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg",
+      "description": "Employé de bureau dans une entreprise japonaise où il exerce un travail insipide, Sasaki décide de se rendre dans une animalerie pour trouver un compagnon afin d'égayer sa vie. Il jette alors son dévolu sur un adorable oiseau nommé Peeps. Mais Sasaki découvre rapidement que Peeps n'est pas un animal comme les autres : c'est un puissant mage venu d'un autre monde ! Ce dernier l’entraîne alors dans une grande aventure remplie d'épées et de sorcellerie.",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:280042",
+      "type": "series",
+      "name": "A Wild Last Boss Appeared!",
+      "poster": "https://image.tmdb.org/t/p/w500/uLkimDmIWb4VdgFUuiMlS8wGi5S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gNYmU3RUlCb6dVqkiPCT7vglMfg.jpg",
+      "description": "Une joueuse de MMO se réveille sous les traits du tyran aux ailes noires, Lufas Maphaahl, échappant ainsi à son destin scellé, pour découvrir que tout cela est bien réel. Sa défaite il y a 200 ans a libéré des monstres mortels, et la légende est terrifiante. Piégé dans le corps du conquérant le plus redouté de l'histoire, il doit désormais survivre dans un monde qui veut sa mort... et découvrir pourquoi il est là.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:303272",
+      "type": "series",
+      "name": "Magic Knight Rayearth",
+      "poster": "https://image.tmdb.org/t/p/w500/5bw8QSid3tOutYxNjXespau07MS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ovysGUJ9Qc7oWaiFbyWjwhw1vtc.jpg",
+      "description": "Hikaru, Umi et Fuu sont de retour pour une nouvelle adaptation de la série culte Magic Knight Rayearth !",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:288588",
@@ -46,30 +73,12 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:280042",
+      "id": "tmdb:329096",
       "type": "series",
-      "name": "A Wild Last Boss Appeared!",
-      "poster": "https://image.tmdb.org/t/p/w500/uLkimDmIWb4VdgFUuiMlS8wGi5S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gNYmU3RUlCb6dVqkiPCT7vglMfg.jpg",
-      "description": "Une joueuse de MMO se réveille sous les traits du tyran aux ailes noires, Lufas Maphaahl, échappant ainsi à son destin scellé, pour découvrir que tout cela est bien réel. Sa défaite il y a 200 ans a libéré des monstres mortels, et la légende est terrifiante. Piégé dans le corps du conquérant le plus redouté de l'histoire, il doit désormais survivre dans un monde qui veut sa mort... et découvrir pourquoi il est là.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:206630",
-      "type": "series",
-      "name": "Sasaki and Peeps",
-      "poster": "https://image.tmdb.org/t/p/w500/r9RT4YtQ6buH7anDT2ZbM6xBFUm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg",
-      "description": "Employé de bureau dans une entreprise japonaise où il exerce un travail insipide, Sasaki décide de se rendre dans une animalerie pour trouver un compagnon afin d'égayer sa vie. Il jette alors son dévolu sur un adorable oiseau nommé Peeps. Mais Sasaki découvre rapidement que Peeps n'est pas un animal comme les autres : c'est un puissant mage venu d'un autre monde ! Ce dernier l’entraîne alors dans une grande aventure remplie d'épées et de sorcellerie.",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:303272",
-      "type": "series",
-      "name": "Magic Knight Rayearth",
-      "poster": "https://image.tmdb.org/t/p/w500/5bw8QSid3tOutYxNjXespau07MS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ovysGUJ9Qc7oWaiFbyWjwhw1vtc.jpg",
-      "description": "Hikaru, Umi et Fuu sont de retour pour une nouvelle adaptation de la série culte Magic Knight Rayearth !",
+      "name": "From far away",
+      "poster": "https://image.tmdb.org/t/p/w500/rHI61poyqC6GF0HRurV6Hq12K81.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/inwM4LXqXYYauU1eJkfJ6uDkV11.jpg",
+      "description": "Noriko est une lycéenne comme les autres, jusqu’à ce qu’une explosion l’entraîne dans un monde de magie où personne ne parle sa langue. Complètement perdue, Noriko est secourue par Izark, un épéiste mis au ban de la société, déterminé à tuer « l’Éveil » : un personnage prophétisé qui contrôlerait le Démon du Ciel. Alors qu’Izark et Noriko se rapprochent, il se rend compte qu’elle pourrait bien être celle qu’il traque.",
       "releaseInfo": "2026"
     },
     {
@@ -79,15 +88,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/5uH40zb9kyDSvDwCdUApK0vDY1S.jpg",
       "background": "https://image.tmdb.org/t/p/w780/3knNVqZlEdwYPwYBWQechjvRzx0.jpg",
       "description": "Les gentils finissent toujours derniers : personne ne le sait mieux qu'Akira Yagami, un employé de bureau qui perd la vie après avoir sauvé un enfant. Mais il se réincarne dans un autre monde en tant que gobelin ! Normalement, ces créatures ne vivent que sept jours, mais Akira possède un pouvoir lui offrant quatre-vingts ans pour laisser son empreinte sur ce monde !",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:329096",
-      "type": "series",
-      "name": "From far away",
-      "poster": "https://image.tmdb.org/t/p/w500/rHI61poyqC6GF0HRurV6Hq12K81.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/inwM4LXqXYYauU1eJkfJ6uDkV11.jpg",
-      "description": "Noriko est une lycéenne comme les autres, jusqu’à ce qu’une explosion l’entraîne dans un monde de magie où personne ne parle sa langue. Complètement perdue, Noriko est secourue par Izark, un épéiste mis au ban de la société, déterminé à tuer « l’Éveil » : un personnage prophétisé qui contrôlerait le Démon du Ciel. Alors qu’Izark et Noriko se rapprochent, il se rend compte qu’elle pourrait bien être celle qu’il traque.",
       "releaseInfo": "2026"
     }
   ]

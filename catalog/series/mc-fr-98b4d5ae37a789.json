@@ -127,6 +127,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:279089",
+      "type": "series",
+      "name": "Possession",
+      "poster": "https://image.tmdb.org/t/p/w500/qVvUs2KFhT3h36dvcVRtzaicl7n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rG2dLnqy03ktjpFaW3ojHuHUHD1.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:298168",
       "type": "series",
       "name": "The Shards",
@@ -145,6 +153,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:301284",
+      "type": "series",
+      "name": "The Killings at Parrish Station",
+      "poster": "https://image.tmdb.org/t/p/w500/9XfUjpDmFKLG9EYLzSTX2jj5JR8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vf3hKPv3HKcaqIo3VsxM6ztT31L.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:278178",
       "type": "series",
       "name": "Sur tes traces",
@@ -160,24 +176,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/ourBbG4B1dAjfFUCzuUYEZpR101.jpg",
       "background": "https://image.tmdb.org/t/p/w780/zoa11EvyuasC3j7PmH1QGftrSvf.jpg",
       "description": "Des membres de votre équipage ont été remplacés par un métamorphe extraterrestre déterminé à semer la confusion, à saboter le vaisseau et à tuer tout le monde. Éliminez l'imposteur ou devenez la victime de ses plans meurtriers.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:220102",
-      "type": "series",
-      "name": "Spider-Noir",
-      "poster": "https://image.tmdb.org/t/p/w500/tCup7Z7ax4FQJUciHGHKXUqC8GT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6t2FvBr9DS8MOq0m5FAwPBCdAW5.jpg",
-      "description": "Ben Reilly, détective privé, est engagé pour enquêter sur ce qui semble être de banales affaires... jusqu'à ce que des gangsters, des monstres et une mystérieuse femme fatale tissent une toile qui va le confronter à son ancienne vie de seul et unique super-héros de New York : L'Araignée.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:224941",
-      "type": "series",
-      "name": "The Boroughs : Retraite rebelle",
-      "poster": "https://image.tmdb.org/t/p/w500/7gEIMYmGnr2sUjaBW7JEchuEfH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iftYIh1OjJb99EOTHIrDcx59zWb.jpg",
-      "description": "Dans une communauté de retraités en apparence parfaite, des héros improbables doivent empêcher une menace d'un autre monde de leur voler la seule chose qu'ils n'ont pas : le temps.",
       "releaseInfo": "2026"
     }
   ]

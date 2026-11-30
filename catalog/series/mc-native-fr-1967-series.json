@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:336916",
-      "type": "series",
-      "name": "Kat sauvage",
-      "poster": "https://image.tmdb.org/t/p/w500/92m6asWR8Q5jGwN6tdwb2LM07Xo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uxYGcDqO1PUtXSgqMTlsSiepMUv.jpg",
-      "description": "La vie d'Idris et Dimitri, deux ados sans histoire, bascule le jour où la famille d'Idris accueille Kat, une Wereling capable de se transformer en fille-chat ! Kat est une Traqueuse : elle a été envoyée à Paloma pour arrêter les Werelings qui utilisent leur transformation à des fins malveillantes. Ayant découvert le secret de Kat, Idris et Dimitri deviennent ses coéquipiers. Or, Kat a toujours du mal à s'adapter au monde complexe des humains, tandis que ses deux sidekicks improvisés ne sont pas vraiment taillés pour ce genre d'aventures. La mission du trio risque de se révéler plus mouvementée que prévu…",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:304977",
       "type": "series",
       "name": "Les Évaporés",
@@ -174,6 +165,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/cCaa0KBcWIeyBIFdQRByQpLsSsH.jpg",
       "background": "https://image.tmdb.org/t/p/w780/5k4wZ477wvrAksr3qq8YPHKDckZ.jpg",
       "description": "Après la disparition en mer de Lucien Bartoli, propriétaire d’un 4 étoiles, sa fille aînée Louise a repris l’hôtel aidée par son fils Gabriel, en lésant son frère Tarek et sa sœur Audrey. Cette dernière a mis de la distance alors qu’un lourd secret gangrène depuis des années les relations de la fratrie. Alors que Théa, la fille d’Audrey, revient à l’hôtel, un étrange corbeau cible le domaine...",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:272422",
+      "type": "series",
+      "name": "Zonz",
+      "poster": "https://image.tmdb.org/t/p/w500/h8Mdtle9XFf3IBVsLr4HlHaPKJz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4zKU0qQ9X0lbIqnFhs5hqhWkhcg.jpg",
+      "description": "Pour Alice, élève modèle de 17 ans, l’arrivée dans le quartier pour mineurs de la prison de Dante est un choc. Afin de retrouver au plus vite sa mère malade, elle accepte un pacte dangereux : infiltrer un groupe de jeunes détenus planifiant une évasion. Son objectif ? Les trahir pour obtenir sa liberté. Mais plus elle apprend à les connaître, plus elle s’attache à eux. Alice va devoir faire un choix : trahir ses nouveaux amis ou s’enfuir avec eux.",
       "releaseInfo": "2025"
     }
   ]

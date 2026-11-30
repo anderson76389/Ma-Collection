@@ -1,33 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:62650",
-      "type": "series",
-      "name": "Chicago Med",
-      "poster": "https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fFgVoJuSBewZWlzgaoUWGm8MvD4.jpg",
-      "description": "Le quotidien mouvementé du personnel d'un des plus importants hôpitaux de Chicago. Leur mission : sauver des vies, en se confrontant aux cas médicaux les plus critiques. Seuls leur courage et leur compassion leur permet au quotidien de faire face aux challenges parfois insurmontables de la médecine, ainsi qu'aux dilemmes éthiques propres à leur noble discipline.",
-      "releaseInfo": "2015"
-    },
-    {
-      "id": "tmdb:298852",
-      "type": "series",
-      "name": "WAR",
-      "poster": "https://image.tmdb.org/t/p/w500/pTHgCWSuv8m5bBFsL1EXu0zftg7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/muPKymUvvBqjLCyGSacxKgjrhxN.jpg",
-      "description": "Cathcarts & Sons et Taylor & Byrne s’affrontent dans ce qui s’annonce comme le divorce du siècle : celui du magnat de la tech Morgan Henderson et de la superstar du cinéma Carla Duval. Une affaire retentissante qui pousse les deux cabinets à franchir toutes les limites pour remporter la victoire",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:14808",
-      "type": "series",
-      "name": "Les Real Housewives de New York",
-      "poster": "https://image.tmdb.org/t/p/w500/g7OcPXtvblZ9j5PlArQh93mJwhw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kQ7i9d8c7egG0natUkycngBV6hJ.jpg",
-      "description": "Présenté comme un docu-soap, « Les real housewives de New York » suit la vie quotidienne de 6 femmes au foyer et épouses américaines résidant à New York, dans les arrondissements de Manhattan et Brooklyn : Carole, auteure d'un best-seller et journaliste primée. Aviva, auteure et mère au foyer. Heather, ancienne styliste de stars de la musique et créatrice de mode. Kristen, mannequin et mère au foyer. Ramona, entrepreneure et mère de famille. Sonja, ancien mannequin devenue femme d'affaires...",
-      "releaseInfo": "2008"
-    },
-    {
       "id": "tmdb:50042",
       "type": "series",
       "name": "Below Deck : La vie à bord",
@@ -46,15 +19,6 @@
       "releaseInfo": "2016"
     },
     {
-      "id": "tmdb:62185",
-      "type": "series",
-      "name": "Southern Charm",
-      "poster": "https://image.tmdb.org/t/p/w500/8HD1g48xyLW96x8LJudhQ8DOBpL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/m0uNha1CSBDxJmqvcNWm7fMgppe.jpg",
-      "description": "Allez derrière les murs de Charleston, les familles les plus aristocratiques de Caroline du Sud et découvrez un monde d'exclusivité, d'argent et de scandale qui remonte à des générations. La série documentaire au rythme rapide et remplie de drames suit des célibataires de Charleston aux prises avec les contraintes de cette société chic et soudée.",
-      "releaseInfo": "2014"
-    },
-    {
       "id": "tmdb:79792",
       "type": "series",
       "name": "Love Island (Australie)",
@@ -62,6 +26,15 @@
       "background": "https://image.tmdb.org/t/p/w780/e4HxxfDlSmlOzXaNoSuNZLX9IA7.jpg",
       "description": "La version australienne de l'émission de télé-réalité britannique à succès, Love Island. À Majorque, en Espagne, 10 célibataires australiens joueront le jeu ultime de l'amour. Après avoir trouvé leur partenaire, ils doivent rester ensemble tout en survivant aux tentations alors que de nouveaux célibataires entrent dans la villa.",
       "releaseInfo": "2018"
+    },
+    {
+      "id": "tmdb:62185",
+      "type": "series",
+      "name": "Southern Charm",
+      "poster": "https://image.tmdb.org/t/p/w500/8HD1g48xyLW96x8LJudhQ8DOBpL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m0uNha1CSBDxJmqvcNWm7fMgppe.jpg",
+      "description": "Allez derrière les murs de Charleston, les familles les plus aristocratiques de Caroline du Sud et découvrez un monde d'exclusivité, d'argent et de scandale qui remonte à des générations. La série documentaire au rythme rapide et remplie de drames suit des célibataires de Charleston aux prises avec les contraintes de cette société chic et soudée.",
+      "releaseInfo": "2014"
     },
     {
       "id": "tmdb:110381",
@@ -79,22 +52,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/38prd9zV2sH6SXp3E8qNZ4LT0g9.jpg",
       "background": "https://image.tmdb.org/t/p/w780/1OcUNsJZ5uUHzL1MVZlDVUTAxH4.jpg",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:293313",
-      "type": "series",
-      "name": "Nelly and Ashanti: We Belong Together",
-      "poster": "https://image.tmdb.org/t/p/w500/mu0EJ27Wecrcw0AJUoiZr2aXxaA.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nfJn8jKigx5WVYRRyUqBGPCDjt8.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:332902",
-      "type": "series",
-      "name": "Still Flipping Out",
-      "poster": "https://image.tmdb.org/t/p/w500/kQFp9NnbyVTLRMjCtbpqKJgsQRb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/c3ONhXmAmsdhwh7VvsN7Pa41o6w.jpg",
-      "releaseInfo": "2026"
     }
   ]
 }

@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:2370",
-      "type": "series",
-      "name": "Hell's Kitchen",
-      "poster": "https://image.tmdb.org/t/p/w500/shOVFku8daIGRpgjTdMZBxUAvsV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kitfuCa2TqX6oY5HvdFRjMMaLwc.jpg",
-      "description": "Hell's Kitchen (en français la cuisine de l'enfer ou cuisine infernale) est une compétition américaine  de cuisine télévisée réelle basée sur la série britannique du même nom diffusée sur Fox. Elle est présentée par Gordon Ramsay. Deux équipes de chefs concourent pour un poste de chef dans un restaurant…",
-      "releaseInfo": "2005"
-    },
-    {
       "id": "tmdb:62481",
       "type": "series",
       "name": "Tous contre Bobby Flay",
@@ -35,14 +26,6 @@
       "background": "https://image.tmdb.org/t/p/w780/elqlGbwpRCNTw4rhyOwMU4JWhS.jpg",
       "description": "La recherche du meilleur boulanger des Fêtes commence alors que les boulangers amateurs entrent dans la cuisine, où ils montrent leurs traditions familiales et leurs superbes compétences en pâtisserie. Pour survivre aux défis de semaine en semaine, ils doivent prouver leurs capacités devant nos juges durs.",
       "releaseInfo": "2014"
-    },
-    {
-      "id": "tmdb:240444",
-      "type": "series",
-      "name": "Without A Recipe",
-      "poster": "https://image.tmdb.org/t/p/w500/zK1qUg6wYlO0Yo1xxnFqyWbNUm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kcx8jUc4mgU8Z9Z1Hu4i7uN8O1i.jpg",
-      "releaseInfo": "2017"
     },
     {
       "id": "tmdb:64958",

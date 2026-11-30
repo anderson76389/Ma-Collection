@@ -1,112 +1,67 @@
 {
   "metas": [
     {
-      "id": "tmdb:1018",
+      "id": "tmdb:85991",
       "type": "series",
-      "name": "Bonanza",
-      "poster": "https://image.tmdb.org/t/p/w500/wQ1iVrG871anxkEUwWTRdPRi0j1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/61OxoiBHvGFOB4gufYfypHyCbI4.jpg",
-      "description": "La série se déroule à la fin du XIXe siècle (après la guerre de Sécession) dans une petite ville (née lors du Gold Rush, La ruée vers l'Or) du Nevada, Virginia City, et dans le ranch de la famille Cartwright, le Ponderosa situé en périphérie. La famille est formée d'un veuf, Ben Cartwright, et des trois fils qu'il a eus de trois mariages différents. L'action, comme celle de la plupart des séries télévisées western4, est déclenchée par l'arrivée de visiteurs venus de l'extérieur, « qui viennent troubler l'harmonie organique du ranch et de la ville »5, et résolue par l'intervention d'au moins l'un de ses membres (épisode à référencer) ou, le plus souvent, par l'action de la famille Cartwright au grand complet. La seule source de tensions internes est la façon dont les habitants de Virginia City, définis comme de braves gens, sont susceptibles de céder au mal, contrairement aux Cartwright, moralement intègres.",
-      "releaseInfo": "1959"
+      "name": "Fruits Basket",
+      "poster": "https://image.tmdb.org/t/p/w500/wVe8vcSqpJjLib5TWer6kgkGjjM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2vIjTPITEoHeetz1jU4UxyHL9tg.jpg",
+      "description": "Tohru Honda pensait sa vie vouée au malheur après qu’une tragédie familiale lui impose de vivre seule dans une tente. Lorsque son modeste logis est découvert par le mystérieux clan Soma, elle se retrouve soudain à vivre avec Yuki, Kyo et Shigure Soma. Mais elle découvre rapidement que la famille cache un secret des plus étranges : lors d’une étreinte avec une personne du sexe opposé, ils se transforment en créatures du Zodiaque !",
+      "releaseInfo": "2019"
     },
     {
-      "id": "tmdb:69500",
+      "id": "tmdb:97525",
       "type": "series",
-      "name": "Le pacte des Yokaï",
-      "poster": "https://image.tmdb.org/t/p/w500/5AxA0foArb9OeETtibhEQ84doBd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xHjRfQIRlxug491JrKiEYl9vHM1.jpg",
-      "description": "Natsume Takashi a la capacité de voir des esprits, qu'il a longtemps gardé secrète. Cependant, une fois qu'il hérite d'un livre étrange qui appartenait à sa grand-mère décédée, Reiko, il découvre la raison pour laquelle les esprits l'entourent.",
+      "name": "To Your Eternity",
+      "poster": "https://image.tmdb.org/t/p/w500/bohMYRVSIG68md0zQobyWbV4S8e.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fBWZQOPl5CuYxdXRb0uNVX8mgcG.jpg",
+      "description": "Un garçon solitaire errant dans les régions arctiques de l'Amérique du Nord rencontre un loup. Tous deux deviennent rapidement amis, dépendant l'un de l'autre pour survivre dans cet environnement hostile. Mais ce garçon a une histoire et sa rencontre avec ce loup n'est pas fortuite...",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tmdb:210879",
+      "type": "series",
+      "name": "Kenshin le vagabond",
+      "poster": "https://image.tmdb.org/t/p/w500/mCafSOuO3PqgoxaweNCo45KpctE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xV0Xro8G20SgxYfGrXun26k7eVp.jpg",
+      "description": "Nous sommes en 1878. Dans la ville basse de Tokyo, Kaoru confronte un vagabond qu’elle prend pour Battosai le tueur. Hélas, il y a méprise. Pourtant, un assassin sévit en ville depuis quelque temps.",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:63164",
+      "type": "series",
+      "name": "Sergent Keroro",
+      "poster": "https://image.tmdb.org/t/p/w500/sVUH4noryqXBUHlXu5oHQXWgRaA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/A5uC0yDFpZPEWqWcZ6SxJnPhZOb.jpg",
+      "description": "Le Sergent Keroro est le capitaine d'une équipe de force spéciale de cinq aliens (ressemblant à des grenouilles) et provenant de la 58e planète du système nuageux et pluvieux Gamma. Cette équipe a pour mission ultra-secrète d'infiltrer la planète Terre et de ramener avec elle des informations afin de l'envahir. Rapidement, le caractère loufoque de chaque personnage fait échouer la mission et l'équipe est démasquée par les humains, démantelée et capturée.",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "tmdb:71785",
+      "type": "series",
+      "name": "Osomatsu-san",
+      "poster": "https://image.tmdb.org/t/p/w500/cclQpHoFTuR3rCw2KfJEmIJAb0k.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kdTRIa25We8UDRNuBC9fhXRlHGY.jpg",
+      "description": "Osomatsu-san fait suite aux deux séries sorties dans les années 60 puis 80, où les sextuplés Matsuno, spécialistes de bêtises en tout genre, sont maintenant adolescents. Leur quotidien déjanté est de retour après 27 ans d'absence.",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tmdb:20695",
+      "type": "series",
+      "name": "Yu-Gi-Oh! 5D's",
+      "poster": "https://image.tmdb.org/t/p/w500/gzILSA68CddzQ2uMybfRznFKRNr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/skDqFjFqGtPIqcwLkqzqV4aSlCb.jpg",
+      "description": "Plusieurs dizaines d'années après la conclusion de Yu-Gi-Oh! GX, le jeu Duel de Monstres a changé ; les « Rinding Duels (Turbo Duels) » révolutionnant les duels dans 5D's. Ces duels sont joués dans des stades géants, et les duellistes font de la moto équipée pour les duels, appelés D-wheel (Duel Runners). Domino City a aussi changé sous la direction du chef des forces de sécurité, Rex Goodwin. De riches et puissantes personnes vivent dans ce qui est maintenant connue comme la Nouvelle Domino City, alors que les plus pauvres ont fui et vivent principalement dans les bas-fonds connus sous le nom de Satellite.",
       "releaseInfo": "2008"
     },
     {
-      "id": "tmdb:27845",
+      "id": "tmdb:67460",
       "type": "series",
-      "name": "The Prince of Tennis",
-      "poster": "https://image.tmdb.org/t/p/w500/lRPTi3UtXV2OSIQuXHjUcRm9393.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7apk7MDXON2zZ2ntXgaIusHrUNa.jpg",
-      "description": "Le héros de l'histoire se nomme Ryoma Echizen, un japonais qui a vécu de nombreuses années aux États-Unis. Son père, Nanjiro Echizen, connu comme étant le « Samurai », est devenu un grand champion de tennis internationalement reconnu. L'histoire commence alors que Ryoma arrive au Japon et décide de s'inscrire au collège Seishun Gakuen, connu également sous le nom de Seigaku, qui possède une équipe de tennis très compétente.",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "tmdb:65931",
-      "type": "series",
-      "name": "Bungo Stray Dogs",
-      "poster": "https://image.tmdb.org/t/p/w500/4WlY8Wflsa4ySLxwQzBSLORBQPy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/79lc4Rocfnn9RIv1YlHC0jeBsqf.jpg",
-      "description": "Un groupe de détectives dotés de pouvoirs paranormaux mène des enquêtes souvent dangereuses dans le plus grand secret, là où la police et l’armée refusent d’intervenir. Atsushi Nakajima a été chassé de son orphelinat. Sans-le-sou, il croise la route de ces étranges détectives tandis qu’ils pourchassent un tigre mangeur d’hommes terrorisant la population…",
-      "releaseInfo": "2016"
-    },
-    {
-      "id": "tmdb:67075",
-      "type": "series",
-      "name": "Mob Psycho 100",
-      "poster": "https://image.tmdb.org/t/p/w500/aFcv9zeJtSbJHSYUlQCOQYV3Gio.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kP5duNJEbTfXpBs6CITsaZ88pQi.jpg",
-      "description": "Shigeo Kageyama, surnommé Mob, est un lycéen tout ce qu’il y a de plus ordinaire. Pourtant, il possède de puissants pouvoirs psychiques, mais il préfère rester discret, afin d’avoir une vie la plus normale possible. De plus, il comprend en grandissant que ce pouvoir peut être dangereux et qu’il augmente en même temps que sa charge émotionnelle. Mais pourra-t-il contenir longtemps ses émotions ?",
-      "releaseInfo": "2016"
-    },
-    {
-      "id": "tmdb:73833",
-      "type": "series",
-      "name": "The Ancient Magus Bride",
-      "poster": "https://image.tmdb.org/t/p/w500/sJCw9H0PmnJnTYTCx7uiHImOxSg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/KI2sFvqJHzc95WM7dcX9kM8tY1.jpg",
-      "description": "Chise Hatori a 15 ans. Elle n’a ni famille, ni talent particulier, ni aucun espoir dans la vie. Un jour, elle est vendue à un sorcier, un non-humain dont l’existence remonte à la nuit des temps… Il la prend sous son aile pour faire d’elle sa disciple et lui annonce qu’à terme, elle deviendra son épouse. Alors, les aiguilles qui semblaient à tout jamais figées dans son cœur se mettent à tourner de nouveau, petit à petit…",
-      "releaseInfo": "2017"
-    },
-    {
-      "id": "tmdb:65336",
-      "type": "series",
-      "name": "March Comes in like a Lion",
-      "poster": "https://image.tmdb.org/t/p/w500/4LTg5dLXnHwbNcFyOTnXvMpSs4q.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mLzJpP9YRexGbvgiqunirAM5HAA.jpg",
-      "description": "Rei Kiriyama est un jeune homme de dix-sept ans au caractère pour le moins marginal : calme et réservé, celui-ci n'a ni famille ni ami et, contrairement aux autres garçons de son âge, il ne va pas à l'école. Vivant à Tokyo, il est un très bon joueur de shogi et peut au moins compter sur une personne : Akari Kawamoto, une jeune célibataire qui s'occupe de ses deux petites sœurs, Hinata et Momo.",
-      "releaseInfo": "2016"
-    },
-    {
-      "id": "tmdb:320909",
-      "type": "series",
-      "name": "Les Noces des Lucioles",
-      "poster": "https://image.tmdb.org/t/p/w500/1RXEvHmis1oKTAWtKOrzJqenpb6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
-      "description": "Durant l'ère Meiji, Satoko Kirigaya n’a qu’un seul souhait : se marier pour l'honneur de sa famille et ce, même si ses jours sont comptés. Mais alors qu'un assassin tente de la tuer, elle lui offre de l’épouser ! Une proposition que Shinpei Goto accepte, mais qui pourrait bien se retourner contre elle…",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:72517",
-      "type": "series",
-      "name": "Classroom of the Elite",
-      "poster": "https://image.tmdb.org/t/p/w500/mmhx3dImdsfYpcFm3J1tlQt5IRN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/d3yNn379emGP8xztqeOsB9oLNG2.jpg",
-      "description": "Kiyotaka Ayanokôji intègre le prestigieux lycée de haut niveau de Tokyo où, une fois le diplôme en poche, quasiment 100 % des élèves trouvent un travail ou sont reçus à l’université. Pas de chance, il se retrouve dans la 2de D où finissent tous les élèves à problèmes ! Mais au bout d’un mois, Kiyotaka et ses camarades de classe découvrent l’envers du décor et le terrible système sur lequel repose le fonctionnement de cette école…",
-      "releaseInfo": "2017"
-    },
-    {
-      "id": "tmdb:76757",
-      "type": "series",
-      "name": "Golden Kamui",
-      "poster": "https://image.tmdb.org/t/p/w500/bLcEsiWoqNGMuUyNVx3cj1JsJHM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rT7DcPq4Fee6uStrl4t9Jv4iOnj.jpg",
-      "description": "Surnommé « l’Immortel », Saichi Sugimoto est un ancien soldat ayant survécu à la guerre meurtrière qui s'est déroulée au début du XXe siècle entre le Japon et la Russie. À présent, il se retrouve seul dans l'immense étendue désertique du nord du pays et il a besoin de beaucoup d'argent pour un but bien précis. La découverte d'une carte l'emmène sur les traces d'un trésor, 75 kilos d’or accumulé par le peuple autochtone des Aïnous…",
-      "releaseInfo": "2018"
-    },
-    {
-      "id": "tmdb:50712",
-      "type": "series",
-      "name": "Black Butler",
-      "poster": "https://image.tmdb.org/t/p/w500/tfjvfipG4FoKOeG3rpDuGWIvx4k.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5U0dYTkHXPhoExNnEm5iKrpDqtr.jpg",
-      "description": "Londres – XIX siècle. Après la mort inexpliquée de ses parents, Ciel Phantomhive, jeune garçon de 12 ans dirige l'entreprise familiale avec une habilité déconcertante. Sa réussite, il l'a doit avant tout à son majordome Sebastian Michaelis. Irréprochable, attentionné et véritable « cordon-bleu », il semble lié à Ciel par un pacte mystérieux. Ce diable de majordome est habile pour satisfaire son maître et beaucoup vont l'apprendre à leurs dépens…",
-      "releaseInfo": "2008"
-    },
-    {
-      "id": "tmdb:96316",
-      "type": "series",
-      "name": "Rent-a-Girlfriend",
-      "poster": "https://image.tmdb.org/t/p/w500/awUOcWMgjHcKwhVzz5xbZBaXEfo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ullfy98STkno11rDGi44SK6llwx.jpg",
-      "description": "Kazuya Kinoshita est un étudiant de 20 ans qui a échoué dans ses études. Il a toutefois réussi à embrasser sa petite amie une fois, mais elle l'a largué au bout d'un mois ! Ne voulant plus jamais revivre une telle situation, il part en quête d'une nouvelle copine en s'aidant d'une application spéciale permettant de louer une petite amie. C'est ainsi qu'il fait la connaissance de Chizuru Mizuhara qu'il trouve tout à fait à son goût. Mais la suite ne se déroule pas comme prévu et Kazuya s'embarque dans une situation plutôt gênante...",
-      "releaseInfo": "2020"
+      "name": "Yu-Gi-Oh! Arc-V",
+      "poster": "https://image.tmdb.org/t/p/w500/sJ0FEXMb4tcRW8kPIdLJUco5H6K.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pRejrAALzDQsrCm2nh7xa5cK4HA.jpg",
+      "description": "Grâce à la Leo Corporation, dirigée par Reiji Akaba, de nouvelles avancées technologiques, comme la Solid Vision, un système holographique qui donne vie aux Monstres de Duel, donnant aux Monstres une masse physique et des environnements, laisse les joueurs interagir directement avec eux.\n\nCela a donné naissance aux Action Duel, dans lesquels chaque duelliste peut traverser différents environnements pour localiser des Cartes d'Action pour les aider lors d'un moment critique.\n\nL'histoire suit Yûya Sakaki, un élève de seconde année au collège You Show Duel School de la ville de Maiami, dont le père a subitement disparu trois années auparavant alors qu'il devait participer à un duel très important. Durant son combat contre le champion actuel des Action Duel, Strong Nishijima, Yûya éveille un nouveau pouvoir de par le biais de son pendentif, connu comme l'Invocation Pendulum.",
+      "releaseInfo": "2014"
     }
   ]
 }

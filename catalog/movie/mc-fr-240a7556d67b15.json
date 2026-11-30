@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tmdb:1457866",
+      "type": "movie",
+      "name": "Les Nouvelles Mésaventures de Cliff Booth",
+      "poster": "https://image.tmdb.org/t/p/w500/4OX13uEfFm3x8q7995QBOquM7wI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
+      "description": "Huit ans après le film de 2019, Cliff navigue sur Hollywood dans son nouveau rôle de fixateur de studio.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1381273",
+      "type": "movie",
+      "name": "Paper Tiger",
+      "poster": "https://image.tmdb.org/t/p/w500/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "description": "New York, Queens, 1986. Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1437511",
       "type": "movie",
       "name": "Comment braquer une banque",
@@ -59,7 +77,7 @@
       "type": "movie",
       "name": "UNABOMBER",
       "poster": "https://image.tmdb.org/t/p/w500/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/XohTvvPXiGhUKhiQSvmoMTnj2z.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/58D9nalUYW5L5K0guw7hcpsEJBH.jpg",
       "description": "Ted Kaczynski, un jeune prodige qui intègre Harvard à 16 ans avant de basculer dans le terrorisme. Soumis à des expériences psychologiques discutables menées par le docteur Henry Murray, le passé tourmenté de Kaczynski refait surface des décennies plus tard, lorsque la traque d'Unabomber menée par l'agente du FBI Joanne Miller met en lumière les conséquences terrifiantes de l'ambition et de l'isolement.",
       "releaseInfo": "2026"
     },
@@ -160,24 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/VVU42nqsEmUtFpH1d9MHj5BIpF.jpg",
       "background": "https://image.tmdb.org/t/p/w780/riezFXKrSq1XNnRLJi3AKIwEV8d.jpg",
       "description": "Dans le Vermont, près de la frontière canadienne, cinq officiers de police, Thorny, Farva, Mac, Foster et Rabbit, tentent tant bien que mal de faire respecter l'ordre.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1458215",
-      "type": "movie",
-      "name": "Cash Out 3 - The Gentleman Thief",
-      "poster": "https://image.tmdb.org/t/p/w500/t8dT2sEzre41i6zgQFyY7RHbORY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iar5GAkSX1LswFFxMTbHHR3zxMf.jpg",
-      "description": "L'incorrigible Shawn réussit, non sans mal, à sortir son frère Mason Goddard de sa retraite pour l'embarquer dans un ultime casse. Mais Mason et son équipe d'experts en cambriolage vont, sans le savoir, s'attaquer au redoutable Abel Salazar qui vient de s'évader de prison. Ce casse de haut vol, apparemment à leur portée, a en réalité été imaginé par Salazar lui-même...",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1514682",
-      "type": "movie",
-      "name": "Above & Below",
-      "poster": "https://image.tmdb.org/t/p/w500/7bOuu1SRALGwsG2fLCTvRkCmQBj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lSd6nEnlaeQkswLLUgHC5gyuXyU.jpg",
-      "description": "Un groupe d’amis partent pour connaître des vacances inoubliables. Ce qui commence comme une aventure faite de fêtes et de plongées vire rapidement au cauchemar lorsqu’ils sont attaqués par des criminels en pleine mer.",
       "releaseInfo": "2026"
     }
   ]

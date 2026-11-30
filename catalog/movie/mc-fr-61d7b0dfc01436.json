@@ -72,6 +72,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1494715",
+      "type": "movie",
+      "name": "NEW GROUP",
+      "poster": "https://image.tmdb.org/t/p/w500/5fnZKydj3B20tsySo3txImCTJRJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/t8twfnytLPitdJzNVU1yjP4gjD7.jpg",
+      "description": "La jeune Ai est une étudiante timide et anxieuse. Un nouvel élève ayant vécu à l’étranger, Yu, est transféré dans sa classe. L’adolescent détonne par son attitude nonchalante, voire arrogante, et ses opinions tranchantes sur le besoin superflu d’appartenance à un groupe, même à une famille, et attire l’attention de Ai...",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1629051",
       "type": "movie",
       "name": "Never After Dark",
@@ -93,8 +102,8 @@
       "id": "tmdb:1553969",
       "type": "movie",
       "name": "Le Fils idéal",
-      "poster": "https://image.tmdb.org/t/p/w500/aUeOpkCfGJHgQYFy89vTb0OvgWF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cwoCKD5DVfb4vs4bDCyWkvE3frc.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7VtONgweCAUj5YqF4m0X9BHPPKa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/amb1K8scReOvlUjRAyntKoZ7MLJ.jpg",
       "description": "Dans un futur proche, Otone et son mari Kensuke, qui ont perdu leur enfant, se voient proposer un robot humanoïde totalement identique à leur fils.",
       "releaseInfo": "2026"
     },
@@ -152,30 +161,20 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1543797",
+      "type": "movie",
+      "name": "木挽町のあだ討ち",
+      "poster": "https://image.tmdb.org/t/p/w500/zarwRdOKi27bsY0CaOd7cxr57sL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/apOAqQBb8gBLQW8UX2JWBgiG3tq.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1542261",
       "type": "movie",
       "name": "Doraemon et le château sous-marin",
       "poster": "https://image.tmdb.org/t/p/w500/ncJWnLIT2Lb1Hb4WETX3l5TfuO8.jpg",
       "background": "https://image.tmdb.org/t/p/w780/pxd9rc03EMMln3tVFdfd427Fpsi.jpg",
       "description": "Doraemon est un robot-chat bleu qui vient du futur. Il vit avec Nobita, un petit garçon maladroit, et ses parents. Grâce à ses gadgets secrets, Doraemon aide souvent Nobita à s'amuser ou à résoudre ses problèmes.  Un été d'ennui, Doraemon propose à Nobita et leurs amis d'aller faire du camping sous la mer. En explorant les fonds marins, la bande découvre une épave et fait la rencontre des Thalassiens.  C'est alors qu'une annonce très inquiétante survient : « Le Château sous-marin s'est réveillé ! ». Nobita et ses amis doivent se lancer dans une bataille qui décidera du sort de la Terre !",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1363974",
-      "type": "movie",
-      "name": "Moi, quand je me réincarne en Slime, le Film - Les larmes de la mer azur",
-      "poster": "https://image.tmdb.org/t/p/w500/dehfe3C6pD0C2kxWTA4g6XN0nOr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/l2Gk8eFrPHn6ltT9PtfmdyvqFsG.jpg",
-      "description": "Suite à la célébration de la fondation de la Fédération de Jura Tempest, Elmesia, la souveraine de la nation elfe de Sarion, invite Rimuru et d'autres hauts responsables à passer des vacances sur une île de son royaume. Rimuru et les autres profitent de leur séjour, mais avec l'apparition d'une mystérieuse jeune fille nommée Yura et l'ombre d'un nouveau danger, il semblerait que les vacances de ce cher Slime soient de courte durée.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1600672",
-      "type": "movie",
-      "name": "Evangelion 30+: 30th Anniversary Special",
-      "poster": "https://image.tmdb.org/t/p/w500/25csgA1l0jpvvSRwdFgjrI7PDnk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3I2RO8UuAliSuX25jK59stqFZW1.jpg",
-      "description": "Un court métrage célébrant le 30e anniversaire de Neon Genesis Evangelion, mettant en scène Asuka dans sa version classique et dans Rebuild. Ce court métrage explore avec humour des réalités alternatives.",
       "releaseInfo": "2026"
     }
   ]

@@ -40,7 +40,7 @@
       "type": "movie",
       "name": "空枪",
       "poster": "https://image.tmdb.org/t/p/w500/rNqQQ3hFknhKpy8OTyGfzk7FY20.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mm8VecTY7YxWevgS8F2ygqLMAiv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dKtAOxVC79Y5SkYaMJFe6qRINFI.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -49,6 +49,14 @@
       "name": "大唐妖探",
       "poster": "https://image.tmdb.org/t/p/w500/fQRYOFC94VUvmjKkh3OF0bqtD81.jpg",
       "background": "https://image.tmdb.org/t/p/w780/lhzyvTCS7hqVpyUKz5aAcc6qctc.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1598732",
+      "type": "movie",
+      "name": "完美世界剧场版 九劫焚天",
+      "poster": "https://image.tmdb.org/t/p/w500/AuIkNEpyPcuMWl9gr3JpbvUk02g.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jaVa5D37DCkF3EptbRBOhBECvTS.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -96,7 +104,7 @@
       "id": "tmdb:1633056",
       "type": "movie",
       "name": "八仙！",
-      "poster": "https://image.tmdb.org/t/p/w500/ds5F1KKB1co55NXqS5rpioWA4z1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/a5jFcSRxnZoibVbHsO8okpTtcvK.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aazqIVNIqgRp3YwUNv5nEhdJE0T.jpg",
       "releaseInfo": "2026"
     },
@@ -154,15 +162,6 @@
       "name": "魔方小姐",
       "poster": "https://image.tmdb.org/t/p/w500/hDDrI8wKnEA348uBMhsO3fw9DFw.jpg",
       "background": "https://image.tmdb.org/t/p/w780/bLxfaYqA9YlVuXbU9eK1E2u3MLI.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1280738",
-      "type": "movie",
-      "name": "The Furious",
-      "poster": "https://image.tmdb.org/t/p/w500/6AOetubScykxJGRxNeNkMt1ra44.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1AVF2fAevpfi2HP6AEpptG1kg8R.jpg",
-      "description": "Après l’enlèvement de sa fille par un réseau criminel et face à l’inaction de la police, Wang Wei se lance dans une traque implacable pour la retrouver. Son seul allié, Navin, est un journaliste tenace dont la femme a mystérieusement disparu. Unis par un même désir de vengeance, ces deux hommes que tout oppose affrontent les ravisseurs dans un face-à-face explosif mêlant arts martiaux et justice sans merci.",
       "releaseInfo": "2026"
     }
   ]

@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tmdb:335251",
+      "type": "series",
+      "name": "L'art de l'arnaque",
+      "poster": "https://image.tmdb.org/t/p/w500/sJZ4s8Bgum6c4aI8O5rcP4SoV8q.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/veDby1jiMvHKml9kdjCtgvjrM80.jpg",
+      "description": "Une série documentaire consacrée aux crimes de Joanna et Mikael Segelstrom qui dirigeaient un système de vente pyramidale rapportant des millions.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:341164",
+      "type": "series",
+      "name": "OOBAH: Scams for a Better Tomorrow",
+      "poster": "https://image.tmdb.org/t/p/w500/nvGXjSSyrYEdJqIwt7Kn7bjKCUz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cS2L6mz6PcebS9deAJ1LrCMjZch.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:341950",
       "type": "series",
       "name": "Clangold",
@@ -50,7 +67,7 @@
       "type": "series",
       "name": "Melania Rea",
       "poster": "https://image.tmdb.org/t/p/w500/ygSSmy0cyhscPppiFmZcZzDl19C.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/r5ecc4Wjejsp6B507GdZXOPTNMo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/faXrlRw7jWiYGubfkFXzYW9S29A.jpg",
       "description": "Melania, une jeune mère de vingt-neuf ans, est retrouvée morte poignardée dans une forêt après avoir mystérieusement disparu lors d'une sortie familiale en Italie. L'enquête policière se concentre rapidement sur son mari, Salvatore, un caporal-chef de l'armée dont la double vie sentimentale et les mensonges finissent par être exposés au grand jour.",
       "releaseInfo": "2026"
     },
@@ -139,7 +156,7 @@
       "id": "tmdb:284558",
       "type": "series",
       "name": "Kill Jackie",
-      "poster": "https://image.tmdb.org/t/p/w500/3tjZspkqquE24iK1rc0nvnJwdEZ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/r9ErGCz4UZqamF5u4kiEX4THsDd.jpg",
       "background": "https://image.tmdb.org/t/p/w780/twc2YYBXTjdv52TShVumB1voT3Q.jpg",
       "description": "Jackie Price, ancienne trafiquante de cocaïne, mène depuis vingt ans une vie luxueuse mais ennuyeuse. Lorsqu'une décision anodine déclenche une série d'événements inattendus, elle apprend que les Sept Démons, une équipe d'assassins d'élite, a été engagée pour la tuer. Jackie se lance alors dans une course-poursuite effrénée à travers l'Europe pour les traquer avant qu'ils ne la trouvent.",
       "releaseInfo": "2026"
@@ -160,24 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/dHCzn2K5AczIYBqbNXd6rCXHdMz.jpg",
       "background": "https://image.tmdb.org/t/p/w780/jizs2LLqX8zkVT34I1VCmtrEPAK.jpg",
       "description": "Découvrez comment l'enquêteur David Taylor a mené une rude mission en 1991 : traquer et comprendre Aileen Wuornos, une tueuse en série.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:332976",
-      "type": "series",
-      "name": "The Good Spirit - Behind the Doors of the Opus Dei",
-      "poster": "https://image.tmdb.org/t/p/w500/fd5tTwnf9kQXr0BxY0QhVtX89xE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ftyLJ3nLbZtqtxPw700skbZRVTn.jpg",
-      "description": "Quatorze hommes de tous âges, originaires de onze pays différents, racontent leur expérience au sein de l'Opus Dei. Nombre d'entre eux ont occupé des postes à responsabilité, tandis que d'autres ont été appelés à soutenir l'institution au plus haut niveau de leur carrière professionnelle afin de contribuer à son expansion. Certains ont été envoyés adolescents dans des pays d'où ils ne sont jamais revenus.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:310133",
-      "type": "series",
-      "name": "4 Blocks Zero",
-      "poster": "https://image.tmdb.org/t/p/w500/9j0kT5q7BATWbqTph0gqkzyr0KT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pE6lTAEaErbLzIZuGP7Ojg8uD0.jpg",
-      "description": "Dans le Berlin des années 1990, les origines de la famille Hamady avant qu’elle ne devienne l’un des clans les plus influents de la ville. Réfugiés du Liban, tolérés en Allemagne, les Hamady luttent pour s’imposer dans leur nouveau pays et se faire une place dans le milieu criminel berlinois.",
       "releaseInfo": "2026"
     }
   ]

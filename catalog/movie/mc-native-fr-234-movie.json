@@ -9,15 +9,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1767102",
-      "type": "movie",
-      "name": "Jean Gabin - La guerre, c'est pas du cinéma",
-      "poster": "https://image.tmdb.org/t/p/w500/5BxDS4DmVvBi0agPjOIPxrKr7wv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1ebE6S8dUtJlbFRCe0DDbt5x3IP.jpg",
-      "description": "Cinquante ans après sa mort, le 15 novembre 1976, retour sur le plus beau rôle, mais l'un des moins connus, de l'acteur iconique du cinéma français : son combat d'engagé volontaire dans les Forces françaises libres, de 1943 à 1945.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1805036",
       "type": "movie",
       "name": "Zombies - La fascination des morts-vivants",
@@ -122,43 +113,11 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1620008",
-      "type": "movie",
-      "name": "Le quart d'heure de politesse",
-      "poster": "https://image.tmdb.org/t/p/w500/dd15JU71xQgHPoDdPm4MqyNN73r.jpg",
-      "description": "A quelques jours de ses 40 ans, Lena voit la vie qu'elle avait soigneusement construite, voler en éclat.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1620002",
-      "type": "movie",
-      "name": "Drachenfangen",
-      "poster": "https://image.tmdb.org/t/p/w500/pzwxr2LNzfjjDC8hKnH805ToDGb.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1608879",
       "type": "movie",
       "name": "Poussin cherche girafe",
       "poster": "https://image.tmdb.org/t/p/w500/1FsRwrIJyTC9fuubxZOaVZCEwGI.jpg",
       "description": "Grosse soirée d'anniversaire costumée. Harry, déguisé en poussin, n'a pas été invité et ne veyt pas être démasqué. Il cherche frénétiquement une girafe, sa girafe ! Mais il tombe sur une renarde qui ne va pas le lâcher...",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1601358",
-      "type": "movie",
-      "name": "Coupe au bol",
-      "poster": "https://image.tmdb.org/t/p/w500/lRQmHUIaN4sJnHh82Diutd1XH6i.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/usF4XNpKJ8FVEUJ8egaSpRKLMCV.jpg",
-      "description": "C’est l’été. Suzie, 7 ans, déteste sa nouvelle coupe de cheveux. Alors qu’une dispute éclate entre ses parents séparés, elle décide de prendre les choses en main !",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1554447",
-      "type": "movie",
-      "name": "Stay Hydrated",
-      "poster": "https://image.tmdb.org/t/p/w500/KauWup5MbgYc13Rvxoh7PWEjb9.jpg",
-      "description": "Tristan, jeune mannequin, est prêt à tout sacrifier pour son rêve : devenir le nouveau visage d'une marque qui l'obsède.",
       "releaseInfo": "2026"
     },
     {
@@ -169,6 +128,49 @@
       "background": "https://image.tmdb.org/t/p/w780/7GM9mqxH06EIROLMeqtYJwUGu6a.jpg",
       "description": "Andrea est une jeune adolescente bonne élève et introvertie qui vit en Picardie avec Valentina, sa mère extravagante, immigrée originaire d'ex-Yougoslavie. Dans ce décor de zones industrielles et de champs de betteraves, Andrea cherche à devenir le personnage principal de sa vie, face à des copines extraverties et une mère envahissante.",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1626628",
+      "type": "movie",
+      "name": "Piranesi – Visionary of Shadow and Stone",
+      "background": "https://image.tmdb.org/t/p/w780/Ak0o7SFHsDoHsvGjcMo47eRCR7E.jpg",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1457993",
+      "type": "movie",
+      "name": "L'Amour vache",
+      "poster": "https://image.tmdb.org/t/p/w500/vSow5J86WHQmya0uzsFYJt6z5cP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5KIJ4SNREe7EFEKAxk0PrKJQ0yZ.jpg",
+      "description": "Dans une petite ferme laitière quelque part en Irlande, Oona passe ses journées à traire les vaches avec sa mère autoritaire, Rosemary. Cette dernière semble se soucier davantage du lait et de ses vaches que de sa propre fille…",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1416903",
+      "type": "movie",
+      "name": "Casi septiembre",
+      "poster": "https://image.tmdb.org/t/p/w500/6G1AnqPoqFfYkY7FBFpd2VmxJ5R.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2fKtqx5AGFiFPkJ0kz7Rd3hwtRj.jpg",
+      "description": "Alejandra, une jeune femme vivant avec sa famille dans un camping d'une ville balnéaire, partage son quotidien entre routine et amours éphémères. Une nuit, sa rencontre avec Amara, une jeune citadine à l'aura mystérieuse, bouleverse son monde.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1603177",
+      "type": "movie",
+      "name": "Je mordrai la poussière des étoiles",
+      "poster": "https://image.tmdb.org/t/p/w500/56K4TnJCRnTkoE1TtA4aqiqvCE6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/d5suZYbhs1HIGXTUCOkd4UGAqSF.jpg",
+      "description": "Une jeune femme, Shari, doit faire face à la mort. Elle est atteinte d’un cancer en phase terminale. Alors qu’elle tente d’échapper à la confrontation avec sa famille, elle se retrouve projetée dans l’espace où elle fait la rencontre de Laïka, la chienne-cosmonaute. Dans un voyage spirituel, Laïka guide Shari, qui comprend peu à peu que le cancer est plus fort qu’elle, mais qu’elle n’est pas encore morte.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1174023",
+      "type": "movie",
+      "name": "Étoiles rouges à l'horizon",
+      "poster": "https://image.tmdb.org/t/p/w500/bIW6A0BfBbKWr79bpi1zTnIJFsC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uYtvHArB0oRDVtdatCRMxg1xEzE.jpg",
+      "description": "Une jeune activiste quitte Berlin pour se réfugier dans son village natal, où elle se retrouve mêlée à une enquête après la découverte d'un corps momifié. Un thriller fantastique qui explore l'histoire de l'Allemagne au XXe siècle.",
+      "releaseInfo": "2025"
     }
   ]
 }

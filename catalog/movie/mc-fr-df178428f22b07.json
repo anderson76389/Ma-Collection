@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tmdb:1653169",
+      "type": "movie",
+      "name": "Columbine Shooting: Minute by Minute",
+      "poster": "https://image.tmdb.org/t/p/w500/aaeTrDorxjhgZ3vpWFm7k0GIlXV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qnaBdo078dgGukQtYDT3FOPSAIx.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1639053",
+      "type": "movie",
+      "name": "The Assassination of Charlie Kirk",
+      "poster": "https://image.tmdb.org/t/p/w500/kpMNpBNPmYEGlW6SPfGagRJ4o8R.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pIwTFYNMehtFH6ou1A2gL9cfQaF.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1533655",
       "type": "movie",
       "name": "The Secret Life of Bats",

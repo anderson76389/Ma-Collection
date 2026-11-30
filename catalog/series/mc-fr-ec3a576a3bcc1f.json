@@ -35,21 +35,38 @@
       "releaseInfo": "2007"
     },
     {
-      "id": "tmdb:5675",
-      "type": "series",
-      "name": "Panorama",
-      "poster": "https://image.tmdb.org/t/p/w500/2559yxjK49kF9sL8mdIEp757VpK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fv3K9SWlXQaCzVsnh6RnzLu84xA.jpg",
-      "description": "Panorama est une émission de télévision d'actualité britannique, lancée le 11 novembre 1953 et produite par la BBC. C'est une émission d'investigation journalistique. Richard Dimbleby en était le présentateur original, durant les années 1950 et les années 1960. Son fils, David Dimbleby, a continué à présenter l'émission les années suivantes. Panorama est diffusée sur la chaîne publique BBC One, à 20h30 chaque lundi.",
-      "releaseInfo": "1953"
-    },
-    {
       "id": "tmdb:797",
       "type": "series",
       "name": "Have I Got News for You",
       "poster": "https://image.tmdb.org/t/p/w500/gYrG6F8OXBa8C0Lfx10XaZsHKaw.jpg",
       "background": "https://image.tmdb.org/t/p/w780/jdwwdMhPJKarEiNojEau5YV1drN.jpg",
       "releaseInfo": "1990"
+    },
+    {
+      "id": "tmdb:41956",
+      "type": "series",
+      "name": "Meurtres au paradis",
+      "poster": "https://image.tmdb.org/t/p/w500/aBxzYuGvts131yMQhWhC8KBzARz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nCwAmyCcA6w1ZFjKrmwCRPiy4gt.jpg",
+      "description": "Le détective Richard Poole est muté à Sainte Marie, une île des Caraïbes. Totalement inadapté au style de vie caribéen, Richard déteste le soleil, la mer et le sable et n'est pas habitué aux méthodes policières de Sainte Marie. Travaillant de pair avec l'exotique Camille, chaque semaine, Richard enquête sur des meurtres complexes et inhabituels.",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "tmdb:1554",
+      "type": "series",
+      "name": "Q.I.",
+      "poster": "https://image.tmdb.org/t/p/w500/9zWVsauqP7GM9E1N9WDYVf9CWe3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ikS12cRIPV1ZDVmCVKMNfMmow9Y.jpg",
+      "description": "Un jeu de comédie dans lequel être très intéressant est plus important que d’avoir raison. Chaque semaine, quatre comédiens se joignent à Sandi Toksvig pour partager des anecdotes et des anecdotes et éventuellement répondre à des questions.",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "tmdb:1711",
+      "type": "series",
+      "name": "Strictly Come Dancing",
+      "poster": "https://image.tmdb.org/t/p/w500/b9Ki18BAlZqtU28THIgUkSfnq8T.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/d1MtRbMampXOZ7il2dDF6fDTTNU.jpg",
+      "releaseInfo": "2004"
     },
     {
       "id": "tmdb:13354",
@@ -68,12 +85,12 @@
       "releaseInfo": "2002"
     },
     {
-      "id": "tmdb:1711",
+      "id": "tmdb:209415",
       "type": "series",
-      "name": "Strictly Come Dancing",
-      "poster": "https://image.tmdb.org/t/p/w500/b9Ki18BAlZqtU28THIgUkSfnq8T.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/d1MtRbMampXOZ7il2dDF6fDTTNU.jpg",
-      "releaseInfo": "2004"
+      "name": "Sunday with Laura Kuenssberg",
+      "poster": "https://image.tmdb.org/t/p/w500/le6vaFe9E0en3znFhy8eFhP3DQV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3lUiaEvom2dDPgjJPiBaqSwCTkI.jpg",
+      "releaseInfo": "2022"
     },
     {
       "id": "tmdb:1265",
@@ -84,20 +101,20 @@
       "releaseInfo": "2000"
     },
     {
-      "id": "tmdb:209415",
-      "type": "series",
-      "name": "Sunday with Laura Kuenssberg",
-      "poster": "https://image.tmdb.org/t/p/w500/le6vaFe9E0en3znFhy8eFhP3DQV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3lUiaEvom2dDPgjJPiBaqSwCTkI.jpg",
-      "releaseInfo": "2022"
-    },
-    {
       "id": "tmdb:2621",
       "type": "series",
       "name": "Mastermind",
       "poster": "https://image.tmdb.org/t/p/w500/oHPMk8WUSPIdqa5Ss3SmsXWXWb5.jpg",
       "background": "https://image.tmdb.org/t/p/w780/hFxxFhK6ooj9FHDmB7fGqYbfKty.jpg",
       "releaseInfo": "1972"
+    },
+    {
+      "id": "tmdb:26870",
+      "type": "series",
+      "name": "Celebrity Masterchef",
+      "poster": "https://image.tmdb.org/t/p/w500/yXgAMMx9NStqN09jwTg3uX7PoZx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fDDzd3XMANnX30okdcu2rNrPSnz.jpg",
+      "releaseInfo": "2006"
     },
     {
       "id": "tmdb:8106",
@@ -108,21 +125,30 @@
       "releaseInfo": "2003"
     },
     {
-      "id": "tmdb:255570",
+      "id": "tmdb:78075",
       "type": "series",
-      "name": "La ville nous appartient",
-      "poster": "https://image.tmdb.org/t/p/w500/t5DFRgvXfrmx8TM2uAbkZvT3LDl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yBSVBcQfJDBWpRJtcKob9XsvMIe.jpg",
-      "description": "Quand Michael tombe amoureux de Diana, il entrevoit pour la première fois de sa vie un avenir au-delà de ses activités criminelles : il importe de la cocaïne avec son ami Ronnie en Angleterre depuis des années. Lorsqu'une cargaison disparaît, il comprend que leur empire est menacé. D’autant que Jamie, le fils de Ronnie, compte bien succéder à son père et évincer Michael...",
-      "releaseInfo": "2025"
+      "name": "The Repair Shop",
+      "poster": "https://image.tmdb.org/t/p/w500/qhw8IDjUIfkBZ7TKQUJYgxTOZGo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pBHziUFN7lzRu8WyBJsNhrMKvFJ.jpg",
+      "description": "The Repair Shop est une série télévisée réconfortante qui redonne vie à des objets de famille cassés avec l'aide d'artisans qualifiés.\n\nChaque objet a une histoire unique, de l'horloge fabriquée à la main par un père aveugle à un flipper transformé en comptoir de cuisine.",
+      "releaseInfo": "2017"
     },
     {
       "id": "tmdb:113890",
       "type": "series",
       "name": "Michael McIntyre's The Wheel",
-      "poster": "https://image.tmdb.org/t/p/w500/ezMw1VmX5GJmoBpryecToqk0qm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xoeryDmniAgvLNpAeOn0odRBMQ1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/i4z94VQOeyXkLfrqA66BBNHKbfD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cv16LGHXpfgW9TVtNfQC7Kc3hJH.jpg",
       "releaseInfo": "2020"
+    },
+    {
+      "id": "tmdb:205072",
+      "type": "series",
+      "name": "Mystères au paradis",
+      "poster": "https://image.tmdb.org/t/p/w500/3pUCO6Nr7ElFrrgTF4OlJEco2WD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zlFXtd5UxmtgWfP5mxDYaaYAO3v.jpg",
+      "description": "Après avoir quitté le paradis et cherché une vie plus tranquille, Humphrey a accepté un poste d'inspecteur dans la ville natale de sa fiancée Martha. Mais avec le taux de criminalité élevé, les choses risquent d'être plus bruyantes que prévu.",
+      "releaseInfo": "2023"
     },
     {
       "id": "tmdb:24285",
@@ -131,31 +157,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/xrCJXDPm4uX4X4BO9Lhdjb0zKwh.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mm7z7FOG58WXOOHVrWpqsQqkq85.jpg",
       "releaseInfo": "2008"
-    },
-    {
-      "id": "tmdb:287296",
-      "type": "series",
-      "name": "Honey",
-      "poster": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:244978",
-      "type": "series",
-      "name": "Enquêtes au paradis",
-      "poster": "https://image.tmdb.org/t/p/w500/usL0PT2qZ2FPCeRY5PzvZr10g0k.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5vcVf5hDtnKQVmHj9RSIaVwwvlx.jpg",
-      "description": "Mackenzie Clarke, une policière expatriée à Londres, est contrainte de retourner vivre temporairement à Dolphin Cove en Australie, la ville de son enfance. Lorsqu'un meurtre est commis, Mack ne peut s'empêcher de mettre à profit ses talents d'enquêtrice. Ce retour au bercail ravive son lot de souvenirs plus ou moins agréables et engendre des retrouvailles un peu compliquées, notamment avec son ex-fiancé Glenn, qu’elle a quitté le jour de leur mariage, et avec son ex-belle-mère et ex-patronne, qui dirige le poste de police de la ville. Cet endroit paradisiaque sur la côte de Nouvelles-Galles du Sud est le théâtre de meurtres complexes, que Mack va tâcher de résoudre à l’aide de sa nouvelle équipe : le lieutenant Colin Cartwright, un Anglais expatrié en Australie, l’agent Felix Wilkinson, et Reggie Rocco, une ancienne prof reconvertie en bénévole auprès de la police.",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:237254",
-      "type": "series",
-      "name": "The Finish Line",
-      "poster": "https://image.tmdb.org/t/p/w500/vieKw7PbiVeXhOQZIZrT3t7WQES.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/b2ruIbYUdaW9oJIjv2rYfpiO6b1.jpg",
-      "releaseInfo": "2023"
     },
     {
       "id": "tmdb:340566",

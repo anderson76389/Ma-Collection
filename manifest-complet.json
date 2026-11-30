@@ -1873,6 +1873,11 @@
     },
     {
       "type": "series",
+      "id": "mc-fr-50bcccede9fa9d",
+      "name": "Diffusion TV · Cartoon Network · Épisodes diffusés cette semaine"
+    },
+    {
+      "type": "series",
       "id": "mc-fr-33a578c56426e3",
       "name": "Diffusion TV · CBC · Épisodes diffusés cette semaine"
     },
@@ -1910,6 +1915,11 @@
       "type": "series",
       "id": "mc-fr-7ec8b28e33bc82",
       "name": "Diffusion TV · Disney Channel · Épisodes diffusés cette semaine"
+    },
+    {
+      "type": "series",
+      "id": "mc-fr-1163b415957542",
+      "name": "Diffusion TV · Disney Junior · Épisodes diffusés cette semaine"
     },
     {
       "type": "series",
@@ -2085,11 +2095,6 @@
       "type": "series",
       "id": "mc-fr-f9211f38cfbbc9",
       "name": "Animés · Découvrir les animés · Épisodes récents"
-    },
-    {
-      "type": "series",
-      "id": "mc-fr-f9211f38cfbbc9-seasons",
-      "name": "Animés · Découvrir les animés · Nouvelles saisons"
     },
     {
       "type": "series",
@@ -2357,18 +2362,8 @@
       "name": "FR · Mubi · Nouveaux repérés dans l’échantillon"
     },
     {
-      "type": "series",
-      "id": "mc-newseen-mc-fr-1209be2888bb21",
-      "name": "FR · Mubi · Nouveaux repérés dans l’échantillon"
-    },
-    {
       "type": "movie",
       "id": "mc-newseen-mc-fr-a85c2602bad5a6",
-      "name": "FR · Paramount+ · Nouveaux repérés dans l’échantillon"
-    },
-    {
-      "type": "series",
-      "id": "mc-newseen-mc-fr-299f9fc7f194f2",
       "name": "FR · Paramount+ · Nouveaux repérés dans l’échantillon"
     },
     {

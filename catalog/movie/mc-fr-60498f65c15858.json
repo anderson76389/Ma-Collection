@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1829270",
+      "type": "movie",
+      "name": "Chiara Ferragni : Face caméra",
+      "poster": "https://image.tmdb.org/t/p/w500/5IXa5EEvPgwwbkw3E84ZdkuGUWs.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ynyXGFFQsUjDSIPHzba1g0zGgcM.jpg",
+      "description": "L’influenceuse Chiara Ferragni se confie pour la première fois sur le scandale caritatif qui a ébranlé sa carrière et provoqué la fin de son mariage très médiatisé.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1544126",
       "type": "movie",
       "name": "Il rumore delle cose nuove",
@@ -153,15 +162,6 @@
       "name": "Antartica - Quasi una fiaba",
       "poster": "https://image.tmdb.org/t/p/w500/ntD8j5DhNaQKJ4ogAsAtUfADRP.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xNYsQysQg8sQyXQhe4HyCJ4hFF0.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1317448",
-      "type": "movie",
-      "name": "Amour, Chianti et Tutti Quanti",
-      "poster": "https://image.tmdb.org/t/p/w500/7Zyx2JDEnU3PCfch0fn3A0dc8FE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bWvGtxd3a6wW7ocQPlYza3ycpxk.jpg",
-      "description": "En Toscane, dans les collines viticoles baignées de soleil de Belvedere, Elisa consacre sa vie au vignoble familial. Contrairement aux autre femmes de la région, Elisa n'a pas besoin d'une âme sœur. Sa fille, sa terre et son héritage sont ses remparts. Pourtant, quand Michele, son ami d'enfance, revient à Belvedere après des années d'absence, ces remparts s'effritent. Tandis que la période des vendanges approche, et que la ville est en effervescence, Elisa se retrouve face à un choix impossible.",
       "releaseInfo": "2026"
     }
   ]

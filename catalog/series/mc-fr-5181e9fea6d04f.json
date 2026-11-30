@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:341164",
+      "type": "series",
+      "name": "OOBAH: Scams for a Better Tomorrow",
+      "poster": "https://image.tmdb.org/t/p/w500/nvGXjSSyrYEdJqIwt7Kn7bjKCUz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cS2L6mz6PcebS9deAJ1LrCMjZch.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:336418",
       "type": "series",
       "name": "Meurtre au cimetière",
@@ -164,15 +172,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/6xrLXEQABvoVwGka9KDDAOt4lFs.jpg",
       "background": "https://image.tmdb.org/t/p/w780/52h1FHwHLVG7oafzHTAJkmUKNMu.jpg",
       "description": "Cette série suit un groupe d'amis soudés qui se réunit après des années de séparation, naviguant dans les complexités de l'ambition, des relations et de la façon dont le temps les a changées.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:200875",
-      "type": "series",
-      "name": "Ça : Bienvenue à Derry",
-      "poster": "https://image.tmdb.org/t/p/w500/rsc88AZaxgk8dEGK3l0FIQu8lJQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
-      "description": "Des événements étranges se déroulent dans la ville de Derry dans les années 1960 liés à Pennywise le clown, un personnage mystérieux qui hante Derry.",
       "releaseInfo": "2025"
     }
   ]

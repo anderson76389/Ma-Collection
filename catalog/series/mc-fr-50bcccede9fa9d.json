@@ -1,13 +1,22 @@
 {
   "metas": [
     {
-      "id": "tmdb:256695",
+      "id": "tmdb:45140",
       "type": "series",
-      "name": "Regular Show : Les cassettes oubliées",
-      "poster": "https://image.tmdb.org/t/p/w500/gZuwOtqQRPvLOhLV21qfaC3tIxS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/43Tu4TnFO57R6eK6XUBFGJrazrZ.jpg",
-      "description": "Mordecai, un geai bleu, et Rigby, un raton laveur, deux amis paresseux, travaillent dans un parc municipal. Mais, quoi qu'ils entreprennent, leurs tâches quotidiennes finissent invariablement par basculer dans un chaos totalement surréaliste, au grand désespoir de leur patron et de leurs collègues...",
-      "releaseInfo": "2026"
+      "name": "Teen Titans Go!",
+      "poster": "https://image.tmdb.org/t/p/w500/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bIHCUqaapZdRjd2kzSDiwzYyrpC.jpg",
+      "description": "Découvrez les toutes nouvelles aventures de Robin, Cyborg, Starfire, Raven et Changelin dans Teen Titans Go! Que font ces super héros quand ils ne combattent pas le crime ? Rejoins les Teen Titans et découvre leur quotidien dans une comédie hilarante !",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "tmdb:155780",
+      "type": "series",
+      "name": "Batwheels",
+      "poster": "https://image.tmdb.org/t/p/w500/nDNUuNNoFaZFNjSwWCG5XwaOf9f.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tRo9pMhE2OOrePz4Pw3eirPBnxr.jpg",
+      "description": "Les Batwheels sont une équipe de véhicules de lutte contre le crime super puissants qui aident Batman, Robin et Batgirl, ainsi qu'une foule de super-héros DC supplémentaires, à protéger Gotham City. Créés récemment par le Batcomputer, nos héros mécanisés doivent gérer les difficultés de croissance d'une super-équipe nouvellement formée ainsi que les difficultés de croissance qui accompagnent le simple fait d'être un enfant.",
+      "releaseInfo": "2022"
     }
   ]
 }

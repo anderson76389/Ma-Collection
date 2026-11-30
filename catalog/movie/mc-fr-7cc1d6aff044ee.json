@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1753205",
+      "type": "movie",
+      "name": "Rammstein: Live in Mexico City",
+      "poster": "https://image.tmdb.org/t/p/w500/jWASRyL51gUMeQJuZLdgDC3rTKa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3lmCHJoL2qtohUPEZLC5PdwA558.jpg",
+      "description": "Live in Mexico City est un film-concert de Rammstein, tourné lors des trois concerts à guichets fermés du groupe au Foro Sol de Mexico, les 1er, 2 et 4 octobre 2022, pendant le Stadium Tour. Ces concerts ont rassemblé près de 200 000 spectateurs au total.  Le film restitue la mise en scène spectaculaire du groupe : scénographie monumentale, pyrotechnie et morceaux issus de plusieurs périodes de sa carrière. La tournée des stades qu’il documente s’est déroulée de 2019 à 2024 et a compté 135 concerts pour environ six millions de spectateurs.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1789549",
       "type": "movie",
       "name": "Le Cadeau D'anniversaire",
@@ -65,7 +74,7 @@
       "id": "tmdb:1599784",
       "type": "movie",
       "name": "Poursuite",
-      "poster": "https://image.tmdb.org/t/p/w500/jrlfxna2TAVQUhWjbGm0I9GjN1e.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/9erC5bp2tWorRqRi2tJxllbrWQ7.jpg",
       "background": "https://image.tmdb.org/t/p/w780/siifAFhxsc8hwn4lru4GtdQ5OkN.jpg",
       "description": "Après avoir survécu à une attaque raciste, la procureure d’État Seyo Kim porte elle-même son affaire devant la justice – affrontant à la fois les auteurs et un système judiciaire qui ferme les yeux sur l’extrémisme de droite.",
       "releaseInfo": "2026"
@@ -165,14 +174,6 @@
       "name": "Foxys Plan",
       "poster": "https://image.tmdb.org/t/p/w500/moGQV4a7ft4l2lcDHrtghmRR2b.jpg",
       "background": "https://image.tmdb.org/t/p/w780/kam4YeP7bs9CmHhTu4prgDg3oJp.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1590907",
-      "type": "movie",
-      "name": "Ein Sommer in Italien – WM 1990",
-      "poster": "https://image.tmdb.org/t/p/w500/j7QvlPXWzOKis1HpHKGbmWZ9WX7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nGM6watTStvZvyZLgN4SedLqKhS.jpg",
       "releaseInfo": "2026"
     }
   ]

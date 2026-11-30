@@ -60,6 +60,14 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tmdb:324536",
+      "type": "series",
+      "name": "2025 MLB World Series",
+      "poster": "https://image.tmdb.org/t/p/w500/lxhPGddfxjxWf091hS3uNFz2Vp7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/y6k1AxhQkkHdI5ngbWx1av6iyPu.jpg",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:298469",
       "type": "series",
       "name": "99 à Battre (États-Unis)",
@@ -158,15 +166,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/9oE2YKjY9mo7LVEUVm8NuaKFiEw.jpg",
       "background": "https://image.tmdb.org/t/p/w780/5puZfo53LmwAkqOGObg59X3qmC7.jpg",
       "description": "Karl Alberg est un détective qui s'installe dans une paisible ville côtière pour apaiser un psychisme mis à mal par le travail de la police des grandes villes, mais ce doux paradis a plus que sa part de secrets, et Karl devra faire appel à toutes les compétences dont il a besoin. a fait de lui un détective de classe mondiale pour résoudre les meurtres qui, même dans ce cadre apparemment idyllique, continuent de s'échouer sur ses côtes.",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:227854",
-      "type": "series",
-      "name": "Rescue : HI-Surf",
-      "poster": "https://image.tmdb.org/t/p/w500/sSJzFmxU2kG3qU9fLkEJFiQQHPS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/klq1iR68MIsGPv1vUxFlouYuvZ0.jpg",
-      "description": "Le quotidien mouvementé de sauveteurs qui patrouillent sur la Côte Nord d’O’ahu, le littoral le plus célèbre et le plus dangereux au monde. Ces héros dévoués en quête d’adrénaline sauvent tous les jours des vies dans les eaux agitées et souvent mortelles d'Hawaï.",
       "releaseInfo": "2024"
     }
   ]

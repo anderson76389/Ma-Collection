@@ -1,21 +1,30 @@
 {
   "metas": [
     {
+      "id": "tmdb:252721",
+      "type": "series",
+      "name": "Singapura",
+      "poster": "https://image.tmdb.org/t/p/w500/yPoy5Exmd9P2JSJya0inyYzIU7n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/peIH5qDOzW4b0wEw2C6rOF6ulVK.jpg",
+      "description": "Justine débarque à Singapour bien décidée à se réinventer. Dans cette cité ultramoderne où les buildings côtoient la mangrove, elle découvre la communauté uniformisée des expatriés français et Élisa, un électron libre qui la fascine instantanément. Lorsqu’un meurtre frappe ce cercle hautement fermé, Justine et Adam Wong, l’inspecteur en charge du dossier, se retrouvent plongés dans un monde de secrets et de faux-semblants.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:322401",
+      "type": "series",
+      "name": "Une affaire personnelle",
+      "poster": "https://image.tmdb.org/t/p/w500/gBIvrT8DNYufmZHDoYT871sAxtY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bwAaEFdqzoJoUEpsXRwz5rkQFhJ.jpg",
+      "description": "Lorsque son mari est accusé de meurtre, une avocate décide d'assurer sa défense. Les révélations de l'enquête vont faire vaciller sa certitude qu'il est innocent.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:311858",
       "type": "series",
       "name": "Prisoner",
       "poster": "https://image.tmdb.org/t/p/w500/c7Oi35ZMhfWskXyjJsCXL9VtWAy.jpg",
       "background": "https://image.tmdb.org/t/p/w780/uozEhY3g882QqgNg5AjR2cXAVRC.jpg",
       "description": "Lorsqu'un convoi pénitentiaire est pris d’assaut sur une route isolée, Amber Todd, agente chargée du transfert, se retrouve prise au piège avec Tibor Stone - ancien tueur d’élite devenu témoin clé contre Pegasus, le réseau criminel qu’il a autrefois servi. Pourchassés par ce puissant conglomérat du crime et par des autorités corrompues, Amber et Tibor, deux inconnus que tout oppose, sont forcés de fuir ensemble…",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:257166",
-      "type": "series",
-      "name": "Paris Police 1910",
-      "poster": "https://image.tmdb.org/t/p/w500/oQ7sZYOtegpSlXQPzzdcAEXNOix.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vPWnmXsYPzhYxriuY5knqpnKOC2.jpg",
-      "description": "L'inspecteur Jouin doit résoudre un double meurtre impliquant Marguerite Meg Steinheil, la mondaine surnommée La Pompe Funèbre après la mort de Félix Faure.",
       "releaseInfo": "2026"
     },
     {
@@ -82,6 +91,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:309129",
+      "type": "series",
+      "name": "Snake Killer",
+      "poster": "https://image.tmdb.org/t/p/w500/dhR23JFdEMmap6XbrR4M7poCPmn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jjhEnulZtXQCTv6hwiUO7C1FuSE.jpg",
+      "description": "Lorsque son informateur est assassiné, Brian « Smiley » Petersen et ses collègues de la brigade des stupéfiants de la tristement célèbre « Uropatruljen » s'engagent dans une lutte contre un syndicat du crime, en recourant à des méthodes extrêmes qui dépassent souvent les limites de la légalité.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:293550",
       "type": "series",
       "name": "Gomorra : Les Origines",
@@ -106,6 +124,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/cZ0wqKTW4ITsSReE62W1vIvfVJP.jpg",
       "background": "https://image.tmdb.org/t/p/w780/tYjOnGUaJjQe3lY2mJYQ9TBhrMf.jpg",
       "description": "Lapin, le doudou mauve de Max, est son compagnon d'aventures et de rêves. Les deux amis se chamaillent parfois et s'encouragent et se consolent toujours.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:292621",
+      "type": "series",
+      "name": "Mortina",
+      "poster": "https://image.tmdb.org/t/p/w500/m4OcyCHy2xhp1un1E4XvwGDaPkr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cRmrAO4asHgfmpNa0mAeeyvbBkk.jpg",
       "releaseInfo": "2025"
     },
     {
@@ -149,33 +175,6 @@
       "name": "Máscaras de Oxigênio Não Cairão Automaticamente",
       "poster": "https://image.tmdb.org/t/p/w500/7pFVVWbJTFBuXI6GOVFSzjoxeJd.jpg",
       "background": "https://image.tmdb.org/t/p/w780/l5tdFZo5MPVVUXTj0AtfX7oDoxJ.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:240558",
-      "type": "series",
-      "name": "King & Conqueror",
-      "poster": "https://image.tmdb.org/t/p/w500/8SW0c0tUFWjpWBz2UYr0U57a8kB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bEhOXB2Pmda0tgRya5tLEaDr1qY.jpg",
-      "description": "La mort du Roi, en 1066, laisse le trône du royaume d'Angleterre vacant. Une guerre de succession s'engage alors entre Harold de Wessex et Guillaume de Normandie pour s'emparer de la couronne.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:224942",
-      "type": "series",
-      "name": "Ceci n'est pas un crime",
-      "poster": "https://image.tmdb.org/t/p/w500/9KufsEVDkEtU2a7qFSmOtnAVOMo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/AvW9iAzyN1fAatrqz0z00cacXZs.jpg",
-      "description": "Printemps 1936, René Magritte, un jeune artiste, se rend à Londres pour la première exposition internationale sur le surréalisme. Magritte et plusieurs autres jeunes talents prometteurs sont hébergés dans la propriété de West Dean appartenant au richissime mécène, Lord James. Bientôt Margritte se réveille à côté du cadavre de Sheila Legge. Ayant complètement perdu connaissance la nuit précédente, Margritte doit découvrir ce qui s'est passé afin d'innocenter, ou de condamner, son propre nom.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:244447",
-      "type": "series",
-      "name": "The Hunting Wives",
-      "poster": "https://image.tmdb.org/t/p/w500/knR0tDKgFwsUMxe0MqZSWQYhwpL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6PerjrTmwTNiRcfn0SpjU8N9Nio.jpg",
-      "description": "La citadine Sophie déménage dans une petite ville du Texas, où elle rencontre la charismatique Margot Banks. Elle rejoint rapidement un club géré par cette dernière, les Hunting Wives, où d'autres riches épouses font plus que tirer au fusil pour s'amuser. Bientôt, une jeune fille de la région est retrouvée morte dans les bois où se réunissent les épouses.",
       "releaseInfo": "2025"
     }
   ]
