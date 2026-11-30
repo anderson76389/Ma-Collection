@@ -15,9 +15,9 @@ export function normalizeArtIndex(items){
   }
   return out;
 }
-let published=[],loaded=false,pending=null,state='idle',hostIndex=0;
+let published=[],loaded=false,pending=null,state='idle',hostIndex=0,source='none';
 const resolved=new Map(),checking=new Map();
-export function artIndexState(){return {state,loaded,count:published.length};}
+export function artIndexState(){return {state,loaded,count:artInventory().length,source};}
 const emptyLocal=[];
 let cache=null,cachePublished=null,cacheLocal=null;
 export function artInventory(){
@@ -31,11 +31,39 @@ export function artInventory(){
 function timeoutSignal(ms){
   return typeof AbortSignal!=='undefined'&&typeof AbortSignal.timeout==='function'?AbortSignal.timeout(ms):undefined;
 }
+export async function loadBundledArtIndex(fetcher=globalThis.fetch,base=new URL('./collections/art-index/',import.meta.url)){
+  const read=async file=>{
+    const response=await fetcher(new URL(file,base).href,{cache:'no-cache',signal:timeoutSignal(12000)});
+    if(!response.ok)throw Error('Inventaire local indisponible');
+    return response.json();
+  };
+  const manifest=await read('index.json');
+  if(manifest.schema!==1||!Number.isInteger(manifest.count)||manifest.count<1||manifest.count>MAX_ITEMS||
+    !Array.isArray(manifest.parts)||!manifest.parts.length||manifest.parts.length>32||
+    new Set(manifest.parts.map(x=>x.file)).size!==manifest.parts.length||
+    manifest.parts.some(x=>!/^part-[0-9]{2}\.json$/.test(x.file)||!Number.isInteger(x.count)||x.count<1||x.count>3000)||
+    manifest.parts.reduce((n,x)=>n+x.count,0)!==manifest.count)throw Error('Index local invalide');
+  const chunks=await Promise.all(manifest.parts.map(async part=>{
+    const doc=await read(part.file);
+    if(doc.schema!==1||!Array.isArray(doc.items)||doc.items.length!==part.count)throw Error('Fragment incomplet');
+    return doc.items;
+  }));
+  const items=normalizeArtIndex(chunks.flat());
+  if(items.length!==manifest.count)throw Error('Inventaire local incomplet ou invalide');
+  return items;
+}
 export async function loadArtIndex({refresh=false,fetcher=globalThis.fetch}={}){
   if(pending)return pending;
   if(loaded&&!refresh)return artIndexState();
   state='loading';
   pending=(async()=>{
+    try{
+      const bundled=await loadBundledArtIndex(fetcher);
+      const known=new Set(bundled.map(x=>x.path));
+      published=bundled.concat(published.filter(x=>!known.has(x.path)));
+      loaded=true;source='local';state='ready';
+      if(!refresh)return artIndexState();
+    }catch{}
     for(let i=0;i<ART_HOSTS.length;i++){
       try{
         const response=await fetcher(ART_HOSTS[i]+'studio-variants.json',{cache:'no-cache',signal:timeoutSignal(12000)});
@@ -44,7 +72,8 @@ export async function loadArtIndex({refresh=false,fetcher=globalThis.fetch}={}){
         if(json.schema!==1||!Array.isArray(json.items))continue;
         const valid=normalizeArtIndex(json.items);
         if(!valid.length)continue;
-        published=valid;hostIndex=i;loaded=true;state='ready';
+        const seen=new Set(valid.map(x=>x.path));
+        published=valid.concat(published.filter(x=>!seen.has(x.path)));hostIndex=i;loaded=true;state='ready';source='server';
         return artIndexState();
       }catch{}
     }
