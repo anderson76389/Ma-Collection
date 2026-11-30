@@ -255,18 +255,16 @@ await test('affiches, sources, format et titre personnalisables',async()=>{
   assert.equal(art,4);
   assert(await page.locator('.mc-studio-theater').isVisible(),'La galerie d’affiches doit être visible');
   assert(await page.locator('[data-art-section] option').count()>1);
-  assert(await page.locator('.mc-studio-gallery-pips [aria-label="Choisir Décor du dossier"]').count() === 1);
+  assert(await page.locator('.mc-archive-picker').isVisible(),'Les véritables variantes doivent rester accessibles');
   await page.locator('[data-action=batch-open]').click();
   await page.locator('[data-batch-shape]').selectOption('POSTER');
   await page.locator('[data-batch-glow]').check();
   await page.locator('[data-action=batch-apply]').click();
   assert.equal(await page.locator('[data-shape]').inputValue(),'POSTER');
   assert(await page.locator('[data-flag=focusGlowEnabled]').isChecked());
-  await page.locator('.mc-studio-gallery-pips [aria-label="Choisir Écho"]').click();
-  assert.equal(await page.locator('.mc-look.current span').textContent(),'Écho');
-  assert(await page.locator('[data-action=art-row-style]').isVisible());
-  await page.locator('[data-action=art-use]').click();
-  assert.match(await page.locator('[data-art=coverImageUrl]').inputValue(),/^data:image\/svg/);
+  // Les visuels générés localement ne font plus partie du carrousel des
+  // vraies archives. Le choix de véritables variantes est vérifié séparément
+  // dans qa-studio-art-browser.mjs (Netflix, lecture et application).
   const alt=await page.evaluate(()=>{
     const current=window.collectionData[0]?.folders[0]?.coverImageUrl;
     return window.collectionData.flatMap(c=>c.folders||[]).map(f=>f.coverImageUrl)

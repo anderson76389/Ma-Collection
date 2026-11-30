@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "count": 10443,
+  "parts": [
+    {
+      "file": "part-01.json",
+      "count": 1700
+    },
+    {
+      "file": "part-02.json",
+      "count": 1700
+    },
+    {
+      "file": "part-03.json",
+      "count": 1700
+    },
+    {
+      "file": "part-04.json",
+      "count": 1700
+    },
+    {
+      "file": "part-05.json",
+      "count": 1700
+    },
+    {
+      "file": "part-06.json",
+      "count": 1700
+    },
+    {
+      "file": "part-07.json",
+      "count": 243
+    }
+  ],
+  "source": "Ma-Art / snapshot vérifié"
+}

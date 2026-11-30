@@ -1,13 +1,13 @@
 import {
   SUITE_STORAGE,SUITE_SETTINGS,SUITE_SCHEMA,captureSuiteProfile,validateSuiteProfile,
   sanitizeSuiteState,suiteLocalState,migrateLegacyStudioProfiles,suiteSharePayload,suiteRestoreShared,
-  moveSuiteItem,profileSuiteStats,applySuitePreset,suiteProfileChanges
-} from './profile-suite-model.mjs?v=2';
-import {renderSuiteScreen} from './profile-suite-view.mjs?v=2';
+  moveSuiteItem,profileSuiteStats,applySuitePreset,suiteProfileChanges,cleanSuiteArtwork
+} from './profile-suite-model.mjs?v=3';
+import {renderSuiteScreen} from './profile-suite-view.mjs?v=3';
 import {captureDraft} from './studio-avance-core.mjs';
 import {isGeneratedFolderArt} from './studio-art-generator.mjs';
-import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,alternateArtUrl,folderArtChoices,matchingStyle,prepareArtPack} from './studio-art-provider.mjs?v=1';
-import {vaultStyle,vaultMotion,isMotionVideo} from './studio-archived-art.mjs?v=4';
+import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,alternateArtUrl,folderArtChoices,matchingStyle,prepareArtPack} from './studio-art-provider.mjs?v=3';
+import {vaultStyle,vaultMotion,isMotionVideo} from './studio-archived-art.mjs?v=5';
 import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from './profile-picker-core.mjs';
 
 /* Espace de travail indépendant. Les paramètres du lecteur non pris en charge
@@ -72,14 +72,7 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
       notice='Profil sauvegardé localement. Aucun envoi distant effectué.';return true;
     }catch(e){notice=e.message;return false;}
   }
-  function coverFor(value){
-    const s=String(value||'').trim();
-    if(!s||s.length>8192||/kaptain\.stream|imkaptain|kaptainscollection/i.test(s))return '';
-    if(s.startsWith('data:'))return isGeneratedFolderArt(s)?s:'';
-    if(/^(?:\.\/)?assets\/[a-z0-9_./-]+$/i.test(s)&&!s.includes('..'))return s;
-    if(/^https:\/\//i.test(s)&&!/[<>"'\s]/.test(s)&&!s.includes(String.fromCharCode(96)))return s;
-    return '';
-  }
+  function coverFor(value){return cleanSuiteArtwork(value);}
   function looks(){
     const f=currentFolder();if(!f)return [];
     const choices=[];

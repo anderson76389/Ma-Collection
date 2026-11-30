@@ -1,4 +1,5 @@
 import {isGeneratedFolderArt} from './studio-art-generator.mjs';
+import {isKaptainUrl} from './scripts/kaptain-url-policy.mjs';
 
 /**
  * Ma-Collection — Suite Profil. Modèle local indépendant.
@@ -62,14 +63,15 @@ export const SUITE_PRESETS=Object.freeze([
 ]);
 const safeString=(value,max=90)=>String(value??'').normalize('NFC').replace(/[\u0000-\u001f\u007f]/g,' ').trim().slice(0,max);
 const clone=value=>JSON.parse(JSON.stringify(value));
-const cleanCover=value=>{
+export const cleanSuiteArtwork=value=>{
   const s=safeString(value,8192);
-  if(!s||/kaptain\.stream|imkaptain|kaptainscollection/i.test(s))return '';
+  if(!s||isKaptainUrl(s))return '';
   if(s.startsWith('data:'))return isGeneratedFolderArt(s)?s:'';
   if(/^(?:\.\/)?assets\/[a-z0-9_./-]+$/i.test(s)&&!s.includes('..'))return s;
-  if(/^https:\/\/[^<>"'\s]+$/i.test(s))return s;
+  if(/^https:\/\/[^<>"'\s]+$/i.test(s)&&!s.includes(String.fromCharCode(96))){try{const u=new URL(s);if(!u.username&&!u.password&&u.hostname!=='api.nuvio.tv')return s;}catch{}}
   return '';
 };
+const cleanCover=cleanSuiteArtwork;
 const TYPES=Object.freeze(Object.fromEntries(Object.entries(SUITE_SETTINGS).map(([k,v])=>[k,typeof v])));
 const settingLimit=(key,value)=>{
   if(TYPES[key]==='boolean')return typeof value==='boolean'?value:SUITE_SETTINGS[key];

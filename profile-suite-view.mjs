@@ -195,7 +195,7 @@ export function renderSuiteArtwork(ctx){
   const motionUrl=motion&&ctx.artAnimate?ctx.artPreviewUrl(motion.path):'';
   const animated=motionUrl?(ctx.isMotionVideo(motionUrl)?'<video muted autoplay loop playsinline preload="metadata" src="'+attr(motionUrl)+'"'+pathAttr(motion)+'></video>':'<img src="'+attr(motionUrl)+'" alt="Animation de l’affiche"'+pathAttr(motion)+'>'):'';
   const current=animated||picture(item,ctx.artFolder?.name||'');
-  const statusText=status.state==='ready'?status.count+' fichiers disponibles dans l’index Ma-Art':status.state==='loading'?'Chargement de Ma-Art…':status.state==='unavailable'?'Index Ma-Art distant indisponible : affiches déjà connues seulement.':'Catalogue Ma-Art';
+  const statusText=status.state==='ready'?status.count+' références Ma-Art · médias vérifiés au chargement':status.state==='loading'?'Chargement de Ma-Art…':status.state==='unavailable'?'Index Ma-Art distant indisponible : affiches déjà connues seulement.':'Catalogue Ma-Art';
   const disabled=ctx.artBusy||!item.url||(!ready&&!animated);
   return '<section class="mcps-artwork">'+
     '<div class="mcps-art-tools">'+

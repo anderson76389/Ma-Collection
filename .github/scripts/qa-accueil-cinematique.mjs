@@ -53,6 +53,9 @@ try{
         muralRequests:performance.getEntriesByType('resource').filter(r=>new URL(r.name).pathname.endsWith('/assets/mur-affiches.webp')).length,
         genreRequests:performance.getEntriesByType('resource').filter(r=>new URL(r.name).pathname.includes('/assets/genres/')).length,
         ctaBg:getComputedStyle(primary).backgroundColor,
+        ctaGradient:getComputedStyle(primary).backgroundImage,
+        accentGradient:getComputedStyle(primary).getPropertyValue('--accent-gradient').trim(),
+        expectedCtaBg:(()=>{const probe=document.createElement('span');probe.style.background='var(--accent-gradient)';primary.append(probe);const value=getComputedStyle(probe).backgroundImage;probe.remove();return value;})(),
         primaryRadius:getComputedStyle(primary).borderRadius,
         dockOverflow:dock.scrollWidth-dock.clientWidth,
         homeOverflow:home.scrollWidth-home.clientWidth,
@@ -64,7 +67,7 @@ try{
         ctaLabel:primary.textContent.trim()
       };
     });
-    assert(data.header.h>=38&&data.header.h<=50,'Nav non conforme '+width+'px : '+JSON.stringify(data.header));
+    assert(data.header.h>=46&&data.header.h<=56,'Nav non conforme '+width+'px : '+JSON.stringify(data.header));
     assert(Math.abs(data.title.x+data.title.w/2-width/2)<8,'Titre non centré '+width+'px');
     assert(Math.abs(data.primary.x+data.primary.w/2-width/2)<8,'CTA non centré '+width+'px');
     assert(data.title.y>data.header.h,'Le titre est caché derrière la navigation');
@@ -85,7 +88,7 @@ try{
     // Les images de genres utilisées dans les catalogues et les sections
     // situées sous l'accueil ne doivent pas être interdites ici.
     assert(data.bg==='none','L’ancienne image répétée est encore visible');
-    assert(data.ctaBg==='rgb(0, 231, 165)','Bouton principal encore violet : '+data.ctaBg);
+    assert(data.ctaGradient!=='none'&&data.ctaGradient===data.expectedCtaBg,'Le bouton principal ne reprend pas le dégradé violet du thème : '+data.ctaGradient);
     assert(data.ctaLabel.includes('Configuration express'));
     assert(!broken.length,'Erreur JS : '+broken.join('; '));
     assert(!upstream.length,'Image ou script Kaptain chargé : '+upstream.join('; '));

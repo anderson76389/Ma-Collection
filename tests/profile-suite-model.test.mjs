@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   SUITE_SCHEMA,SUITE_SETTINGS,SUITE_PAGES,SUITE_PRESETS,
-  captureSuiteProfile,validateSuiteProfile,profileSuiteStats,
+  captureSuiteProfile,validateSuiteProfile,profileSuiteStats,cleanSuiteArtwork,
   suiteProfileChanges,applySuitePreset,suiteSharePayload,
   suiteLocalState,sanitizeSuiteState,suiteRestoreShared,moveSuiteItem,migrateLegacyStudioProfiles
 } from '../profile-suite-model.mjs';
@@ -129,4 +129,18 @@ test('retrouve les anciens profils enregistrés sans réutiliser les clés ni im
   assert(!JSON.stringify(migrated).includes('cle-inutile'));
   assert(migrated.every(p=>p.id.startsWith('mcps-ancien-')));
   assert.deepEqual(migrateLegacyStudioProfiles([null,{}]),[]);
+});
+
+test('accepte les copies Ma-Art mais pas leurs domaines sources',()=>{
+  const base='https://ma-art-images-static.mailpromahe.workers.dev/media/';
+  const cover=base+'art.kaptain.stream/38ce428a8c96d8f466c71c48.png';
+  const animation=base+'art.kaptain.stream/b469f3c011bb502e570ad94d.gif';
+  assert.equal(cleanSuiteArtwork(cover),cover);
+  assert(cleanSuiteArtwork(base+'imkaptain.github.io/033c9a26cb613f15de70dadc.webp'));
+  assert.equal(cleanSuiteArtwork('https://art.kaptain.stream/cover.webp'),'');
+  assert.equal(cleanSuiteArtwork('https://raw.githubusercontent.com/ImKaptain/nuvio-art/main/cover.png'),'');
+  assert.equal(cleanSuiteArtwork('https://example.test@evil.example/cover.png'),'');
+  const p=fixture();p.rows[0].folders[0].cover=cover;p.rows[0].folders[0].artPack={coverImageUrl:cover,focusGifUrl:animation,focusGifEnabled:true};
+  const restored=validateSuiteProfile(p).rows[0].folders[0];
+  assert.equal(restored.cover,cover);assert.equal(restored.artPack.focusGifUrl,animation);assert.equal(restored.artPack.focusGifEnabled,true);
 });

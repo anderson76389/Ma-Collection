@@ -1271,6 +1271,8 @@ function switchCategory(idx) {
     // The preview has its own slim Download / Send bar, so hide the editor's
     // bottom control-center to avoid a duplicate action bar.
     if (controlCenter) {
+      controlCenter.hidden = true;
+      controlCenter.style.display = 'none';
       controlCenter.style.opacity = '0';
       controlCenter.style.pointerEvents = 'none';
       const panel = controlCenter.querySelector('.control-center-panel');
@@ -1295,6 +1297,8 @@ function switchCategory(idx) {
 
     setMode('browse');
     if (controlCenter) {
+      controlCenter.hidden = false;
+      controlCenter.style.display = '';
       controlCenter.style.opacity = '1';
       controlCenter.style.pointerEvents = 'auto';
       const panel = controlCenter.querySelector('.control-center-panel');
