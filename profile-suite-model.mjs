@@ -125,6 +125,15 @@ function sanitizeSuiteArtPack(pack){
     hideTitle:pack.hideTitle===true,focusGifEnabled:pack.focusGifEnabled===true&&!!cleanCover(pack.focusGifUrl)
   };
 }
+export function sanitizeSuiteArtPatch(input){
+  const out={};
+  if(!input||typeof input!=='object')return out;
+  for(const field of ['titleLogoUrl','heroBackdropUrl','focusGifUrl']){
+    if(!Object.prototype.hasOwnProperty.call(input,field))continue;
+    const value=cleanSuiteArtwork(input[field]);if(value)out[field]=value;
+  }
+  return out;
+}
 export function validateSuiteProfile(input){
   if(!input||typeof input!=='object'||input.schema!==SUITE_SCHEMA)
     throw Error('Ce fichier ne contient pas un profil Ma-Collection compatible.');
@@ -143,6 +152,7 @@ export function validateSuiteProfile(input){
         return {id:folderId,name:safeString(f.name,85)||'Dossier',enabled:f.enabled!==false,
           cover:cleanCover(f.cover),
           ...(f.artPack&&typeof f.artPack==='object'?{artPack:sanitizeSuiteArtPack(f.artPack)}:{}),
+          ...(f.artPatch&&typeof f.artPatch==='object'?{artPatch:sanitizeSuiteArtPatch(f.artPatch)}:{}),
           sourceCount:Math.max(0,Math.min(1000,Math.trunc(Number(f.sourceCount)||0)))};
       })
     };
@@ -179,7 +189,7 @@ export function suiteProfileChanges(original,modified){
     const byFolder=new Map(previous.folders.map(f=>[f.id,f]));
     for(const f of row.folders){
       const old=byFolder.get(f.id);
-      if(!old||old.name!==f.name||old.enabled!==f.enabled||old.cover!==f.cover||JSON.stringify(old.artPack||null)!==JSON.stringify(f.artPack||null))layoutChanges++;
+      if(!old||old.name!==f.name||old.enabled!==f.enabled||old.cover!==f.cover||JSON.stringify(old.artPack||null)!==JSON.stringify(f.artPack||null)||JSON.stringify(old.artPatch||null)!==JSON.stringify(f.artPatch||null))layoutChanges++;
     }
   }
   return {settings,layoutChanges,count:settings.length+layoutChanges};
@@ -228,8 +238,14 @@ export function migrateLegacyStudioProfiles(value){
   }
   return profiles.sort((a,b)=>b.updatedAt.localeCompare(a.updatedAt));
 }
+export function suiteCloudHead(head){
+  if(head===null||head===undefined)return {revision:0,sha256:''};
+  if(!Number.isSafeInteger(head.revision)||head.revision<0||typeof head.sha256!=='string'||!/^[a-f0-9]{64}$/i.test(head.sha256))return null;
+  return {revision:head.revision,sha256:head.sha256.toLowerCase()};
+}
+export function suiteSameHead(a,b){return !!a&&!!b&&a.revision===b.revision&&a.sha256===b.sha256;}
 export function suiteLocalState(seed){
-  return {schema:SUITE_SCHEMA,activeId:seed.id,profiles:[validateSuiteProfile(seed)],backups:[]};
+  return {schema:SUITE_SCHEMA,activeId:seed.id,profiles:[validateSuiteProfile(seed)],backups:[],cloudHeads:{}};
 }
 export function sanitizeSuiteState(value,seed){
   if(!value||value.schema!==SUITE_SCHEMA||!Array.isArray(value.profiles))return suiteLocalState(seed);
@@ -237,8 +253,15 @@ export function sanitizeSuiteState(value,seed){
   if(!profiles.length)return suiteLocalState(seed);
   const backups=(Array.isArray(value.backups)?value.backups:[]).slice(0,8)
     .map(b=>{try{return validateSuiteProfile(b)}catch{return null}}).filter(Boolean);
+  // Révisions internes : ne font jamais partie d'un profil JSON partagé.
+  const cloudHeads={};
+  for(const p of profiles)if(/^mcps-cloud-[a-f0-9-]{36}$/i.test(p.id)&&value.cloudHeads&&Object.prototype.hasOwnProperty.call(value.cloudHeads,p.id)){
+    const raw=value.cloudHeads[p.id];
+    const head=raw?.revision===0&&raw?.sha256===''?{revision:0,sha256:''}:raw?suiteCloudHead(raw):null;
+    if(head)cloudHeads[p.id]=head;
+  }
   return {schema:SUITE_SCHEMA,activeId:profiles.some(p=>p.id===value.activeId)?value.activeId:profiles[0].id,
-    profiles,backups};
+    profiles,backups,cloudHeads};
 }
 export function moveSuiteItem(items,id,dir){
   const index=items.findIndex(x=>x.id===id),next=index+dir;

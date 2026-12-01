@@ -44,8 +44,14 @@ await test('nouvelle carte dans le design original',async()=>{
 });
 await test('Accueil FR : raccourcis vers les outils du Studio complet',async()=>{
   await page.locator('#mc-home-more-tools summary').click();
+  // Le raccourci de galerie ouvre désormais le même Studio que le profil.
+  await page.locator('#title-screen-art-library').click();
+  const suite=page.locator('#mc-profile-suite');
+  await suite.locator('.mcps-vault').waitFor({state:'visible'});
+  assert(await suite.isVisible(),'La galerie native du Studio doit être accessible depuis l’accueil');
+  await suite.locator('[data-suite-close]').click();
+  assert(await suite.isHidden());
   for(const [id,tab] of [
-    ['title-screen-art-library','bibliotheque'],
     ['title-screen-manage-addons','extensions'],
     ['title-screen-studio-settings','parametres'],
     ['title-screen-studio-share','partage'],
@@ -242,7 +248,7 @@ await test('affiches, sources, format et titre personnalisables',async()=>{
   const name=page.locator('[data-folder-label]');
   await name.fill('Mon dossier Studio');
   await name.press('Tab');
-  await page.locator('[data-shape]').selectOption('POSTER');
+  await page.locator('#mc-studio-root select[data-shape]').selectOption('POSTER');
   const count=await page.locator('[data-source]').count();
   assert(count>0,'Des sources éditables doivent apparaître');
   await page.locator('[data-source]').first().uncheck();
@@ -260,7 +266,7 @@ await test('affiches, sources, format et titre personnalisables',async()=>{
   await page.locator('[data-batch-shape]').selectOption('POSTER');
   await page.locator('[data-batch-glow]').check();
   await page.locator('[data-action=batch-apply]').click();
-  assert.equal(await page.locator('[data-shape]').inputValue(),'POSTER');
+  assert.equal(await page.locator('#mc-studio-root select[data-shape]').inputValue(),'POSTER');
   assert(await page.locator('[data-flag=focusGlowEnabled]').isChecked());
   // Les visuels générés localement ne font plus partie du carrousel des
   // vraies archives. Le choix de véritables variantes est vérifié séparément

@@ -32,6 +32,7 @@ try{
       const nav=performance.getEntriesByType('navigation')[0];
       return {
         localResources:resources.length,
+        resourcePaths:resources.map(x=>new URL(x.name).pathname+new URL(x.name).search),
         transferredBytes:resources.reduce((n,x)=>n+(x.transferSize||0),0),
         dclMS:Math.round(nav?.domContentLoadedEventEnd||0),
         domNodes:document.getElementsByTagName('*').length,
@@ -42,7 +43,9 @@ try{
     await page.evaluate(()=>window.MaCollectionStudio.open());
     await page.locator('#mc-studio-root').waitFor({state:'visible',timeout:15000});
     const studioMS=Date.now()-opening;
+    if(metrics.localResources>90)console.error('MA_COLLECTION_RESOURCE_PATHS '+JSON.stringify(metrics.resourcePaths));
     assert(metrics.localResources<=90,'Trop de requêtes locales : '+metrics.localResources);
+    delete metrics.resourcePaths;
     assert(metrics.transferredBytes<=25_000_000,'Trop de ressources téléchargées : '+metrics.transferredBytes);
     assert(startupMS<=30_000,'Démarrage local trop lent : '+startupMS);
     assert(studioMS<=12_000,'Studio trop lent : '+studioMS);

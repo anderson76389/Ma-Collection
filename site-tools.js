@@ -14,7 +14,7 @@
   ['Auto-hébergement AIO','Exporter une configuration pour ton instance',()=>window.showSelfHostStartChoice?.()],
   ['Affiches des médias','Configurer Bttr, RPDB ou un lien personnel avant envoi',()=>window.MaCollectionImportStudio?.open('kovelyx')],
   ['Aide et dépendances','Comprendre les catégories vides et les mises à jour',()=>window.showUpdateFaqModal?.()],
-  ['Garde-robe des affiches','Choisir les variantes visuelles dans le Studio',()=>window.MaCollectionStudio?.open('bibliotheque')],
+  ['Garde-robe des affiches','Choisir les variantes visuelles dans le profil en cours',()=>window.MaCollectionProfileSuite?.open('vault')],
   ['Extensions du Studio','Préparer les manifests utiles à Kovelyx',()=>window.MaCollectionStudio?.open('extensions')],
   ['Langues et préférences','Personnaliser l’apparence et les aperçus locaux',()=>window.MaCollectionStudio?.open('parametres')],
   ['Partager ma collection','Exporter, sauvegarder et transférer les profils',()=>window.MaCollectionStudio?.open('partage')]
@@ -127,14 +127,14 @@
      };
      openShared();return;
    }
-   if(key==='studio'){
+   if(key==='studio'||key==='galerie'){
      // L'entrée directe /studio.html fonctionne même si les catalogues
      // se chargent après l'initialisation de la navigation.
      let attempts=0;
      const openStudio=()=>{
-       if(location.hash.replace(/^#\/?/,'')!=='studio')return;
+       if(location.hash.replace(/^#\/?/,'')!==key)return;
        if(window.collectionData?.length && window.MaCollectionProfileSuite?.open){
-         window.MaCollectionProfileSuite.open('profiles');return;
+         window.MaCollectionProfileSuite.open(key==='galerie'?'vault':'profiles');return;
        }
        if(attempts++<80)setTimeout(openStudio,100);
      };
@@ -154,11 +154,13 @@
     else document.getElementById(button.dataset.homeTarget)?.click();
   });
   document.getElementById('home-view-collection')?.addEventListener('click',()=>document.getElementById('title-screen-start')?.click());
+  document.getElementById('home-open-studio')?.addEventListener('click',()=>window.MaCollectionProfileSuite?.open('profiles'));
+  document.getElementById('home-open-gallery')?.addEventListener('click',()=>window.MaCollectionProfileSuite?.open('vault'));
   document.getElementById('home-edit-profile')?.addEventListener('click',()=>window.MaCollectionProfileEditor?.open({account:true}));
   document.getElementById('home-update-profile')?.addEventListener('click',()=>window.MaCollectionProfileEditor?.open({update:true}));
   const homeShortcuts={
     'title-screen-create-folder':()=>window.MaCollectionCustomFolders?.open(),
-    'title-screen-art-library':()=>window.MaCollectionStudio?.open('bibliotheque'),
+    'title-screen-art-library':()=>window.MaCollectionProfileSuite?.open('vault'),
     'title-screen-manage-addons':()=>window.MaCollectionStudio?.open('extensions'),
     'title-screen-studio-settings':()=>window.MaCollectionStudio?.open('parametres'),
     'title-screen-studio-share':()=>window.MaCollectionStudio?.open('partage'),

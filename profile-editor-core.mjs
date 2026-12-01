@@ -1,6 +1,6 @@
 /** Editor of complete Kovelyx collection documents, independent of the site catalogue. */
 import {isKaptainUrl} from './scripts/kaptain-url-policy.mjs';
-import {assetUrl} from './studio-avance-core.mjs';
+import {assetUrl} from './studio-avance-core.mjs?v=2';
 const clone=x=>JSON.parse(JSON.stringify(x));
 const object=x=>x&&typeof x==='object'&&!Array.isArray(x);
 const secret=/^(?:password|passphrase|access_?token|refresh_?token|authorization|api_?key|client_?secret|email)$/i;
@@ -98,3 +98,56 @@ export function planProfileUpdate(existing,baseline,{updateSources=false}={}){
  return {rows,addedSections,addedFolders,addedSources,updatedSources};
 }
 export function safeProfileImage(value){try{return assetUrl(value||'');}catch{return '';}}
+
+/** Appliquer uniquement les choix du Studio au document COMPLET du profil lu.
+ * Les identifiants, sources, champs futurs et éléments non représentés sont conservés.
+ * Les clients Kovelyx actuels ne lisent pas enabled/hidden : l'exclusion est une
+ * suppression du document publié, annoncée dans la revue et précédée d'un export.
+ */
+export function planSuiteProfileLayout(existing,suiteRows){
+ const rows=validateProfile(existing);
+ if(!Array.isArray(suiteRows)||suiteRows.length>100)throw Error('Rangées Studio invalides.');
+ const byId=new Map(rows.map(row=>[row.id,row])),seen=new Set(),result=[];
+ const summary={removedSections:0,removedFolders:0,changedArt:0,renamed:0};
+ for(const item of suiteRows){
+  const row=byId.get(item?.id);
+  if(!row||seen.has(item.id)||!Array.isArray(item.folders))throw Error('Rangée Studio inconnue ou dupliquée. Recharge le profil exact.');
+  seen.add(item.id);
+  if(item.enabled===false){summary.removedSections++;summary.removedFolders+=row.folders.length;continue;}
+  if(typeof item.name==='string'&&item.name.trim()&&item.name!==row.title){row.title=item.name.trim().slice(0,85);summary.renamed++;}
+  const folders=new Map(row.folders.map(folder=>[folder.id,folder])),used=new Set(),ordered=[];
+  for(const choice of item.folders){
+   const folder=folders.get(choice?.id);
+   if(!folder||used.has(choice.id))throw Error('Dossier Studio inconnu ou dupliqué. Recharge le profil exact.');
+   used.add(choice.id);
+   if(choice.enabled===false){summary.removedFolders++;continue;}
+   if(typeof choice.name==='string'&&choice.name.trim()&&choice.name!==folder.title){folder.title=choice.name.trim().slice(0,85);summary.renamed++;}
+   const prior=JSON.stringify([folder.coverImageUrl,folder.focusGifUrl,folder.focusGifEnabled,folder.heroBackdropUrl,folder.titleLogoUrl,folder.tileShape,folder.hideTitle]);
+   const cover=safeProfileImage(choice.cover);
+   if(choice.cover&&!cover)throw Error('Adresse d’affiche non autorisée dans '+folder.title);
+   if(cover&&cover!==folder.coverImageUrl)folder.coverImageUrl=cover;
+   const pack=choice.artPack;
+   if(pack&&cover&&safeProfileImage(pack.coverImageUrl)===cover){
+    const checked=(key)=>{const value=pack[key];const safe=safeProfileImage(value);if(value&&!safe)throw Error('Visuel non autorisé dans '+folder.title);return safe;};
+    folder.focusGifUrl=checked('focusGifUrl');folder.focusGifEnabled=!!folder.focusGifUrl&&pack.focusGifEnabled===true;
+    const backdrop=checked('heroBackdropUrl');if(backdrop)folder.heroBackdropUrl=backdrop;
+    folder.titleLogoUrl=checked('titleLogoUrl');
+    if(['POSTER','LANDSCAPE','SQUARE'].includes(pack.shape))folder.tileShape=pack.shape.toLowerCase();
+    folder.hideTitle=pack.hideTitle===true;
+   }
+   for(const key of ['titleLogoUrl','heroBackdropUrl','focusGifUrl']){
+    if(!choice.artPatch||!Object.prototype.hasOwnProperty.call(choice.artPatch,key))continue;
+    const url=safeProfileImage(choice.artPatch[key]);
+    if(!url)throw Error('Visuel non autorisé dans '+folder.title);
+    folder[key]=url;if(key==='focusGifUrl')folder.focusGifEnabled=true;
+   }
+   if(prior!==JSON.stringify([folder.coverImageUrl,folder.focusGifUrl,folder.focusGifEnabled,folder.heroBackdropUrl,folder.titleLogoUrl,folder.tileShape,folder.hideTitle]))summary.changedArt++;
+   ordered.push(folder);
+  }
+  for(const folder of row.folders)if(!used.has(folder.id))ordered.push(folder);
+  row.folders=ordered;result.push(row);
+ }
+ for(const row of rows)if(!seen.has(row.id))result.push(row);
+ if(!result.some(row=>row.folders.length))throw Error('Aucun dossier actif : publication vide refusée. Le profil distant reste intact.');
+ return {rows:validateProfile(result),...summary};
+}

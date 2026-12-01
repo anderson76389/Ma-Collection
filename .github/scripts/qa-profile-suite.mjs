@@ -19,19 +19,51 @@ try{
    assert(await root.getByRole('heading',{name:'Choisir un profil'}).isVisible());
    await root.locator('[data-suite-select]').first().click();
    assert.equal(await root.locator('.mcps-tile').count(),21);
+   assert.equal(await root.locator('.mcps-dash-group').count(),5);
+   assert(await root.locator('.mcps-dashboard-shortcuts [data-suite-go="vault"]').isVisible());
    assert.equal(await root.locator('.mcps-profile-strip').count(),1);
    await page.screenshot({path:'/tmp/ma-collection-studio-dashboard.png'});
  });
  await run('tous les écrans sont accessibles, traduits et sans erreurs JS',async()=>{
    const screens=['all-settings','look','details','continue','alerts','presets','player','autoplay','stream-picker','subtitles',
     'language','filters','performance','poster','streaming','backups','history','copy','share',
-    'account','artwork','quick','layout','add','addons'];
+    'account','artwork','vault','quick','layout','add','addons'];
    for(const id of screens){
      await page.evaluate(id=>window.MaCollectionProfileSuite.open(id),id);
      assert(await root.isVisible(),id);
      assert((await root.locator('[data-suite-body]').innerText()).length>40,id+' vide');
    }
    assert.equal(errors.length,0,errors.join('\n'));
+ });
+ await run('galerie native : mêmes profils, 48 vrais visuels, filtres, favoris et formats',async()=>{
+   await page.evaluate(()=>window.MaCollectionProfileSuite.open('artwork'));
+   await root.locator('[data-suite-action="art-browse"]').click();
+   await page.waitForFunction(()=>document.querySelector('.mcps-vault-count')?.textContent.includes('Index Ma-Art disponible'),null,{timeout:60000});
+   assert(await root.locator('.mcps-vault').isVisible());
+   assert.equal(await root.locator('.mcps-vault-card').count(),48);
+   await root.locator('[data-suite-action="vault-preview"]').first().click();
+   assert(await root.locator('dialog.mcps-vault-dialog[open]').isVisible());
+   await page.keyboard.press('Escape');
+   assert.equal(await root.locator('dialog.mcps-vault-dialog').count(),0);
+   assert(await root.isVisible(),'Échap ferme le visuel, pas le Studio');
+   const name=await root.locator('[data-suite-active-profile]').innerText();
+   await root.locator('[data-suite-action="vault-kind"][data-id="logo"]').click();
+   assert.match(await root.locator('.mcps-vault-count').innerText(),/1462/);
+   await root.locator('[data-suite-action="vault-favorite"]').first().click();
+   await root.locator('[data-suite-action="vault-favorites"]').click();
+   assert.equal(await root.locator('.mcps-vault-card').count(),1);
+   await root.locator('[data-suite-action="vault-favorite"]').first().click();
+   assert.equal(await root.locator('.mcps-vault-card').count(),0);
+   await root.locator('[data-suite-action="vault-favorites"]').click();
+   await root.locator('[data-suite-action="vault-kind"][data-id="cover"]').click();
+   await root.locator('[data-suite-action="vault-style"][data-id="ghost-v2"]').click();
+   assert(await root.locator('.mcps-vault-card').count()>0);
+   await root.locator('[data-suite-vault-query]').fill('Netflix');
+   assert(await root.locator('.mcps-vault-card').count()>0);
+   assert.equal(await root.locator('[data-suite-active-profile]').innerText(),name);
+   await page.setViewportSize({width:390,height:844});
+   assert(await root.locator('.mcps-vault-grid').evaluate(el=>el.scrollWidth<=el.clientWidth+2),'Galerie débordante sur téléphone');
+   await page.setViewportSize({width:1800,height:900});
  });
  await run('paramètres : sélection, aperçu et sauvegarde réelle dans le navigateur',async()=>{
    await page.evaluate(()=>window.MaCollectionProfileSuite.open('player'));
@@ -103,10 +135,10 @@ try{
      };
      window.MaCollectionAccount.cloudLogout=async()=>{window.__qaCloudSigned=false;};
      window.MaCollectionCloudPush={...window.MaCollectionCloudPush,readProfile:async id=>({
-       profileId:id,head:{revision:2},collections:[
+       profileId:id,head:{revision:window.__qaCloudRevision||2,sha256:'a'.repeat(64)},collections:[
          {id:'film',title:'Films',folders:[
-           {id:'action',title:'Action',sources:[{id:'one',provider:'tmdb'}]},
-           {id:'horror',title:'Horreur',sources:[{id:'two',provider:'tmdb'}]}
+           {id:'action',title:'Action',sources:[{id:'one',provider:'tmdb',tmdbSourceType:'LIST',tmdbId:123}]},
+           {id:'horror',title:'Horreur',sources:[{id:'two',provider:'tmdb',tmdbSourceType:'LIST',tmdbId:124}]}
          ]}
        ]
      })};
@@ -142,6 +174,23 @@ try{
    await root.locator('[data-suite-action="show-local"]').click();
    assert(await root.locator('[aria-label="Profils locaux"]').isVisible(),
      'Les anciens profils restent disponibles');
+ });
+ await run('revue Kovelyx : profil exact, conflit de révision et aucun envoi prématuré',async()=>{
+   await page.evaluate(()=>window.MaCollectionProfileSuite.open('layout'));
+   const original=await page.evaluate(()=>JSON.stringify(window.collectionData));
+   await page.evaluate(()=>{window.__qaCloudRevision=3;});
+   await root.locator('.mcps-layout-toolbar [data-suite-action="review-layout"]').click();
+   await page.waitForFunction(()=>document.querySelector('#mc-profile-suite [data-suite-status]')?.textContent.includes('a changé'));
+   assert(await root.isVisible());
+   assert.equal(await page.evaluate(()=>JSON.stringify(window.collectionData)),original);
+   await page.evaluate(()=>{window.__qaCloudRevision=2;});
+   await root.locator('.mcps-layout-toolbar [data-suite-action="review-layout"]').click();
+   const editor=page.locator('#mc-profile-editor');
+   await editor.locator('.mc-profile-suite-review').waitFor();
+   assert(await root.isHidden());
+   assert((await editor.locator('.mc-profile-suite-review').innerText()).includes('MAHÉ'));
+   assert.equal(await page.evaluate(()=>JSON.stringify(window.collectionData)),original);
+   await editor.locator('[data-profile-action="close"]').click();
  });
  await run('sélecteur mobile sans débordement ni fausses statistiques',async()=>{
    await page.setViewportSize({width:390,height:844});
@@ -190,7 +239,9 @@ try{
  });
  await run('aucune ressource tierce Kaptain n’est chargée par le nouveau Studio',async()=>{
    const urls=await page.evaluate(()=>performance.getEntriesByType('resource').map(x=>x.name));
-   assert(!urls.some(x=>/kaptain\.stream/i.test(x)));
+   // Les archives peuvent conserver l'ancien domaine dans le CHEMIN du fichier,
+   // jamais dans l'hôte réseau effectivement appelé.
+   assert(!urls.some(x=>{const u=new URL(x);return u.hostname==='kaptain.stream'||u.hostname.endsWith('.kaptain.stream')||u.hostname==='imkaptain.github.io'||(['github.com','raw.githubusercontent.com','cdn.jsdelivr.net'].includes(u.hostname)&&/\/imkaptain\//i.test(u.pathname));}));
    assert.equal(errors.length,0,errors.join('\n'));
  });
 }finally{

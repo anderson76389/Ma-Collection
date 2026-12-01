@@ -144,3 +144,25 @@ test('accepte les copies Ma-Art mais pas leurs domaines sources',()=>{
   const restored=validateSuiteProfile(p).rows[0].folders[0];
   assert.equal(restored.cover,cover);assert.equal(restored.artPack.focusGifUrl,animation);assert.equal(restored.artPack.focusGifEnabled,true);
 });
+
+test('patch visuel ciblé, valide et détecté dans le profil',()=>{
+  const before=fixture();
+  const after=JSON.parse(JSON.stringify(before));
+  after.rows[0].folders[0].artPatch={titleLogoUrl:'https://example.org/logo.png',heroBackdropUrl:'https://kaptain.stream/a.png',unknown:'https://example.org/x.png'};
+  const valid=validateSuiteProfile(after);
+  assert.equal(valid.rows[0].folders[0].cover,before.rows[0].folders[0].cover);
+  assert.deepEqual(valid.rows[0].folders[0].artPatch,{titleLogoUrl:'https://example.org/logo.png'});
+  assert.equal(suiteProfileChanges(before,valid).layoutChanges,1);
+});
+
+test('révisions cloud conservées uniquement dans l’état local et jamais dans le profil partagé',async()=>{
+ const {suiteCloudHead,suiteSameHead}=await import('../profile-suite-model.mjs');
+ const p=fixture();p.id='mcps-cloud-123e4567-e89b-42d3-a456-426614174000';
+ const state=suiteLocalState(p);state.cloudHeads[p.id]={revision:4,sha256:'A'.repeat(64),accessToken:'private'};
+ const restored=sanitizeSuiteState(state,p);
+ assert.deepEqual(restored.cloudHeads[p.id],{revision:4,sha256:'a'.repeat(64)});
+ assert(suiteSameHead(restored.cloudHeads[p.id],suiteCloudHead({revision:4,sha256:'a'.repeat(64)})));
+ assert(!suiteSameHead(restored.cloudHeads[p.id],suiteCloudHead({revision:5,sha256:'a'.repeat(64)})));
+ assert.equal(suiteCloudHead({revision:4,sha256:'invalid'}),null);
+ assert(!JSON.stringify(validateSuiteProfile(p)).includes('revision'));
+});

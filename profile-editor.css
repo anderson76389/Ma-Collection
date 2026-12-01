@@ -16,3 +16,7 @@
   overflow-wrap: anywhere;
 }
 .mc-history [data-history="rows"] span { color: var(--text-muted, #aaa); font-size: .84rem; }
+
+#mc-profile-editor .mc-profile-suite-review{border:1px solid rgba(163,132,255,.35);background:rgba(125,90,255,.08);border-radius:14px;padding:14px;margin:12px 0;line-height:1.55;overflow-wrap:anywhere}
+#mc-profile-editor .mc-profile-suite-review h3{margin:0 0 6px;font-size:1.1rem}
+#mc-profile-editor .mc-profile-suite-review button{margin:5px 8px 0 0;max-width:100%;white-space:normal}

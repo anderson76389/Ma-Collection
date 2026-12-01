@@ -3,7 +3,7 @@
  * Aucun profil fictif, aucune image Kaptain et aucune clé de session stockée.
  */
 import {captureSuiteProfile,validateSuiteProfile} from './profile-suite-model.mjs';
-import {validateProfile,safeProfileImage,profileSources} from './profile-editor-core.mjs';
+import {validateProfile,safeProfileImage,profileSources} from './profile-editor-core.mjs?v=2';
 
 const UUID=/^[a-f0-9]{8}-[a-f0-9]{4}-[1-8][a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i;
 const text=(s,max=80)=>String(s??'').replace(/[\u0000-\u001f\u007f]/g,' ').trim().slice(0,max);

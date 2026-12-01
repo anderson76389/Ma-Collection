@@ -47,3 +47,24 @@ test('update distinguishes added sources from folders and preserves legacy sourc
  assert.equal(update.addedFolders.length,0);
  assert.equal(update.rows[0].folders[0].sources.length,2);
 });
+
+test('revue Studio du profil exact conserve les sources et les champs inconnus',async()=>{
+ const {planSuiteProfileLayout}=await import('../profile-editor-core.mjs');
+ const original=rows();original[0].folders.push({id:'extra',title:'Autre dossier',sources:[source]});
+ original[0].folders[0].heroBackdropUrl='https://art.example/old.webp';
+ original[0].folders[0].titleLogoUrl='https://art.example/old-logo.png';
+ const before=structuredClone(original);
+ const plan=planSuiteProfileLayout(original,[{id:'custom',name:'Renommée',enabled:true,folders:[
+  {id:'f',name:'Titre changé',enabled:true,cover:'https://art.example/own.png',artPatch:{titleLogoUrl:'https://art.example/new-logo.png'}},
+  {id:'extra',name:'Autre dossier',enabled:false}
+ ]}]);
+ assert.deepEqual(original,before);assert.equal(plan.removedFolders,1);assert.equal(plan.changedArt,1);
+ assert.equal(plan.rows[0].folders[0].heroBackdropUrl,'https://art.example/old.webp');
+ assert.equal(plan.rows[0].folders[0].titleLogoUrl,'https://art.example/new-logo.png');
+ assert.deepEqual(plan.rows[0].folders[0].sources,before[0].folders[0].sources);
+ assert.equal(plan.rows[0].folders[0].futureField,true);
+ assert.equal(plan.rows[1].id,'other','Les rangées hors du brouillon restent conservées');
+ assert.throws(()=>planSuiteProfileLayout(original,[{id:'missing',folders:[]}]),/inconnue/);
+ assert.throws(()=>planSuiteProfileLayout(original,[{id:'custom',enabled:false,folders:[]}]),/vide/);
+ assert.throws(()=>planSuiteProfileLayout(original,[{id:'custom',folders:[{id:'f',artPatch:{titleLogoUrl:'https://kaptain.stream/a.png'}}]}]),/non autorisé/);
+});
