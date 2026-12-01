@@ -1,88 +1,61 @@
-/* Régression : les logos archivés ne doivent plus être cachés par hideTitle.
- * Vérifier le VRAI aperçu utilisé par la page, le héros, les détails et Studio.
+/* Régression : une couverture complète ne doit jamais être recouverte
+ * d'un second logo ou d'un titre, même au survol ou au focus.
+ * La bibliothèque Ma-Art, les métadonnées et le bandeau restent intacts.
  */
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
-
-const browser = await chromium.launch({headless:true,args:['--no-sandbox']});
+const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
 const cases=[{width:320,height:700},{width:390,height:844},{width:768,height:1024},{width:1440,height:900}];
-try {
-  for (const size of cases) {
-    const context=await browser.newContext({viewport:size,isMobile:size.width<=800,hasTouch:size.width<=800});
-    const page=await context.newPage();
-    const failures=[],forbidden=[];
-    page.on('pageerror',e=>failures.push(e.message));
-    page.on('request',req=>{
-      const url=new URL(req.url()),host=url.hostname;
-      if(host==='kaptain.stream'||host.endsWith('.kaptain.stream')||
-         host==='imkaptain.github.io'||
-         (host==='raw.githubusercontent.com'&&/^\/ImKaptain\//i.test(url.pathname)))
-         forbidden.push(req.url());
-    });
-    await page.goto('http://127.0.0.1:8877/',{waitUntil:'domcontentloaded',timeout:60000});
-    await page.waitForFunction(()=>window.collectionData?.length>=16 &&
-      document.querySelectorAll('.nv-card').length>20 && window.MaCollectionStudio?.open,
-      null,{timeout:60000});
-    const facts=await page.evaluate(()=>{
-      const cards=[...document.querySelectorAll('.nv-card')];
-      const expected=cards.filter(c=>c.__folder?.titleLogoUrl);
-      const logos=cards.filter(c=>c.querySelector('img.nv-card-logo'));
-      const visible=logos.filter(c=>{
-        const el=c.querySelector('.nv-card-logo'),style=getComputedStyle(el);
-        return style.display!=='none'&&style.visibility!=='hidden'&&parseFloat(style.opacity)>0;
-      });
-      const hero=document.querySelector('#nv-hero-logo');
-      return {
-        total:cards.length,expected:expected.length,rendered:logos.length,cssVisible:visible.length,
-        allOwn:logos.every(c=>c.querySelector('img.nv-card-logo').src.startsWith('https://ma-art-images-static.mailpromahe.workers.dev/')),
-        firstHiddenTitle:expected[0]?.__folder?.hideTitle===true,
-        firstAlt:expected[0]?.querySelector('.nv-card-title')?.textContent||'',
-        heroSrc:hero?.getAttribute('src')||'',heroDisplay:hero?.style.display,
-        viewport:document.querySelector('.nv-emulator')?.className
-      };
-    });
-    assert(facts.expected>300,'Les catalogues et leurs logos devraient être chargés');
-    assert.equal(facts.rendered,facts.expected,'Tous les dossiers dotés de logos doivent les afficher');
-    assert.equal(facts.cssVisible,facts.expected,'Un CSS ne doit pas masquer les logos');
-    assert(facts.allOwn,'Les URL affichées doivent utiliser le CDN Ma-Art');
-    assert(facts.firstHiddenTitle,'Tester un dossier avec hideTitle activé');
-    assert(facts.heroSrc.includes('ma-art-images-static.mailpromahe.workers.dev'),
-      'Le héros doit afficher un logo indépendamment de hideTitle');
-    assert.notEqual(facts.heroDisplay,'none');
-    assert(facts.viewport.includes(size.width<=800?'device-mobile':'device-tv'),
-      'L’aperçu doit être responsive par défaut : '+facts.viewport);
-    // Vérifier les véritables dimensions d'un logo une fois la carte chargée.
-    await page.evaluate(()=>{window.hideTitleScreen?.();document.querySelector('.nv-card-logo')?.scrollIntoView({block:'nearest',inline:'nearest'});});
-    await page.waitForFunction(()=>{
-      const el=document.querySelector('.nv-card-logo');
-      return !!el&&(el.naturalWidth>0||el.complete);
-    },null,{timeout:18000});
-    const image=await page.locator('.nv-card-logo').first().evaluate(el=>({
-      complete:el.complete,naturalWidth:el.naturalWidth,display:getComputedStyle(el).display,
-      box:el.getBoundingClientRect().width
-    }));
-    assert(image.naturalWidth>0,'Premier logo PNG non chargé sur le navigateur');
-    assert(image.box>12,'Logo trop petit ou invisible sur téléphone : '+JSON.stringify(image));
-    // Détails : la même image doit y figurer, avec alt informatif.
-    await page.evaluate(()=>{
-      const card=document.querySelector('.nv-card');
-      window.openPreviewDetail(card.__folder,card.__category);
-    });
-    assert(await page.locator('#preview-detail .nv-detail-logo').count()>0,
-      'Le volet détail doit afficher le logo malgré hideTitle');
-    await page.evaluate(()=>document.querySelector('#preview-detail .nv-detail-close')?.click());
-    // Le vrai Studio doit afficher les images historiques archivées, même si
-    // le chemin interne rappelle l’ancien nom d’hôte de Kaptain.
-    await page.evaluate(()=>window.MaCollectionStudio.open('accueil'));
-    await page.locator('#mc-studio-root [data-action="canvas-open"]').first().click();
-    assert(await page.locator('#mc-studio-root .mc-cinema-art-logo').count()>0,
-      'L’organisateur visuel du Studio doit afficher les logos');
-    await page.evaluate(()=>window.MaCollectionStudio.open('apercu'));
-    assert(await page.locator('#mc-studio-root .mc-studio-preview-logo').count()>0,
-      'L’aperçu TV/mobile du Studio doit afficher les logos');
-    assert.deepEqual(forbidden,[],'Aucun appel à Kaptain');
-    assert.deepEqual(failures,[],'Aucune erreur JavaScript');
-    console.log('DOSSIER_LOGOS_VISIBLE_OK',size.width+'x'+size.height,JSON.stringify(facts),JSON.stringify(image));
-    await context.close();
-  }
-} finally {await browser.close();}
+try{
+ for(const size of cases){
+  const context=await browser.newContext({viewport:size,isMobile:size.width<=800,hasTouch:size.width<=800});
+  const page=await context.newPage(),errors=[],forbidden=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  page.on('request',req=>{const u=new URL(req.url()),host=u.hostname;if(host==='kaptain.stream'||host.endsWith('.kaptain.stream')||host==='imkaptain.github.io'||(host==='raw.githubusercontent.com'&&/^\/ImKaptain\//i.test(u.pathname)))forbidden.push(req.url());});
+  await page.goto('http://127.0.0.1:8877/',{waitUntil:'domcontentloaded',timeout:60000});
+  await page.waitForFunction(()=>window.collectionData?.length>=16&&document.querySelectorAll('.nv-card').length>20&&window.MaCollectionStudio?.open,null,{timeout:60000});
+  const facts=await page.evaluate(()=>{
+   const cards=[...document.querySelectorAll('.nv-card')],withLogo=cards.filter(c=>c.__folder?.titleLogoUrl);
+   return {total:cards.length,metadataLogos:withLogo.length,overlaidLogos:cards.filter(c=>c.querySelector('.nv-card-logo')).length,
+     wrongCaptions:cards.filter(c=>!c.classList.contains('is-art-missing')&&!c.querySelector('.nv-card-caption')?.hidden).length,
+     heroSrc:document.querySelector('#nv-hero-logo')?.getAttribute('src')||'',viewport:document.querySelector('.nv-emulator')?.className};
+  });
+  assert(facts.metadataLogos>300,'Les logos doivent rester dans le catalogue');
+  assert.equal(facts.overlaidLogos,0,'Aucun logo ne doit être dupliqué sur les cartes');
+  assert.equal(facts.wrongCaptions,0,'Aucun titre ne doit être dupliqué sur une couverture disponible');
+  assert(facts.heroSrc.includes('ma-art-images-static.mailpromahe.workers.dev'),'Logo du bandeau conservé');
+  assert(facts.viewport.includes(size.width<=800?'device-mobile':'device-tv'));
+  await page.evaluate(()=>window.hideTitleScreen?.());
+  const card=page.locator('.nv-card:has(.nv-card-img)').first();
+  await card.scrollIntoViewIfNeeded();
+  await card.locator('.nv-card-img').evaluate(el=>{el.dispatchEvent(new Event('load'));});
+  await card.hover();
+  const caption=card.locator('.nv-card-caption');
+  assert(await caption.isHidden(),'Le survol ne doit pas faire revenir le titre');
+  await card.evaluate(el=>{el.classList.add('is-focused');el.querySelector('.nv-card-img').dispatchEvent(new Event('load'));});
+  assert(await caption.isHidden(),'Le focus ne doit pas faire revenir le titre');
+  // Simuler une erreur réseau puis une récupération : aucune donnée modifiée.
+  const fallback=await card.evaluate(el=>{
+   const img=el.querySelector('.nv-card-img'),title=el.querySelector('.nv-card-caption');
+   img.dispatchEvent(new Event('error'));
+   const missing=el.classList.contains('is-art-missing')&&!title.hidden&&title.classList.contains('is-fallback')&&title.textContent===el.__folder.title;
+   img.dispatchEvent(new Event('load'));
+   return {missing,recovered:!el.classList.contains('is-art-missing')&&title.hidden};
+  });
+  assert(fallback.missing&&fallback.recovered,'Titre de secours et récupération de la couverture');
+  await page.evaluate(()=>{const card=[...document.querySelectorAll('.nv-card')].find(x=>x.__folder?.titleLogoUrl);window.openPreviewDetail(card.__folder,card.__category);});
+  assert(await page.locator('#preview-detail .nv-detail-logo').count()>0,'Logo distinct dans la fiche détail conservé');
+  await page.evaluate(()=>document.querySelector('#preview-detail .nv-detail-close')?.click());
+  await page.evaluate(()=>window.MaCollectionStudio.open('accueil'));
+  await page.locator('#mc-studio-root [data-action="canvas-open"]').first().click();
+  assert(await page.locator('#mc-studio-root .mc-cinema-art img').count()>0);
+  assert.equal(await page.locator('#mc-studio-root .mc-cinema-art-logo,#mc-studio-root .mc-cinema-art-title').count(),0);
+  assert(await page.locator('#mc-studio-root .mc-cinema-tile-label').count()>0,'Titres séparés sous les cartes');
+  await page.evaluate(()=>window.MaCollectionStudio.open('apercu'));
+  assert.equal(await page.locator('#mc-studio-root .mc-studio-preview-logo').count(),0);
+  assert(await page.locator('#mc-studio-root .mc-studio-preview-art img').count()>0);
+  assert.deepEqual(forbidden,[]);assert.deepEqual(errors,[]);
+  console.log('DOSSIER_ARTWORK_SANS_SUPERPOSITION_OK',size.width+'x'+size.height,JSON.stringify(facts));
+  await context.close();
+ }
+}finally{await browser.close();}

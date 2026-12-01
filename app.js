@@ -1447,6 +1447,21 @@ function highlightMatch(title, query) {
   return safe.replace(re, '<mark>$1</mark>');
 }
 
+// Une affiche complète ne reçoit aucun titre ni logo supplémentaire.
+// Le libellé de secours n'apparaît que si la couverture est absente ou cassée.
+function bindCardArtworkFallback(card, selector) {
+  const img = card.querySelector(selector);
+  const title = card.querySelector('.nv-card-caption');
+  const update = missing => {
+    card.classList.toggle('is-art-missing', missing);
+    if (title) { title.classList.toggle('is-fallback', missing); title.hidden = !missing; }
+  };
+  if (!img || !img.getAttribute('src')) { update(true); return; }
+  img.addEventListener('load', () => update(false));
+  img.addEventListener('error', () => update(true));
+  update(img.complete && img.naturalWidth === 0);
+}
+
 function renderFolderGrid() {
   const canvas = document.getElementById('content-canvas');
   if (!canvas || isGuideActive) return;
@@ -1504,11 +1519,7 @@ function renderFolderGrid() {
         : `<img data-gif="${hoverGif}" class="card-gif-img" alt="" aria-hidden="true">`
       : '';
 
-    // Le logo n'est pas le titre textuel : hideTitle masque uniquement la
-    // légende en texte. Les logos d'origine restent affichés sur chaque carte.
-    const logoOverlayHtml = folder.titleLogoUrl
-      ? `<div class="card-logo-overlay"><img src="${escapeHtml(folder.titleLogoUrl)}" alt="${escapeHtml(folder.title)}" class="card-logo-img" loading="lazy" decoding="async"></div>`
-      : `<h4 class="card-text-title">${highlightMatch(folder.title, query)}</h4>`;
+    // Les logos restent disponibles dans le bandeau, les détails et Ma-Art.
 
     // Badge colour class based on source ratio
     const badgeRatio = sourceStats.total > 0 ? sourceStats.active / sourceStats.total : 0;
@@ -1551,21 +1562,17 @@ function renderFolderGrid() {
 
     card.innerHTML = `
       <div class="card-artwork-wrapper">
-        <img src="${baseImg}" class="card-cover-img" data-translate-alt alt="${folder.title}" loading="lazy">
+        ${baseImg ? `<img src="${escapeHtml(baseImg)}" class="card-cover-img" data-translate-alt alt="${escapeHtml(folder.title)}" loading="lazy" decoding="async">` : ''}
         ${hoverMarkup}
       </div>
       <div class="card-overlay-gradient"></div>
 
       ${controlsHeader}
 
-      ${baseImg ? `<h4 class="card-text-title nv-card-caption">${escapeHtml(folder.title)}</h4>` : (genreCaption(folder) || logoOverlayHtml)}
+      <h4 class="card-text-title nv-card-caption" hidden>${escapeHtml(folder.title)}</h4>
     `;
 
-    // Si une couverture archivée n'est pas disponible, rétablir un titre lisible.
-    card.querySelector('.card-cover-img')?.addEventListener('error', () => {
-      card.classList.add('is-art-missing');
-      card.querySelector('.nv-card-caption')?.classList.add('is-fallback');
-    });
+    bindCardArtworkFallback(card, '.card-cover-img');
     // Hover → update backdrop
     card.addEventListener('mouseleave', () => {
       const video = card.querySelector('video.card-gif-img');
@@ -2188,13 +2195,9 @@ function buildNuvioCard(folder, category, catIdx) {
   card.__category = category;
 
   const imgSrc = localGenreCovers.get(folder.coverImageUrl) || folder.coverImageUrl || '';
-  // Logos archivés Ma-Art : visibles sur les cartes aussi, pas seulement dans
-  // le bandeau. Le titre sert de secours si une image est indisponible.
-  const hasLogo = !!folder.titleLogoUrl;
-  const logoMarkup = hasLogo
-    ? `<img class="nv-card-logo" src="${escapeHtml(folder.titleLogoUrl)}" alt="" loading="lazy" decoding="async">`
-    : '';
-  const titleFallback = `<span class="nv-card-title${imgSrc ? ' nv-card-caption' : ''}"${hasLogo ? ' hidden' : ''}>${escapeHtml(folder.title)}</span>`;
+  // Les couvertures Ma-Art sont des illustrations complètes. Ne pas
+  // dessiner un second logo par-dessus, même pendant le survol.
+  const titleFallback = `<span class="nv-card-title nv-card-caption" hidden>${escapeHtml(folder.title)}</span>`;
   // Focus GIF: plays on hover OR keyboard focus, mirroring the editor cards.
   // The src is attached lazily (on first hover/focus) so we don't fire off
   // hundreds of GIF requests when the preview first opens.
@@ -2223,24 +2226,15 @@ function buildNuvioCard(folder, category, catIdx) {
     </div>`;
 
   card.innerHTML = `
-    <img class="nv-card-img" src="${imgSrc}" data-translate-alt alt="${folder.title}" loading="lazy">
+    ${imgSrc ? `<img class="nv-card-img" src="${escapeHtml(imgSrc)}" data-translate-alt alt="${escapeHtml(folder.title)}" loading="lazy" decoding="async">` : ''}
     ${gifHtml}
     <div class="nv-card-gradient"></div>
     <span class="nv-card-meta" title="${isOn ? stats.active + ' active source' + (stats.active !== 1 ? 's' : '') : ''}">${isOn ? stats.active : ''}</span>
-    ${logoMarkup}
-    ${imgSrc ? titleFallback : (hasLogo ? titleFallback : (genreCaption(folder) || titleFallback))}
+    ${titleFallback}
     ${actionsHtml}
   `;
 
-  card.querySelector('.nv-card-img')?.addEventListener('error', () => {
-    card.classList.add('is-art-missing');
-    card.querySelector('.nv-card-caption')?.classList.add('is-fallback');
-  });
-  card.querySelector('.nv-card-logo')?.addEventListener('error', event => {
-    event.currentTarget.hidden = true;
-    const fallback = card.querySelector('.nv-card-title');
-    if (fallback) { fallback.hidden = false; fallback.classList.add('is-fallback'); }
-  });
+  bindCardArtworkFallback(card, '.nv-card-img');
   card.addEventListener('mouseenter', () => { attachCardGif(card); setCinematicWallpaper(folder); focusPreviewElement(card); });
   card.addEventListener('mouseleave', () => {
     const video = card.querySelector('video.nv-card-gif');

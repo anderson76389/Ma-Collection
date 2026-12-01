@@ -69,16 +69,17 @@ test('Rendu limité par rangée même avec un très grand catalogue',()=>{
 });
 
 
-test('Le Studio affiche les logos et affiches archivés sur Ma-Art, même si hideTitle est activé',()=>{
+test('Le Studio conserve les logos dans le brouillon sans les superposer aux affiches',()=>{
   const draft=fixture(),folder=draft.sections[0].folders[0];
   folder.hideTitle=true;
   folder.artwork.coverImageUrl='https://ma-art.mailpromahe.workers.dev/media/imkaptain.github.io/aabbccddeeff001122334455.webp';
   folder.artwork.titleLogoUrl='https://ma-art-images-static.mailpromahe.workers.dev/media/raw.githubusercontent.com/112233445566778899001122.png';
   const rendered=renderStudioCanvas(draft);
   assert(rendered.includes('src="'+folder.artwork.coverImageUrl+'"'));
-  assert(rendered.includes('class="mc-cinema-art-logo"'));
-  assert(rendered.includes('src="'+folder.artwork.titleLogoUrl+'"'));
-  assert(rendered.includes('mc-cinema-art-title'));
+  assert(!rendered.includes('class="mc-cinema-art-logo"'));
+  assert(!rendered.includes('src="'+folder.artwork.titleLogoUrl+'"'));
+  assert(!rendered.includes('mc-cinema-art-title'));
+  assert(rendered.includes('class="mc-cinema-tile-label"'));
   assert.deepEqual(draft.sections[0].folders[0],folder);
 });
 test('Le Studio refuse un logo issu du vrai domaine Kaptain',()=>{

@@ -56,10 +56,11 @@
   text-shadow:none;white-space:normal;overflow-wrap:anywhere;
   opacity:0;visibility:hidden;pointer-events:none;
 }
-#content-canvas .nv-card:hover .nv-card-caption,
-#content-canvas .nv-card:focus-within .nv-card-caption,
-#content-canvas .folder-card:hover .nv-card-caption,
-#content-canvas .nv-card-caption.is-fallback{opacity:1;visibility:visible}
+#content-canvas :is(.nv-card,.folder-card).is-art-missing .nv-card-caption.is-fallback:not([hidden]){opacity:1;visibility:visible}
+#content-canvas :is(.nv-card,.folder-card) .nv-card-caption[hidden]{display:none!important}
+#content-canvas .nv-card.is-art-missing:is(:hover,.is-focused):has(.nv-card-gif.ready) .nv-card-caption,
+#content-canvas .folder-card.is-art-missing:hover:has(.card-gif-img.ready) .nv-card-caption{visibility:hidden;opacity:0}
+#content-canvas :is(.nv-card,.folder-card):has(.nv-card-caption[hidden]) :is(.nv-card-logo,.card-logo-overlay){display:none!important}
 #content-canvas :is(.nv-card,.folder-card).is-art-missing{background:linear-gradient(135deg,#22183f,#0d1020)}
 #content-canvas :is(.nv-card,.folder-card).is-art-missing :is(.nv-card-img,.card-cover-img){visibility:hidden}
 #content-canvas .nv-card .nv-card-actions{gap:4px;right:7px;top:7px;max-width:calc(100% - 32px)}
