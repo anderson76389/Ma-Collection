@@ -1,4 +1,4 @@
-import {ProfileEditor,validateProfile,profileSummary,profileSources,safeProfileImage,repairUpstreamResources,planProfileUpdate} from './profile-editor-core.mjs';
+import {ProfileEditor,validateProfile,profileSummary,profileSources,safeProfileImage,repairUpstreamResources,planProfileUpdate,planSuiteProfileLayout} from './profile-editor-core.mjs?v=2';
 import {ART_STYLES,makeFolderArt} from './studio-art-generator.mjs';
 import {moveCanvasRow,moveCanvasFolder} from './profile-canvas-core.mjs';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -6,12 +6,13 @@ const copy=x=>JSON.parse(JSON.stringify(x));
 const catalogue=()=>window.collectionData||[];
 let root,editor=new ProfileEditor(),sectionId='',folderId='',query='',notice='',snapshot=null,profiles=[],busy=false,updatePlan=null;
 let returnFocus=null,initialized=false,accountOpen=false,updateOpen=false,refreshSources=false,copyTargetId='';
+let suiteReview=null;
 let canvasOpen=false,canvasDrag=null;const canvasExpanded=new Set();
 const current=()=>editor.section(sectionId),folder=()=>editor.folder(sectionId,folderId);
 function download(name,value){const url=URL.createObjectURL(new Blob([JSON.stringify(value,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 function remember(){try{localStorage.setItem('ma_collection_profile_draft_v1',JSON.stringify({schema:1,rows:editor.rows,savedAt:new Date().toISOString()}));}catch{notice='Le navigateur ne peut pas conserver le brouillon. Télécharge le JSON avant de fermer.';}}
 function choose(){if(!editor.section(sectionId))sectionId=editor.rows[0]?.id||'';if(!editor.folder(sectionId,folderId))folderId=current()?.folders[0]?.id||'';}
-function replace(rows,origin=null){editor=new ProfileEditor(rows);snapshot=origin;sectionId=rows[0]?.id||'';folderId='';choose();updatePlan=null;remember();draw();}
+function replace(rows,origin=null){suiteReview=null;editor=new ProfileEditor(rows);snapshot=origin;sectionId=rows[0]?.id||'';folderId='';choose();updatePlan=null;remember();draw();}
 function checkDiscard(){return !editor.changes()||window.confirm('Remplacer le brouillon non publié ? Télécharge-le d’abord si tu veux le conserver.');}
 function action(label,key,extra=''){return '<button type="button" data-profile-action="'+key+'" '+extra+'>'+esc(label)+'</button>';}
 function opts(rows,selected){return rows.map(c=>'<option value="'+esc(c.id)+'" '+(c.id===selected?'selected':'')+'>'+esc(c.title||c.displayName||'Profil')+'</option>').join('');}
@@ -45,6 +46,7 @@ function draw(){
  const body=root.querySelector('[data-profile-body]');
  const copyTargets=profiles.filter(p=>p.id!==snapshot?.profileId);
  body.innerHTML='<div class="mc-profile-toolbar">'+action('Importer un JSON','file')+action('Charger la sélection Ma-Collection','selection')+action('Restaurer le brouillon local','restore')+action('Télécharger le JSON','export')+action('Annuler','undo',editor.history.length?'':'disabled')+'</div>'+
+ (suiteReview?'<section class="mc-profile-suite-review" aria-label="Vérification du profil"><h3>Vérifier et publier : '+esc(suiteReview.name)+'</h3><p>Profil Kovelyx exact · '+suiteReview.changedArt+' visuels modifiés · '+suiteReview.renamed+' titres renommés · '+suiteReview.removedSections+' rangées et '+suiteReview.removedFolders+' dossiers exclus.</p><p>Les éléments désactivés sont exclus du document publié : sauvegarde JSON obligatoire avant confirmation. Les autres profils et les sources sont conservés. Les paramètres du lecteur restent locaux.</p>'+action('Télécharger la sauvegarde originale','backup-original')+action('Sauvegarder et publier sur ce profil','publish')+'</section>':'')+
  '<input type="file" data-profile-file accept=".json,application/json" hidden>'+
  '<details class="mc-profile-account" '+(accountOpen?'open':'')+'><summary>Charger et modifier mon profil Kovelyx</summary><p>Utilise le compte Kovelyx configuré sur ce site. Aucune connexion à Kaptain.</p>'+action('Compte Kovelyx','account')+action('Actualiser les profils','profiles')+
  '<div class="mc-picker-grid">'+profiles.map(p=>action(p.displayName||p.name||'Profil','load','data-id="'+esc(p.id)+'"')).join('')+'</div>'+action('Publier le brouillon sur le profil chargé','publish',snapshot?'':'disabled')+
@@ -138,7 +140,18 @@ async function handle(button){
   if(action==='restore'){if(!checkDiscard())return;const draft=JSON.parse(localStorage.getItem('ma_collection_profile_draft_v1')||'null');if(draft?.schema!==1)throw Error('Aucun brouillon local.');notice='Brouillon local restauré. Recharge le profil distant avant de le republier.';replace(draft.rows);return;}
   if(action==='profiles'){profiles=[];busy=true;const response=await window.MaCollectionAccount.cloudFetch('/v1/profiles');if(!response.ok)throw Error('Connexion au compte nécessaire.');const data=await response.json();profiles=data.profiles||[];copyTargetId='';notice=profiles.length?'Choisis le profil à organiser.':'Aucun profil disponible.';return;}
   if(action==='load'){if(!checkDiscard())return;const profileId=id;if(!profiles.some(p=>p.id===profileId))throw Error('Choisis un profil.');busy=true;const result=await window.MaCollectionCloudPush.readProfile(profileId);notice='Profil chargé et empreinte vérifiée. Les changements restent dans le brouillon.';replace(result.collections,result);return;}
-  if(action==='publish'){if(!snapshot)throw Error('Charge d’abord le profil distant.');const rows=editor.export();if(!window.confirm('Remplacer les collections du profil chargé par ce brouillon ? Les autres profils restent conservés.'))return;busy=true;const result=await window.MaCollectionCloudPush.writeProfile(snapshot.profileId,rows,snapshot.head);notice='Profil publié et relu intégralement. Ouvre ce même profil dans Kovelyx pour synchroniser.';replace(result.collections,result);return;}
+  if(action==='backup-original'){if(!snapshot)throw Error('Aucune sauvegarde distante disponible.');download('Ma-Collection-Sauvegarde-'+snapshot.profileId+'.json',snapshot.collections);notice='Sauvegarde originale téléchargée.';return;}
+  if(action==='publish'){
+    if(!snapshot)throw Error('Charge d’abord le profil distant.');
+    const rows=editor.export();
+    const profileId=snapshot.profileId,name=suiteReview?.name||profiles.find(p=>p.id===profileId)?.displayName||profiles.find(p=>p.id===profileId)?.name||profileId;
+    download('Ma-Collection-Sauvegarde-Avant-Publication-'+profileId+'.json',snapshot.collections);
+    if(!window.confirm('La sauvegarde originale a été proposée au téléchargement. Publier le brouillon uniquement sur « '+name+' » ? Les dossiers exclus seront retirés de ce profil ; les autres profils restent intacts.')){notice='Publication annulée. Brouillon et sauvegarde conservés.';return;}
+    busy=true;draw();
+    const result=await window.MaCollectionCloudPush.writeProfile(profileId,rows,snapshot.head);
+    notice='Profil publié et relu intégralement. Ouvre ce même profil dans Kovelyx pour synchroniser.';
+    replace(result.collections,result);return;
+  }
   if(action==='copy-profile'){
     if(!snapshot)throw Error('Charge d’abord ton profil source dans le Studio.');
     const targets=profiles.filter(p=>p.id!==snapshot.profileId);
@@ -176,6 +189,7 @@ async function handle(button){
  finally{busy=false;draw();}
 }
 function open({account=false,update=false,profileId=null}={}){
+ suiteReview=null;
  profiles=[];
  if(!root)mount();
  if(!initialized){
@@ -200,4 +214,19 @@ function open({account=false,update=false,profileId=null}={}){
  }
 }
 function close(){if(busy)return;remember();root.hidden=true;returnFocus?.focus?.();}
-window.MaCollectionProfileEditor=Object.freeze({open});
+function openSuiteReview({origin,profile,availableProfiles=[]}={}){
+ if(!origin||typeof origin.profileId!=='string'||profile?.id!=='mcps-cloud-'+origin.profileId)throw Error('Le brouillon ne correspond pas au profil Kovelyx sélectionné.');
+ const plan=planSuiteProfileLayout(origin.collections,profile.rows);
+ if(busy)return false;
+ if(root&&!root.hidden&&!checkDiscard())return false;
+ const next=new ProfileEditor(origin.collections);
+ next.edit(rows=>rows.splice(0,rows.length,...plan.rows));
+ if(!root)mount();
+ initialized=true;returnFocus=document.activeElement;accountOpen=true;updateOpen=false;
+ editor=next;snapshot=copy(origin);profiles=availableProfiles.filter(p=>p&&typeof p.id==='string');
+ suiteReview={name:String(profile.name||'Profil'),removedSections:plan.removedSections,removedFolders:plan.removedFolders,changedArt:plan.changedArt,renamed:plan.renamed};
+ sectionId=editor.rows[0]?.id||'';folderId='';updatePlan=null;choose();
+ notice='Le brouillon du profil exact est prêt. Aucune donnée distante n’a été modifiée.';
+ root.hidden=false;remember();draw();root.querySelector('[data-profile-action="close"]').focus();return true;
+}
+window.MaCollectionProfileEditor=Object.freeze({open,openSuiteReview});

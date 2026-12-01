@@ -1,6 +1,7 @@
 import {SUITE_PAGES,SUITE_PRESETS,profileSuiteStats,suiteProfileChanges,suiteSettingChanges} from './profile-suite-model.mjs';
 const h=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const attr=h;
+const reviewLabel=ctx=>ctx.draft?.id?.startsWith('mcps-cloud-')?'Vérifier et publier sur Kovelyx':'Vérifier et appliquer au site';
 const settingLabels={
   theme:'Thème',autoplay:'Lecture automatique',autoNextAt:'Épisode suivant',
   skipIntro:'Ignorer les introductions',skipRecap:'Ignorer les résumés',
@@ -55,7 +56,7 @@ const appStatus=(ctx,mode='settings')=>{
       '<li><b>'+h(settingLabels[x.key]||x.key)+'</b> : '+h(displayValue(x.from))+' → '+h(displayValue(x.to))+'</li>').join('')+
       (changes.settings.length>4?'<li>… et '+(changes.settings.length-4)+' autre(s)</li>':'')+'</ul>':'')+
     action('save','Enregistrer les modifications','mcps-primary',changes.count?'':'disabled')+
-    (mode==='layout'?action('review-layout','Vérifier et appliquer au site','mcps-small'):'')+
+    (mode==='layout'?action('review-layout',reviewLabel(ctx),'mcps-small'):'')+
     '<small class="mcps-safety">Sauvegarde locale. Rien n’est envoyé à Kovelyx sans action explicite.</small></aside>';
 };
 export function renderSuiteDashboard(ctx){
@@ -135,7 +136,7 @@ export function renderSuiteLayout(ctx){
     '<div class="mcps-layout-toolbar">'+field('artLanguage','Langue des affiches',select('artLanguage',[['fr','Français'],['en','Anglais']],ctx.draft.settings.artLanguage))+
       action('open-original-studio','Atelier d’affiches','mcps-small')+
       action('tidy-layout','Trier les rangées','mcps-small')+
-      action('review-layout','Vérifier et appliquer','mcps-primary')+'</div>'+
+      action('review-layout',reviewLabel(ctx),'mcps-primary')+'</div>'+
     rows.map((r,i)=>{
       const short=r.folders.slice(0,9);
       return '<article class="mcps-layout-row '+(r.enabled?'':'dimmed')+'">'+
@@ -173,7 +174,7 @@ export function renderSuiteQuick(ctx){
       ).join('')+'</section>';
     }).join('')+'</div><div class="mcps-sticky-actions">'+
     '<span>'+suiteProfileChanges(ctx.saved,ctx.draft).layoutChanges+' modifications d’organisation</span>'+
-    action('review-layout','Vérifier et enregistrer','mcps-primary')+'</div>';
+    action('review-layout',reviewLabel(ctx),'mcps-primary')+'</div>';
 }
 export function renderSuiteArtwork(ctx){
   const images=ctx.artVariants||[];
@@ -218,7 +219,7 @@ export function renderSuiteArtwork(ctx){
     action('art-apply-row','Appliquer le style à la rangée','mcps-small',ctx.artBusy||!item.archive||!ctx.vaultStyle(item.archive)?'disabled':'')+
     action('art-use','Utiliser cette affiche','mcps-primary',disabled?'disabled':'')+'</div></div>'+
     '<div class="mcps-sticky-actions"><span>Les vrais visuels et animations restent dans le brouillon local.</span>'+
-    action('review-layout','Vérifier et appliquer au site','mcps-primary',ctx.artBusy?'disabled':'')+'</div></section>';
+    action('review-layout',reviewLabel(ctx),'mcps-primary',ctx.artBusy?'disabled':'')+'</div></section>';
 }
 export function renderSuiteVault(ctx){
   const g=ctx.vault;if(!g)return title('Bibliothèque Ma-Art','Chargement…',true);
@@ -260,7 +261,7 @@ export function renderSuiteVault(ctx){
     '<div class="mcps-vault-grid">'+(cards||'<p>Aucun visuel pour ces filtres.</p>')+'</div>'+
     '<div class="mcps-vault-pager">'+action('vault-prev','← Précédents','mcps-small',g.page===0?'disabled':'')+'<span>Page '+(g.page+1)+' / '+Math.max(1,Math.ceil(g.total/g.pageSize))+'</span>'+
     action('vault-next','48 suivants →','mcps-small',(g.page+1)*g.pageSize>=g.total?'disabled':'')+'</div>'+
-    '<div class="mcps-sticky-actions"><span>Les choix restent dans le profil « '+h(ctx.draft.name)+' » jusqu’à validation.</span>'+action('review-layout','Vérifier et appliquer au site','mcps-primary',ctx.artBusy?'disabled':'')+'</div></section>';
+    '<div class="mcps-sticky-actions"><span>Les choix restent dans le profil « '+h(ctx.draft.name)+' » jusqu’à validation.</span>'+action('review-layout',reviewLabel(ctx),'mcps-primary',ctx.artBusy?'disabled':'')+'</div></section>';
 }
 export function renderSuitePresets(ctx){
   return title('Configuration rapide','Choisis le profil de lecture qui te correspond. Tu verras précisément les réglages avant de les enregistrer.')+

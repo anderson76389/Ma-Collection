@@ -1,7 +1,7 @@
 import {
   SUITE_STORAGE,SUITE_SETTINGS,SUITE_SCHEMA,captureSuiteProfile,validateSuiteProfile,
   sanitizeSuiteState,suiteLocalState,migrateLegacyStudioProfiles,suiteSharePayload,suiteRestoreShared,
-  moveSuiteItem,profileSuiteStats,applySuitePreset,suiteProfileChanges,cleanSuiteArtwork
+  moveSuiteItem,profileSuiteStats,applySuitePreset,suiteProfileChanges,cleanSuiteArtwork,suiteCloudHead,suiteSameHead
 } from './profile-suite-model.mjs';
 import {renderSuiteScreen} from './profile-suite-view.mjs?v=6';
 import {captureDraft} from './studio-avance-core.mjs?v=2';
@@ -25,7 +25,7 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
   let vaultKind='cover',vaultStyleFilter='all',vaultShapeFilter='all',vaultGroup='all',vaultScope='all',vaultQuery='',vaultPage=0,vaultMotionEnabled=true,vaultFavoritesOnly=false;
   let vaultBatchScope='row',vaultJob=0,vaultFavoriteSet=new Set(),vaultCache=null;
   try{vaultFavoriteSet=readArtFavorites(window.localStorage);}catch{}
-  let vaultPreview=null;
+  let vaultPreview=null,reviewRequest=0,reviewBusy=false;
   const rows=()=>draft?.rows||[];
   const currentRow=()=>rows().find(r=>r.id===artRowId)||rows()[0]||null;
   const currentFolder=()=>currentRow()?.folders.find(f=>f.id===artFolderId)||currentRow()?.folders[0]||null;
@@ -139,7 +139,7 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
       cloudProfiles,showLocalProfiles,account:{signedIn:!!status.cloudSignedIn,loading:cloudLoading,
       error:cloudError,email:accountDisplayName(status.cloudEmail)},
       artSearch,artIndex,artRowId:row?.id||'',artRow:row,artFolder:folder,
-      artVariants:screen==='artwork'?looks():[],artIndexState:artIndexState(),artBusy,artAnimate,artReady:suiteArtReady,artInventory:screen==='artwork'?artInventory():[],artPreviewUrl,vaultMotion,vaultStyle,vaultShape,isMotionVideo,coverFor,copyName,copyTarget,wizardStep,streamSamples,streamTestResult,vault:screen==='vault'?galleryData():null};
+      artVariants:screen==='artwork'?looks():[],artIndexState:artIndexState(),artBusy:artBusy||reviewBusy,artAnimate,artReady:suiteArtReady,artInventory:screen==='artwork'?artInventory():[],artPreviewUrl,vaultMotion,vaultStyle,vaultShape,isMotionVideo,coverFor,copyName,copyTarget,wizardStep,streamSamples,streamTestResult,vault:screen==='vault'?galleryData():null};
   }
   async function refreshCloudProfiles(){
     const account=window.MaCollectionAccount;
@@ -179,15 +179,24 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
     cloudLoading=true;cloudError='';render();
     try{
       const snapshot=await window.MaCollectionCloudPush.readProfile(id);
-      const next=makeKovelyxLocalCopy(meta,snapshot);
+      if(snapshot.profileId!==id)throw Error('Profil reçu différent du profil sélectionné.');
+      const head=suiteCloudHead(snapshot.head);if(!head)throw Error('Révision Kovelyx non vérifiable.');
+      let next=makeKovelyxLocalCopy(meta,snapshot);
       const i=store.profiles.findIndex(p=>p.id===next.id);
-      if(i>=0&&JSON.stringify(store.profiles[i].rows)!==JSON.stringify(next.rows)){
-        if(!confirm('Actualiser la copie locale depuis Kovelyx ? Exporte-la d’abord si tu as des changements à conserver.'))return;
+      const prior=store.profiles[i];
+      const sameRevision=prior&&suiteSameHead(store.cloudHeads?.[next.id],head);
+      if(sameRevision){
+        // Réouverture : conserver exactement le travail non encore publié.
+        next=copy(prior);
+      }else if(prior){
+        if(!confirm('La version distante a changé ou n’a pas encore de révision locale. Recharger ce profil ? Une copie de ton brouillon local sera conservée dans les sauvegardes.'))return;
+        next.settings=copy(prior.settings);
       }
       if(i<0&&store.profiles.length>=12)
         throw Error('Douze profils locaux maximum. Exporte un ancien profil avant d’en ajouter.');
       const original=copy(store),beforeSaved=copy(saved),beforeDraft=copy(draft);
-      if(i<0)store.profiles.push(next);else store.profiles[i]=next;
+      if(i<0)store.profiles.push(next);else {if(!sameRevision){store.backups.unshift(copy(prior));store.backups=store.backups.slice(0,8);}store.profiles[i]=next;}
+      store.cloudHeads=store.cloudHeads||{};store.cloudHeads[next.id]=head;
       store.activeId=next.id;
       if(!persist()){
         store=original;saved=beforeSaved;draft=beforeDraft;
@@ -251,7 +260,7 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
     root.classList.toggle('mcps-artwork-active',['artwork','vault'].includes(screen));
   }
   function navigate(next,clear=false){
-    closeVaultPreview();
+    closeVaultPreview();reviewRequest++;reviewBusy=false;
     if(screen==='vault'&&next!==screen){vaultJob++;artBusy=false;}
     if(clear)stack=[];else if(screen!==next)stack.push(screen);
     screen=next;notice='';search='';artSearch='';
@@ -272,7 +281,7 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
     dirty=false;copyName=p.name+' (copie)';navigate('dashboard',true);
   }
   function open(page='profiles'){
-    vaultJob++;artBusy=false;
+    vaultJob++;reviewRequest++;reviewBusy=false;artBusy=false;
     if(!store)load();if(!root)mount();
     opener=document.activeElement;root.hidden=false;screen='profiles';stack=[];notice='';showLocalProfiles=false;
     navigate(page,true);
@@ -291,7 +300,7 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
     if(!root||root.hidden)return;
     if(vaultPreview?.open){closeVaultPreview();return;}
     if(dirty&&!confirm('Quitter sans enregistrer les changements ?'))return;
-    vaultJob++;artBusy=false;root.hidden=true;document.removeEventListener('keydown',keydown,true);
+    vaultJob++;reviewRequest++;reviewBusy=false;artBusy=false;root.hidden=true;document.removeEventListener('keydown',keydown,true);
     opener?.focus?.();opener=null;
   }
   function keydown(e){
@@ -417,10 +426,30 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
     else if(mode==='wizard')window.startCustomize?.();
     else if(mode==='posters')window.MaCollectionImportStudio?.open('kovelyx');
   }
-  function review(){
+  async function review(){
+    if(reviewBusy)return;
+    if(dirty&&!save())return;
+    if(draft.id.startsWith('mcps-cloud-')){
+      const profileId=draft.id.slice('mcps-cloud-'.length),head=store.cloudHeads?.[draft.id];
+      if(!head)return flash('Ouvre d’abord ce profil depuis ton compte Kovelyx pour vérifier sa révision. Ton brouillon reste sauvegardé.');
+      if(!window.MaCollectionAccount?.status?.().cloudSignedIn)return flash('Reconnecte ton compte Kovelyx avant de vérifier ce profil.');
+      if(typeof window.MaCollectionCloudPush?.readProfile!=='function'||typeof window.MaCollectionProfileEditor?.openSuiteReview!=='function')
+        return flash('Le transfert sécurisé vers le profil Kovelyx est indisponible. Ton brouillon est conservé.');
+      const request=++reviewRequest,target=draft;
+      reviewBusy=true;notice='Vérification de la révision du profil '+draft.name+'…';render();
+      try{
+        const remote=await window.MaCollectionCloudPush.readProfile(profileId);
+        if(request!==reviewRequest||root.hidden||target!==draft)return;
+        if(remote.profileId!==profileId||!suiteSameHead(head,suiteCloudHead(remote.head)))
+          throw Error('Ce profil a changé depuis son chargement. Ton brouillon est sauvegardé : retourne dans Profils pour actualiser la copie avec sauvegarde.');
+        const opened=window.MaCollectionProfileEditor.openSuiteReview({origin:remote,profile:copy(draft),availableProfiles:copy(cloudProfiles)});
+        if(opened){root.hidden=true;document.removeEventListener('keydown',keydown,true);}
+      }catch(e){if(request===reviewRequest)notice=e.message;}
+      finally{if(request===reviewRequest){reviewBusy=false;if(!root.hidden)render();}}
+      return;
+    }
     if(typeof window.MaCollectionStudio?.reviewExternalLayout!=='function')
       return flash('Le pont vers les rangées réelles est indisponible. Exporte un JSON.');
-    if(dirty&&!save())return;
     const changes=copy(rows());
     root.hidden=true;document.removeEventListener('keydown',keydown,true);
     window.MaCollectionStudio.reviewExternalLayout({rows:changes});
@@ -460,7 +489,7 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
       return;
     }
     const action=button.dataset.suiteAction,id=button.dataset.id||'';
-    if(!action||artBusy&&['art-use','art-apply-row','review-layout','save','vault-pick','vault-batch','vault-zip','vault-host'].includes(action))return;
+    if(!action||(artBusy||reviewBusy)&&['art-use','art-apply-row','review-layout','save','vault-pick','vault-batch','vault-zip','vault-host'].includes(action))return;
     switch(action){
       case 'save':save();break;
       case 'new-profile':{

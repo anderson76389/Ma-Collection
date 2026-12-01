@@ -133,10 +133,10 @@ try{
      };
      window.MaCollectionAccount.cloudLogout=async()=>{window.__qaCloudSigned=false;};
      window.MaCollectionCloudPush={...window.MaCollectionCloudPush,readProfile:async id=>({
-       profileId:id,head:{revision:2},collections:[
+       profileId:id,head:{revision:window.__qaCloudRevision||2,sha256:'a'.repeat(64)},collections:[
          {id:'film',title:'Films',folders:[
-           {id:'action',title:'Action',sources:[{id:'one',provider:'tmdb'}]},
-           {id:'horror',title:'Horreur',sources:[{id:'two',provider:'tmdb'}]}
+           {id:'action',title:'Action',sources:[{id:'one',provider:'tmdb',tmdbSourceType:'LIST',tmdbId:123}]},
+           {id:'horror',title:'Horreur',sources:[{id:'two',provider:'tmdb',tmdbSourceType:'LIST',tmdbId:124}]}
          ]}
        ]
      })};
@@ -172,6 +172,23 @@ try{
    await root.locator('[data-suite-action="show-local"]').click();
    assert(await root.locator('[aria-label="Profils locaux"]').isVisible(),
      'Les anciens profils restent disponibles');
+ });
+ await run('revue Kovelyx : profil exact, conflit de révision et aucun envoi prématuré',async()=>{
+   await page.evaluate(()=>window.MaCollectionProfileSuite.open('layout'));
+   const original=await page.evaluate(()=>JSON.stringify(window.collectionData));
+   await page.evaluate(()=>{window.__qaCloudRevision=3;});
+   await root.locator('.mcps-layout-toolbar [data-suite-action="review-layout"]').click();
+   await page.waitForFunction(()=>document.querySelector('#mc-profile-suite [data-suite-status]')?.textContent.includes('a changé'));
+   assert(await root.isVisible());
+   assert.equal(await page.evaluate(()=>JSON.stringify(window.collectionData)),original);
+   await page.evaluate(()=>{window.__qaCloudRevision=2;});
+   await root.locator('.mcps-layout-toolbar [data-suite-action="review-layout"]').click();
+   const editor=page.locator('#mc-profile-editor');
+   await editor.locator('.mc-profile-suite-review').waitFor();
+   assert(await root.isHidden());
+   assert((await editor.locator('.mc-profile-suite-review').innerText()).includes('MAHÉ'));
+   assert.equal(await page.evaluate(()=>JSON.stringify(window.collectionData)),original);
+   await editor.locator('[data-profile-action="close"]').click();
  });
  await run('sélecteur mobile sans débordement ni fausses statistiques',async()=>{
    await page.setViewportSize({width:390,height:844});
