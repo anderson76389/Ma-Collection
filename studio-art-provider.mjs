@@ -1,5 +1,5 @@
 // Catalogue partagé par les deux éditeurs. Aucun appel vers le site source.
-import {ART_HOSTS,archivedUrl,isArchivedSelection,isMotionVideo,archivedChoices,vaultStyle,vaultShape,vaultMotion} from './studio-archived-art.mjs?v=5';
+import {ART_HOSTS,archivedUrl,isArchivedSelection,isMotionVideo,archivedChoices,vaultStyle,vaultShape,vaultMotion,vaultRelated} from './studio-archived-art.mjs?v=6';
 const KINDS=new Set(['cover','animation','logo','backdrop']);
 const MAX_ITEMS=20000;
 const clean=(value,max=160)=>typeof value==='string'?value.trim().slice(0,max):'';
@@ -120,8 +120,7 @@ export async function resolveArt(entry,probe=probeMedia){
   try{return await promise;}finally{checking.delete(path);}
 }
 export function relatedArt(cover,inventory,kind){
-  if(!cover?.pair)return null;
-  return inventory.find(x=>x.kind===kind&&x.pair===cover.pair&&x.key===cover.key&&x.group===cover.group)||null;
+  return vaultRelated(cover,inventory,kind);
 }
 export function folderArtChoices(inventory,folder,baseline={},group=''){
   const choices=archivedChoices(inventory,{...folder,label:folder?.label||folder?.name||folder?.title},baseline,'cover');

@@ -27,10 +27,11 @@ try{
     const before=await page.evaluate(()=>JSON.stringify(window.collectionData));
     await page.evaluate(()=>window.MaCollectionStudio.open('logos-ma-art'));
     const studio=page.locator('#mc-studio-root');
+    await studio.locator('.mc-studio-logos-heading[data-art-ready="true"]').waitFor({timeout:60000});
     await studio.locator('.mc-studio-logo-card').first().waitFor();
     assert.equal(await studio.locator('[data-tab="logos-ma-art"]').getAttribute('aria-selected'),'true');
     assert.equal(await studio.locator('.mc-studio-logo-card').count(),72);
-    assert.match(await studio.locator('.mc-studio-logos-heading').textContent(),/976 logos/);
+    assert.match(await studio.locator('.mc-studio-logos-heading').textContent(),/1462 logos/);
     const area=await studio.evaluate(node=>{
       const wrap=node.querySelector('.mc-studio-content');
       const gallery=node.querySelector('.mc-studio-logo-gallery');
@@ -50,8 +51,13 @@ try{
     assert(!area.outOfBounds,'Débordement des cartes à '+viewport.width+' : '+JSON.stringify(area));
     assert(area.panelWidth<=viewport.width+1,'Panneau trop large à '+viewport.width);
     assert(area.contentScrollWidth<=area.contentClientWidth+3,'Contenu horizontalement débordant : '+JSON.stringify(area));
-    assert(area.minimumTap>=42,'Bouton trop petit pour le tactile');
+    assert(area.minimumTap>=44,'Bouton trop petit pour le tactile : '+JSON.stringify(area));
     if(viewport.width<=768) assert.equal(area.columnCount,2,'Deux colonnes prévues sur mobile/tablette');
+    const firstPath=await studio.locator('[data-action="maart-logo-use"]').first().getAttribute('data-path');
+    await studio.locator('[data-action="maart-logo-next"]').click();
+    assert.notEqual(await studio.locator('[data-action="maart-logo-use"]').first().getAttribute('data-path'),firstPath);
+    await studio.locator('[data-action="maart-logo-prev"]').click();
+    assert.equal(await studio.locator('[data-action="maart-logo-use"]').first().getAttribute('data-path'),firstPath);
     const search=studio.locator('[data-logo-search]');
     await search.fill('ZENDAYA');
     assert((await studio.locator('.mc-studio-logo-card').count())>=1,'Recherche des logos accent-insensible absente');

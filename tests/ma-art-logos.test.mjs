@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import {runInNewContext} from 'node:vm';
 import {
   MA_ART_LOGO_BASE, validMaArtLogoPath, logoUrl,
-  enrichMaArtLogos, searchMaArtLogos, applyMaArtLogo
+  enrichMaArtLogos, searchMaArtLogos, applyMaArtLogo, mergeMaArtLogoInventory
 } from '../studio-ma-art-logos.mjs';
 
 const inventorySource=readFileSync(new URL('../collections/ma-art-logos.js',import.meta.url),'utf8');
@@ -59,4 +59,18 @@ test('la bibliothèque retrouve le nom du dossier depuis la collection actuelle'
   assert.equal(selected.label,'Mon titre personnalisé');
   assert.equal(selected.group,'Mes collections');
   assert.equal(selected.category,'Mes genres');
+});
+
+test('réunit sans doublon les logos historiques et les nouvelles variantes, avec pagination',()=>{
+  const newPath='media/art.example/123456789012345678901234.png';
+  const rows=mergeMaArtLogoInventory(inventory,[{...inventory[0],kind:'logo'},{
+    path:newPath,kind:'logo',key:'Netflix',label:'Ghost',group:'streaming-services',aliases:['N rouge']
+  },{path:'../private.png',kind:'logo'},{path:'media/art.example/123456789012345678901235.png',kind:'cover'}]);
+  assert.equal(rows.length,977);
+  const items=enrichMaArtLogos(rows);
+  assert(searchMaArtLogos(items,'Netflix Ghost').results.some(x=>x.path===newPath));
+  assert(searchMaArtLogos(items,'N rouge').results.some(x=>x.path===newPath));
+  const a=searchMaArtLogos(items,'',{limit:72}),b=searchMaArtLogos(items,'',{limit:72,offset:72});
+  assert(a.hasNext);assert.equal(b.offset,72);assert.equal(b.results.length,72);
+  assert(!b.results.some(x=>a.results.some(y=>x.path===y.path)));
 });

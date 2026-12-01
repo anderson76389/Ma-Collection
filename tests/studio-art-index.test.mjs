@@ -2,6 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {loadBundledArtIndex,folderArtChoices} from '../studio-art-provider.mjs';
+import {mergeMaArtLogoInventory} from '../studio-ma-art-logos.mjs';
+import {runInNewContext} from 'node:vm';
 import {vaultStyle,vaultMotion} from '../studio-archived-art.mjs';
 const root=new URL('../collections/art-index/',import.meta.url);
 const fetcher=async url=>{
@@ -13,6 +15,11 @@ test('charge les 10443 entrées Ma-Art archivées sans aucun serveur tiers',asyn
  assert.equal(items.length,10443);assert.equal(new Set(items.map(x=>x.path)).size,10443);
  const counts=Object.fromEntries(['cover','animation','backdrop','logo'].map(k=>[k,items.filter(x=>x.kind===k).length]));
  assert.deepEqual(counts,{cover:4597,animation:4378,backdrop:982,logo:486});
+ const scope={window:{}};
+ runInNewContext(await readFile(new URL('../collections/ma-art-logos.js',import.meta.url),'utf8'),scope);
+ const logos=mergeMaArtLogoInventory(scope.window.MA_ART_LOGOS,items);
+ assert.equal(logos.length,1462);
+ assert.equal(new Set(logos.map(x=>x.path)).size,1462);
  assert(items.every(x=>!JSON.stringify(x).includes('https://')));
  const netflix=folderArtChoices(items,{label:'Netflix'}, {},'streaming-services');
  assert(netflix.length>=10);

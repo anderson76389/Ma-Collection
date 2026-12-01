@@ -237,3 +237,15 @@ html[data-theme="light"] #mc-studio-root .mc-art-picker-pagination button{color:
  #mc-studio-root .mc-vault-lightbox{padding:8px}
 }
 html[data-theme="light"] #mc-studio-root .mc-vault-filters input{background:#faf7ff;color:#251641}
+
+/* La dernière feuille est prioritaire sur les anciens styles des boutons. */
+#mc-studio-root .mc-studio-workspace .mc-studio-logos .mc-studio-logo-card button{min-height:44px;height:auto;flex-shrink:0;touch-action:manipulation}
+#mc-studio-root .mc-vault-filters select{box-sizing:border-box;width:100%;min-width:0;min-height:44px;border:1px solid var(--kv-border);border-radius:9px;padding:8px 12px;background:var(--bg-elevated,#191627);color:var(--text-primary,#f3eaff);font:inherit}
+#mc-studio-root .mc-vault-card-actions [data-action="archive-favorite"]{background:transparent;color:var(--text-primary,#f3eaff);min-height:44px}
+#mc-studio-root .mc-vault-card-actions [data-action="archive-favorite"][aria-pressed="true"]{background:var(--kv-tint,rgba(134,86,244,.2));color:var(--text-primary,#f3eaff);border-color:var(--kv-brand,#8656f4)}
+#mc-studio-root .mc-studio-logos .mc-archive-pages{padding:10px 0}
+#mc-studio-root .mc-studio-logos .mc-archive-pages button{min-height:44px;min-width:90px}
+@media(max-width:800px){
+ #mc-studio-root .mc-studio-workspace .mc-studio-logos .mc-studio-logo-card button{min-height:46px}
+ #mc-studio-root .mc-vault-filters select{font-size:16px}
+}
