@@ -535,6 +535,18 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
             // Aucun URL refusé ne doit empêcher la mise à jour des rangées.
           }
         }
+        // Un logo, un fond ou une animation choisis séparément ne remplacent
+        // jamais les autres champs d'illustration ni les sources du dossier.
+        if(folder.artPatch&&typeof folder.artPatch==='object'){
+          for(const field of ['titleLogoUrl','heroBackdropUrl','focusGifUrl']){
+            if(!Object.prototype.hasOwnProperty.call(folder.artPatch,field))continue;
+            try{
+              const url=assetUrl(folder.artPatch[field]);if(!url)continue;
+              existing.artwork[field]=url;artTouched++;
+              if(field==='focusGifUrl')existing.focusGifEnabled=true;
+            }catch{}
+          }
+        }
       }
       for(const folder of sec.folders)if(!used.has(folder.id))ordered.push(folder);
       sec.folders=ordered;

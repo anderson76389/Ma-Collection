@@ -144,3 +144,13 @@ test('accepte les copies Ma-Art mais pas leurs domaines sources',()=>{
   const restored=validateSuiteProfile(p).rows[0].folders[0];
   assert.equal(restored.cover,cover);assert.equal(restored.artPack.focusGifUrl,animation);assert.equal(restored.artPack.focusGifEnabled,true);
 });
+
+test('patch visuel ciblé, valide et détecté dans le profil',()=>{
+  const before=fixture();
+  const after=JSON.parse(JSON.stringify(before));
+  after.rows[0].folders[0].artPatch={titleLogoUrl:'https://example.org/logo.png',heroBackdropUrl:'https://kaptain.stream/a.png',unknown:'https://example.org/x.png'};
+  const valid=validateSuiteProfile(after);
+  assert.equal(valid.rows[0].folders[0].cover,before.rows[0].folders[0].cover);
+  assert.deepEqual(valid.rows[0].folders[0].artPatch,{titleLogoUrl:'https://example.org/logo.png'});
+  assert.equal(suiteProfileChanges(before,valid).layoutChanges,1);
+});

@@ -125,6 +125,15 @@ function sanitizeSuiteArtPack(pack){
     hideTitle:pack.hideTitle===true,focusGifEnabled:pack.focusGifEnabled===true&&!!cleanCover(pack.focusGifUrl)
   };
 }
+export function sanitizeSuiteArtPatch(input){
+  const out={};
+  if(!input||typeof input!=='object')return out;
+  for(const field of ['titleLogoUrl','heroBackdropUrl','focusGifUrl']){
+    if(!Object.prototype.hasOwnProperty.call(input,field))continue;
+    const value=cleanSuiteArtwork(input[field]);if(value)out[field]=value;
+  }
+  return out;
+}
 export function validateSuiteProfile(input){
   if(!input||typeof input!=='object'||input.schema!==SUITE_SCHEMA)
     throw Error('Ce fichier ne contient pas un profil Ma-Collection compatible.');
@@ -143,6 +152,7 @@ export function validateSuiteProfile(input){
         return {id:folderId,name:safeString(f.name,85)||'Dossier',enabled:f.enabled!==false,
           cover:cleanCover(f.cover),
           ...(f.artPack&&typeof f.artPack==='object'?{artPack:sanitizeSuiteArtPack(f.artPack)}:{}),
+          ...(f.artPatch&&typeof f.artPatch==='object'?{artPatch:sanitizeSuiteArtPatch(f.artPatch)}:{}),
           sourceCount:Math.max(0,Math.min(1000,Math.trunc(Number(f.sourceCount)||0)))};
       })
     };
@@ -179,7 +189,7 @@ export function suiteProfileChanges(original,modified){
     const byFolder=new Map(previous.folders.map(f=>[f.id,f]));
     for(const f of row.folders){
       const old=byFolder.get(f.id);
-      if(!old||old.name!==f.name||old.enabled!==f.enabled||old.cover!==f.cover||JSON.stringify(old.artPack||null)!==JSON.stringify(f.artPack||null))layoutChanges++;
+      if(!old||old.name!==f.name||old.enabled!==f.enabled||old.cover!==f.cover||JSON.stringify(old.artPack||null)!==JSON.stringify(f.artPack||null)||JSON.stringify(old.artPatch||null)!==JSON.stringify(f.artPatch||null))layoutChanges++;
     }
   }
   return {settings,layoutChanges,count:settings.length+layoutChanges};
