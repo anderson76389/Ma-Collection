@@ -224,40 +224,56 @@ export function renderSuiteArtwork(ctx){
 export function renderSuiteVault(ctx){
   const g=ctx.vault;if(!g)return title('Bibliothèque Ma-Art','Chargement…',true);
   const target=ctx.artFolder,selectOptions=(pairs,value)=>pairs.map(([id,label])=>'<option value="'+attr(id)+'" '+(id===value?'selected':'')+'>'+h(label)+'</option>').join('');
-  const tabs=[['cover','Affiches'],['backdrop','Fonds'],['logo','Logos'],['animation','Animations']].map(([id,label])=>action('vault-kind',label,'mcps-small','data-id="'+id+'" aria-pressed="'+(g.kind===id)+'"')).join('');
-  const styles=g.styles.map(([id,label,count])=>action('vault-style',label+' '+count,'mcps-small','data-id="'+attr(id)+'" aria-pressed="'+(g.style===id)+'"')).join('');
-  const shapes=[['all','Tous'],['landscape','16:9'],['poster','2:3']].map(([id,label])=>action('vault-shape',label,'mcps-small','data-id="'+id+'" aria-pressed="'+(g.shape===id)+'"')).join('');
-  const disabled=ctx.artBusy||!target?'disabled':'';
+  const colors={'all':'#ad8df4','kaptain':'#b18afc','kaptain_v1':'#f59e0b','ghost-v2':'#cbd5e1','echo':'#a5b4fc','cinema':'#fca5a5','aurora':'#6ee7b7','nocturne':'#a5b4fc','obsidian-v2':'#94a3b8','concrete':'#a8a29e','tonal':'#fda4af','ivory':'#fde68a','poster-hd':'#e2e8f0','studio':'#ad8df4'};
+  const color=id=>colors[id]||'#b6a1e2';
+  const styleLabel=id=>g.styles.find(x=>x[0]===id)?.[1]||'Ma-Art';
+  const tabs=[['cover','Affiches'],['backdrop','Fonds'],['logo','Logos'],['animation','Animations']].map(([id,label])=>action('vault-kind',label,'mcps-vault-kind','data-id="'+id+'" aria-pressed="'+(g.kind===id)+'"')).join('');
+  const styles=g.styles.map(([id,label,count])=>'<button type="button" class="mcps-vault-style-tab" data-suite-action="vault-style" data-id="'+attr(id)+'" aria-pressed="'+(g.style===id)+'"><i aria-hidden="true" style="--style-dot:'+color(id)+'"></i><span>'+h(label)+'</span><small>'+count+'</small></button>').join('');
+  const shapes=[['all','Tous'],['landscape','16:9'],['poster','2:3']].map(([id,label])=>action('vault-shape',label,'mcps-vault-shape','data-id="'+id+'" aria-pressed="'+(g.shape===id)+'"')).join('');
+  const zoom='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5M7.5 10.5h6M10.5 7.5v6"/></svg>';
+  const magnifier='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>';
   const cards=g.entries.map(x=>{
     const url=ctx.artPreviewUrl(x.path),shape=ctx.vaultShape(x),media=ctx.isMotionVideo(url)?
-      '<video src="'+attr(url)+'" data-suite-art-path="'+attr(x.path)+'" controls muted playsinline preload="none"></video>':
-      '<img src="'+attr(url)+'" data-suite-art-path="'+attr(x.path)+'" loading="lazy" decoding="async" alt="'+attr(x.label)+'">';
-    const style=ctx.vaultStyle(x),motion=x.kind==='cover'&&ctx.vaultMotion(x,g.inventory);
+      '<video class="mcps-vault-base" src="'+attr(url)+'" data-suite-art-path="'+attr(x.path)+'" controls muted playsinline preload="none"></video>':
+      '<img class="mcps-vault-base" src="'+attr(url)+'" data-suite-art-path="'+attr(x.path)+'" loading="lazy" decoding="async" alt="'+attr(x.key||x.label)+'">';
+    const style=ctx.vaultStyle(x),motion=x.kind==='cover'&&ctx.vaultMotion(x,g.inventory),matches=g.matched.get(x.path)||[];
+    const variants=g.variants.get(JSON.stringify([x.group,ctx.artKey(x.key)]))||new Set();
+    const exact=matches.find(m=>m.rowId===ctx.artRow?.id&&m.folderId===target?.id);
+    const destination=exact|| (matches.length===1?matches[0]:null);
+    const enabled=!ctx.artBusy&&!!(destination||target);
     const extra=' data-id="'+attr(x.path)+'" ';
-    return '<article class="mcps-vault-card"><div class="mcps-vault-preview" data-vault-shape="'+attr(shape)+'" data-kind="'+attr(x.kind)+'">'+media+'</div>'+
-      '<div class="mcps-vault-info"><strong>'+h(x.key||x.label)+'</strong><small>'+h([x.label,shape==='poster'?'2:3':shape==='landscape'?'16:9':'',motion?'Animation disponible':''].filter(Boolean).join(' · '))+'</small></div>'+
-      '<div class="mcps-vault-card-actions">'+action('vault-favorite',g.favorites.has(x.path)?'★':'☆','mcps-small',extra+' aria-label="'+(g.favorites.has(x.path)?'Retirer des favoris':'Ajouter aux favoris')+'" aria-pressed="'+g.favorites.has(x.path)+'"')+
-      action('vault-preview','Plein écran','mcps-small',extra+' aria-label="Agrandir '+attr(x.key)+'"')+
-      action('vault-pick','Changer le visuel','mcps-primary',extra+disabled)+
-      action('vault-host','Mon hébergeur','mcps-small',extra+disabled)+
-      (x.kind==='cover'&&style?action('vault-batch','Appliquer le style en lot','mcps-small',extra+disabled):'')+'</div></article>';
+    const titleText=String(x.key||x.label).replace(/(^|\s)\p{L}/gu,s=>s.toLocaleUpperCase('fr'));
+    return '<article class="mcps-vault-card '+(shape==='poster'?'is-poster ':'')+(matches.length?'in-profile':'')+'">'+
+      '<div class="mcps-vault-preview" data-vault-shape="'+attr(shape)+'" data-kind="'+attr(x.kind)+'"'+(motion&&g.motion?' data-vault-motion-path="'+attr(motion.path)+'"':'')+'>'+media+
+      (style?'<span class="mcps-vault-badge" style="--style-dot:'+color(style)+'">'+h(styleLabel(style))+'</span>':'')+
+      (matches.length?'<span class="mcps-vault-in-profile">Dans le profil</span>':'')+
+      '<button class="mcps-vault-zoom" type="button" data-suite-action="vault-preview" '+extra+' aria-label="Agrandir '+attr(titleText)+'" title="Plein écran">'+zoom+'</button>'+
+      '<button class="mcps-vault-star" type="button" data-suite-action="vault-favorite" '+extra+' aria-label="'+(g.favorites.has(x.path)?'Retirer des favoris':'Ajouter aux favoris')+'" aria-pressed="'+g.favorites.has(x.path)+'" title="Favori">'+(g.favorites.has(x.path)?'★':'☆')+'</button></div>'+
+      '<div class="mcps-vault-card-body"><div class="mcps-vault-info"><div class="mcps-vault-name"><strong title="'+attr(titleText)+'">'+h(titleText)+'</strong><span class="mcps-vault-variants" title="'+variants.size+' styles disponibles">'+[...variants].map(id=>'<i style="--style-dot:'+color(id)+'" class="'+(id===style?'current':'')+'" title="'+attr(styleLabel(id))+'"></i>').join('')+'</span></div>'+
+      '<small>'+h([ctx.vaultGroupLabel(x.group),motion?'Animé':'',shape==='poster'?'2:3':shape==='landscape'?'16:9':''].filter(Boolean).join(' · '))+'</small></div>'+
+      '<div class="mcps-vault-card-actions">'+action('vault-pick',x.kind==='cover'?'Changer de style':'Utiliser','mcps-primary',extra+' title="'+attr(destination?'Appliquer à '+destination.name:target?'Appliquer à '+target.name:'Choisir un dossier')+'" '+(enabled?'':'disabled'))+'</div></div></article>';
   }).join('');
   const status=ctx.artIndexState?.state;
+  const batchOptions=g.styles.filter(([id])=>id!=='all').map(([id,label])=>[id,label]);
   return '<section class="mcps-artwork mcps-vault"><header class="mcps-vault-head"><div><h1>Bibliothèque d’illustrations</h1><p>Ma-Art · '+h(ctx.draft.name)+' · '+h(target?.name||'Choisir un dossier')+'</p></div><div class="mcps-vault-head-actions">'+
-    go('artwork','← Garde-robe du dossier','mcps-small')+
-    action('vault-zip','Télécharger le ZIP de cette page','mcps-small',ctx.artBusy||!g.entries.length?'disabled':'')+
-    action('art-refresh','Actualiser Ma-Art','mcps-small',ctx.artBusy?'disabled':'')+(ctx.artBusy?action('vault-cancel','Annuler l’opération','mcps-small'):'')+'</div></header>'+
-    '<div class="mcps-vault-controls"><div class="mcps-vault-target"><label>Rangée<select data-suite-vault-row>'+selectOptions(ctx.draft.rows.map(r=>[r.id,r.name]),ctx.artRowId)+'</select></label>'+
+    go('artwork','← Mes dossiers','mcps-small')+action('vault-motion',g.motion?'Animations activées':'Animations désactivées','mcps-small','aria-pressed="'+g.motion+'"')+
+    action('art-refresh','Actualiser','mcps-small',ctx.artBusy?'disabled':'')+(ctx.artBusy?action('vault-cancel','Annuler l’opération','mcps-small'):'')+'</div></header>'+
+    '<div class="mcps-vault-controls"><div class="mcps-vault-tabs">'+tabs+action('vault-favorites','Favoris ('+g.favorites.size+')','mcps-vault-kind','aria-pressed="'+g.favoritesOnly+'"')+'</div>'+
+    '<div class="mcps-vault-top-bar"><div class="mcps-vault-styles" aria-label="Styles">'+styles+'</div><div class="mcps-vault-top-actions">'+
+    action('vault-collection-only','Dossiers de ma collection','mcps-small','aria-pressed="'+(g.scope==='collection')+'"')+
+    '<span class="mcps-vault-count" role="status">'+g.total+' visuel(s) · '+(status==='loading'?'Chargement de l’index…':status==='ready'?'Index Ma-Art disponible':'Inventaire local partiel')+'</span></div></div>'+
+    '<div class="mcps-vault-filters"><label class="mcps-vault-search-box"><span class="mcps-vault-search-icon">'+magnifier+'</span><input type="search" aria-label="Rechercher une illustration" data-suite-vault-query value="'+attr(g.query)+'" placeholder="Rechercher une illustration…"></label>'+
+    '<label class="mcps-vault-filter-category"><select aria-label="Catégorie" data-suite-vault-group>'+selectOptions([['all','Toutes les catégories'],...g.groups],g.group)+'</select></label>'+
+    '<div class="mcps-vault-shapes" aria-label="Formats">'+shapes+'</div></div>'+
+    '<details class="mcps-vault-options"><summary>Dossier cible et changement de style en lot</summary><div class="mcps-vault-target"><label>Rangée<select data-suite-vault-row>'+selectOptions(ctx.draft.rows.map(r=>[r.id,r.name]),ctx.artRowId)+'</select></label>'+
     '<label>Dossier cible<select data-suite-vault-folder>'+selectOptions((ctx.artRow?.folders||[]).map(f=>[f.id,f.name]),target?.id)+'</select></label>'+
     '<label>Affiches à parcourir<select data-suite-vault-scope>'+selectOptions([['all','Toute la bibliothèque'],['folder','Ce dossier uniquement'],['collection','Dossiers actifs de ma collection']],g.scope)+'</select></label>'+
-    '<label>Changement de style en lot<select data-suite-vault-batch>'+selectOptions([['row','Rangée sélectionnée'],['collection','Tous les dossiers actifs du profil']],g.batchScope)+'</select></label></div>'+
-    '<div class="mcps-vault-tabs">'+tabs+action('vault-motion',g.motion?'Animations : activées':'Animations : désactivées','mcps-small','aria-pressed="'+g.motion+'"')+
-    action('vault-favorites','Favoris ('+g.favorites.size+')','mcps-small','aria-pressed="'+g.favoritesOnly+'"')+'</div>'+
-    '<div class="mcps-vault-styles" aria-label="Styles">'+styles+'</div><div class="mcps-vault-filters">'+
-    '<label>Rechercher<input type="search" data-suite-vault-query value="'+attr(g.query)+'" placeholder="Netflix, acteur, style…"></label>'+
-    '<label>Catégorie<select data-suite-vault-group>'+selectOptions([['all','Toutes les catégories'],...g.groups],g.group)+'</select></label>'+
-    '<div class="mcps-vault-shapes" aria-label="Formats">'+shapes+'</div></div></div>'+
-    '<p class="mcps-vault-count" role="status">'+g.total+' visuel(s) · '+(g.total?g.page*g.pageSize+1:0)+'–'+Math.min(g.total,(g.page+1)*g.pageSize)+' · '+(status==='loading'?'Chargement de l’index…':status==='ready'?'Index Ma-Art disponible':'Inventaire local partiel')+'</p>'+
+    '<label>Appliquer à<select data-suite-vault-batch>'+selectOptions([['row','Rangée sélectionnée'],['collection','Tous les dossiers actifs du profil']],g.batchScope)+'</select></label>'+
+    '<label>Style<select data-suite-vault-batch-style>'+selectOptions(batchOptions,g.batchStyle)+'</select></label>'+
+    action('vault-batch','Changer le style en lot','mcps-primary',ctx.artBusy||!target?'disabled':'')+'</div><small>Les variantes sans dossier correspondant peuvent être appliquées au dossier cible choisi ici.</small></details>'+
+    '<details class="mcps-vault-options"><summary>Héberger mes illustrations</summary><div class="mcps-vault-host"><label>Visuel<select data-suite-vault-host-entry>'+selectOptions(g.entries.map(x=>[x.path,(x.key||x.label)+' · '+x.label]),g.entries[0]?.path)+'</select></label>'+
+    '<label>Adresse de mon hébergement<input type="url" data-suite-vault-host-base placeholder="https://mon-domaine.fr/"></label>'+
+    action('vault-zip','Télécharger le ZIP de cette page','mcps-small',ctx.artBusy||!g.entries.length?'disabled':'')+action('vault-host','Utiliser mon hébergeur','mcps-small',ctx.artBusy||!target||!g.entries.length?'disabled':'')+'</div></details></div>'+
     '<div class="mcps-vault-grid">'+(cards||'<p>Aucun visuel pour ces filtres.</p>')+'</div>'+
     '<div class="mcps-vault-pager">'+action('vault-prev','← Précédents','mcps-small',g.page===0?'disabled':'')+'<span>Page '+(g.page+1)+' / '+Math.max(1,Math.ceil(g.total/g.pageSize))+'</span>'+
     action('vault-next','48 suivants →','mcps-small',(g.page+1)*g.pageSize>=g.total?'disabled':'')+'</div>'+

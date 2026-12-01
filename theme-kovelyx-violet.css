@@ -679,8 +679,8 @@ html:not([data-theme="light"]):not([data-theme="high-contrast"]) .mc-home-overla
 html:not([data-theme="light"]):not([data-theme="high-contrast"]) .mc-home-overlay .suite-wall .mc-wall-card{border:0;box-shadow:0 4px 18px #0005}
 html:not([data-theme="light"]):not([data-theme="high-contrast"]) .mc-home-overlay .suite-wall .mc-wall-card.mc-wall-loaded>.mc-wall-art{filter:saturate(.95) brightness(.98)}
 .mc-home-overlay .mc-home .title-screen-logo span{color:var(--kv-brand-soft)}
-.mc-home-overlay .mc-home .home-search{border-radius:15px;background:rgba(23,18,35,.90);border-color:rgba(194,159,255,.19);box-shadow:0 10px 24px #0002}
-.mc-home-overlay .mc-home .home-search:hover{background:rgba(34,24,51,.93);border-color:rgba(194,159,255,.55)}
+.mc-home-overlay .mc-home .home-search{border-radius:999px;background:rgba(23,18,35,.90);border-color:rgba(194,159,255,.19);box-shadow:none;transition:border-color .2s,background .2s,box-shadow .2s}
+.mc-home-overlay .mc-home .home-search:hover,.mc-home-overlay .mc-home .home-search:focus-visible{background:rgba(34,24,51,.93);border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-subtle)}
 .mc-home-overlay .mc-home .home-search:focus-visible{outline:2px solid var(--kv-brand-soft);outline-offset:3px}
 .mc-home-overlay .mc-home .home-return{background:rgba(23,18,35,.92);border-color:rgba(194,159,255,.17)}
 .mc-home-overlay .mc-home .home-return button{color:#d8d0e7;font-weight:650}

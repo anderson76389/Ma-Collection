@@ -107,6 +107,9 @@ try{
     await page.locator('#home-header-search').click();
     await page.locator('#command-input').waitFor({state:'visible'});
     assert(await page.locator('#command-input').evaluate(e=>document.activeElement===e));
+    const palette=await page.locator('.command-palette-panel').evaluate(el=>({width:el.getBoundingClientRect().width,radius:getComputedStyle(el).borderRadius,duration:getComputedStyle(el).animationDuration,head:el.querySelector('.command-input-row').getBoundingClientRect().height}));
+    assert(Math.abs(palette.width-Math.min(680,width-32))<=2,'Largeur de référence de la recherche : '+JSON.stringify(palette));
+    assert.equal(palette.radius,'14px');assert.equal(palette.duration,'0.14s');assert.equal(palette.head,60);
     await page.keyboard.press('Escape');
     await page.evaluate(()=>{
       window.__qaAccountOpened='';

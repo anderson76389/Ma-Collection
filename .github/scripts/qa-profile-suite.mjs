@@ -41,6 +41,17 @@ try{
    await page.waitForFunction(()=>document.querySelector('.mcps-vault-count')?.textContent.includes('Index Ma-Art disponible'),null,{timeout:60000});
    assert(await root.locator('.mcps-vault').isVisible());
    assert.equal(await root.locator('.mcps-vault-card').count(),48);
+   assert.equal(await root.locator('.mcps-vault-card-actions button').count(),48,'Une seule action principale par carte');
+   assert.equal(await root.locator('.mcps-vault-hover-media').count(),0,'Aucun média animé chargé avant interaction');
+   const motionCard=root.locator('.mcps-vault-card:has([data-vault-motion-path])').first();
+   assert(await motionCard.count()>0,'Une véritable animation est disponible');
+   await motionCard.hover();
+   assert(await motionCard.locator('.mcps-vault-hover-media').count()===1,'Le survol charge uniquement le média associé');
+   await root.locator('.mcps-vault-head h1').hover();
+   assert.equal(await root.locator('.mcps-vault-hover-media').count(),0,'Le média animé est libéré en quittant la carte');
+   await root.locator('[data-suite-action="vault-motion"]').click();
+   assert.equal(await root.locator('[data-vault-motion-path]').count(),0,'Animations désactivées');
+   await root.locator('[data-suite-action="vault-motion"]').click();
    await root.locator('[data-suite-action="vault-preview"]').first().click();
    assert(await root.locator('dialog.mcps-vault-dialog[open]').isVisible());
    await page.keyboard.press('Escape');
