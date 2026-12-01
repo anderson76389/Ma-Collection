@@ -15,6 +15,10 @@ const aliases={
  'cinema chinois':'chinese cinema','cinema italien':'italian cinema',
  'nouveaux films':'new movies','nouvelles series':'new series','films tendance':'trending movies',
  'series tendance':'trending tv','pour vous':'for you','meilleurs films':'top movies',
+ 'histoires vraies':'true story','histoire vraie':'true story','faits reels':'true story','jeux video':'video games','livres':'books','bandes dessinees':'comics',
+ 'mythologie':'mythology','pieces de theatre':'play','theatre':'play','contes de fees':'fairy tale','jouets':'toy','emissions de television':'tv show','nouvelles litteraires':'short story','jeux de societe':'board games','animes et mangas':'anime manga',
+ 'films des annees 2020':'2020s movies','films des annees 2010':'10s movies','films des annees 2000':'00s movies','films des annees 1990':'90s movies','films des annees 1980':'80s movies','films des annees 1970':'70s movies','films des annees 1960':'60s movies','films des annees 1950':'50s movies',
+ 'decouvrir les animes':'discover anime','meilleurs films en streaming':'top streaming movies','meilleures series en streaming':'top streaming series','arts martiaux':'martial arts','comedie romantique':'romantic comedy','super heros':'superhero','superheros':'superhero','stand up':'stand up comedy','musique et comedies musicales':'music musical',
  'meilleures series':'top series',animation:'animation',animes:'anime'
 };
 // Anciennes archives : certains attributs HTML donnaient le nom du style
@@ -34,6 +38,11 @@ export const VAULT_GROUP_LABELS=Object.freeze({
 export const vaultGroupLabel=group=>VAULT_GROUP_LABELS[group]||String(group||'Autres');
 // Only a manifest declaring a verified French pack can mark its media French.
 export const vaultArtLanguage=entry=>entry?.language==='fr'?'fr':'original';
+export const ART_LANGUAGES=Object.freeze([['all','Toutes les langues'],['fr','Français'],['original','Visuels originaux']]);
+export const normalizeArtLanguage=value=>ART_LANGUAGES.some(([key])=>key===value)?value:'all';
+export function readArtLanguage(storage){try{return normalizeArtLanguage(storage?.getItem('ma_collection_art_language_v1'));}catch{return 'all';}}
+export function writeArtLanguage(storage,value){const language=normalizeArtLanguage(value);try{storage?.setItem('ma_collection_art_language_v1',language);}catch{}return language;}
+export function matchesArtLanguage(entry,language){return language==='all'||(entry?vaultArtLanguage(entry)===language:language==='original');}
 const FAVORITE_LIMIT=10000;
 export function readArtFavorites(storage){
  try{
@@ -82,7 +91,7 @@ export function archivedChoices(inventory,folder,baseline={},kind='cover'){
   }
   for(const path of paths){
     const item=lookup.byPath.get(path);
-    if(item?.key){keys.add(artKey(item.key));for(const alias of Array.isArray(item.aliases)?item.aliases:[])keys.add(artKey(alias));}
+    if(item?.key){for(const value of [item.key,...(Array.isArray(item.aliases)?item.aliases:[])]){const k=artKey(value);keys.add(k);if(aliases[k])keys.add(aliases[k]);}}
   }
   const matches=new Map();
   for(const key of keys)for(const x of lookup.byKey.get(key)||[])if(x.kind===kind)matches.set(x.path,x);

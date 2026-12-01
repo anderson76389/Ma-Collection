@@ -1,5 +1,5 @@
 // Catalogue partagé par les deux éditeurs. Aucun appel vers le site source.
-import {ART_HOSTS,archivedUrl,isArchivedSelection,isMotionVideo,archivedChoices,vaultStyle,vaultShape,vaultMotion,vaultRelated,canonicalArtKey,vaultArtLanguage} from './studio-archived-art.mjs?v=8';
+import {ART_HOSTS,archivedUrl,isArchivedSelection,isMotionVideo,archivedChoices,vaultStyle,vaultShape,vaultMotion,vaultRelated,canonicalArtKey,vaultArtLanguage} from './studio-archived-art.mjs?v=9';
 const KINDS=new Set(['cover','animation','logo','backdrop']);
 const MAX_ITEMS=20000;
 const clean=(value,max=160)=>typeof value==='string'?value.trim().slice(0,max):'';
@@ -16,7 +16,7 @@ export function normalizeArtIndex(items){
   }
   return out;
 }
-let published=[],loaded=false,pending=null,state='idle',hostIndex=0,source='none';
+let published=[],loaded=false,pending=null,pendingRemote=false,state='idle',hostIndex=0,source='none';
 const resolved=new Map(),checking=new Map();
 export function artIndexState(){const items=artInventory();return {state,loaded,count:items.length,source,frenchCount:items.filter(x=>vaultArtLanguage(x)==='fr').length};}
 const emptyLocal=[];
@@ -53,17 +53,24 @@ export async function loadBundledArtIndex(fetcher=globalThis.fetch,base=new URL(
   if(items.length!==manifest.count)throw Error('Inventaire local incomplet ou invalide');
   return items;
 }
-export async function loadArtIndex({refresh=false,fetcher=globalThis.fetch}={}){
-  if(pending)return pending;
-  if(loaded&&!refresh)return artIndexState();
-  state='loading';
+export async function loadArtIndex({refresh=false,language='all',fetcher=globalThis.fetch}={}){
+  const needRemote=refresh||(language==='fr'&&!artIndexState().frenchCount);
+  if(pending){
+    const wasRemote=pendingRemote,result=await pending;
+    if(needRemote&&!wasRemote)return loadArtIndex({refresh:true,fetcher});
+    return result;
+  }
+  if(loaded&&!needRemote)return artIndexState();
+  state='loading';pendingRemote=needRemote;
   pending=(async()=>{
     try{
-      const bundled=await loadBundledArtIndex(fetcher);
-      const known=new Set(bundled.map(x=>x.path));
-      published=bundled.concat(published.filter(x=>!known.has(x.path)));
-      loaded=true;source='local';state='ready';
-      if(!refresh)return artIndexState();
+      if(!loaded){
+        const bundled=await loadBundledArtIndex(fetcher);
+        const known=new Set(bundled.map(x=>x.path));
+        published=bundled.concat(published.filter(x=>!known.has(x.path)));
+        loaded=true;source='local';
+      }
+      if(!needRemote&&loaded){state='ready';return artIndexState();}
     }catch{}
     for(let i=0;i<ART_HOSTS.length;i++){
       try{
@@ -80,8 +87,8 @@ export async function loadArtIndex({refresh=false,fetcher=globalThis.fetch}={}){
     }
     state=loaded?'ready':'unavailable';
     return artIndexState();
-  })();
-  try{return await pending;}finally{pending=null;}
+  })().finally(()=>{pending=null;pendingRemote=false;});
+  return pending;
 }
 export function artPreviewUrl(path){return resolved.get(path)||archivedUrl(path,hostIndex);}
 export function rememberArt(path,url){if(isArchivedSelection(url,path))resolved.set(path,url);}

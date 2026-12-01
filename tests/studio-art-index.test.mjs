@@ -54,3 +54,12 @@ test('l’index Ma-Art conserve la langue et le changement de style n’invente 
  assert.equal(matchingStyle(items,{name:'Comédie'},{},items[1]),null);
  assert.equal(matchingStyle(items,{name:'Action'},{},items[0]).path,p(1));
 });
+
+test('choisir Français pendant le chargement local déclenche le CDN',async()=>{
+ const {loadArtIndex,artInventory}=await import('../studio-art-provider.mjs');
+ const french={path:'media/raw.githubusercontent.com/222222222222222222222222.jpg',key:'true-story',label:'Aurora',style:'aurora',kind:'cover',group:'based-on',pair:'fr/based-on/true-story/aurora',language:'fr'};
+ let calls=0,release;const gate=new Promise(r=>release=r);
+ const fetch=async url=>{if(url.endsWith('studio-variants.json')){calls++;return {ok:true,json:async()=>({schema:1,items:[french]})};}await gate;return fetcher(url);};
+ const local=loadArtIndex({fetcher:fetch});const fr=loadArtIndex({fetcher:fetch,language:'fr'});release();await local;const result=await fr;
+ assert.equal(calls,1);assert.equal(result.frenchCount,1);assert(artInventory().some(x=>x.path===french.path&&x.language==='fr'));
+});

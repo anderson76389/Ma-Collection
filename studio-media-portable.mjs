@@ -1,7 +1,7 @@
 /** Export portable : les octets proviennent exclusivement du CDN Ma-Art.
  * ZIP standard sans compression, sans librairie distante, limité à une page.
  */
-import {ART_HOSTS,archivedUrl} from './studio-archived-art.mjs?v=8';
+import {ART_HOSTS,archivedUrl} from './studio-archived-art.mjs?v=9';
 import {isKaptainUrl} from './scripts/kaptain-url-policy.mjs';
 const utf8=new TextEncoder();
 const CRC=Uint32Array.from({length:256},(_,i)=>{let c=i;for(let j=0;j<8;j++)c=c&1?0xedb88320^(c>>>1):c>>>1;return c>>>0;});
