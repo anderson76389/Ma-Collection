@@ -41,3 +41,16 @@ test('refuse un fragment manquant ou un chemin externe',async()=>{
  const missing=async url=>url.endsWith('part-01.json')?{ok:false}:fetcher(url);
  await assert.rejects(loadBundledArtIndex(missing,root),/indisponible/);
 });
+
+test('l’index Ma-Art conserve la langue et le changement de style n’invente aucun visuel FR',async()=>{
+ const {normalizeArtIndex,matchingStyle}=await import('../studio-art-provider.mjs');
+ const p=n=>'media/raw.githubusercontent.com/'+String(n).padStart(24,'0')+'.png';
+ const original={path:p(1),kind:'cover',key:'action',label:'Aurora',style:'aurora',group:'genres',pair:'genres/action/aurora'};
+ const french={...original,path:p(2),pair:'fr/genres/action/aurora',language:'fr'};
+ const bad={...original,path:p(3),key:'comedy',language:'fr'};
+ const items=normalizeArtIndex([original,french,bad]);
+ assert.equal(items[0].language,'original');assert.equal(items[1].language,'fr');assert.equal(items[2].language,'original');
+ assert.equal(matchingStyle(items,{name:'Action'},{},items[1]).path,p(2));
+ assert.equal(matchingStyle(items,{name:'Comédie'},{},items[1]),null);
+ assert.equal(matchingStyle(items,{name:'Action'},{},items[0]).path,p(1));
+});

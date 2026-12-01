@@ -1,6 +1,7 @@
 import {SUITE_PAGES,SUITE_PRESETS,profileSuiteStats,suiteProfileChanges,suiteSettingChanges} from './profile-suite-model.mjs';
 const h=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const attr=h;
+const languageOptions=value=>[['all','Toutes les langues'],['fr','Français'],['original','Visuels originaux']].map(([id,label])=>'<option value="'+id+'" '+(value===id?'selected':'')+'>'+h(label)+'</option>').join('');
 const reviewLabel=ctx=>ctx.draft?.id?.startsWith('mcps-cloud-')?'Vérifier et publier sur Kovelyx':'Vérifier et appliquer au site';
 const settingLabels={
   theme:'Thème',autoplay:'Lecture automatique',autoNextAt:'Épisode suivant',
@@ -201,6 +202,7 @@ export function renderSuiteArtwork(ctx){
   return '<section class="mcps-artwork">'+
     '<div class="mcps-art-tools">'+
     '<input type="search" data-suite-art-search placeholder="Trouver un dossier…" value="'+attr(ctx.artSearch)+'">'+
+    '<select aria-label="Langue des affiches" data-suite-art-language>'+languageOptions(ctx.artLanguageFilter)+'</select>'+
     select('artFilter',ctx.draft.rows.map(r=>[r.id,r.name]),ctx.artRowId)+
     action('art-prev-folder','‹ Dossier','mcps-small')+action('art-next-folder','Dossier ›','mcps-small')+
     go('layout','Voir les rangées','mcps-small')+'</div>'+
@@ -209,7 +211,7 @@ export function renderSuiteArtwork(ctx){
     '<small role="status">'+h(statusText)+'</small></div>'+
     '<div class="mcps-art-theatre">'+action('art-prev','‹','mcps-art-arrow',images.length<2?'disabled':'')+
     peek(-2,'far')+peek(-1,'previous')+peek(1,'next')+
-    '<div class="mcps-art-main" data-art-format="'+attr(ctx.vaultShape?.(item.archive)||'')+'">'+(current||'<div class="mcps-art-missing">Aucune image disponible</div>')+'</div>'+
+    '<div class="mcps-art-main" data-art-format="'+attr(ctx.vaultShape?.(item.archive)||'')+'">'+(current||'<div class="mcps-art-missing">'+(ctx.artLanguageFilter==='fr'?'Aucune variante française disponible pour ce dossier.':'Aucune image disponible')+'</div>')+'</div>'+
     action('art-next','›','mcps-art-arrow',images.length<2?'disabled':'')+'</div>'+
     '<div class="mcps-art-dots">'+images.map((x,i)=>'<button type="button" data-suite-art-index="'+i+'" class="'+(i===idx?'active':'')+'" aria-label="Voir le style '+attr(x.label)+'"></button>').join('')+'</div>'+
     '<div class="mcps-art-buttons">'+action('art-browse','Explorer toute la bibliothèque','mcps-small')+
@@ -235,7 +237,7 @@ export function renderSuiteVault(ctx){
     const style=ctx.vaultStyle(x),motion=x.kind==='cover'&&ctx.vaultMotion(x,g.inventory);
     const extra=' data-id="'+attr(x.path)+'" ';
     return '<article class="mcps-vault-card"><div class="mcps-vault-preview" data-vault-shape="'+attr(shape)+'" data-kind="'+attr(x.kind)+'">'+media+'</div>'+
-      '<div class="mcps-vault-info"><strong>'+h(x.key||x.label)+'</strong><small>'+h([x.label,shape==='poster'?'2:3':shape==='landscape'?'16:9':'',motion?'Animation disponible':''].filter(Boolean).join(' · '))+'</small></div>'+
+      '<div class="mcps-vault-info"><strong>'+h(x.key||x.label)+'</strong><small>'+h([x.label,ctx.vaultArtLanguage(x)==='fr'?'FR':'',shape==='poster'?'2:3':shape==='landscape'?'16:9':'',motion?'Animation disponible':''].filter(Boolean).join(' · '))+'</small></div>'+
       '<div class="mcps-vault-card-actions">'+action('vault-favorite',g.favorites.has(x.path)?'★':'☆','mcps-small',extra+' aria-label="'+(g.favorites.has(x.path)?'Retirer des favoris':'Ajouter aux favoris')+'" aria-pressed="'+g.favorites.has(x.path)+'"')+
       action('vault-preview','Plein écran','mcps-small',extra+' aria-label="Agrandir '+attr(x.key)+'"')+
       action('vault-pick','Changer le visuel','mcps-primary',extra+disabled)+
@@ -255,10 +257,11 @@ export function renderSuiteVault(ctx){
     action('vault-favorites','Favoris ('+g.favorites.size+')','mcps-small','aria-pressed="'+g.favoritesOnly+'"')+'</div>'+
     '<div class="mcps-vault-styles" aria-label="Styles">'+styles+'</div><div class="mcps-vault-filters">'+
     '<label>Rechercher<input type="search" data-suite-vault-query value="'+attr(g.query)+'" placeholder="Netflix, acteur, style…"></label>'+
+    '<label>Langue des affiches<select data-suite-vault-language>'+languageOptions(g.language)+'</select></label>'+
     '<label>Catégorie<select data-suite-vault-group>'+selectOptions([['all','Toutes les catégories'],...g.groups],g.group)+'</select></label>'+
     '<div class="mcps-vault-shapes" aria-label="Formats">'+shapes+'</div></div></div>'+
     '<p class="mcps-vault-count" role="status">'+g.total+' visuel(s) · '+(g.total?g.page*g.pageSize+1:0)+'–'+Math.min(g.total,(g.page+1)*g.pageSize)+' · '+(status==='loading'?'Chargement de l’index…':status==='ready'?'Index Ma-Art disponible':'Inventaire local partiel')+'</p>'+
-    '<div class="mcps-vault-grid">'+(cards||'<p>Aucun visuel pour ces filtres.</p>')+'</div>'+
+    '<div class="mcps-vault-grid">'+(cards||'<p>'+(g.language==='fr'&&!g.frenchCount?'Aucun pack français publié sur Ma-Art. Actualise après sa publication.':'Aucun visuel pour ces filtres.')+'</p>')+'</div>'+
     '<div class="mcps-vault-pager">'+action('vault-prev','← Précédents','mcps-small',g.page===0?'disabled':'')+'<span>Page '+(g.page+1)+' / '+Math.max(1,Math.ceil(g.total/g.pageSize))+'</span>'+
     action('vault-next','48 suivants →','mcps-small',(g.page+1)*g.pageSize>=g.total?'disabled':'')+'</div>'+
     '<div class="mcps-sticky-actions"><span>Les choix restent dans le profil « '+h(ctx.draft.name)+' » jusqu’à validation.</span>'+action('review-layout',reviewLabel(ctx),'mcps-primary',ctx.artBusy?'disabled':'')+'</div></section>';

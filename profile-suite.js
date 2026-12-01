@@ -3,12 +3,12 @@ import {
   sanitizeSuiteState,suiteLocalState,migrateLegacyStudioProfiles,suiteSharePayload,suiteRestoreShared,
   moveSuiteItem,profileSuiteStats,applySuitePreset,suiteProfileChanges,cleanSuiteArtwork,suiteCloudHead,suiteSameHead
 } from './profile-suite-model.mjs';
-import {renderSuiteScreen} from './profile-suite-view.mjs?v=7';
+import {renderSuiteScreen} from './profile-suite-view.mjs?v=9';
 import {captureDraft} from './studio-avance-core.mjs?v=2';
 import {isGeneratedFolderArt} from './studio-art-generator.mjs';
-import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,alternateArtUrl,folderArtChoices,matchingStyle,prepareArtPack,resolveArt} from './studio-art-provider.mjs?v=5';
-import {vaultStyle,vaultMotion,isMotionVideo,archivedChoices,filterVault,VAULT_STYLES,vaultShape,vaultGroupLabel,readArtFavorites,writeArtFavorites} from './studio-archived-art.mjs?v=7';
-import {mergeMaArtLogoInventory,enrichMaArtLogos} from './studio-ma-art-logos.mjs?v=3';
+import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,alternateArtUrl,folderArtChoices,matchingStyle,prepareArtPack,resolveArt} from './studio-art-provider.mjs?v=6';
+import {vaultStyle,vaultMotion,isMotionVideo,archivedChoices,filterVault,VAULT_STYLES,vaultShape,vaultGroupLabel,readArtFavorites,writeArtFavorites,vaultArtLanguage} from './studio-archived-art.mjs?v=8';
+import {mergeMaArtLogoInventory,enrichMaArtLogos} from './studio-ma-art-logos.mjs?v=4';
 import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from './profile-picker-core.mjs';
 
 /* Espace de travail indépendant. Les paramètres du lecteur non pris en charge
@@ -23,6 +23,7 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
   let cloudProfiles=[],cloudLoading=false,cloudError='',cloudRequest=0,showLocalProfiles=false;
   let artBusy=false,artAnimate=false;const suiteArtReady=new Map();
   let vaultKind='cover',vaultStyleFilter='all',vaultShapeFilter='all',vaultGroup='all',vaultScope='all',vaultQuery='',vaultPage=0,vaultMotionEnabled=true,vaultFavoritesOnly=false;
+  let vaultLanguage='all',artLanguageFilter='all';
   let vaultBatchScope='row',vaultJob=0,vaultFavoriteSet=new Set(),vaultCache=null;
   try{vaultFavoriteSet=readArtFavorites(window.localStorage);}catch{}
   let vaultPreview=null,reviewRequest=0,reviewBusy=false;
@@ -81,12 +82,19 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
   function looks(){
     const f=currentFolder();if(!f)return [];
     const choices=[];
-    if(coverFor(f.cover))choices.push({url:f.cover,label:'Affiche actuelle',style:''});
-    for(const entry of folderArtChoices(artInventory(),f,{coverImageUrl:f.cover})){
+    const all=folderArtChoices(artInventory(),f,{coverImageUrl:f.cover});
+    const selected=all.filter(x=>artLanguageFilter==='all'||vaultArtLanguage(x)===artLanguageFilter);
+    const current=selected.find(x=>f.cover===artPreviewUrl(x.path)||String(f.cover||'').endsWith('/'+x.path));
+    if(coverFor(f.cover)&&(artLanguageFilter==='all'||current))choices.push({url:f.cover,label:'Affiche actuelle',style:'',archive:current});
+    // French variants are shown first where the profile prefers French, without
+    // changing any existing folder until the user applies a choice.
+    if(draft?.settings?.artLanguage==='fr')selected.sort((x,y)=>Number(vaultArtLanguage(y)==='fr')-Number(vaultArtLanguage(x)==='fr'));
+    for(const entry of selected){
       const url=artPreviewUrl(entry.path);
       const old=choices.find(x=>x.url===url||x.url.endsWith('/'+entry.path));
-      if(old){old.label=entry.label;old.archive=entry;}
-      else if(url)choices.push({url,label:entry.label,archive:entry});
+      const label=entry.label+(vaultArtLanguage(entry)==='fr'?' · FR':'');
+      if(old){old.label=label;old.archive=entry;}
+      else if(url)choices.push({url,label,archive:entry});
     }
     return choices;
   }
@@ -110,14 +118,14 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
     }
     const groupOptions=[...new Set(base.map(x=>x.group).filter(Boolean))].sort((a,b)=>vaultGroupLabel(a).localeCompare(vaultGroupLabel(b),'fr'));
     if(vaultGroup!=='all'&&!groupOptions.includes(vaultGroup))vaultGroup='all';
-    const options={query:vaultQuery,shape:vaultShapeFilter,group:vaultGroup,favorites:vaultFavoritesOnly?vaultFavoriteSet:null};
+    const options={query:vaultQuery,shape:vaultShapeFilter,group:vaultGroup,language:vaultLanguage,favorites:vaultFavoritesOnly?vaultFavoriteSet:null};
     const filtered=filterVault(base,options);
     const counts=new Map();
     for(const entry of filtered){const style=vaultStyle(entry);counts.set(style,(counts.get(style)||0)+1);}
     const items=vaultStyleFilter==='all'?filtered:filtered.filter(x=>vaultStyle(x)===vaultStyleFilter);
     const pageSize=48;
     vaultPage=Math.min(Math.max(0,vaultPage),Math.max(0,Math.ceil(items.length/pageSize)-1));
-    return {kind:vaultKind,style:vaultStyleFilter,shape:vaultShapeFilter,group:vaultGroup,scope:vaultScope,query:vaultQuery,
+    return {kind:vaultKind,style:vaultStyleFilter,shape:vaultShapeFilter,group:vaultGroup,scope:vaultScope,query:vaultQuery,language:vaultLanguage,frenchCount:inventory.filter(x=>vaultArtLanguage(x)==='fr').length,
       favoritesOnly:vaultFavoritesOnly,favorites:vaultFavoriteSet,motion:vaultMotionEnabled,batchScope:vaultBatchScope,
       styles:VAULT_STYLES.map(([id,label])=>[id,label,id==='all'?filtered.length:counts.get(id)||0]),
       groups:groupOptions.map(id=>[id,vaultGroupLabel(id)]),total:items.length,page:vaultPage,pageSize,
@@ -138,8 +146,8 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
     return {draft,saved,profiles:store.profiles,backups:store.backups,dirty,search,preset,
       cloudProfiles,showLocalProfiles,account:{signedIn:!!status.cloudSignedIn,loading:cloudLoading,
       error:cloudError,email:accountDisplayName(status.cloudEmail)},
-      artSearch,artIndex,artRowId:row?.id||'',artRow:row,artFolder:folder,
-      artVariants:screen==='artwork'?looks():[],artIndexState:artIndexState(),artBusy:artBusy||reviewBusy,artAnimate,artReady:suiteArtReady,artInventory:screen==='artwork'?artInventory():[],artPreviewUrl,vaultMotion,vaultStyle,vaultShape,isMotionVideo,coverFor,copyName,copyTarget,wizardStep,streamSamples,streamTestResult,vault:screen==='vault'?galleryData():null};
+      artSearch,artIndex,artLanguageFilter,artRowId:row?.id||'',artRow:row,artFolder:folder,
+      artVariants:screen==='artwork'?looks():[],artIndexState:artIndexState(),artBusy:artBusy||reviewBusy,artAnimate,artReady:suiteArtReady,artInventory:screen==='artwork'?artInventory():[],artPreviewUrl,vaultMotion,vaultStyle,vaultShape,vaultArtLanguage,isMotionVideo,coverFor,copyName,copyTarget,wizardStep,streamSamples,streamTestResult,vault:screen==='vault'?galleryData():null};
   }
   async function refreshCloudProfiles(){
     const account=window.MaCollectionAccount;
@@ -612,7 +620,7 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
         if(!entries.length)return flash('Aucun visuel à télécharger.');
         artBusy=true;notice='Préparation du ZIP des '+entries.length+' visuels de cette page…';render();
         try{
-          const {exportMediaPage}=await import('./studio-media-portable.mjs?v=1');
+          const {exportMediaPage}=await import('./studio-media-portable.mjs?v=2');
           const result=await exportMediaPage(entries,{cancelled:()=>job!==vaultJob||root.hidden,progress:(done,total)=>{
             if(job===vaultJob)root.querySelector('[data-suite-status]').textContent='Téléchargement des fichiers : '+done+' / '+total;
           }});
@@ -632,10 +640,10 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
         if(!host)return;
         const job=++vaultJob;artBusy=true;notice='Vérification de ton hébergement…';render();
         try{
-          const {mirrorMediaUrl}=await import('./studio-media-portable.mjs?v=1');
+          const {mirrorMediaUrl}=await import('./studio-media-portable.mjs?v=2');
           const url=mirrorMediaUrl(host,entry.path);
           if(!url||!coverFor(url))throw Error('Adresse HTTPS indépendante invalide.');
-          const {probeMedia}=await import('./studio-art-provider.mjs?v=5');
+          const {probeMedia}=await import('./studio-art-provider.mjs?v=6');
           if(!await probeMedia(url))throw Error('Le fichier n’est pas accessible à cette adresse.');
           if(job!==vaultJob||draft!==target||root.hidden||screen!=='vault')return;
           if(entry.kind==='cover'){f.cover=url;delete f.artPack;}
@@ -766,6 +774,14 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
     if(el.matches('[data-suite-upload]')){loadFile(el.files?.[0]);el.value='';return;}
     if(el.matches('[data-suite-vault-row]')){artRowId=el.value;artFolderId=currentRow()?.folders[0]?.id||'';vaultPage=0;render();return;}
     if(el.matches('[data-suite-vault-folder]')){artFolderId=el.value;vaultPage=0;render();return;}
+    if(el.matches('[data-suite-art-language]')){
+      artLanguageFilter=['all','fr','original'].includes(el.value)?el.value:'all';artIndex=0;render();
+      if(artLanguageFilter==='fr'&&!artIndexState().frenchCount)void refreshArt(true);return;
+    }
+    if(el.matches('[data-suite-vault-language]')){
+      vaultLanguage=['all','fr','original'].includes(el.value)?el.value:'all';vaultStyleFilter='all';vaultGroup='all';vaultPage=0;render();
+      if(vaultLanguage==='fr'&&!artIndexState().frenchCount)void refreshArt(true);return;
+    }
     if(el.matches('[data-suite-vault-group]')){vaultGroup=el.value;vaultPage=0;render();return;}
     if(el.matches('[data-suite-vault-scope]')){vaultScope=el.value;vaultGroup='all';vaultPage=0;render();return;}
     if(el.matches('[data-suite-vault-batch]')){vaultBatchScope=el.value;render();return;}
