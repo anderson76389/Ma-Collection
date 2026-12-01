@@ -19,6 +19,8 @@ try{
    assert(await root.getByRole('heading',{name:'Choisir un profil'}).isVisible());
    await root.locator('[data-suite-select]').first().click();
    assert.equal(await root.locator('.mcps-tile').count(),21);
+   assert.equal(await root.locator('.mcps-dash-group').count(),5);
+   assert(await root.locator('.mcps-dashboard-shortcuts [data-suite-go="vault"]').isVisible());
    assert.equal(await root.locator('.mcps-profile-strip').count(),1);
    await page.screenshot({path:'/tmp/ma-collection-studio-dashboard.png'});
  });

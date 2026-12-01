@@ -1,6 +1,6 @@
 /** Editor of complete Kovelyx collection documents, independent of the site catalogue. */
 import {isKaptainUrl} from './scripts/kaptain-url-policy.mjs';
-import {assetUrl} from './studio-avance-core.mjs';
+import {assetUrl} from './studio-avance-core.mjs?v=2';
 const clone=x=>JSON.parse(JSON.stringify(x));
 const object=x=>x&&typeof x==='object'&&!Array.isArray(x);
 const secret=/^(?:password|passphrase|access_?token|refresh_?token|authorization|api_?key|client_?secret|email)$/i;

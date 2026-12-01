@@ -3,7 +3,7 @@ import {
   sanitizeSuiteState,suiteLocalState,migrateLegacyStudioProfiles,suiteSharePayload,suiteRestoreShared,
   moveSuiteItem,profileSuiteStats,applySuitePreset,suiteProfileChanges,cleanSuiteArtwork,suiteCloudHead,suiteSameHead
 } from './profile-suite-model.mjs';
-import {renderSuiteScreen} from './profile-suite-view.mjs?v=6';
+import {renderSuiteScreen} from './profile-suite-view.mjs?v=7';
 import {captureDraft} from './studio-avance-core.mjs?v=2';
 import {isGeneratedFolderArt} from './studio-art-generator.mjs';
 import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,alternateArtUrl,folderArtChoices,matchingStyle,prepareArtPack,resolveArt} from './studio-art-provider.mjs?v=5';

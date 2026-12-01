@@ -77,6 +77,10 @@ try{
     assert(data.dockOverflow<=2,'Navigation qui déborde horizontalement '+width+'px');
     assert(data.homeOverflow<=3,'Accueil qui déborde horizontalement '+width+'px');
     assert(data.nav&&data.themeInNav,'Actions de navigation manquantes');
+    const dock=page.locator('.mc-home-bottom-dock');
+    assert(await dock.isVisible(),'Barre d’accès rapide absente');
+    assert.equal(await dock.locator('button').count(),3);
+    assert(await dock.evaluate(el=>{const r=el.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth+1&&r.bottom<=innerHeight+1;}),'Barre rapide hors écran à '+width+'px');
     assert(data.dynamicShown&&data.dynamicLabel.includes(data.count.toLocaleString('fr-FR')),
       'Compteur non relié au catalogue : '+data.dynamicLabel);
     assert(data.wallReady&&data.wallColumns===9&&data.wallCards===45,
@@ -110,6 +114,13 @@ try{
     });
     await page.locator('#home-header-account').click();
     assert.equal(await page.evaluate(()=>window.__qaAccountOpened),'cloud');
+    await page.locator('#home-open-studio').click();
+    await page.locator('#mc-profile-suite').waitFor({state:'visible'});
+    assert(await page.locator('#mc-profile-suite [data-suite-close]').isVisible());
+    await page.locator('#mc-profile-suite [data-suite-close]').click();
+    await page.locator('#home-open-gallery').click();
+    await page.locator('#mc-profile-suite .mcps-vault').waitFor({state:'visible'});
+    await page.locator('#mc-profile-suite [data-suite-close]').click();
     await page.close();
     passed++;
     console.log('QA_ACCUEIL_OK '+width+'px, posters issus des catalogues et fond local, boutons et actions');

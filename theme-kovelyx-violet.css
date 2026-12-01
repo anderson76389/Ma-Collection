@@ -670,3 +670,50 @@ html[data-theme="high-contrast"] #mc-profile-suite{
   --ps-green-light:var(--kv-brand-soft);
   --ps-green-dark:var(--kv-on-brand);
 }
+
+/* Accueil : commandes permanentes, verre violet plus opaque et affiches lisibles.
+   Les règles de positionnement de la référence restent inchangées. */
+html:not([data-theme="light"]):not([data-theme="high-contrast"]) .mc-home-overlay .suite-wall.mc-wall-local-posters::after{
+ background:radial-gradient(ellipse 52% 62% at 50% 45%,rgba(9,6,16,.96) 0%,rgba(9,6,16,.91) 37%,rgba(9,6,16,.55) 72%,rgba(9,6,16,.18) 100%),linear-gradient(180deg,rgba(8,5,14,.18),rgba(8,5,14,.17) 58%,rgba(8,5,14,.88) 100%)
+}
+html:not([data-theme="light"]):not([data-theme="high-contrast"]) .mc-home-overlay .suite-wall .mc-wall-card{border:0;box-shadow:0 4px 18px #0005}
+html:not([data-theme="light"]):not([data-theme="high-contrast"]) .mc-home-overlay .suite-wall .mc-wall-card.mc-wall-loaded>.mc-wall-art{filter:saturate(.95) brightness(.98)}
+.mc-home-overlay .mc-home .title-screen-logo span{color:var(--kv-brand-soft)}
+.mc-home-overlay .mc-home .home-search{border-radius:15px;background:rgba(23,18,35,.90);border-color:rgba(194,159,255,.19);box-shadow:0 10px 24px #0002}
+.mc-home-overlay .mc-home .home-search:hover{background:rgba(34,24,51,.93);border-color:rgba(194,159,255,.55)}
+.mc-home-overlay .mc-home .home-search:focus-visible{outline:2px solid var(--kv-brand-soft);outline-offset:3px}
+.mc-home-overlay .mc-home .home-return{background:rgba(23,18,35,.92);border-color:rgba(194,159,255,.17)}
+.mc-home-overlay .mc-home .home-return button{color:#d8d0e7;font-weight:650}
+.mc-home-overlay .mc-home-intro .title-hero-logo-img{filter:drop-shadow(0 3px 14px rgba(134,86,244,.32));opacity:.95}
+.mc-home-overlay .mc-home .title-portfolio-showcase{padding-top:25px;padding-bottom:110px}
+.mc-home-overlay .mc-home .portfolio-card{border-radius:16px;background:rgba(22,18,33,.93);border-color:rgba(194,159,255,.14);min-height:155px}
+.mc-home-overlay .mc-home .portfolio-card:hover{background:rgba(36,26,54,.96);border-color:rgba(194,159,255,.44)}
+.mc-home-overlay .mc-home-more-tools>summary{background:rgba(22,18,33,.95);border-color:rgba(194,159,255,.17)}
+.mc-home-overlay .mc-home-bottom-dock{position:fixed;z-index:7;right:22px;bottom:max(17px,env(safe-area-inset-bottom));display:flex;gap:4px;padding:5px;max-width:calc(100vw - 24px);border:0;border-radius:19px;background:linear-gradient(150deg,rgba(53,38,81,.94),rgba(23,17,38,.96) 70%);box-shadow:inset 0 1px 0 rgba(230,210,255,.17),0 8px 36px #0006;backdrop-filter:blur(20px) saturate(140%)}
+.mc-home-overlay .mc-dock-action{display:flex;align-items:center;justify-content:center;gap:7px;min-height:40px;padding:0 14px;min-width:0;border:0;border-radius:14px;background:transparent;color:#e7def5;font:650 13px/1.2 'Inter',sans-serif;white-space:nowrap;cursor:pointer;transition:background .16s ease,transform .16s ease}
+.mc-home-overlay .mc-dock-action svg{width:19px;height:19px;flex:none;color:#cbb3f6}
+.mc-home-overlay .mc-dock-action:hover{background:rgba(189,151,255,.17);color:#fff}
+.mc-home-overlay .mc-dock-action:focus-visible{outline:2px solid #d6bdff;outline-offset:2px}
+.mc-home-overlay .mc-dock-action.mc-dock-primary{background:var(--accent-gradient);color:var(--kv-on-brand);box-shadow:inset 0 1px 0 rgba(255,255,255,.15)}
+.mc-home-overlay .mc-dock-action.mc-dock-primary svg{color:inherit}
+html[data-theme="light"] .mc-home-overlay .mc-home .home-search,html[data-theme="light"] .mc-home-overlay .mc-home .home-return,html[data-theme="light"] .mc-home-overlay .mc-home .portfolio-card,html[data-theme="light"] .mc-home-overlay .mc-home-more-tools>summary{background:#fff;border-color:#e5ddef;color:#2d203d}
+html[data-theme="light"] .mc-home-overlay .mc-home .home-return button{color:#38294e}
+html[data-theme="light"] .mc-home-overlay .mc-home-bottom-dock{background:rgba(249,244,255,.95);box-shadow:0 8px 28px #32175c29}
+html[data-theme="light"] .mc-home-overlay .mc-dock-action:not(.mc-dock-primary){color:#433263}
+html[data-theme="light"] .mc-home-overlay .mc-dock-action:not(.mc-dock-primary) svg{color:#6940D1}
+@media(max-width:900px){
+ .mc-home-overlay .mc-home-bottom-dock{right:auto;left:50%;transform:translateX(-50%);bottom:max(12px,env(safe-area-inset-bottom))}
+ .mc-home-overlay .mc-home-tip{display:none}
+ .mc-home-overlay .mc-home-intro .title-test-code{bottom:76px}
+ .mc-home-overlay .mc-home-intro .title-scroll-indicator{bottom:122px}
+ .mc-home-overlay .mc-home-intro .title-hero-logo-emblem{display:none}
+}
+@media(max-width:420px){
+ .mc-home-overlay .mc-home-bottom-dock{width:min(350px,calc(100% - 24px));justify-content:space-between}
+ .mc-home-overlay .mc-dock-action{flex:1;min-height:44px;padding:5px 6px;gap:4px;font-size:11px}
+ .mc-home-overlay .mc-dock-action svg{width:17px;height:17px}
+}
+@media(max-width:720px){
+ html:not([data-theme="light"]):not([data-theme="high-contrast"]) .mc-home-overlay .suite-wall.mc-wall-local-posters::after{background:radial-gradient(ellipse 88% 55% at 50% 42%,rgba(9,6,16,.96) 0%,rgba(9,6,16,.85) 45%,rgba(9,6,16,.44) 100%),linear-gradient(180deg,rgba(9,6,16,.38),transparent 28%,rgba(9,6,16,.83))}
+}
+@media(prefers-reduced-motion:reduce){.mc-home-overlay .mc-dock-action{transition:none}}

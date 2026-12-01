@@ -61,16 +61,16 @@ const appStatus=(ctx,mode='settings')=>{
 };
 export function renderSuiteDashboard(ctx){
   const s=profileSuiteStats(ctx.draft);
+  const groups=[['collection','Collections'],['style','Apparence'],['streaming','Streaming et extensions'],['settings','Lecture et préférences'],['profile','Profil et sauvegardes']];
+  const tile=([key,name,desc,group,icon])=>'<button type="button" class="mcps-tile" data-suite-go="'+attr(key)+'"><span class="mcps-icon">'+suiteIcon(icon)+'</span><span class="mcps-tile-copy"><strong>'+h(name)+'</strong><small>'+h(desc)+'</small></span><span class="mcps-tile-arrow">'+suiteIcon('arrow')+'</span></button>';
   return '<section class="mcps-dashboard"><div class="mcps-profile-strip">'+
     avatarMarkup(ctx.draft)+
     '<div class="mcps-profile-title"><strong>'+h(ctx.draft.name)+'</strong><span>'+s.rows+' rangées · '+s.folders+' dossiers actifs</span>'+
     (ctx.draft.id.startsWith('mcps-cloud-')?'<small>Copie locale du profil Kovelyx · publication distincte</small>':'')+'</div>'+
     (ctx.draft.id.startsWith('mcps-cloud-')?action('edit-remote-profile','Ouvrir l’éditeur Kovelyx','mcps-small'):'')+
     go('profiles','Changer de profil','mcps-small')+'</div>'+
-    '<div class="mcps-tiles">'+SUITE_PAGES.map(([key,name,desc,group,icon])=>
-      '<button type="button" class="mcps-tile" data-suite-go="'+attr(key)+'"><span class="mcps-icon">'+suiteIcon(icon)+'</span>'+
-      '<strong>'+h(name)+'</strong><small>'+h(desc)+'</small><span class="mcps-tile-arrow">'+suiteIcon('arrow')+'</span></button>'
-    ).join('')+'</div>'+
+    '<div class="mcps-dashboard-shortcuts">'+go('layout','Organiser mon accueil','mcps-primary')+go('vault','Explorer Ma-Art','mcps-small')+go('quick','Modifier mes dossiers','mcps-small')+'</div>'+
+    '<div class="mcps-tiles">'+groups.map(([group,label])=>'<section class="mcps-dash-group" aria-label="'+attr(label)+'"><h2>'+h(label)+'</h2><div class="mcps-dash-grid">'+SUITE_PAGES.filter(page=>page[3]===group).map(tile).join('')+'</div></section>').join('')+'</div>'+
     '<footer class="mcps-dashboard-footer">Profil personnel indépendant · Aucune connexion à Kaptain</footer></section>';
 }
 export function renderSuiteProfiles(ctx){
@@ -208,8 +208,8 @@ export function renderSuiteArtwork(ctx){
     '<p>'+h(ctx.artRow?.name||'')+' · Variante '+(images.length?idx+1:0)+' sur '+images.length+' · '+h(item.label||'')+'</p>'+
     '<small role="status">'+h(statusText)+'</small></div>'+
     '<div class="mcps-art-theatre">'+action('art-prev','‹','mcps-art-arrow',images.length<2?'disabled':'')+
-    peek(-2,'far')+peek(-1,'next')+
-    '<div class="mcps-art-main">'+(current||'<div class="mcps-art-missing">Aucune image disponible</div>')+'</div>'+
+    peek(-2,'far')+peek(-1,'previous')+peek(1,'next')+
+    '<div class="mcps-art-main" data-art-format="'+attr(ctx.vaultShape?.(item.archive)||'')+'">'+(current||'<div class="mcps-art-missing">Aucune image disponible</div>')+'</div>'+
     action('art-next','›','mcps-art-arrow',images.length<2?'disabled':'')+'</div>'+
     '<div class="mcps-art-dots">'+images.map((x,i)=>'<button type="button" data-suite-art-index="'+i+'" class="'+(i===idx?'active':'')+'" aria-label="Voir le style '+attr(x.label)+'"></button>').join('')+'</div>'+
     '<div class="mcps-art-buttons">'+action('art-browse','Explorer toute la bibliothèque','mcps-small')+
