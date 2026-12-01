@@ -44,3 +44,13 @@ test('la langue française est explicite et ne mélange jamais les animations',a
  assert.equal(vaultMotion(fr,mixed),frGif);assert.equal(vaultMotion(b,mixed),c);
  for(const style of ['silver','titanium','alabaster','v1'])assert.equal(vaultStyle({style,language:'fr'}),style);
 });
+
+test('Histoires vraies : variantes FR retrouvées, originaux exclus',async()=>{
+ const {matchesArtLanguage,readArtLanguage,writeArtLanguage}=await import('../studio-archived-art.mjs');
+ const fr={...a,path:pathFor(21),key:'true-story',group:'based-on',style:'aurora',language:'fr',pair:'fr/based-on/true-story/aurora'};
+ const en={...fr,path:pathFor(22),language:'original',pair:'based-on/true-story/aurora'};
+ const rows=archivedChoices([fr,en],{name:'Histoires vraies'});
+ assert.equal(rows.length,2);assert.deepEqual(rows.filter(x=>matchesArtLanguage(x,'fr')),[fr]);assert.equal(matchesArtLanguage(undefined,'fr'),false);
+ const storage=new Map(),api={getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)};
+ assert.equal(readArtLanguage(api),'all');writeArtLanguage(api,'fr');assert.equal(readArtLanguage(api),'fr');assert.equal(writeArtLanguage(api,'fake'),'all');
+});

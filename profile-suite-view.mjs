@@ -211,7 +211,7 @@ export function renderSuiteArtwork(ctx){
     '<small role="status">'+h(statusText)+'</small></div>'+
     '<div class="mcps-art-theatre">'+action('art-prev','‹','mcps-art-arrow',images.length<2?'disabled':'')+
     peek(-2,'far')+peek(-1,'previous')+peek(1,'next')+
-    '<div class="mcps-art-main" data-art-format="'+attr(ctx.vaultShape?.(item.archive)||'')+'">'+(current||'<div class="mcps-art-missing">'+(ctx.artLanguageFilter==='fr'?'Aucune variante française disponible pour ce dossier.':'Aucune image disponible')+'</div>')+'</div>'+
+    '<div class="mcps-art-main" data-art-format="'+attr(ctx.vaultShape?.(item.archive)||'')+'">'+(current||'<div class="mcps-art-missing">'+(ctx.artLanguageFilter==='fr'?(status.state==='loading'?'Chargement des affiches françaises…':!status.frenchCount?'Pack français indisponible : actualise Ma-Art.':'Aucune variante française disponible pour ce dossier.'):'Aucune image disponible')+'</div>')+'</div>'+
     action('art-next','›','mcps-art-arrow',images.length<2?'disabled':'')+'</div>'+
     '<div class="mcps-art-dots">'+images.map((x,i)=>'<button type="button" data-suite-art-index="'+i+'" class="'+(i===idx?'active':'')+'" aria-label="Voir le style '+attr(x.label)+'"></button>').join('')+'</div>'+
     '<div class="mcps-art-buttons">'+action('art-browse','Explorer toute la bibliothèque','mcps-small')+
