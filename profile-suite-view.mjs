@@ -237,11 +237,13 @@ export function renderSuiteVault(ctx){
       '<div class="mcps-vault-info"><strong>'+h(x.label)+'</strong><small>'+h([x.key,shape==='poster'?'2:3':shape==='landscape'?'16:9':'',motion?'Animation disponible':''].filter(Boolean).join(' · '))+'</small></div>'+
       '<div class="mcps-vault-card-actions">'+action('vault-favorite',g.favorites.has(x.path)?'★':'☆','mcps-small',extra+' aria-label="'+(g.favorites.has(x.path)?'Retirer des favoris':'Ajouter aux favoris')+'" aria-pressed="'+g.favorites.has(x.path)+'"')+
       action('vault-pick','Changer le visuel','mcps-primary',extra+disabled)+
+      action('vault-host','Mon hébergeur','mcps-small',extra+disabled)+
       (x.kind==='cover'&&style?action('vault-batch','Appliquer le style en lot','mcps-small',extra+disabled):'')+'</div></article>';
   }).join('');
   const status=ctx.artIndexState?.state;
   return '<section class="mcps-artwork mcps-vault"><header class="mcps-vault-head"><div><h1>Bibliothèque d’illustrations</h1><p>Ma-Art · '+h(ctx.draft.name)+' · '+h(target?.name||'Choisir un dossier')+'</p></div><div class="mcps-vault-head-actions">'+
     go('artwork','← Garde-robe du dossier','mcps-small')+
+    action('vault-zip','Télécharger le ZIP de cette page','mcps-small',ctx.artBusy||!g.entries.length?'disabled':'')+
     action('art-refresh','Actualiser Ma-Art','mcps-small',ctx.artBusy?'disabled':'')+(ctx.artBusy?action('vault-cancel','Annuler l’opération','mcps-small'):'')+'</div></header>'+
     '<div class="mcps-vault-controls"><div class="mcps-vault-target"><label>Rangée<select data-suite-vault-row>'+selectOptions(ctx.draft.rows.map(r=>[r.id,r.name]),ctx.artRowId)+'</select></label>'+
     '<label>Dossier cible<select data-suite-vault-folder>'+selectOptions((ctx.artRow?.folders||[]).map(f=>[f.id,f.name]),target?.id)+'</select></label>'+

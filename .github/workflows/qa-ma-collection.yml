@@ -51,7 +51,7 @@ jobs:
           node --test tests/studio-addon-manifests.test.mjs
           node --test tests/studio-workspace-nav.test.mjs
           node --test tests/studio-cinema-canvas.test.mjs
-          node --test tests/profile-suite-model.test.mjs
+          node --test tests/profile-suite-model.test.mjs tests/studio-media-portable.test.mjs
           node --test tests/profile-picker.test.mjs
           node --test tests/profile-canvas-core.test.mjs
           node --test tests/studio-archived-art.test.mjs tests/studio-art-index.test.mjs

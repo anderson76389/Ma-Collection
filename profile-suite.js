@@ -3,7 +3,7 @@ import {
   sanitizeSuiteState,suiteLocalState,migrateLegacyStudioProfiles,suiteSharePayload,suiteRestoreShared,
   moveSuiteItem,profileSuiteStats,applySuitePreset,suiteProfileChanges,cleanSuiteArtwork
 } from './profile-suite-model.mjs';
-import {renderSuiteScreen} from './profile-suite-view.mjs?v=4';
+import {renderSuiteScreen} from './profile-suite-view.mjs?v=5';
 import {captureDraft} from './studio-avance-core.mjs?v=2';
 import {isGeneratedFolderArt} from './studio-art-generator.mjs';
 import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,alternateArtUrl,folderArtChoices,matchingStyle,prepareArtPack,resolveArt} from './studio-art-provider.mjs?v=5';
@@ -270,6 +270,7 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
     dirty=false;copyName=p.name+' (copie)';navigate('dashboard',true);
   }
   function open(page='profiles'){
+    vaultJob++;artBusy=false;
     if(!store)load();if(!root)mount();
     opener=document.activeElement;root.hidden=false;screen='profiles';stack=[];notice='';showLocalProfiles=false;
     navigate(page,true);
@@ -514,6 +515,44 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
             f.artPatch={...(f.artPatch||{}),[field]:url};dirty=true;
           }
           notice='Visuel ajouté à « '+f.name+' ». Les autres dossiers et les sources sont conservés.';
+        }catch(e){if(job===vaultJob)notice=e.message;}
+        finally{if(job===vaultJob){artBusy=false;if(!root.hidden)render();}}
+        return;
+      }
+      case 'vault-zip':{
+        const entries=galleryData().entries,job=++vaultJob;
+        if(!entries.length)return flash('Aucun visuel à télécharger.');
+        artBusy=true;notice='Préparation du ZIP des '+entries.length+' visuels de cette page…';render();
+        try{
+          const {exportMediaPage}=await import('./studio-media-portable.mjs?v=1');
+          const result=await exportMediaPage(entries,{cancelled:()=>job!==vaultJob||root.hidden,progress:(done,total)=>{
+            if(job===vaultJob)root.querySelector('[data-suite-status]').textContent='Téléchargement des fichiers : '+done+' / '+total;
+          }});
+          if(job!==vaultJob||root.hidden)return;
+          if(!result.count)throw Error('Aucun fichier n’a pu être récupéré depuis Ma-Art.');
+          const url=URL.createObjectURL(result.blob),link=document.createElement('a');
+          link.href=url;link.download='Ma-Art-visuels-'+Date.now()+'.zip';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);
+          notice=result.count+' fichiers sauvegardés ; '+result.failed.length+' non récupérés (voir manifest.json).';
+        }catch(e){if(job===vaultJob)notice=e.message;}
+        finally{if(job===vaultJob){artBusy=false;if(!root.hidden)render();}}
+        return;
+      }
+      case 'vault-host':{
+        const f=currentFolder(),entry=galleryInventory().find(x=>x.path===id),target=draft;
+        if(!f||!entry)return;
+        const host=prompt('Adresse HTTPS de ton hébergement, avec le dossier media/ du ZIP :','https://');
+        if(!host)return;
+        const job=++vaultJob;artBusy=true;notice='Vérification de ton hébergement…';render();
+        try{
+          const {mirrorMediaUrl}=await import('./studio-media-portable.mjs?v=1');
+          const url=mirrorMediaUrl(host,entry.path);
+          if(!url||!coverFor(url))throw Error('Adresse HTTPS indépendante invalide.');
+          const {probeMedia}=await import('./studio-art-provider.mjs?v=5');
+          if(!await probeMedia(url))throw Error('Le fichier n’est pas accessible à cette adresse.');
+          if(job!==vaultJob||draft!==target||root.hidden||screen!=='vault')return;
+          if(entry.kind==='cover'){f.cover=url;delete f.artPack;}
+          else{const field={logo:'titleLogoUrl',backdrop:'heroBackdropUrl',animation:'focusGifUrl'}[entry.kind];if(!field)return;f.artPatch={...(f.artPatch||{}),[field]:url};}
+          dirty=true;notice='Hébergement vérifié et appliqué au visuel de ce dossier.';
         }catch(e){if(job===vaultJob)notice=e.message;}
         finally{if(job===vaultJob){artBusy=false;if(!root.hidden)render();}}
         return;
