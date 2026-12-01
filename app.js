@@ -2190,7 +2190,7 @@ function buildNuvioCard(folder, category, catIdx) {
   const imgSrc = localGenreCovers.get(folder.coverImageUrl) || folder.coverImageUrl || '';
   // Logos archivés Ma-Art : visibles sur les cartes aussi, pas seulement dans
   // le bandeau. Le titre sert de secours si une image est indisponible.
-  const hasLogo = !imgSrc && !!folder.titleLogoUrl;
+  const hasLogo = !!folder.titleLogoUrl;
   const logoMarkup = hasLogo
     ? `<img class="nv-card-logo" src="${escapeHtml(folder.titleLogoUrl)}" alt="" loading="lazy" decoding="async">`
     : '';
@@ -2239,7 +2239,7 @@ function buildNuvioCard(folder, category, catIdx) {
   card.querySelector('.nv-card-logo')?.addEventListener('error', event => {
     event.currentTarget.hidden = true;
     const fallback = card.querySelector('.nv-card-title');
-    if (fallback) fallback.hidden = false;
+    if (fallback) { fallback.hidden = false; fallback.classList.add('is-fallback'); }
   });
   card.addEventListener('mouseenter', () => { attachCardGif(card); setCinematicWallpaper(folder); focusPreviewElement(card); });
   card.addEventListener('mouseleave', () => {
