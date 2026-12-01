@@ -25,13 +25,38 @@ try{
  await run('tous les écrans sont accessibles, traduits et sans erreurs JS',async()=>{
    const screens=['all-settings','look','details','continue','alerts','presets','player','autoplay','stream-picker','subtitles',
     'language','filters','performance','poster','streaming','backups','history','copy','share',
-    'account','artwork','quick','layout','add','addons'];
+    'account','artwork','vault','quick','layout','add','addons'];
    for(const id of screens){
      await page.evaluate(id=>window.MaCollectionProfileSuite.open(id),id);
      assert(await root.isVisible(),id);
      assert((await root.locator('[data-suite-body]').innerText()).length>40,id+' vide');
    }
    assert.equal(errors.length,0,errors.join('\n'));
+ });
+ await run('galerie native : mêmes profils, 48 vrais visuels, filtres, favoris et formats',async()=>{
+   await page.evaluate(()=>window.MaCollectionProfileSuite.open('artwork'));
+   await root.locator('[data-suite-action="art-browse"]').click();
+   await page.waitForFunction(()=>document.querySelector('.mcps-vault-count')?.textContent.includes('Index Ma-Art disponible'),null,{timeout:60000});
+   assert(await root.locator('.mcps-vault').isVisible());
+   assert.equal(await root.locator('.mcps-vault-card').count(),48);
+   const name=await root.locator('[data-suite-active-profile]').innerText();
+   await root.locator('[data-suite-action="vault-kind"][data-id="logo"]').click();
+   assert.match(await root.locator('.mcps-vault-count').innerText(),/1462/);
+   await root.locator('[data-suite-action="vault-favorite"]').first().click();
+   await root.locator('[data-suite-action="vault-favorites"]').click();
+   assert.equal(await root.locator('.mcps-vault-card').count(),1);
+   await root.locator('[data-suite-action="vault-favorite"]').first().click();
+   assert.equal(await root.locator('.mcps-vault-card').count(),0);
+   await root.locator('[data-suite-action="vault-favorites"]').click();
+   await root.locator('[data-suite-action="vault-kind"][data-id="cover"]').click();
+   await root.locator('[data-suite-action="vault-style"][data-id="ghost-v2"]').click();
+   assert(await root.locator('.mcps-vault-card').count()>0);
+   await root.locator('[data-suite-vault-query]').fill('Netflix');
+   assert(await root.locator('.mcps-vault-card').count()>0);
+   assert.equal(await root.locator('[data-suite-active-profile]').innerText(),name);
+   await page.setViewportSize({width:390,height:844});
+   assert(await root.locator('.mcps-vault-grid').evaluate(el=>el.scrollWidth<=el.clientWidth+2),'Galerie débordante sur téléphone');
+   await page.setViewportSize({width:1800,height:900});
  });
  await run('paramètres : sélection, aperçu et sauvegarde réelle dans le navigateur',async()=>{
    await page.evaluate(()=>window.MaCollectionProfileSuite.open('player'));

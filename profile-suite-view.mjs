@@ -220,6 +220,45 @@ export function renderSuiteArtwork(ctx){
     '<div class="mcps-sticky-actions"><span>Les vrais visuels et animations restent dans le brouillon local.</span>'+
     action('review-layout','Vérifier et appliquer au site','mcps-primary',ctx.artBusy?'disabled':'')+'</div></section>';
 }
+export function renderSuiteVault(ctx){
+  const g=ctx.vault;if(!g)return title('Bibliothèque Ma-Art','Chargement…',true);
+  const target=ctx.artFolder,selectOptions=(pairs,value)=>pairs.map(([id,label])=>'<option value="'+attr(id)+'" '+(id===value?'selected':'')+'>'+h(label)+'</option>').join('');
+  const tabs=[['cover','Affiches'],['backdrop','Fonds'],['logo','Logos'],['animation','Animations']].map(([id,label])=>action('vault-kind',label,'mcps-small','data-id="'+id+'" aria-pressed="'+(g.kind===id)+'"')).join('');
+  const styles=g.styles.map(([id,label,count])=>action('vault-style',label+' '+count,'mcps-small','data-id="'+attr(id)+'" aria-pressed="'+(g.style===id)+'"')).join('');
+  const shapes=[['all','Tous'],['landscape','16:9'],['poster','2:3']].map(([id,label])=>action('vault-shape',label,'mcps-small','data-id="'+id+'" aria-pressed="'+(g.shape===id)+'"')).join('');
+  const disabled=ctx.artBusy||!target?'disabled':'';
+  const cards=g.entries.map(x=>{
+    const url=ctx.artPreviewUrl(x.path),shape=ctx.vaultShape(x),media=ctx.isMotionVideo(url)?
+      '<video src="'+attr(url)+'" data-suite-art-path="'+attr(x.path)+'" controls muted playsinline preload="none"></video>':
+      '<img src="'+attr(url)+'" data-suite-art-path="'+attr(x.path)+'" loading="lazy" decoding="async" alt="'+attr(x.label)+'">';
+    const style=ctx.vaultStyle(x),motion=x.kind==='cover'&&ctx.vaultMotion(x,g.inventory);
+    const extra=' data-id="'+attr(x.path)+'" ';
+    return '<article class="mcps-vault-card"><div class="mcps-vault-preview" data-shape="'+attr(shape)+'" data-kind="'+attr(x.kind)+'">'+media+'</div>'+
+      '<div class="mcps-vault-info"><strong>'+h(x.label)+'</strong><small>'+h([x.key,shape==='poster'?'2:3':shape==='landscape'?'16:9':'',motion?'Animation disponible':''].filter(Boolean).join(' · '))+'</small></div>'+
+      '<div class="mcps-vault-card-actions">'+action('vault-favorite',g.favorites.has(x.path)?'★':'☆','mcps-small',extra+' aria-label="'+(g.favorites.has(x.path)?'Retirer des favoris':'Ajouter aux favoris')+'" aria-pressed="'+g.favorites.has(x.path)+'"')+
+      action('vault-pick','Changer le visuel','mcps-primary',extra+disabled)+
+      (x.kind==='cover'&&style?action('vault-batch','Appliquer le style en lot','mcps-small',extra+disabled):'')+'</div></article>';
+  }).join('');
+  const status=ctx.artIndexState?.state;
+  return '<section class="mcps-artwork mcps-vault"><header class="mcps-vault-head"><div><h1>Bibliothèque d’illustrations</h1><p>Ma-Art · '+h(ctx.draft.name)+' · '+h(target?.name||'Choisir un dossier')+'</p></div><div class="mcps-vault-head-actions">'+
+    go('artwork','← Garde-robe du dossier','mcps-small')+
+    action('art-refresh','Actualiser Ma-Art','mcps-small',ctx.artBusy?'disabled':'')+(ctx.artBusy?action('vault-cancel','Annuler l’opération','mcps-small'):'')+'</div></header>'+
+    '<div class="mcps-vault-controls"><div class="mcps-vault-target"><label>Rangée<select data-suite-vault-row>'+selectOptions(ctx.draft.rows.map(r=>[r.id,r.name]),ctx.artRowId)+'</select></label>'+
+    '<label>Dossier cible<select data-suite-vault-folder>'+selectOptions((ctx.artRow?.folders||[]).map(f=>[f.id,f.name]),target?.id)+'</select></label>'+
+    '<label>Affiches à parcourir<select data-suite-vault-scope>'+selectOptions([['all','Toute la bibliothèque'],['folder','Ce dossier uniquement'],['collection','Dossiers actifs de ma collection']],g.scope)+'</select></label>'+
+    '<label>Changement de style en lot<select data-suite-vault-batch>'+selectOptions([['row','Rangée sélectionnée'],['collection','Tous les dossiers actifs du profil']],g.batchScope)+'</select></label></div>'+
+    '<div class="mcps-vault-tabs">'+tabs+action('vault-motion',g.motion?'Animations : activées':'Animations : désactivées','mcps-small','aria-pressed="'+g.motion+'"')+
+    action('vault-favorites','Favoris ('+g.favorites.size+')','mcps-small','aria-pressed="'+g.favoritesOnly+'"')+'</div>'+
+    '<div class="mcps-vault-styles" aria-label="Styles">'+styles+'</div><div class="mcps-vault-filters">'+
+    '<label>Rechercher<input type="search" data-suite-vault-query value="'+attr(g.query)+'" placeholder="Netflix, acteur, style…"></label>'+
+    '<label>Catégorie<select data-suite-vault-group>'+selectOptions([['all','Toutes les catégories'],...g.groups],g.group)+'</select></label>'+
+    '<div class="mcps-vault-shapes" aria-label="Formats">'+shapes+'</div></div></div>'+
+    '<p class="mcps-vault-count" role="status">'+g.total+' visuel(s) · '+(g.total?g.page*g.pageSize+1:0)+'–'+Math.min(g.total,(g.page+1)*g.pageSize)+' · '+(status==='loading'?'Chargement de l’index…':status==='ready'?'Index Ma-Art disponible':'Inventaire local partiel')+'</p>'+
+    '<div class="mcps-vault-grid">'+(cards||'<p>Aucun visuel pour ces filtres.</p>')+'</div>'+
+    '<div class="mcps-vault-pager">'+action('vault-prev','← Précédents','mcps-small',g.page===0?'disabled':'')+'<span>Page '+(g.page+1)+' / '+Math.max(1,Math.ceil(g.total/g.pageSize))+'</span>'+
+    action('vault-next','48 suivants →','mcps-small',(g.page+1)*g.pageSize>=g.total?'disabled':'')+'</div>'+
+    '<div class="mcps-sticky-actions"><span>Les choix restent dans le profil « '+h(ctx.draft.name)+' » jusqu’à validation.</span>'+action('review-layout','Vérifier et appliquer au site','mcps-primary',ctx.artBusy?'disabled':'')+'</div></section>';
+}
 export function renderSuitePresets(ctx){
   return title('Configuration rapide','Choisis le profil de lecture qui te correspond. Tu verras précisément les réglages avant de les enregistrer.')+
     '<div class="mcps-presets">'+SUITE_PRESETS.map(p=>
@@ -537,6 +576,7 @@ export function renderSuiteScreen(screen,ctx){
   if(screen==='layout')return renderSuiteLayout(ctx);
   if(screen==='quick')return renderSuiteQuick(ctx);
   if(screen==='artwork')return renderSuiteArtwork(ctx);
+  if(screen==='vault')return renderSuiteVault(ctx);
   if(screen==='presets')return renderSuitePresets(ctx);
   if(screen==='all-settings')return renderSuiteAllSettings(ctx);
   if(screen==='look')return renderSuiteLook(ctx);
