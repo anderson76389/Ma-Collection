@@ -4,17 +4,17 @@ import {readFile} from 'node:fs/promises';
 import {loadBundledArtIndex,folderArtChoices} from '../studio-art-provider.mjs';
 import {mergeMaArtLogoInventory} from '../studio-ma-art-logos.mjs';
 import {runInNewContext} from 'node:vm';
-import {vaultStyle,vaultMotion} from '../studio-archived-art.mjs';
+import {vaultStyle,vaultMotion,filterVault,vaultArtLanguage} from '../studio-archived-art.mjs';
 const root=new URL('../collections/art-index/',import.meta.url);
 const fetcher=async url=>{
  assert(url.startsWith(root.href));
  return {ok:true,json:async()=>JSON.parse(await readFile(new URL(url),'utf8'))};
 };
-test('charge les 10443 entrées Ma-Art archivées sans aucun serveur tiers',async()=>{
+test('charge les 14681 entrées Ma-Art archivées sans aucun serveur tiers',async()=>{
  const items=await loadBundledArtIndex(fetcher,root);
- assert.equal(items.length,10443);assert.equal(new Set(items.map(x=>x.path)).size,10443);
+ assert.equal(items.length,14681);assert.equal(new Set(items.map(x=>x.path)).size,14681);
  const counts=Object.fromEntries(['cover','animation','backdrop','logo'].map(k=>[k,items.filter(x=>x.kind===k).length]));
- assert.deepEqual(counts,{cover:4597,animation:4378,backdrop:982,logo:486});
+ assert.deepEqual(counts,{cover:6716,animation:6497,backdrop:982,logo:486});
  const scope={window:{}};
  runInNewContext(await readFile(new URL('../collections/ma-art-logos.js',import.meta.url),'utf8'),scope);
  const logos=mergeMaArtLogoInventory(scope.window.MA_ART_LOGOS,items);
@@ -53,4 +53,24 @@ test('l’index Ma-Art conserve la langue et le changement de style n’invente 
  assert.equal(matchingStyle(items,{name:'Action'},{},items[1]).path,p(2));
  assert.equal(matchingStyle(items,{name:'Comédie'},{},items[1]),null);
  assert.equal(matchingStyle(items,{name:'Action'},{},items[0]).path,p(1));
+});
+
+test('le sélecteur Français retrouve les 13 styles du pack réel et leurs variantes de survol',async()=>{
+ const items=await loadBundledArtIndex(fetcher,root);
+ const french=filterVault(items,{language:'fr'});
+ assert.equal(french.length,4238);
+ const covers=french.filter(x=>x.kind==='cover');
+ assert.equal(covers.length,2119);
+ assert.equal(french.filter(x=>x.kind==='animation').length,2119);
+ assert.equal(new Set(covers.map(x=>vaultStyle(x))).size,13);
+ assert(covers.every(x=>vaultArtLanguage(x)==='fr'&&vaultMotion(x,items)?.language==='fr'));
+ assert.equal(filterVault(items,{language:'original'}).length,10443);
+ assert(covers.every(x=>x.path.endsWith('.jpg')));
+ assert.equal(new Set(covers.map(x=>x.pair)).size,2119);
+ const action=folderArtChoices(items,{label:'Action'},{},'genres');
+ assert.equal(action.filter(x=>vaultArtLanguage(x)==='fr').length,13);
+ for(const label of ['Comédie','Horreur','Science-fiction']){
+   const choices=folderArtChoices(items,{label},{},'genres');
+   assert(choices.some(x=>vaultArtLanguage(x)==='fr'),label+' : affiche FR manquante');
+ }
 });
