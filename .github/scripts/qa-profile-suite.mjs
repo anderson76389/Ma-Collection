@@ -39,6 +39,11 @@ try{
    await page.waitForFunction(()=>document.querySelector('.mcps-vault-count')?.textContent.includes('Index Ma-Art disponible'),null,{timeout:60000});
    assert(await root.locator('.mcps-vault').isVisible());
    assert.equal(await root.locator('.mcps-vault-card').count(),48);
+   await root.locator('[data-suite-action="vault-preview"]').first().click();
+   assert(await root.locator('dialog.mcps-vault-dialog[open]').isVisible());
+   await page.keyboard.press('Escape');
+   assert.equal(await root.locator('dialog.mcps-vault-dialog').count(),0);
+   assert(await root.isVisible(),'Échap ferme le visuel, pas le Studio');
    const name=await root.locator('[data-suite-active-profile]').innerText();
    await root.locator('[data-suite-action="vault-kind"][data-id="logo"]').click();
    assert.match(await root.locator('.mcps-vault-count').innerText(),/1462/);
@@ -215,7 +220,9 @@ try{
  });
  await run('aucune ressource tierce Kaptain n’est chargée par le nouveau Studio',async()=>{
    const urls=await page.evaluate(()=>performance.getEntriesByType('resource').map(x=>x.name));
-   assert(!urls.some(x=>/kaptain\.stream/i.test(x)));
+   // Les archives peuvent conserver l'ancien domaine dans le CHEMIN du fichier,
+   // jamais dans l'hôte réseau effectivement appelé.
+   assert(!urls.some(x=>{const u=new URL(x);return u.hostname==='kaptain.stream'||u.hostname.endsWith('.kaptain.stream')||u.hostname==='imkaptain.github.io'||(['github.com','raw.githubusercontent.com','cdn.jsdelivr.net'].includes(u.hostname)&&/\/imkaptain\//i.test(u.pathname));}));
    assert.equal(errors.length,0,errors.join('\n'));
  });
 }finally{

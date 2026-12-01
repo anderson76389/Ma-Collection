@@ -233,9 +233,10 @@ export function renderSuiteVault(ctx){
       '<img src="'+attr(url)+'" data-suite-art-path="'+attr(x.path)+'" loading="lazy" decoding="async" alt="'+attr(x.label)+'">';
     const style=ctx.vaultStyle(x),motion=x.kind==='cover'&&ctx.vaultMotion(x,g.inventory);
     const extra=' data-id="'+attr(x.path)+'" ';
-    return '<article class="mcps-vault-card"><div class="mcps-vault-preview" data-shape="'+attr(shape)+'" data-kind="'+attr(x.kind)+'">'+media+'</div>'+
-      '<div class="mcps-vault-info"><strong>'+h(x.label)+'</strong><small>'+h([x.key,shape==='poster'?'2:3':shape==='landscape'?'16:9':'',motion?'Animation disponible':''].filter(Boolean).join(' · '))+'</small></div>'+
+    return '<article class="mcps-vault-card"><div class="mcps-vault-preview" data-vault-shape="'+attr(shape)+'" data-kind="'+attr(x.kind)+'">'+media+'</div>'+
+      '<div class="mcps-vault-info"><strong>'+h(x.key||x.label)+'</strong><small>'+h([x.label,shape==='poster'?'2:3':shape==='landscape'?'16:9':'',motion?'Animation disponible':''].filter(Boolean).join(' · '))+'</small></div>'+
       '<div class="mcps-vault-card-actions">'+action('vault-favorite',g.favorites.has(x.path)?'★':'☆','mcps-small',extra+' aria-label="'+(g.favorites.has(x.path)?'Retirer des favoris':'Ajouter aux favoris')+'" aria-pressed="'+g.favorites.has(x.path)+'"')+
+      action('vault-preview','Plein écran','mcps-small',extra+' aria-label="Agrandir '+attr(x.key)+'"')+
       action('vault-pick','Changer le visuel','mcps-primary',extra+disabled)+
       action('vault-host','Mon hébergeur','mcps-small',extra+disabled)+
       (x.kind==='cover'&&style?action('vault-batch','Appliquer le style en lot','mcps-small',extra+disabled):'')+'</div></article>';

@@ -629,7 +629,7 @@
 #mc-profile-suite .mcps-vault-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px}
 #mc-profile-suite .mcps-vault-card{border:1px solid rgba(165,135,255,.2);border-radius:13px;background:rgba(125,90,255,.06);overflow:hidden;min-width:0;display:flex;flex-direction:column}
 #mc-profile-suite .mcps-vault-preview{aspect-ratio:16/9;background:#080912;position:relative;display:grid;place-items:center;overflow:hidden}
-#mc-profile-suite .mcps-vault-preview[data-shape=poster]{aspect-ratio:2/3}
+#mc-profile-suite .mcps-vault-preview[data-vault-shape=poster]{aspect-ratio:2/3}
 #mc-profile-suite .mcps-vault-preview :is(img,video){width:100%;height:100%;object-fit:contain;display:block}
 #mc-profile-suite .mcps-vault-preview.mcps-art-unavailable::after{content:"Fichier indisponible";position:absolute;inset:auto 0 0;background:#180f26;color:#fff;text-align:center;padding:8px;font-size:12px}
 #mc-profile-suite .mcps-vault-info{padding:10px;display:grid;gap:4px;overflow-wrap:anywhere;flex:1}
@@ -647,3 +647,16 @@
  #mc-profile-suite .mcps-vault-card-actions button{font-size:11px;padding:6px;min-height:40px}
  #mc-profile-suite .mcps-vault-card-actions button:not([data-suite-action=vault-favorite]){flex:1 1 100%}
 }
+
+/* Aperçu natif, sans changement de profil, utilisable au clavier et au toucher. */
+#mc-profile-suite .mcps-vault-dialog{box-sizing:border-box;width:min(1240px,96vw);max-width:96vw;max-height:92dvh;background:#100d1c;color:#fff;border:1px solid rgba(169,143,255,.35);border-radius:18px;padding:20px;overflow:auto;box-shadow:0 20px 70px #000b}
+#mc-profile-suite .mcps-vault-dialog::backdrop{background:rgba(5,3,14,.82);backdrop-filter:blur(8px)}
+#mc-profile-suite .mcps-vault-dialog-head,#mc-profile-suite .mcps-vault-dialog-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#mc-profile-suite .mcps-vault-dialog-head h2{font-size:clamp(16px,2.4vw,25px);margin:0;overflow-wrap:anywhere}
+#mc-profile-suite .mcps-vault-dialog-stage{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin:16px 0;align-items:center}
+#mc-profile-suite .mcps-vault-dialog-panel{min-width:0;margin:0;text-align:center;display:grid;gap:8px;justify-items:center}
+#mc-profile-suite .mcps-vault-dialog-panel figcaption{font-size:12px;color:#ddd3ff}
+#mc-profile-suite .mcps-vault-dialog-panel :is(img,video){max-height:64dvh;max-width:100%;object-fit:contain;display:block;border-radius:10px}
+#mc-profile-suite .mcps-vault-dialog-actions{justify-content:center}
+#mc-profile-suite .mcps-vault-dialog-error{padding:18px;color:#e4b7ed}
+@media(max-width:600px){#mc-profile-suite .mcps-vault-dialog{padding:12px}#mc-profile-suite .mcps-vault-dialog-panel :is(img,video){max-height:34dvh}#mc-profile-suite .mcps-vault-dialog-actions button{min-height:42px}}

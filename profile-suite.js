@@ -3,7 +3,7 @@ import {
   sanitizeSuiteState,suiteLocalState,migrateLegacyStudioProfiles,suiteSharePayload,suiteRestoreShared,
   moveSuiteItem,profileSuiteStats,applySuitePreset,suiteProfileChanges,cleanSuiteArtwork
 } from './profile-suite-model.mjs';
-import {renderSuiteScreen} from './profile-suite-view.mjs?v=5';
+import {renderSuiteScreen} from './profile-suite-view.mjs?v=6';
 import {captureDraft} from './studio-avance-core.mjs?v=2';
 import {isGeneratedFolderArt} from './studio-art-generator.mjs';
 import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,alternateArtUrl,folderArtChoices,matchingStyle,prepareArtPack,resolveArt} from './studio-art-provider.mjs?v=5';
@@ -25,6 +25,7 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
   let vaultKind='cover',vaultStyleFilter='all',vaultShapeFilter='all',vaultGroup='all',vaultScope='all',vaultQuery='',vaultPage=0,vaultMotionEnabled=true,vaultFavoritesOnly=false;
   let vaultBatchScope='row',vaultJob=0,vaultFavoriteSet=new Set(),vaultCache=null;
   try{vaultFavoriteSet=readArtFavorites(window.localStorage);}catch{}
+  let vaultPreview=null;
   const rows=()=>draft?.rows||[];
   const currentRow=()=>rows().find(r=>r.id===artRowId)||rows()[0]||null;
   const currentFolder=()=>currentRow()?.folders.find(f=>f.id===artFolderId)||currentRow()?.folders[0]||null;
@@ -250,6 +251,7 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
     root.classList.toggle('mcps-artwork-active',['artwork','vault'].includes(screen));
   }
   function navigate(next,clear=false){
+    closeVaultPreview();
     if(screen==='vault'&&next!==screen){vaultJob++;artBusy=false;}
     if(clear)stack=[];else if(screen!==next)stack.push(screen);
     screen=next;notice='';search='';artSearch='';
@@ -287,12 +289,13 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
   }
   function close(){
     if(!root||root.hidden)return;
+    if(vaultPreview?.open){closeVaultPreview();return;}
     if(dirty&&!confirm('Quitter sans enregistrer les changements ?'))return;
     vaultJob++;artBusy=false;root.hidden=true;document.removeEventListener('keydown',keydown,true);
     opener?.focus?.();opener=null;
   }
   function keydown(e){
-    if(root?.hidden)return;
+    if(root?.hidden||vaultPreview?.open)return;
     if(e.key==='Escape'&&!e.defaultPrevented){e.preventDefault();e.stopPropagation();close();return;}
     if(e.key!=='Tab')return;
     const all=[...root.querySelectorAll('button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled])')]
@@ -302,6 +305,61 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
     const next=index<0?(e.shiftKey?all.length-1:0):
       (index+(e.shiftKey?-1:1)+all.length)%all.length;
     e.preventDefault();all[next].focus();
+  }
+  function closeVaultPreview(){
+    if(!vaultPreview)return;
+    const dialog=vaultPreview;vaultPreview=null;
+    if(dialog.open)dialog.close();
+    dialog.remove();
+  }
+  function showVaultPreview(path){
+    const gallery=galleryData(),entries=gallery.entries;
+    let index=entries.findIndex(x=>x.path===path);if(index<0)return;
+    closeVaultPreview();
+    const dialog=document.createElement('dialog');dialog.className='mcps-vault-dialog';
+    dialog.setAttribute('aria-label','Aperçu plein écran du visuel');
+    vaultPreview=dialog;
+    let animated=false;
+    const make=(tag,cls,label)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(label)el.textContent=label;return el;};
+    const button=(label,fn)=>{const b=make('button','mcps-small',label);b.type='button';b.addEventListener('click',fn);return b;};
+    const drawPreview=()=>{
+      if(vaultPreview!==dialog)return;
+      const item=entries[index],motion=vaultMotion(item,gallery.inventory);
+      const content=animated&&motion?motion:item;
+      const head=make('header','mcps-vault-dialog-head'),name=make('h2','',item.key+' · '+item.label);
+      const close=button('Fermer ×',closeVaultPreview);head.append(name,close);
+      const stage=make('div','mcps-vault-dialog-stage');
+      const addMedia=(url,label,entry)=>{
+        const panel=make('figure','mcps-vault-dialog-panel'),caption=make('figcaption','',label);
+        const media=make(isMotionVideo(url)?'video':'img','');
+        if(media.tagName==='VIDEO'){media.controls=true;media.muted=true;media.autoplay=true;media.loop=true;media.playsInline=true;}
+        else media.alt=label;
+        let tried=false;
+        media.addEventListener('error',()=>{
+          const next=entry&&alternateArtUrl(entry.path,media.src);
+          if(next&&!tried){tried=true;media.src=next;return;}
+          if(media.isConnected)media.replaceWith(make('p','mcps-vault-dialog-error','Fichier indisponible sur cet hébergement.'));
+        });
+        media.src=url;panel.append(caption,media);stage.append(panel);
+      };
+      const current=currentFolder();
+      const before=item.kind==='cover'?current?.cover:item.kind==='logo'?current?.artPatch?.titleLogoUrl||current?.artPack?.titleLogoUrl:item.kind==='backdrop'?current?.artPatch?.heroBackdropUrl||current?.artPack?.heroBackdropUrl:current?.artPatch?.focusGifUrl||current?.artPack?.focusGifUrl;
+      if(coverFor(before)&&before!==artPreviewUrl(item.path))addMedia(before,'Visuel actuel');
+      addMedia(artPreviewUrl(content.path),animated?'Nouvelle animation':'Nouveau visuel',content);
+      const bar=make('footer','mcps-vault-dialog-actions');
+      const prev=button('← Précédent',()=>{index--;animated=false;drawPreview();});prev.disabled=index===0;
+      const next=button('Suivant →',()=>{index++;animated=false;drawPreview();});next.disabled=index>=entries.length-1;
+      bar.append(prev,make('span','',(index+1)+' / '+entries.length),next);
+      if(motion)bar.append(button(animated?'Affiche fixe':'Aperçu animé',()=>{animated=!animated;drawPreview();}));
+      const use=button('Utiliser ce visuel',()=>{
+        const card=[...root.querySelectorAll('[data-suite-action="vault-pick"]')].find(x=>x.dataset.id===item.path);
+        closeVaultPreview();if(card&&!card.disabled)card.click();
+      });use.disabled=artBusy||!currentFolder();bar.append(use);
+      dialog.replaceChildren(head,stage,bar);close.focus({preventScroll:true});
+    };
+    dialog.addEventListener('cancel',e=>{e.preventDefault();closeVaultPreview();});
+    dialog.addEventListener('click',e=>{if(e.target===dialog)closeVaultPreview();});
+    root.append(dialog);drawPreview();dialog.showModal();
   }
   function flash(text){notice=text;render();}
   function setting(key,value){
@@ -482,6 +540,7 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
         vaultKind='cover';vaultStyleFilter='all';vaultShapeFilter='all';vaultGroup='all';vaultScope='all';vaultQuery='';vaultPage=0;vaultFavoritesOnly=false;
         return navigate('vault');
       }
+      case 'vault-preview':showVaultPreview(id);return;
       case 'vault-kind':if(['cover','backdrop','logo','animation'].includes(id)){vaultKind=id;vaultStyleFilter='all';vaultGroup='all';vaultShapeFilter='all';vaultPage=0;}break;
       case 'vault-style':if(VAULT_STYLES.some(([key])=>key===id)){vaultStyleFilter=id;vaultPage=0;}break;
       case 'vault-shape':if(['all','landscape','poster'].includes(id)){vaultShapeFilter=id;vaultPage=0;}break;
