@@ -26,6 +26,14 @@ test('charge les 10443 entrées Ma-Art archivées sans aucun serveur tiers',asyn
  assert(netflix.some(x=>vaultStyle(x)==='ghost-v2'&&vaultMotion(x,items)));
  assert(items.some(x=>vaultStyle(x)==='glass'));
  assert(items.some(x=>vaultStyle(x)==='prism'));
+ assert.equal(items.filter(x=>x.key==='kaptain classic v1').length,0);
+ for(const [label,group] of [['Adam Sandler','actors'],['Clint Eastwood','directors'],['Mubi','streaming-services']]){
+   const choices=folderArtChoices(items,{label},{},group);
+   assert(choices.some(x=>x.group===group&&vaultStyle(x)==='kaptain_v1'),label+' : variante classique manquante');
+   assert(choices.some(x=>x.key===label.toLowerCase()),label+' : association incorrecte');
+ }
+ const classic=folderArtChoices(items,{label:'Adam Sandler'},{},'actors').find(x=>vaultStyle(x)==='kaptain_v1');
+ assert(vaultMotion(classic,items),'Animation Adam Sandler non associée');
 });
 test('refuse un fragment manquant ou un chemin externe',async()=>{
  const bad=async url=>({ok:true,json:async()=>url.endsWith('index.json')?{schema:1,count:1,parts:[{file:'../secret.json',count:1}]}:{schema:1,items:[]}});

@@ -17,6 +17,13 @@ const aliases={
  'series tendance':'trending tv','pour vous':'for you','meilleurs films':'top movies',
  'meilleures series':'top series',animation:'animation',animes:'anime'
 };
+// Anciennes archives : certains attributs HTML donnaient le nom du style
+// au lieu de celui du dossier. Le chemin de la paire est déjà local.
+export function canonicalArtKey(entry){
+  if(artKey(entry?.key)!=='kaptain classic v1')return String(entry?.key||'');
+  const match=String(entry?.pair||'').match(/^(?:actors|directors|awards|misc|streaming-services)\/([a-z0-9-]+)\/classic$/i);
+  return match?artKey(match[1]):String(entry.key);
+}
 export const VAULT_GROUP_LABELS=Object.freeze({
   actors:'Acteurs',directors:'Réalisateurs',networks:'Chaînes',archive:'Archives',genres:'Genres',
   anime:'Anime','kids-and-family':'Enfants et famille',assets:'Ressources','film-collections':'Sagas et collections',

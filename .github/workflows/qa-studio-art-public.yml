@@ -4,6 +4,10 @@ on:
     branches: [main]
     paths:
       - 'collections/art-index/**'
+      - 'studio-art-provider.mjs'
+      - 'studio-archived-art.mjs'
+      - 'studio-avance.js'
+      - '.github/scripts/qa-studio-art-browser.mjs'
       - '.github/workflows/qa-studio-art-public.yml'
   workflow_dispatch: {}
 permissions:
