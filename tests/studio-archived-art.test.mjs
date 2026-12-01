@@ -33,3 +33,14 @@ test('favoris locaux et filtrage par catégorie en français, sans URL tierce',(
  assert.equal(readArtFavorites({getItem:()=>'{'}).size,0);
  assert.equal(writeArtFavorites({setItem(){throw Error('quota')}},favorites),false);
 });
+
+test('la langue française est explicite et ne mélange jamais les animations',async()=>{
+ const {vaultArtLanguage}=await import('../studio-archived-art.mjs');
+ const fr={...b,path:pathFor(5),language:'fr',pair:'fr/genres/science-fiction/ghost-v2'};
+ const frGif={...fr,path:pathFor(6,'gif'),kind:'animation'};
+ const mixed=[...inventory,fr,frGif];
+ assert.equal(vaultArtLanguage(fr),'fr');assert.equal(vaultArtLanguage(b),'original');
+ assert.deepEqual(filterVault(mixed,{language:'fr'}),[fr,frGif]);
+ assert.equal(vaultMotion(fr,mixed),frGif);assert.equal(vaultMotion(b,mixed),c);
+ for(const style of ['silver','titanium','alabaster','v1'])assert.equal(vaultStyle({style,language:'fr'}),style);
+});

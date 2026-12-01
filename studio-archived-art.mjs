@@ -32,6 +32,8 @@ export const VAULT_GROUP_LABELS=Object.freeze({
   'by-decade':'Par décennie','streaming-services':'Plateformes de streaming',studios:'Studios'
 });
 export const vaultGroupLabel=group=>VAULT_GROUP_LABELS[group]||String(group||'Autres');
+// Only a manifest declaring a verified French pack can mark its media French.
+export const vaultArtLanguage=entry=>entry?.language==='fr'?'fr':'original';
 const FAVORITE_LIMIT=10000;
 export function readArtFavorites(storage){
  try{
@@ -58,7 +60,7 @@ function lookupArt(inventory){
      byKey.get(key).push(x);
    }
    if(x.pair){
-     const key=JSON.stringify([x.kind,x.group,x.key,x.pair]);
+     const key=JSON.stringify([x.kind,x.group,x.key,x.pair,vaultArtLanguage(x)]);
      if(!byPair.has(key))byPair.set(key,x);
    }
  }
@@ -68,7 +70,7 @@ function lookupArt(inventory){
 export function archivedChoices(inventory,folder,baseline={},kind='cover'){
   const lookup=lookupArt(inventory);
   const keys=new Set();
-  for(const title of [folder?.label,folder?.title,folder?.name,folder?.slug,baseline?.title,baseline?.label,baseline?.name,baseline?.slug]){
+  for(const title of [folder?.label,folder?.title,folder?.name,folder?.slug,folder?.id,baseline?.title,baseline?.label,baseline?.name,baseline?.slug]){
     const key=artKey(title);
     if(key){keys.add(key);if(aliases[key])keys.add(aliases[key]);}
   }
@@ -101,13 +103,14 @@ export const VAULT_STYLES=Object.freeze([
  ['all','Tous les styles'],['kaptain','Lueur V2'],['kaptain_v1','Classique V1'],
  ['ghost-v2','Ghost'],['echo','Echo'],['cinema','Cinema'],['aurora','Aurora'],
  ['nocturne','Nocturne'],['obsidian-v2','Obsidian'],['concrete','Concrete'],
- ['tonal','Tonal'],['ivory','Ivory'],['glass','Glass'],['prism','Prism'],['legacy','Archives'],['live','Visuels dynamiques'],['poster-hd','Poster HD'],['studio','Thèmes Studio']
+ ['tonal','Tonal'],['ivory','Ivory'],['silver','Silver'],['titanium','Titanium'],['alabaster','Alabaster'],['v1','V1 moderne'],['glass','Glass'],['prism','Prism'],['legacy','Archives'],['live','Visuels dynamiques'],['poster-hd','Poster HD'],['studio','Thèmes Studio']
 ]);
 export function vaultStyle(entry){
  const s=artKey(entry?.style||entry?.styleId||entry?.label);
+ if(s==='v1'&&vaultArtLanguage(entry)==='fr')return 'v1';
  if(/(?:^| )ghost(?: |$)/.test(s))return 'ghost-v2';
  if(/(?:^| )obsidian(?: |$)/.test(s))return 'obsidian-v2';
- for(const k of ['echo','cinema','aurora','nocturne','concrete','tonal','ivory','glass','prism','legacy','live'])
+ for(const k of ['echo','cinema','aurora','nocturne','concrete','tonal','ivory','silver','titanium','alabaster','glass','prism','legacy','live'])
    if(s===k||s===k+' v2'||s===k+' v1')return k;
  if(/poster hd/.test(s))return 'poster-hd';
  if(/^(?:studio|themes studio)$/.test(s))return 'studio';
@@ -123,16 +126,16 @@ export function vaultShape(entry){
    return Number(entry.width)>=Number(entry.height)?'landscape':'poster';
  return '';
 }
-export function filterVault(entries,{query='',style='all',shape='all',group='all',favorites=null}={}){
+export function filterVault(entries,{query='',style='all',shape='all',group='all',language='all',favorites=null}={}){
  const words=artKey(query).split(' ').filter(Boolean);
- return entries.filter(x=>(style==='all'||vaultStyle(x)===style)&&
+ return entries.filter(x=>(language==='all'||vaultArtLanguage(x)===language)&&(style==='all'||vaultStyle(x)===style)&&
   (shape==='all'||vaultShape(x)===shape)&&
   (group==='all'||x.group===group)&&(!favorites||favorites.has(x.path))&&
   words.every(w=>artKey([x.key,x.label,x.group,vaultGroupLabel(x.group),...(Array.isArray(x.aliases)?x.aliases:[]),VAULT_STYLES.find(([k])=>k===vaultStyle(x))?.[1]].join(' ')).includes(w)));
 }
 export function vaultRelated(entry,inventory,kind){
  if(!entry?.pair)return null;
- return lookupArt(inventory).byPair.get(JSON.stringify([kind,entry.group,entry.key,entry.pair]))||null;
+ return lookupArt(inventory).byPair.get(JSON.stringify([kind,entry.group,entry.key,entry.pair,vaultArtLanguage(entry)]))||null;
 }
 export function vaultMotion(entry,inventory){
  return entry?.kind==='cover'?vaultRelated(entry,inventory,'animation'):null;

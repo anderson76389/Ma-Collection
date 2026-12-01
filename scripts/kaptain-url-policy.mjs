@@ -10,15 +10,15 @@ export function isKaptainUrl(input) {
   try { path = decodeURIComponent(url.pathname).toLowerCase(); }
   catch { path = url.pathname.toLowerCase(); }
   if (host === 'kaptain.stream' || host.endsWith('.kaptain.stream') ||
-      host === 'imkaptain.github.io') return true;
+      host === 'imkaptain.github.io' || host === 'kaptain-collection-art.github.io') return true;
   if (host === 'api.nuvio.tv' && path.includes('kaptain')) return true;
   if (['github.com','raw.githubusercontent.com','api.github.com',
        'githubusercontent.com','gist.githubusercontent.com',
        'raw.githack.com','rawcdn.githack.com'].includes(host)) {
-    if (/^\/(?:repos\/)?imkaptain(?:\/|$)/.test(path)) return true;
+    if (/^\/(?:repos\/)?(?:imkaptain|kaptain-collection-art)(?:\/|$)/.test(path)) return true;
   }
   if (['cdn.jsdelivr.net','cdn.statically.io','gitcdn.xyz'].includes(host)) {
-    if (/^\/(?:gh|npm|repo|raw)\/imkaptain(?:\/|@|$)/.test(path)) return true;
+    if (/^\/(?:gh|npm|repo|raw)\/(?:imkaptain|kaptain-collection-art)(?:\/|@|$)/.test(path)) return true;
   }
   // A proxy image URL must not provide an escape hatch for the blocked origin.
   if (['images.weserv.nl','wsrv.nl'].includes(host)) {

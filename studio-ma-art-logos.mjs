@@ -1,5 +1,5 @@
 /** Bibliothèque de logos Ma-Art — aucune dépendance à un service tiers. */
-import {vaultGroupLabel} from './studio-archived-art.mjs?v=7';
+import {vaultGroupLabel} from './studio-archived-art.mjs?v=8';
 export function mergeMaArtLogoInventory(legacy,archive){
  const rows=new Map();
  for(const x of Array.isArray(legacy)?legacy:[])if(validMaArtLogoPath(x?.path))rows.set(x.path,x);

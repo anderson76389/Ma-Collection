@@ -1,5 +1,5 @@
 // Catalogue partagé par les deux éditeurs. Aucun appel vers le site source.
-import {ART_HOSTS,archivedUrl,isArchivedSelection,isMotionVideo,archivedChoices,vaultStyle,vaultShape,vaultMotion,vaultRelated,canonicalArtKey} from './studio-archived-art.mjs?v=7';
+import {ART_HOSTS,archivedUrl,isArchivedSelection,isMotionVideo,archivedChoices,vaultStyle,vaultShape,vaultMotion,vaultRelated,canonicalArtKey,vaultArtLanguage} from './studio-archived-art.mjs?v=8';
 const KINDS=new Set(['cover','animation','logo','backdrop']);
 const MAX_ITEMS=20000;
 const clean=(value,max=160)=>typeof value==='string'?value.trim().slice(0,max):'';
@@ -10,6 +10,7 @@ export function normalizeArtIndex(items){
     seen.add(x.path);
     out.push({path:x.path,kind:x.kind,key:clean(canonicalArtKey(x)),label:clean(x.label)||clean(canonicalArtKey(x)),
       group:clean(x.group),pair:clean(x.pair,300),style:clean(x.style),shape:clean(x.shape),
+      language:x.language==='fr'&&/^fr\/[a-z0-9-]+\/[a-z0-9-]+\/[a-z0-9-]+$/.test(String(x.pair||''))?'fr':'original',
       width:Number(x.width)||0,height:Number(x.height)||0,
       aliases:Array.isArray(x.aliases)?x.aliases.slice(0,30).map(a=>clean(a)).filter(Boolean):[]});
   }
@@ -17,7 +18,7 @@ export function normalizeArtIndex(items){
 }
 let published=[],loaded=false,pending=null,state='idle',hostIndex=0,source='none';
 const resolved=new Map(),checking=new Map();
-export function artIndexState(){return {state,loaded,count:artInventory().length,source};}
+export function artIndexState(){const items=artInventory();return {state,loaded,count:items.length,source,frenchCount:items.filter(x=>vaultArtLanguage(x)==='fr').length};}
 const emptyLocal=[];
 let cache=null,cachePublished=null,cacheLocal=null;
 export function artInventory(){
@@ -131,7 +132,7 @@ export function folderArtChoices(inventory,folder,baseline={},group=''){
 export function matchingStyle(inventory,folder,baseline,reference,group=''){
   const style=vaultStyle(reference);
   if(!style)return null;
-  const choices=folderArtChoices(inventory,folder,baseline,group).filter(x=>vaultStyle(x)===style);
+  const choices=folderArtChoices(inventory,folder,baseline,group).filter(x=>vaultStyle(x)===style&&vaultArtLanguage(x)===vaultArtLanguage(reference));
   const shape=vaultShape(reference);
   return choices.find(x=>shape&&vaultShape(x)===shape)||choices[0]||null;
 }

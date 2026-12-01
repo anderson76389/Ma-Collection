@@ -6,6 +6,9 @@ import {assetUrl} from '../studio-avance-core.mjs';
 test('bloque les serveurs Kaptain et leurs miroirs, sans faux accès direct', () => {
   const forbidden = [
     'https://kaptain.stream/assets/cover.webp',
+    'https://raw.githubusercontent.com/Kaptain-Collection-Art/art-fr/main/genres/action/aurora/cover.png',
+    'https://cdn.jsdelivr.net/gh/Kaptain-Collection-Art/art-fr@main/genres/action/aurora/cover.png',
+    'https://kaptain-collection-art.github.io/cover.png',
     'https://art.kaptain.stream/image.jpg',
     'https://imkaptain.github.io/assets/image.png',
     'https://github.com/ImKaptain/Ma-Art/raw/main/cover.png',
