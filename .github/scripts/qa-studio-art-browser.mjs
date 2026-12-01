@@ -32,6 +32,13 @@ try{
     const card=root.locator('[data-archive-card][data-path="media/art.kaptain.stream/38ce428a8c96d8f466c71c48.png"]');
     await card.scrollIntoViewIfNeeded();
     await page.waitForFunction(()=>{const el=document.querySelector('[data-path="media/art.kaptain.stream/38ce428a8c96d8f466c71c48.png"] img');return !!el?.naturalWidth;},null,{timeout:45000});
+    const favorite=card.locator('[data-action="archive-favorite"]');
+    await favorite.click();assert.equal(await favorite.getAttribute('aria-pressed'),'true');
+    assert(await page.evaluate(()=>JSON.parse(localStorage.getItem('ma_collection_art_favorites_v1')).includes('media/art.kaptain.stream/38ce428a8c96d8f466c71c48.png')));
+    await root.locator('[data-action="archive-favorites"]').click();
+    assert.equal(await root.locator('[data-archive-card]').count(),1);
+    await root.locator('[data-archive-group]').selectOption('streaming-services');
+    assert.equal(await root.locator('[data-archive-card]').count(),1);
     const choose=card.locator('[data-action="archive-use"]');
     await choose.click();
     await page.waitForFunction(()=>document.querySelector('[data-art="coverImageUrl"]')?.value.includes('38ce428a8c96d8f466c71c48.png'),null,{timeout:45000});

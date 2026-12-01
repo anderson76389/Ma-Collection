@@ -17,8 +17,56 @@ const aliases={
  'series tendance':'trending tv','pour vous':'for you','meilleurs films':'top movies',
  'meilleures series':'top series',animation:'animation',animes:'anime'
 };
+// Anciennes archives : certains attributs HTML donnaient le nom du style
+// au lieu de celui du dossier. Le chemin de la paire est déjà local.
+export function canonicalArtKey(entry){
+  if(artKey(entry?.key)!=='kaptain classic v1')return String(entry?.key||'');
+  const match=String(entry?.pair||'').match(/^(?:actors|directors|awards|misc|streaming-services)\/([a-z0-9-]+)\/classic$/i);
+  return match?artKey(match[1]):String(entry.key);
+}
+export const VAULT_GROUP_LABELS=Object.freeze({
+  actors:'Acteurs',directors:'Réalisateurs',networks:'Chaînes',archive:'Archives',genres:'Genres',
+  anime:'Anime','kids-and-family':'Enfants et famille',assets:'Ressources','film-collections':'Sagas et collections',
+  documentaries:'Documentaires',international:'Cinéma international',discover:'Découverte',misc:'Autres',
+  'moods-and-vibes':'Ambiances', 'reality-tv':'Télé-réalité',awards:'Récompenses','based-on':'Adaptations',
+  'by-decade':'Par décennie','streaming-services':'Plateformes de streaming',studios:'Studios'
+});
+export const vaultGroupLabel=group=>VAULT_GROUP_LABELS[group]||String(group||'Autres');
+const FAVORITE_LIMIT=10000;
+export function readArtFavorites(storage){
+ try{
+   const raw=JSON.parse(storage.getItem('ma_collection_art_favorites_v1')||'[]');
+   return new Set((Array.isArray(raw)?raw:[]).slice(0,FAVORITE_LIMIT).filter(p=>typeof p==='string'&&archivedUrl(p)));
+ }catch{return new Set();}
+}
+export function writeArtFavorites(storage,favorites){
+ try{
+   storage.setItem('ma_collection_art_favorites_v1',JSON.stringify([...favorites].filter(p=>typeof p==='string'&&archivedUrl(p)).slice(0,FAVORITE_LIMIT)));
+   return true;
+ }catch{return false;}
+}
+const artIndexCache=new WeakMap();
+function lookupArt(inventory){
+ if(!Array.isArray(inventory))return {byPath:new Map(),byKey:new Map(),byPair:new Map()};
+ if(artIndexCache.has(inventory))return artIndexCache.get(inventory);
+ const byPath=new Map(),byKey=new Map(),byPair=new Map();
+ for(const x of inventory){
+   if(!x||!pathPattern.test(x.path)||!kinds.has(x.kind))continue;
+   byPath.set(x.path,x);
+   for(const key of new Set([x.key,...(Array.isArray(x.aliases)?x.aliases:[])].map(artKey).filter(Boolean))){
+     if(!byKey.has(key))byKey.set(key,[]);
+     byKey.get(key).push(x);
+   }
+   if(x.pair){
+     const key=JSON.stringify([x.kind,x.group,x.key,x.pair]);
+     if(!byPair.has(key))byPair.set(key,x);
+   }
+ }
+ const result={byPath,byKey,byPair};
+ artIndexCache.set(inventory,result);return result;
+}
 export function archivedChoices(inventory,folder,baseline={},kind='cover'){
-  const list=(Array.isArray(inventory)?inventory:[]).filter(x=>x&&pathPattern.test(x.path)&&kinds.has(x.kind));
+  const lookup=lookupArt(inventory);
   const keys=new Set();
   for(const title of [folder?.label,folder?.title,folder?.name,folder?.slug,baseline?.title,baseline?.label,baseline?.name,baseline?.slug]){
     const key=artKey(title);
@@ -30,10 +78,13 @@ export function archivedChoices(inventory,folder,baseline={},kind='cover'){
     if(typeof val!=='string')continue;
     try{const u=new URL(val);const p=u.pathname.replace(/^\/+/,'');if(ART_HOSTS.some(h=>u.origin===new URL(h).origin)&&pathPattern.test(p))paths.add(p);}catch{}
   }
-  for(const item of list)if(paths.has(item.path)&&item.key){keys.add(artKey(item.key));for(const alias of Array.isArray(item.aliases)?item.aliases:[])keys.add(artKey(alias));}
-  return list.filter(x=>x.kind===kind&&(
-    keys.has(artKey(x.key))||(Array.isArray(x.aliases)&&x.aliases.some(a=>keys.has(artKey(a))))
-  )).sort((a,b)=>a.label.localeCompare(b.label,'fr'));
+  for(const path of paths){
+    const item=lookup.byPath.get(path);
+    if(item?.key){keys.add(artKey(item.key));for(const alias of Array.isArray(item.aliases)?item.aliases:[])keys.add(artKey(alias));}
+  }
+  const matches=new Map();
+  for(const key of keys)for(const x of lookup.byKey.get(key)||[])if(x.kind===kind)matches.set(x.path,x);
+  return [...matches.values()].sort((a,b)=>a.label.localeCompare(b.label,'fr')||a.path.localeCompare(b.path));
 }
 export function archivedUrl(path,host=0){
   return pathPattern.test(path)&&ART_HOSTS[host]?ART_HOSTS[host]+path:'';
@@ -72,13 +123,17 @@ export function vaultShape(entry){
    return Number(entry.width)>=Number(entry.height)?'landscape':'poster';
  return '';
 }
-export function filterVault(entries,{query='',style='all',shape='all'}={}){
+export function filterVault(entries,{query='',style='all',shape='all',group='all',favorites=null}={}){
  const words=artKey(query).split(' ').filter(Boolean);
  return entries.filter(x=>(style==='all'||vaultStyle(x)===style)&&
   (shape==='all'||vaultShape(x)===shape)&&
-  words.every(w=>artKey([x.key,x.label,x.group,...(Array.isArray(x.aliases)?x.aliases:[]),VAULT_STYLES.find(([k])=>k===vaultStyle(x))?.[1]].join(' ')).includes(w)));
+  (group==='all'||x.group===group)&&(!favorites||favorites.has(x.path))&&
+  words.every(w=>artKey([x.key,x.label,x.group,vaultGroupLabel(x.group),...(Array.isArray(x.aliases)?x.aliases:[]),VAULT_STYLES.find(([k])=>k===vaultStyle(x))?.[1]].join(' ')).includes(w)));
+}
+export function vaultRelated(entry,inventory,kind){
+ if(!entry?.pair)return null;
+ return lookupArt(inventory).byPair.get(JSON.stringify([kind,entry.group,entry.key,entry.pair]))||null;
 }
 export function vaultMotion(entry,inventory){
- if(!entry||entry.kind!=='cover'||!entry.pair)return null;
- return inventory.find(x=>x.kind==='animation'&&x.pair===entry.pair&&x.key===entry.key&&x.group===entry.group)||null;
+ return entry?.kind==='cover'?vaultRelated(entry,inventory,'animation'):null;
 }

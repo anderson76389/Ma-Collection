@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {archivedChoices,archivedUrl,filterVault,vaultStyle,vaultMotion} from '../studio-archived-art.mjs';
+import {archivedChoices,archivedUrl,filterVault,vaultStyle,vaultMotion,readArtFavorites,writeArtFavorites,vaultGroupLabel} from '../studio-archived-art.mjs';
 const pathFor=(n,ext='png')=>'media/archive.example/'+String(n).padStart(24,'0')+'.'+ext;
 const a={path:pathFor(1),kind:'cover',key:'science-fiction',label:'Classic V1',group:'genres',aliases:['Science-fiction','SF'],pair:'sf/classic'};
 const b={...a,path:pathFor(2),label:'Ghost',style:'ghost-v2',pair:'sf/ghost'};
@@ -19,4 +19,17 @@ test('recherche des alias français et des styles',()=>{
  assert.equal(vaultStyle({label:'Action Base Dynamic'}),'kaptain');
  assert.equal(vaultMotion(b,inventory),c);
  assert.equal(vaultMotion(a,inventory),null);
+});
+
+test('favoris locaux et filtrage par catégorie en français, sans URL tierce',()=>{
+ const store=new Map(),storage={getItem:k=>store.get(k),setItem:(k,v)=>store.set(k,v)};
+ const favorites=new Set([a.path,d.path,'https://example.test/no.png','../secret']);
+ assert(writeArtFavorites(storage,favorites));
+ const restored=readArtFavorites(storage);
+ assert.deepEqual(restored,new Set([a.path,d.path]));
+ assert.equal(vaultGroupLabel('streaming-services'),'Plateformes de streaming');
+ assert.deepEqual(filterVault(inventory,{favorites:restored,group:'genres',query:'genres'}),[a,d]);
+ assert.equal(filterVault(inventory,{group:'networks'}).length,0);
+ assert.equal(readArtFavorites({getItem:()=>'{'}).size,0);
+ assert.equal(writeArtFavorites({setItem(){throw Error('quota')}},favorites),false);
 });

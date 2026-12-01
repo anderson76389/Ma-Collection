@@ -1,4 +1,14 @@
 /** Bibliothèque de logos Ma-Art — aucune dépendance à un service tiers. */
+import {vaultGroupLabel} from './studio-archived-art.mjs?v=7';
+export function mergeMaArtLogoInventory(legacy,archive){
+ const rows=new Map();
+ for(const x of Array.isArray(legacy)?legacy:[])if(validMaArtLogoPath(x?.path))rows.set(x.path,x);
+ for(const x of Array.isArray(archive)?archive:[]){
+   if(x?.kind!=='logo'||!validMaArtLogoPath(x.path)||rows.has(x.path))continue;
+   rows.set(x.path,{path:x.path,label:[x.key,x.label].filter(Boolean).join(' · '),group:vaultGroupLabel(x.group),aliases:x.aliases||[]});
+ }
+ return [...rows.values()];
+}
 export const MA_ART_LOGO_BASE = 'https://ma-art-images-static.mailpromahe.workers.dev/';
 const ARCHIVE_PATH = /^media\/[a-z0-9.-]+\/[a-f0-9]{24}\.(?:png|jpe?g|webp|avif|svg)$/i;
 const unaccent = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('fr');
@@ -33,6 +43,7 @@ export function enrichMaArtLogos(inventory, collections = []) {
       group: match ? 'Mes collections' : String(item.group || 'Autres logos'),
       category: match?.category || String(item.group || 'Autres logos'),
       path: item.path,
+      aliases: Array.isArray(item.aliases)?item.aliases.filter(a=>typeof a==='string'):[],
       url: logoUrl(item)
     });
   }
@@ -44,9 +55,10 @@ export function searchMaArtLogos(rows, query='', options={}) {
   const limit = Math.min(120, Math.max(1, Number(options.limit)||72));
   const matches = (Array.isArray(rows) ? rows : []).filter(row =>
     (group==='all' || row.group===group) &&
-    text.every(t=>unaccent(row.label+' '+row.category+' '+row.group).includes(t))
+    text.every(t=>unaccent([row.label,row.category,row.group,...(row.aliases||[])].join(' ')).includes(t))
   );
-  return { total: matches.length, results: matches.slice(0,limit), omitted: Math.max(0,matches.length-limit) };
+  const offset=Math.min(Math.max(0,Math.floor(Number(options.offset)||0)),Math.max(0,Math.floor((matches.length-1)/limit)*limit));
+  return { total: matches.length, offset, results: matches.slice(offset,offset+limit), omitted: Math.max(0,matches.length-offset-limit), hasNext:offset+limit<matches.length };
 }
 export function applyMaArtLogo(draft, sectionId, folderId, selected) {
   if (!draft || !validMaArtLogoPath(selected?.path) || selected.url !== logoUrl(selected))

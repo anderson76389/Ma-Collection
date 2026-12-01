@@ -13,9 +13,9 @@ import {
 import {createStudioBackupStore,makeStudioBackup} from './studio-backups.mjs';
 import {studioFolderKey,studioTidy,studioApplyBatch} from './studio-workshop-core.mjs';
 import {ARTWORK_KINDS,listStudioArtworks,searchStudioArtworks,useStudioArtwork} from './studio-art-library.mjs?v=2';
-import {archivedChoices,archivedUrl,isArchivedSelection,isMotionVideo,VAULT_STYLES,vaultStyle,vaultShape,filterVault,vaultMotion} from './studio-archived-art.mjs?v=5';
-import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,folderArtChoices,matchingStyle,prepareArtPack,applyArtPack} from './studio-art-provider.mjs?v=3';
-import {enrichMaArtLogos,searchMaArtLogos,applyMaArtLogo} from './studio-ma-art-logos.mjs';
+import {archivedChoices,archivedUrl,isArchivedSelection,isMotionVideo,VAULT_STYLES,vaultStyle,vaultShape,filterVault,vaultMotion,vaultGroupLabel,readArtFavorites,writeArtFavorites} from './studio-archived-art.mjs?v=7';
+import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,folderArtChoices,matchingStyle,prepareArtPack,applyArtPack} from './studio-art-provider.mjs?v=5';
+import {enrichMaArtLogos,searchMaArtLogos,applyMaArtLogo,mergeMaArtLogoInventory} from './studio-ma-art-logos.mjs?v=3';
 import {frenchPackTemplate,validateFrenchPack,planFrenchPack,applyFrenchPack} from './studio-fr-art.mjs';
 import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './studio-recovery-core.mjs';
 
@@ -41,6 +41,8 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
   let workshopSortSections=true,workshopSortFolders=true,workshopUndo=null;
   let libraryQuery='',libraryFilter='all',libraryKind='cover',libraryPage=0,libraryUndo=null;
   let archiveKind='cover',archiveAll=false,archiveStyle='all',archiveShape='all',archiveQuery='',archiveMotion=true,archiveIndexState='idle';
+  let archiveGroup='all',archiveFavoritesOnly=false;
+  let archiveFavorites=new Set();try{archiveFavorites=readArtFavorites(window.localStorage);}catch{}
   const archiveResolved=new Map(),archiveFailed=new Set();
   const archiveInventory=artInventory;
   let artApplying=false;
@@ -49,7 +51,10 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     const result=await loadArtIndex({refresh});
     archiveIndexState=result.state;
     archiveFailed.clear();
-    if(root&&!root.hidden&&(tab==='affiches'||tab==='bibliotheque')){artLookIndex=0;draw();}
+    if(root&&!root.hidden&&['affiches','bibliotheque','logos-ma-art'].includes(tab)){
+      const active=document.activeElement,field=['data-archive-query','data-logo-search','data-library-search','data-art-search'].find(k=>active?.hasAttribute(k));
+      if(field)redrawSearchField(active,'['+field+']',()=>{});else draw();
+    }
     return result;
   }
   async function applySelectedArt(f,entry){
@@ -66,7 +71,9 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     }catch(e){message=e.message;return false;}
     finally{artApplying=false;if(draft===targetDraft&&!root?.hidden)draw();}
   }
-  let logoQuery='',logoGroup='all',logoUndo=null;
+  let logoQuery='',logoGroup='all',logoUndo=null,logoPage=0;
+  const logoRows=()=>enrichMaArtLogos(mergeMaArtLogoInventory(window.MA_ART_LOGOS||[],archiveInventory()),data());
+  const logoResults=()=>searchMaArtLogos(logoRows(),logoQuery,{group:logoGroup,limit:72,offset:logoPage*72});
   const addonManifestUrls=Object.create(null); // En mémoire seulement : aucune clé/URL privée en localStorage.
   let frPack=null,frStyle='',frSection='all',frActiveOnly=true,frUndo=null,frError='';
   let artLookIndex=0, artSearch='', artMoreOnly=false, artNeedsAttention=false, showBatch=false;
@@ -470,8 +477,8 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     cinemaMode=false;cinemaActiveOnly=false;cinemaExpanded=new Set();
     artLookIndex=0;artSearch='';artMoreOnly=false;artNeedsAttention=false;showBatch=false;previewDevice='tv';globalQuery='';globalActiveOnly=false;globalNoCover=false;
     workshopSelected=new Set();workshopUndo=null;workshopSearch='';workshopSection='all';
-    libraryQuery='';libraryFilter='all';libraryKind='cover';libraryPage=0;libraryUndo=null;archiveKind='cover';archiveAll=false;archiveStyle='all';archiveShape='all';archiveQuery='';archiveMotion=true;
-    logoQuery='';logoGroup='all';logoUndo=null;
+    libraryQuery='';libraryFilter='all';libraryKind='cover';libraryPage=0;libraryUndo=null;archiveKind='cover';archiveAll=initialTab==='bibliotheque';archiveStyle='all';archiveShape='all';archiveQuery='';archiveMotion=true;archiveGroup='all';archiveFavoritesOnly=false;
+    logoQuery='';logoGroup='all';logoUndo=null;logoPage=0;
     frUndo=null;frSection='all';frActiveOnly=true;loadFrenchArt();
     archivePage=0;
     if(target){pickSection(String(target.sectionId));if(section()?.folders.some(f=>f.id===String(target.folderId)))selectedFolder=String(target.folderId);}
@@ -541,7 +548,7 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
       const target=draft.sections.find(s=>s.id===payload.artTarget.sectionId);
       if(target?.folders.some(f=>f.id===payload.artTarget.folderId)){
         pickSection(target.id);selectedFolder=payload.artTarget.folderId;
-        archiveAll=true;archiveKind='cover';archiveStyle='all';archiveShape='all';archiveQuery='';archivePage=0;
+        archiveAll=true;archiveKind='cover';archiveStyle='all';archiveShape='all';archiveQuery='';archiveGroup='all';archiveFavoritesOnly=false;archivePage=0;
         artLookIndex=0;tab='bibliotheque';
       }
     }
@@ -722,7 +729,7 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     return archiveAll?inventory.filter(x=>x.kind===archiveKind):archivedChoices(inventory,f,originals?.[f.id]||real||{},archiveKind);
   }
   function archiveItems(f,real){
-    return filterVault(archiveBaseItems(f,real),{query:archiveQuery,style:archiveStyle,shape:archiveShape});
+    return filterVault(archiveBaseItems(f,real),{query:archiveQuery,style:archiveStyle,shape:archiveShape,group:archiveGroup,favorites:archiveFavoritesOnly?archiveFavorites:null});
   }
   let archivePage=0;
   function renderArchivedChoices(f,real){
@@ -731,8 +738,12 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     const current=items.slice(archivePage*pageSize,(archivePage+1)*pageSize);
     const tabs=Object.entries(ARTWORK_KINDS).map(([id,k])=>button(k.label,'archive-kind','data-id="'+id+'" aria-pressed="'+(archiveKind===id)+'"')).join('');
     const counts=new Map();
-    for(const x of filterVault(base,{query:archiveQuery,shape:archiveShape})){const k=vaultStyle(x);counts.set(k,(counts.get(k)||0)+1);}
-    const styles=VAULT_STYLES.map(([id,label])=>button(label+' · '+(id==='all'?filterVault(base,{query:archiveQuery,shape:archiveShape}).length:counts.get(id)||0),'archive-style','data-id="'+id+'" aria-pressed="'+(archiveStyle===id)+'"')).join('');
+    const baseFiltered=filterVault(base,{query:archiveQuery,shape:archiveShape,group:archiveGroup,favorites:archiveFavoritesOnly?archiveFavorites:null});
+    for(const x of baseFiltered){const k=vaultStyle(x);counts.set(k,(counts.get(k)||0)+1);}
+    const styles=VAULT_STYLES.map(([id,label])=>button(label+' · '+(id==='all'?baseFiltered.length:counts.get(id)||0),'archive-style','data-id="'+id+'" aria-pressed="'+(archiveStyle===id)+'"')).join('');
+    const groups=[...new Set(base.map(x=>x.group).filter(Boolean))].sort((a,b)=>vaultGroupLabel(a).localeCompare(vaultGroupLabel(b),'fr'));
+    const groupOptions='<option value="all">Toutes les catégories</option>'+groups.map(g=>'<option value="'+esc(g)+'" '+(archiveGroup===g?'selected':'')+'>'+esc(vaultGroupLabel(g))+'</option>').join('');
+    const groupFilter=archiveAll?'<label>Catégorie<select data-archive-group>'+groupOptions+'</select></label>':'';
     const shapes=[['all','Tous les formats'],['landscape','16:9'],['poster','2:3']].map(([id,label])=>button(label,'archive-shape','data-id="'+id+'" aria-pressed="'+(archiveShape===id)+'"')).join('');
     const cards=current.map(x=>{
       const field=ARTWORK_KINDS[x.kind].field;
@@ -745,19 +756,20 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
         (isMotionVideo(x.path)?'</video>':'')+
         button('⤢','archive-zoom','class="mc-vault-zoom" aria-label="Agrandir le visuel" disabled')+'</div>'+
         '<strong>'+esc(x.label)+'</strong>'+
-        '<small class="mc-vault-meta">'+esc([x.key,x.group,shape==='poster'?'2:3':shape==='landscape'?'16:9':'',motion?'Animation disponible':''].filter(Boolean).join(' · '))+'</small>'+
+        '<small class="mc-vault-meta">'+esc([x.key,vaultGroupLabel(x.group),shape==='poster'?'2:3':shape==='landscape'?'16:9':'',motion?'Animation disponible':''].filter(Boolean).join(' · '))+'</small>'+
         '<small data-archive-state>Vérification du fichier…</small>'+
         '<div class="mc-vault-card-actions">'+
+        button(archiveFavorites.has(x.path)?'★ Favori':'☆ Favori','archive-favorite','data-path="'+esc(x.path)+'" aria-pressed="'+archiveFavorites.has(x.path)+'" aria-label="'+(archiveFavorites.has(x.path)?'Retirer des favoris':'Ajouter aux favoris')+'"')+
         (motion?button('Animer','archive-motion-preview','data-path="'+esc(motion.path)+'" disabled'):'')+
         button(chosen?'Sélectionné':'Changer le visuel','archive-use','data-path="'+esc(x.path)+'" data-kind="'+esc(x.kind)+'" disabled')+'</div></article>';
     }).join('');
     const status=archiveIndexState==='ready'?('Inventaire Ma-Art : '+artIndexState().count+' références. La disponibilité des médias est vérifiée séparément.'):archiveIndexState==='loading'?'Chargement de l’inventaire Ma-Art…':archiveIndexState==='unavailable'?'Le nouvel inventaire Ma-Art n’est pas accessible. Les anciennes références restent visibles.':'Inventaire local.';
     return '<section class="mc-archive-picker"><div class="mc-archive-heading"><div><h3>Bibliothèque d’illustrations · '+esc(f.label)+'</h3><p>'+esc(status)+'</p></div>'+
-      '<div class="mc-vault-heading-actions">'+button(archiveMotion?'Animations : activées':'Animations : désactivées','archive-motion','aria-pressed="'+archiveMotion+'"')+button(archiveAll?'Ce dossier seulement':'Toute la bibliothèque','archive-toggle')+
+      '<div class="mc-vault-heading-actions">'+button(archiveMotion?'Animations : activées':'Animations : désactivées','archive-motion','aria-pressed="'+archiveMotion+'"')+button(archiveAll?'Ce dossier seulement':'Toute la bibliothèque','archive-toggle')+button('Favoris ('+archiveFavorites.size+')','archive-favorites','aria-pressed="'+archiveFavoritesOnly+'"')+
       (archiveIndexState!=='loading'?button(archiveIndexState==='unavailable'?'Réessayer':'Actualiser Ma-Art','archive-retry'):'')+'</div></div>'+
       '<div class="mc-archive-tabs">'+tabs+'</div>'+
       '<div class="mc-vault-styles" aria-label="Styles disponibles">'+styles+'</div>'+
-      '<div class="mc-vault-filters"><label>Rechercher<input type="search" data-archive-query value="'+esc(archiveQuery)+'" placeholder="Netflix, Ghost, acteurs…"></label><div class="mc-vault-shapes" aria-label="Format">'+shapes+'</div></div>'+
+      '<div class="mc-vault-filters"><label>Rechercher<input type="search" data-archive-query value="'+esc(archiveQuery)+'" placeholder="Netflix, Ghost, acteurs…"></label>'+groupFilter+'<div class="mc-vault-shapes" aria-label="Format">'+shapes+'</div></div>'+
       '<p class="mc-studio-hint">'+items.length+' fichiers référencés pour ces filtres. La sélection est activée après vérification du chargement.</p>'+
       '<div class="mc-archive-grid">'+(cards||'<p>Aucun fichier ne correspond aux filtres. Aucun visuel fictif n’a été ajouté.</p>')+'</div>'+
       '<div class="mc-archive-pages">'+button('Précédent','archive-prev',archivePage?'':'disabled')+'<span>Page '+(archivePage+1)+' / '+Math.max(1,Math.ceil(items.length/pageSize))+'</span>'+button('Suivant','archive-next',(archivePage+1)*pageSize<items.length?'':'disabled')+'</div></section>';
@@ -1005,8 +1017,9 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
       '<p class="mc-studio-hint">Après ton choix, clique sur « Appliquer » dans le Studio. Les originaux et les autres visuels du dossier sont conservés. Les archives privées de Ma-Art ne sont pas mises en ligne automatiquement.</p></div>';
   }
   function renderMaArtLogos(){
-    const rows=enrichMaArtLogos(window.MA_ART_LOGOS||[],data());
-    const found=searchMaArtLogos(rows,logoQuery,{group:logoGroup,limit:72});
+    const rows=logoRows();
+    const found=searchMaArtLogos(rows,logoQuery,{group:logoGroup,limit:72,offset:logoPage*72});
+    logoPage=Math.floor(found.offset/72);
     const current=section(),target=folder();
     const groups=[...new Set(rows.map(x=>x.group))].sort((a,b)=>
       a==='Mes collections'?-1:b==='Mes collections'?1:a.localeCompare(b,'fr'));
@@ -1017,11 +1030,11 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
       '<div class="mc-studio-logo-image"><img src="'+esc(item.url)+'" alt="Logo '+esc(item.label)+'" loading="lazy" decoding="async"></div>'+
       '<div class="mc-studio-library-details"><strong>'+esc(item.label)+'</strong>'+
       '<small>'+esc(item.category)+'</small></div>'+
-      button('Utiliser ce logo','maart-logo-use','data-index="'+index+'" '+(target?'':'disabled'))+
+      button('Utiliser ce logo','maart-logo-use','data-path="'+esc(item.path)+'" '+(target?'':'disabled'))+
       '</div>'
     ).join('');
     return '<div class="mc-studio-library mc-studio-logos">'+
-      '<header class="mc-studio-logos-heading"><h3>Logos Ma-Art</h3>'+
+      '<header class="mc-studio-logos-heading" data-art-ready="'+(archiveIndexState==='ready')+'"><h3>Logos Ma-Art</h3>'+
       '<p class="mc-studio-hint">'+rows.length+' logos originaux archivés sur ton Cloudflare, utilisables sur téléphone, ordinateur et dans tes exports Kovelyx. Aucun accès à Kaptain requis.</p></header>'+
       '<div class="mc-studio-library-target"><div><strong>Destination : '+esc(target?.label||'Choisis un dossier')+'</strong>'+
       '<small>'+esc(current?.label||'Sélectionne une catégorie dans « Affiches »')+'</small></div>'+
@@ -1029,8 +1042,9 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
       '<div class="mc-studio-workshop-grid mc-studio-logo-controls">'+
       '<label class="mc-studio-field">Rechercher un logo<input type="search" data-logo-search value="'+esc(logoQuery)+'" autocomplete="off" placeholder="Acteur, genre, plateforme…"></label>'+
       '<label class="mc-studio-field">Type<select data-logo-group>'+options+'</select></label></div>'+
-      '<p class="mc-studio-hint" aria-live="polite">'+found.total+' logo(s) trouvé(s). '+(found.omitted?'72 affichés : affine ta recherche pour les autres.':'')+'</p>'+
+      '<p class="mc-studio-hint" aria-live="polite">'+found.total+' logo(s) trouvé(s) · '+(found.total?found.offset+1:0)+'–'+Math.min(found.offset+72,found.total)+'</p>'+
       '<div class="mc-studio-library-gallery mc-studio-logo-gallery">'+(tiles||'<p class="mc-studio-muted">Aucun logo correspondant.</p>')+'</div>'+
+      '<div class="mc-archive-pages">'+button('Précédents','maart-logo-prev',logoPage?'':'disabled')+'<span>Page '+(logoPage+1)+' / '+Math.max(1,Math.ceil(found.total/72))+'</span>'+button('Suivants','maart-logo-next',found.hasNext?'':'disabled')+'</div>'+
       '<div class="mc-studio-actions-grid">'+(logoUndo?button('↶ Annuler le choix du logo','maart-logo-undo'):'')+'</div>'+
       '<p class="mc-studio-hint">Modifier le logo ne change ni affiche, ni GIF, ni sources, ni filtres. Clique sur « Appliquer à ma collection » pour enregistrer le résultat et l’exporter.</p></div>';
   }
@@ -1370,8 +1384,9 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
       if(el.matches('[data-fr-file]')){importFrenchArt(el.files[0]);el.value='';return;}
       if(el.matches('[data-library-search]')){redrawSearchField(el,'[data-library-search]',v=>{libraryQuery=v;libraryPage=0;});return;}
       if(el.matches('[data-archive-query]')){redrawSearchField(el,'[data-archive-query]',v=>{archiveQuery=v;archivePage=0;});return;}
-      if(el.matches('[data-logo-search]')){redrawSearchField(el,'[data-logo-search]',v=>logoQuery=v);return;}
-      if(el.matches('[data-logo-group]')){logoGroup=el.value;draw();return;}
+      if(el.matches('[data-archive-group]')){archiveGroup=el.value;archivePage=0;draw();return;}
+      if(el.matches('[data-logo-search]')){redrawSearchField(el,'[data-logo-search]',v=>{logoQuery=v;logoPage=0;});return;}
+      if(el.matches('[data-logo-group]')){logoGroup=el.value;logoPage=0;draw();return;}
       if(el.matches('[data-library-filter]')){libraryFilter=el.value;libraryPage=0;draw();return;}
       if(el.matches('[data-library-kind]')){libraryKind=el.value;libraryPage=0;draw();return;}
       if(el.matches('[data-workshop-search]')){redrawSearchField(el,'[data-workshop-search]',v=>workshopSearch=v);return;}
@@ -1456,7 +1471,20 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
       const path=btn.dataset.path,url=archiveResolved.get(path)||archivedUrl(path);
       if(archiveMotion&&url&&archiveInventory().some(x=>x.kind==='animation'&&x.path===path))showArchiveZoom(url,'Animation du visuel');
     }
-    else if(a==='archive-toggle'){archiveAll=!archiveAll;archivePage=0;draw();}
+    else if(a==='archive-toggle'){archiveAll=!archiveAll;archiveGroup='all';archiveFavoritesOnly=false;archivePage=0;draw();}
+    else if(a==='archive-favorites'){
+      archiveFavoritesOnly=!archiveFavoritesOnly;
+      if(archiveFavoritesOnly){archiveAll=true;archiveGroup='all';archiveQuery='';archiveStyle='all';archiveShape='all';}
+      archivePage=0;draw();
+    }
+    else if(a==='archive-favorite'){
+      const path=btn.dataset.path;
+      if(!archiveInventory().some(x=>x.path===path))return;
+      if(archiveFavorites.has(path))archiveFavorites.delete(path);else if(archiveFavorites.size<10000)archiveFavorites.add(path);
+      let stored=false;try{stored=writeArtFavorites(window.localStorage,archiveFavorites);}catch{}
+      if(!stored)message='Favoris conservés pour cette session seulement : stockage local indisponible.';
+      draw();
+    }
     else if(a==='archive-prev'){archivePage=Math.max(0,archivePage-1);draw();}
     else if(a==='archive-next'){archivePage++;draw();}
     else if(a==='archive-use'){
@@ -1473,7 +1501,7 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
       }catch(e){message=e.message;draw();}
     }
     else if(a==='art-open-library'){
-      archiveAll=true;archiveKind='cover';archiveStyle='all';archiveShape='all';archiveQuery='';archivePage=0;
+      archiveAll=true;archiveKind='cover';archiveStyle='all';archiveShape='all';archiveQuery='';archiveGroup='all';archiveFavoritesOnly=false;archivePage=0;
       tab='bibliotheque';draw();
     }
     else if(a==='art-folder'){
@@ -1574,10 +1602,11 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     else if(a==='maart-logo-undo'){
       if(logoUndo){draft=logoUndo;logoUndo=null;message='Logo précédent restauré dans le brouillon.';draw();}
     }
+    else if(a==='maart-logo-next'){if(logoResults().hasNext)logoPage++;draw();}
+    else if(a==='maart-logo-prev'){logoPage=Math.max(0,logoPage-1);draw();}
     else if(a==='maart-logo-use'){
       try{
-        const entries=enrichMaArtLogos(window.MA_ART_LOGOS||[],data());
-        const item=searchMaArtLogos(entries,logoQuery,{group:logoGroup,limit:72}).results[Number(btn.dataset.index)];
+        const item=logoRows().find(x=>x.path===btn.dataset.path);
         if(!item)throw Error('Ce logo est introuvable dans l’archive.');
         const previous=copy(draft);
         const result=applyMaArtLogo(draft,selectedSection,selectedFolder,item);

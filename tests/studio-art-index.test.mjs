@@ -2,6 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {loadBundledArtIndex,folderArtChoices} from '../studio-art-provider.mjs';
+import {mergeMaArtLogoInventory} from '../studio-ma-art-logos.mjs';
+import {runInNewContext} from 'node:vm';
 import {vaultStyle,vaultMotion} from '../studio-archived-art.mjs';
 const root=new URL('../collections/art-index/',import.meta.url);
 const fetcher=async url=>{
@@ -13,12 +15,25 @@ test('charge les 10443 entrées Ma-Art archivées sans aucun serveur tiers',asyn
  assert.equal(items.length,10443);assert.equal(new Set(items.map(x=>x.path)).size,10443);
  const counts=Object.fromEntries(['cover','animation','backdrop','logo'].map(k=>[k,items.filter(x=>x.kind===k).length]));
  assert.deepEqual(counts,{cover:4597,animation:4378,backdrop:982,logo:486});
+ const scope={window:{}};
+ runInNewContext(await readFile(new URL('../collections/ma-art-logos.js',import.meta.url),'utf8'),scope);
+ const logos=mergeMaArtLogoInventory(scope.window.MA_ART_LOGOS,items);
+ assert.equal(logos.length,1462);
+ assert.equal(new Set(logos.map(x=>x.path)).size,1462);
  assert(items.every(x=>!JSON.stringify(x).includes('https://')));
  const netflix=folderArtChoices(items,{label:'Netflix'}, {},'streaming-services');
  assert(netflix.length>=10);
  assert(netflix.some(x=>vaultStyle(x)==='ghost-v2'&&vaultMotion(x,items)));
  assert(items.some(x=>vaultStyle(x)==='glass'));
  assert(items.some(x=>vaultStyle(x)==='prism'));
+ assert.equal(items.filter(x=>x.key==='kaptain classic v1').length,0);
+ for(const [label,group] of [['Adam Sandler','actors'],['Clint Eastwood','directors'],['Mubi','streaming-services']]){
+   const choices=folderArtChoices(items,{label},{},group);
+   assert(choices.some(x=>x.group===group&&vaultStyle(x)==='kaptain_v1'),label+' : variante classique manquante');
+   assert(choices.some(x=>x.key===label.toLowerCase()),label+' : association incorrecte');
+ }
+ const classic=folderArtChoices(items,{label:'Adam Sandler'},{},'actors').find(x=>vaultStyle(x)==='kaptain_v1');
+ assert(vaultMotion(classic,items),'Animation Adam Sandler non associée');
 });
 test('refuse un fragment manquant ou un chemin externe',async()=>{
  const bad=async url=>({ok:true,json:async()=>url.endsWith('index.json')?{schema:1,count:1,parts:[{file:'../secret.json',count:1}]}:{schema:1,items:[]}});
