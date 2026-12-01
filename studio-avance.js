@@ -1,5 +1,5 @@
 import {ART_STYLES,makeFolderArt} from './studio-art-generator.mjs';
-import {renderStudioCanvas} from './studio-cinema-canvas.mjs?v=2';
+import {renderStudioCanvas} from './studio-cinema-canvas.mjs?v=3';
 import {STUDIO_WORKSPACE_TITLES,studioNavigationHtml} from './studio-workspace-nav.mjs?v=2';
 import {studioIcon} from './studio-icons.mjs?v=2';
 import {addonInventoryFromDraft,buildAddonManifestFile} from './studio-addon-manifests.mjs';
@@ -891,7 +891,6 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
         '<span class="mc-studio-preview-art">'+
         (f.coverImageUrl?'<img src="'+esc(localGenreCovers.get(f.coverImageUrl) || f.coverImageUrl)+'" loading="lazy" alt="">':
           '<span class="mc-studio-preview-placeholder" aria-hidden="true">▣</span>')+
-        (f.titleLogoUrl?'<img class="mc-studio-preview-logo" src="'+esc(f.titleLogoUrl)+'" loading="lazy" decoding="async" alt="">':'')+
         '</span><strong>'+esc(f.label)+'</strong><small>'+f.sourceCount+' source'+(f.sourceCount>1?'s':'')+'</small></button>'
       ).join('')+
       (s.omitted?'<div class="mc-studio-preview-more">+'+s.omitted+' dossiers actifs non affichés dans cet aperçu</div>':'')+

@@ -98,3 +98,6 @@
  #mc-studio-root .mc-cinema-more,
  #mc-studio-root .mc-cinema-tile-arrows button{transition:none;transform:none!important}
 }
+
+/* Le nom est sous la carte : aucun texte redondant sur les visuels. */
+#mc-studio-root .mc-cinema-tile-label{display:block;margin:7px 2px 0;font-size:.81rem;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--text-primary)}
