@@ -158,15 +158,7 @@
     const st = window.customizeState;
 
     if (st.categoryOrder?.length) {
-      const byTitle = new Map(data.map((c) => [c.title, c]));
-      const ordered = [];
-      st.categoryOrder.forEach((t) => {
-        if (byTitle.has(t)) {
-          ordered.push(byTitle.get(t));
-          byTitle.delete(t);
-        }
-      });
-      byTitle.forEach((c) => ordered.push(c));
+      const ordered = orderedByTitles(data,st.categoryOrder);
       data.length = 0;
       ordered.forEach((c) => data.push(c));
       if (window.database && window.database !== data) {
@@ -189,18 +181,14 @@
     }
   }
 
-  function reorderFolders(folders, orderTitles) {
-    const byTitle = new Map(folders.map((f) => [f.title, f]));
-    const ordered = [];
-    orderTitles.forEach((t) => {
-      if (byTitle.has(t)) {
-        ordered.push(byTitle.get(t));
-        byTitle.delete(t);
-      }
-    });
-    byTitle.forEach((f) => ordered.push(f));
-    folders.length = 0;
-    ordered.forEach((f) => folders.push(f));
+  function orderedByTitles(items,orderTitles){
+    const rank=new Map(orderTitles.map((t,i)=>[t,i]));
+    // Le tri stable préserve tous les dossiers, y compris les homonymes.
+    return [...items].sort((a,b)=>(rank.get(a.title)??Number.MAX_SAFE_INTEGER)-(rank.get(b.title)??Number.MAX_SAFE_INTEGER));
+  }
+  function reorderFolders(folders,orderTitles){
+    const ordered=orderedByTitles(folders,orderTitles);
+    folders.splice(0,folders.length,...ordered);
   }
 
   /** HTML5 drag-and-drop reorder for Guided Customize selection grids. */
@@ -847,7 +835,7 @@
     enableDragReorder(document.getElementById('net-grid'), 'networkOrder');
   }
 
-  window.MaCollectionCustomizeTools={role,applySelection:applyCustomizeStateToSelectedMap};
+  window.MaCollectionCustomizeTools={role,applySelection:applyCustomizeStateToSelectedMap,orderedByTitles};
   window.startCustomize = function(options={}) {
     const data = window.collectionData || window.database || window.NUVIO_DATABASE;
     if (!data || !data.length) {

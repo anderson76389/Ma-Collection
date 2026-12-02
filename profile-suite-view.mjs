@@ -1,17 +1,17 @@
-import {SUITE_PAGES,SUITE_PRESETS,profileSuiteStats,suiteProfileChanges,suiteSettingChanges} from './profile-suite-model.mjs';
+import {SUITE_PAGES,SUITE_PRESETS,profileSuiteStats,suiteProfileChanges,suiteSettingChanges} from './profile-suite-model.mjs?v=2';
 const h=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const attr=h;
 const languageOptions=value=>[['all','Toutes les langues'],['fr','Français'],['original','Visuels originaux']].map(([id,label])=>'<option value="'+id+'" '+(value===id?'selected':'')+'>'+h(label)+'</option>').join('');
 const reviewLabel=ctx=>ctx.draft?.id?.startsWith('mcps-cloud-')?'Vérifier et publier sur Kovelyx':'Vérifier et appliquer au site';
 const settingLabels={
-  theme:'Thème',autoplay:'Lecture automatique',autoNextAt:'Épisode suivant',
+  theme:'Thème',autoplay:'Lecture automatique',autoNextAt:'Épisode suivant (%)',autoNextMode:'Mode de déclenchement',
   skipIntro:'Ignorer les introductions',skipRecap:'Ignorer les résumés',
   skipCredits:'Ignorer les génériques',preferHdr:'Priorité HDR',
   qualityBadges:'Badges de qualité',playerStyle:'Style du lecteur',
   subtitleLanguage:'Langue des sous-titres',subtitleFallback:'Langue de secours',
   subtitlePreset:'Style des sous-titres',hideAnime:'Exclure les animés',
   hideHorror:'Exclure l’horreur',streamSelection:'Sélection des flux',
-  backdropStyle:'Décors',loadingScreen:'Écran de chargement'
+  backdropStyle:'Décors',loadingScreen:'Écran de chargement',hideAnimation:'Exclure l’animation',hideReality:'Exclure la télé-réalité'
 };
 const displayValue=value=>typeof value==='boolean'?(value?'Activé':'Désactivé'):String(value);
 const avatarMarkup=p=>'<span class="mcps-profile-mark">'+
@@ -269,7 +269,7 @@ export function renderSuiteVault(ctx){
 export function renderSuitePresets(ctx){
   return title('Configuration rapide','Choisis le profil de lecture qui te correspond. Tu verras précisément les réglages avant de les enregistrer.')+
     '<div class="mcps-presets">'+SUITE_PRESETS.map(p=>
-    '<button type="button" class="mcps-choice mcps-preset '+(ctx.preset===p.id?'chosen':'')+'" data-suite-preset="'+attr(p.id)+'">'+
+    '<button type="button" class="mcps-choice mcps-preset '+(ctx.preset===p.id?'chosen':'')+'" data-suite-preset="'+attr(p.id)+'" aria-pressed="'+(ctx.preset===p.id)+'">'+
     '<span class="mcps-icon">'+suiteIcon('zap')+'</span><strong>'+h(p.name)+'</strong><p>'+h(p.desc)+'</p>'+
     '<small>Voir tous les paramètres</small></button>').join('')+'</div>'+
     '<div class="mcps-card mcps-preset-summary"><h3>Réglages du profil sélectionné</h3>'+
@@ -300,7 +300,7 @@ export function renderSuiteLook(ctx){
   return title('Apparence','Personnalise la présentation générale et les informations affichées sur les affiches.')+
     '<div class="mcps-columns-3">'+
     row('1. Thème','<div class="mcps-choices">'+
-      choice('theme','dark','Sombre',s.theme,'Interface sombre, accent vert menthe.')+
+      choice('theme','dark','Sombre',s.theme,'Interface sombre, accent violet.')+
       choice('theme','light','Clair',s.theme,'Présentation lumineuse.')+
       choice('theme','contrast','Contraste élevé',s.theme,'Éléments plus contrastés.')+'</div>')+
     row('2. Décors et affiches',
