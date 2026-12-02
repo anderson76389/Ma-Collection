@@ -32,9 +32,15 @@ try{
   await measure('#mc-profile-suite [data-suite-save-top]',44);
   await measure('#mc-profile-suite [data-suite-back]',44);
   await page.locator('#mc-profile-suite [data-suite-choice="playerStyle"][data-value="minimal"]').click();
-  assert(await page.locator('#mc-profile-suite [data-suite-save-top]').isEnabled());
+  const save=page.locator('#mc-profile-suite [data-suite-save-top]');
+  assert(await save.isEnabled());
   assert(await page.locator('#mc-profile-suite').evaluate(el=>el.scrollWidth<=innerWidth+2),'Suite hors écran '+width);
+  // Enregistrer exclusivement dans le profil local jetable du navigateur QA.
+  // Une fermeture avec un brouillon non enregistré est correctement bloquée.
+  await save.click();
+  await page.waitForFunction(()=>document.querySelector('#mc-profile-suite [data-suite-save-top]').disabled);
   await page.locator('#mc-profile-suite [data-suite-close]').click();
+  await page.locator('#mc-profile-suite').waitFor({state:'hidden'});
   await page.evaluate(()=>window.MaCollectionStudio.open('affiches'));
   await page.locator('#mc-studio-root').waitFor({state:'visible'});
   await measure('#mc-studio-root [data-action=close]',44);
@@ -45,6 +51,7 @@ try{
   assert.equal(await tab.getAttribute('aria-selected'),'true');
   assert(await page.locator('#mc-studio-root').evaluate(el=>el.scrollWidth<=innerWidth+2),'Studio hors écran '+width);
   await page.locator('#mc-studio-root [data-action=close]').click();
+  await page.locator('#mc-studio-root').waitFor({state:'hidden'});
   await page.locator('#home-view-collection').click();
   await page.waitForFunction(()=>!document.querySelector('#title-screen-overlay')?.classList.contains('active'));
   assert.deepEqual(errors,[]);
