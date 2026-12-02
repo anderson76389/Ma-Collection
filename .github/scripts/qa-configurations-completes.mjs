@@ -39,7 +39,7 @@ try{
   await overlay.waitFor();
   async function step(n){
     assert.equal(await page.locator('.cust-prog-seg.active').count(),1);
-    assert.match(await page.locator('.cust-prog-badge').innerText(),new RegExp(''+n+'\\s+(?:sur|/)\\s+5'));
+    assert.match(await page.locator('.cust-prog-badge').innerText(),new RegExp(''+n+'\\s+(?:sur|/)\\s+5','i'));
     const rect=await overlay.locator('.cust-step').evaluate(e=>({w:e.scrollWidth,c:e.clientWidth}));
     assert(rect.w<=rect.c+2,'Débordement assistant '+width+' étape '+n);
   }
