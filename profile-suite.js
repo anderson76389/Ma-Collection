@@ -1,4 +1,4 @@
-import {createSearchRender,captureView,animateScreen} from './site-ui-motion.mjs?v=1';
+import {createSearchRender,captureView,animateScreen,renderView} from './site-ui-motion.mjs?v=2';
 import {
   SUITE_STORAGE,SUITE_SETTINGS,SUITE_SCHEMA,captureSuiteProfile,validateSuiteProfile,
   sanitizeSuiteState,suiteLocalState,migrateLegacyStudioProfiles,suiteSharePayload,suiteRestoreShared,
@@ -247,7 +247,8 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
     const body=root.querySelector('[data-suite-body]'),navigated=renderedScreen!==screen;
     const restore=navigated?null:captureView(body);
     renderedScreen=screen;
-    body.innerHTML=renderSuiteScreen(screen,context());
+    const markup=renderSuiteScreen(screen,context());
+    if(navigated)body.innerHTML=markup;else renderView(body,markup);
     if(['artwork','vault'].includes(screen))for(const media of root.querySelectorAll('[data-suite-art-path]')){
       const path=media.dataset.suiteArtPath;
       let retried=false;

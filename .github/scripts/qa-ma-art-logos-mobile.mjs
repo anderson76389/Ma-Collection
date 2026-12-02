@@ -59,7 +59,11 @@ try{
     await studio.locator('[data-action="maart-logo-prev"]').click();
     assert.equal(await studio.locator('[data-action="maart-logo-use"]').first().getAttribute('data-path'),firstPath);
     const search=studio.locator('[data-logo-search]');
+    await search.focus();
+    await search.evaluate(el=>{window.__maArtSearchField=el;});
     await search.fill('ZENDAYA');
+    await studio.locator('.mc-studio-logo-card').filter({hasText:/zendaya/i}).first().waitFor();
+    assert(await search.evaluate(el=>el===window.__maArtSearchField),'Le champ de recherche ne doit pas être recréé');
     assert((await studio.locator('.mc-studio-logo-card').count())>=1,'Recherche des logos accent-insensible absente');
     assert(await search.evaluate(x=>document.activeElement===x),'Le clavier perd le focus au filtrage');
     const firstButton=studio.locator('[data-action="maart-logo-use"]').first();

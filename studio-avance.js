@@ -1,4 +1,4 @@
-import {createSearchRender,captureView,animateScreen} from './site-ui-motion.mjs?v=1';
+import {createSearchRender,captureView,animateScreen,renderView} from './site-ui-motion.mjs?v=2';
 import {ART_STYLES,makeFolderArt} from './studio-art-generator.mjs';
 import {renderStudioCanvas} from './studio-cinema-canvas.mjs?v=3';
 import {STUDIO_WORKSPACE_TITLES,studioNavigationHtml} from './studio-workspace-nav.mjs?v=2';
@@ -1316,7 +1316,8 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     root.querySelector('.mc-studio-context')?.classList.toggle('mc-studio-at-home',tab==='accueil');
     const back=root.querySelector('[data-action="studio-home"].mc-studio-back');
     if(back)back.hidden=tab==='accueil';
-    body.innerHTML=(tab==='accueil'?renderHub():tab==='mes-creations'?renderCurations():tab==='organisation'?(cinemaMode?renderStudioCanvas(draft,{activeOnly:cinemaActiveOnly,expanded:cinemaExpanded,resolveImage:url=>localGenreCovers.get(url)||url}):renderSections()):tab==='affiches'?renderArtwork():tab==='apercu'?renderPreview():tab==='recherche'?renderGlobalSearch():tab==='modifications'?renderChanges():tab==='outils'?renderWorkshop():tab==='bibliotheque'?renderArtLibrary():tab==='logos-ma-art'?renderMaArtLogos():tab==='affiches-fr'?renderFrenchArt():tab==='import-collection'?renderCollectionImport():tab==='extensions'?renderAddonExport():tab==='parametres'?renderPreferences():tab==='partage'?renderSharing():renderProfiles());
+    const markup=(tab==='accueil'?renderHub():tab==='mes-creations'?renderCurations():tab==='organisation'?(cinemaMode?renderStudioCanvas(draft,{activeOnly:cinemaActiveOnly,expanded:cinemaExpanded,resolveImage:url=>localGenreCovers.get(url)||url}):renderSections()):tab==='affiches'?renderArtwork():tab==='apercu'?renderPreview():tab==='recherche'?renderGlobalSearch():tab==='modifications'?renderChanges():tab==='outils'?renderWorkshop():tab==='bibliotheque'?renderArtLibrary():tab==='logos-ma-art'?renderMaArtLogos():tab==='affiches-fr'?renderFrenchArt():tab==='import-collection'?renderCollectionImport():tab==='extensions'?renderAddonExport():tab==='parametres'?renderPreferences():tab==='partage'?renderSharing():renderProfiles());
+    if(didNavigate)body.innerHTML=markup;else renderView(body,markup);
     bindArchivedPreviews(body);
     for(const img of body.querySelectorAll('[data-carousel-art]')){
       const path=img.dataset.carouselArt;
