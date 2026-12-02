@@ -28,6 +28,41 @@ try{
       const visible=cards.filter(i=>{const r=i.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth;});
       return visible.length>=6&&visible.every(i=>getComputedStyle(i).backgroundImage.includes('assets/mur-affiches.webp'));
     },{timeout:20000});
+    // Vérifier le mouvement du CSS réellement appliqué, plutôt que
+    // seulement l'existence des éléments du mur.
+    const motion=await page.evaluate(()=>{
+      const plane=document.querySelector('.mc-wall-plane');
+      const col=plane.children[4];
+      const anim=col.getAnimations().find(a=>a.animationName==='mc-wall-drift-column');
+      if(!anim)return {running:false,travel:0,duration:0};
+      const running=anim.playState==='running';
+      const original=anim.currentTime;
+      const {delay,duration}=anim.effect.getTiming();
+      const start=Math.max(0,Math.ceil(-delay/duration)*duration+delay);
+      anim.pause();
+      anim.currentTime=start+duration*.05;
+      const a=new DOMMatrix(getComputedStyle(col).transform).m42;
+      anim.currentTime=start+duration*.95;
+      const b=new DOMMatrix(getComputedStyle(col).transform).m42;
+      anim.currentTime=original;
+      anim.play();
+      return {running,travel:Math.abs(a-b),duration};
+    });
+    assert(motion.running&&motion.travel>=85&&motion.duration<=30000,
+      'Mouvement du mur trop faible ou inactif à '+width+'px : '+JSON.stringify(motion));
+    await page.emulateMedia({reducedMotion:'reduce'});
+    assert(await page.locator('.mc-wall-column').first().evaluate(el=>getComputedStyle(el).animationName==='none'),
+      'Respecter la réduction des animations');
+    await page.emulateMedia({reducedMotion:'no-preference'});
+    assert(await page.evaluate(()=>{
+      const root=document.documentElement;
+      const old=root.getAttribute('data-theme');
+      root.setAttribute('data-theme','light');
+      const wall=document.querySelector('.suite-wall'),plane=document.querySelector('.mc-wall-plane');
+      const visible=getComputedStyle(wall).display!=='none'&&getComputedStyle(plane).display==='grid';
+      if(old===null)root.removeAttribute('data-theme');else root.setAttribute('data-theme',old);
+      return visible;
+    }),'Le mur doit également exister dans le thème clair');
     const data=await page.evaluate(()=>{
       const get=id=>document.querySelector(id);
       const rect=id=>{

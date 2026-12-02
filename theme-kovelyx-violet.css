@@ -674,7 +674,7 @@ html[data-theme="high-contrast"] #mc-profile-suite{
 /* Accueil : commandes permanentes, verre violet plus opaque et affiches lisibles.
    Les règles de positionnement de la référence restent inchangées. */
 html:not([data-theme="light"]):not([data-theme="high-contrast"]) .mc-home-overlay .suite-wall.mc-wall-local-posters::after{
- background:radial-gradient(ellipse 52% 62% at 50% 45%,rgba(9,6,16,.96) 0%,rgba(9,6,16,.91) 37%,rgba(9,6,16,.55) 72%,rgba(9,6,16,.18) 100%),linear-gradient(180deg,rgba(8,5,14,.18),rgba(8,5,14,.17) 58%,rgba(8,5,14,.88) 100%)
+ background:radial-gradient(ellipse 52% 62% at 50% 45%,rgba(9,6,16,.94) 0%,rgba(9,6,16,.79) 35%,rgba(9,6,16,.32) 72%,rgba(9,6,16,.08) 100%),linear-gradient(180deg,rgba(8,5,14,.10),rgba(8,5,14,.04) 58%,rgba(8,5,14,.58) 100%)
 }
 html:not([data-theme="light"]):not([data-theme="high-contrast"]) .mc-home-overlay .suite-wall .mc-wall-card{border:0;box-shadow:0 4px 18px #0005}
 html:not([data-theme="light"]):not([data-theme="high-contrast"]) .mc-home-overlay .suite-wall .mc-wall-card.mc-wall-loaded>.mc-wall-art{filter:saturate(.95) brightness(.98)}
@@ -714,6 +714,19 @@ html[data-theme="light"] .mc-home-overlay .mc-dock-action:not(.mc-dock-primary) 
  .mc-home-overlay .mc-dock-action svg{width:17px;height:17px}
 }
 @media(max-width:720px){
- html:not([data-theme="light"]):not([data-theme="high-contrast"]) .mc-home-overlay .suite-wall.mc-wall-local-posters::after{background:radial-gradient(ellipse 88% 55% at 50% 42%,rgba(9,6,16,.96) 0%,rgba(9,6,16,.85) 45%,rgba(9,6,16,.44) 100%),linear-gradient(180deg,rgba(9,6,16,.38),transparent 28%,rgba(9,6,16,.83))}
+ html:not([data-theme="light"]):not([data-theme="high-contrast"]) .mc-home-overlay .suite-wall.mc-wall-local-posters::after{background:radial-gradient(ellipse 77% 49% at 50% 42%,rgba(9,6,16,.94) 0%,rgba(9,6,16,.73) 45%,rgba(9,6,16,.23) 100%),linear-gradient(180deg,rgba(9,6,16,.23),transparent 28%,rgba(9,6,16,.55))}
 }
 @media(prefers-reduced-motion:reduce){.mc-home-overlay .mc-dock-action{transition:none}}
+
+/* Le mur est aussi disponible dans le thème clair, avec un voile clair.
+   Le contraste élevé et le réglage de réduction des animations sont respectés. */
+html[data-theme="light"] .mc-home-overlay .suite-wall{display:block}
+html[data-theme="light"] .mc-home-overlay .suite-wall .mc-wall-plane{display:grid}
+html[data-theme="light"] .mc-home-overlay .suite-wall.mc-wall-local-posters::after{
+  background:radial-gradient(ellipse 52% 62% at 50% 45%,rgba(249,246,255,.99) 0%,rgba(249,246,255,.94) 38%,rgba(249,246,255,.70) 78%,rgba(249,246,255,.51) 100%),linear-gradient(180deg,rgba(249,246,255,.06),rgba(249,246,255,.35));
+}
+@media(max-width:720px){
+  html[data-theme="light"] .mc-home-overlay .suite-wall.mc-wall-local-posters::after{
+    background:radial-gradient(ellipse 84% 58% at 50% 45%,rgba(249,246,255,.99),rgba(249,246,255,.86) 55%,rgba(249,246,255,.61));
+  }
+}

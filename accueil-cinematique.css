@@ -593,20 +593,29 @@ html[data-theme="high-contrast"] .mc-home-overlay .suite-wall .mc-wall-plane{dis
 /* Défilement cinématique : mouvement perceptible sans bouger les commandes.
    Une transformation par colonne, aucun calcul à chaque image. */
 .mc-home-overlay .suite-wall .mc-wall-column{
-  --wall-travel:64px;
-  animation-duration:48s;
+  --wall-travel:172px;
+  animation-duration:22s;
   animation-delay:var(--col-phase,0s);
 }
-.mc-home-overlay .suite-wall .mc-wall-column:nth-child(even){animation-duration:56s}
+.mc-home-overlay .suite-wall .mc-wall-column:nth-child(even){animation-duration:27s}
 @keyframes mc-wall-drift-column{
   from{transform:translate3d(0,var(--col-offset,0px),0)}
-  to{transform:translate3d(0,calc(var(--col-offset,0px) - var(--wall-travel,64px)),0)}
+  to{transform:translate3d(0,calc(var(--col-offset,0px) - var(--wall-travel,172px)),0)}
 }
 .mc-home-overlay .suite-wall .mc-wall-plane[data-paused="true"] .mc-wall-column{animation-play-state:paused}
 @media(max-width:720px){
-  .mc-home-overlay .suite-wall .mc-wall-column{--wall-travel:36px;animation-duration:64s}
-  .mc-home-overlay .suite-wall .mc-wall-column:nth-child(even){animation-duration:72s}
+  .mc-home-overlay .suite-wall .mc-wall-column{--wall-travel:100px;animation-duration:25s}
+  .mc-home-overlay .suite-wall .mc-wall-column:nth-child(even){animation-duration:30s}
 }
 @media(prefers-reduced-motion:reduce){
   .mc-home-overlay .suite-wall .mc-wall-column{animation:none!important}
+}
+
+/* Sur petit écran, réserver suffisamment de hauteur aux cinq rangées pour
+   que le défilement ne révèle pas de bande vide en bas du fond. */
+@media(max-width:720px){
+  .mc-home-overlay .suite-wall.mc-wall-local-posters .mc-wall-plane{
+    width:max(1460px,265vw,calc((100svh + 380px) * 1.22));
+    inset:-150px auto auto 50%;
+  }
 }
