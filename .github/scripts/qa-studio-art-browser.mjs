@@ -27,6 +27,12 @@ try{
     const root=page.locator('#mc-studio-root');
     await root.locator('.mc-archive-heading h3').filter({hasText:'Netflix'}).waitFor();
     await page.waitForFunction(()=>document.querySelector('.mc-archive-heading p')?.textContent.includes('Inventaire Ma-Art :'),null,{timeout:60000});
+    const language=root.locator('[data-art-language]');
+    await language.selectOption('fr');
+    assert.equal(await root.locator('[data-archive-language]').inputValue(),'fr');
+    assert.equal(await root.locator('.mc-studio-gallery-pips button').count(),0,'Netflix ne doit pas inventer des variantes françaises');
+    await root.locator('[data-archive-language]').selectOption('all');
+    assert.equal(await language.inputValue(),'all');
     const variants=root.locator('.mc-studio-gallery-pips button');
     assert(await variants.count()>=10,'Moins de dix variantes Netflix');
     const card=root.locator('[data-archive-card][data-path="media/art.kaptain.stream/38ce428a8c96d8f466c71c48.png"]');

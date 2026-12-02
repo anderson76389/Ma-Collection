@@ -1,5 +1,5 @@
 // Catalogue partagé par les deux éditeurs. Aucun appel vers le site source.
-import {ART_HOSTS,archivedUrl,isArchivedSelection,isMotionVideo,archivedChoices,vaultStyle,vaultShape,vaultMotion,vaultRelated,canonicalArtKey,vaultArtLanguage} from './studio-archived-art.mjs?v=8';
+import {ART_HOSTS,archivedUrl,isArchivedSelection,isMotionVideo,archivedChoices,vaultStyle,vaultShape,vaultMotion,vaultRelated,canonicalArtKey,vaultArtLanguage} from './studio-archived-art.mjs?v=9';
 const KINDS=new Set(['cover','animation','logo','backdrop']);
 const MAX_ITEMS=20000;
 const clean=(value,max=160)=>typeof value==='string'?value.trim().slice(0,max):'';
@@ -18,7 +18,8 @@ export function normalizeArtIndex(items){
 }
 let published=[],loaded=false,pending=null,state='idle',hostIndex=0,source='none';
 const resolved=new Map(),checking=new Map();
-export function artIndexState(){const items=artInventory();return {state,loaded,count:items.length,source,frenchCount:items.filter(x=>vaultArtLanguage(x)==='fr').length};}
+let countedInventory=null,frenchCount=0;
+export function artIndexState(){const items=artInventory();if(items!==countedInventory){countedInventory=items;frenchCount=items.filter(x=>vaultArtLanguage(x)==='fr').length;}return {state,loaded,count:items.length,source,frenchCount};}
 const emptyLocal=[];
 let cache=null,cachePublished=null,cacheLocal=null;
 export function artInventory(){

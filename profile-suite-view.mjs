@@ -216,7 +216,7 @@ export function renderSuiteArtwork(ctx){
     '<div class="mcps-art-dots">'+images.map((x,i)=>'<button type="button" data-suite-art-index="'+i+'" class="'+(i===idx?'active':'')+'" aria-label="Voir le style '+attr(x.label)+'"></button>').join('')+'</div>'+
     '<div class="mcps-art-buttons">'+action('art-browse','Explorer toute la bibliothèque','mcps-small')+
     action('art-refresh','Actualiser Ma-Art','mcps-small',status.state==='loading'?'disabled':'')+
-    (motion?action('art-animate',ctx.artAnimate?'Affiche fixe':'Aperçu animé','mcps-small'):'')+
+    (motion?action('art-animate',ctx.artAnimate?'Affiche fixe':/\.jpe?g$/i.test(motion.path)?'Aperçu au survol':'Aperçu animé','mcps-small'):'')+
     action('art-own','Utiliser mon image','mcps-small')+
     action('art-apply-row','Appliquer le style à la rangée','mcps-small',ctx.artBusy||!item.archive||!ctx.vaultStyle(item.archive)?'disabled':'')+
     action('art-use','Utiliser cette affiche','mcps-primary',disabled?'disabled':'')+'</div></div>'+
@@ -237,7 +237,7 @@ export function renderSuiteVault(ctx){
     const style=ctx.vaultStyle(x),motion=x.kind==='cover'&&ctx.vaultMotion(x,g.inventory);
     const extra=' data-id="'+attr(x.path)+'" ';
     return '<article class="mcps-vault-card"><div class="mcps-vault-preview" data-vault-shape="'+attr(shape)+'" data-kind="'+attr(x.kind)+'">'+media+'</div>'+
-      '<div class="mcps-vault-info"><strong>'+h(x.key||x.label)+'</strong><small>'+h([x.label,ctx.vaultArtLanguage(x)==='fr'?'FR':'',shape==='poster'?'2:3':shape==='landscape'?'16:9':'',motion?'Animation disponible':''].filter(Boolean).join(' · '))+'</small></div>'+
+      '<div class="mcps-vault-info"><strong>'+h(x.key||x.label)+'</strong><small>'+h([x.label,ctx.vaultArtLanguage(x)==='fr'?'FR':'',shape==='poster'?'2:3':shape==='landscape'?'16:9':'',motion?(/\.jpe?g$/i.test(motion.path)?'Visuel de survol':'Animation disponible'):''].filter(Boolean).join(' · '))+'</small></div>'+
       '<div class="mcps-vault-card-actions">'+action('vault-favorite',g.favorites.has(x.path)?'★':'☆','mcps-small',extra+' aria-label="'+(g.favorites.has(x.path)?'Retirer des favoris':'Ajouter aux favoris')+'" aria-pressed="'+g.favorites.has(x.path)+'"')+
       action('vault-preview','Plein écran','mcps-small',extra+' aria-label="Agrandir '+attr(x.key)+'"')+
       action('vault-pick','Changer le visuel','mcps-primary',extra+disabled)+
