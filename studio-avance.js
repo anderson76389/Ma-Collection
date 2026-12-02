@@ -1219,9 +1219,20 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
       ['copy','','Copier un profil','Ouvrir le compte et copier un profil Kovelyx avec sauvegarde.','cloud-picker'],
       ['partage','','Partager et transférer','Télécharger le JSON et retrouver les options de partage.']
     ];
+    // Des rubriques explicites dans l'ordre de travail, pas un tri CSS
+    // qui rendrait l'ordre clavier différent de l'ordre visuel.
+    const groups=[
+      ['organisation','Organiser et créer','Rangées, dossiers et personnalisation de la collection.',['organisation','outils','affiches','recherche','createFolder','mes-creations']],
+      ['visuels','Bibliothèque Ma-Art','Visuels, logos et variantes françaises.',['bibliotheque','logos-ma-art','affiches-fr']],
+      ['configuration','Configuration et aperçu','Sources, filtres, préférences et aperçu de tes appareils.',['extensions','setup','tuneFilters','parametres','apercu']],
+      ['profil','Profils, sauvegardes et transfert','Bibliothèque personnelle, imports et validation avant transfert.',['historyExport','profils','import-collection','copy','modifications','partage']]
+    ];
+    const renderTile=([key,icon,title,desc,action])=>'<button type="button" '+(action?'data-action="'+action+'"':'data-hub-tab="'+key+'"')+'><i aria-hidden="true">'+studioIcon(key)+'</i><strong>'+title+'</strong><small>'+desc+'</small></button>';
+    const tileByKey=new Map(tiles.map(tile=>[tile[0],tile]));
+    const grouped=groups.map(([id,title,description,keys])=>'<section class="mc-studio-hub-group" data-hub-group="'+id+'" aria-labelledby="mc-hub-heading-'+id+'"><header><h2 id="mc-hub-heading-'+id+'">'+title+'</h2><p>'+description+'</p></header><div class="suite-tiles">'+keys.map(key=>renderTile(tileByKey.get(key))).join('')+'</div></section>').join('');
     const rows=draft.sections.filter(s=>s.enabled);
     const count=rows.reduce((n,s)=>n+s.folders.filter(f=>f.enabled&&f.selectedKeys.length).length,0);
-    return '<div class="suite-hub"><header class="suite-profile"><b aria-hidden="true">'+esc(draft.name.slice(0,1))+'</b><div><h3>'+esc(draft.name)+'</h3><small>'+rows.length+' rangées · '+count+' dossiers actifs</small></div><button type="button" data-hub-tab="profils">Changer de profil</button></header><div class="suite-tiles">'+tiles.map(([key,icon,title,desc,action])=>'<button type="button" '+(action?'data-action="'+action+'"':'data-hub-tab="'+key+'"')+'><i aria-hidden="true">'+studioIcon(key)+'</i><strong>'+title+'</strong><small>'+desc+'</small></button>').join('')+'</div></div>';
+    return '<div class="suite-hub"><header class="suite-profile"><b aria-hidden="true">'+esc(draft.name.slice(0,1))+'</b><div><h3>'+esc(draft.name)+'</h3><small>'+rows.length+' rangées · '+count+' dossiers actifs</small></div><button type="button" data-hub-tab="profils">Changer de profil</button></header><div class="mc-studio-hub-groups">'+grouped+'</div></div>';
   }
   function renderCurations(){
     const items=window.MaCollectionCustomFolders?.readRecords?.()||[];
