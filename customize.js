@@ -94,6 +94,10 @@
     else if (currentStep === 3) renderStep3();
     else if (currentStep === 4) renderStep4();
     else if (currentStep === 5) renderStep5();
+    if(body&&body.dataset.mcMotionStep!==String(currentStep)){
+      body.dataset.mcMotionStep=String(currentStep);
+      window.MaCollectionMotion?.screen(body);
+    }
   }
 
   function nextStep() {

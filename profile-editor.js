@@ -44,6 +44,9 @@ function draw(){
  root.querySelector('[data-profile-status]').textContent=notice;
  root.querySelector('[data-profile-summary]').textContent=sum.sections+' sections · '+sum.folders+' dossiers · '+sum.sources+' sources'+(sum.kaptainLinks?' · '+sum.kaptainLinks+' liens Kaptain à corriger':'');
  const body=root.querySelector('[data-profile-body]');
+ const motionKey=sectionId;
+ const sectionChanged=body.dataset.mcMotionSection!==motionKey;
+ body.dataset.mcMotionSection=motionKey;
  const copyTargets=profiles.filter(p=>p.id!==snapshot?.profileId);
  body.innerHTML='<div class="mc-profile-toolbar">'+action('Importer un JSON','file')+action('Charger la sélection Ma-Collection','selection')+action('Restaurer le brouillon local','restore')+action('Télécharger le JSON','export')+action('Annuler','undo',editor.history.length?'':'disabled')+'</div>'+
  (suiteReview?'<section class="mc-profile-suite-review" aria-label="Vérification du profil"><h3>Vérifier et publier : '+esc(suiteReview.name)+'</h3><p>Profil Kovelyx exact · '+suiteReview.changedArt+' visuels modifiés · '+suiteReview.renamed+' titres renommés · '+suiteReview.removedSections+' rangées et '+suiteReview.removedFolders+' dossiers exclus.</p><p>Les éléments désactivés sont exclus du document publié : sauvegarde JSON obligatoire avant confirmation. Les autres profils et les sources sont conservés. Les paramètres du lecteur restent locaux.</p>'+action('Télécharger la sauvegarde originale','backup-original')+action('Sauvegarder et publier sur ce profil','publish')+'</section>':'')+
@@ -75,6 +78,7 @@ function draw(){
  // après une requête Cloud, sans réactiver les boutons métier conditionnels.
  const closeButton=root.querySelector('[data-profile-action="close"]');
  if(closeButton)closeButton.disabled=busy;
+ if(sectionChanged)window.MaCollectionMotion?.screen(body.querySelector('.mc-profile-layout'));
 }
 function mount(){
  root=document.createElement('div');root.className='mc-profile-overlay';root.id='mc-profile-editor';root.hidden=true;

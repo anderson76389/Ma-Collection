@@ -110,6 +110,7 @@ jobs:
           node .github/scripts/qa-profile-editor.mjs
           node .github/scripts/qa-kaptain-disparition.mjs
           node .github/scripts/qa-studio-recovery.mjs
+          node .github/scripts/qa-smooth-motion.mjs
           node .github/scripts/qa-performance-budget.mjs
           bash scripts/rehearse-site-disaster.sh
       - name: Captures de validation du nouveau Studio

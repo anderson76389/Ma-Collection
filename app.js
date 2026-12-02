@@ -1237,6 +1237,10 @@ function getCategoryEmoji(title) {
 // ==========================================================================
 
 function switchCategory(idx) {
+  const canvas = document.getElementById('content-canvas');
+  const viewKey = String(idx)+'|'+String(isPreviewActive);
+  const changedView = !!canvas?.dataset.mcMotionView && canvas.dataset.mcMotionView!==viewKey;
+  if(canvas)canvas.dataset.mcMotionView=viewKey;
   currentCategoryIdx = idx;
   currentSearch = '';
   updateReorderBanner();
@@ -1314,6 +1318,7 @@ function switchCategory(idx) {
     renderCategoryActions();
     renderFolderGrid();
   }
+  if(changedView)window.MaCollectionMotion?.screen(canvas);
 }
 
 function renderCategoryActions() {
@@ -5579,7 +5584,10 @@ function initQuizScreen(num) {
   const overlay = document.getElementById('quiz-overlay');
   if (!overlay) return;
   overlay.querySelectorAll('.quiz-step').forEach(el => {
-    el.classList.toggle('active', el.getAttribute('data-screen') === String(num));
+    const next=el.getAttribute('data-screen') === String(num);
+    const entering=next&&!el.classList.contains('active');
+    el.classList.toggle('active',next);
+    if(entering)window.MaCollectionMotion?.screen(el);
   });
   const dots = overlay.querySelectorAll('.quiz-progress-dot');
   dots.forEach((d, i) => d.classList.toggle('done', i < num - 1));
