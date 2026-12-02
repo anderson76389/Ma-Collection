@@ -895,7 +895,6 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
         '<span class="mc-studio-preview-art">'+
         (f.coverImageUrl?'<img src="'+esc(localGenreCovers.get(f.coverImageUrl) || f.coverImageUrl)+'" loading="lazy" alt="">':
           '<span class="mc-studio-preview-placeholder" aria-hidden="true">▣</span>')+
-        (f.titleLogoUrl?'<img class="mc-studio-preview-logo" src="'+esc(f.titleLogoUrl)+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">':'')+
         '</span><strong>'+esc(f.label)+'</strong><small>'+f.sourceCount+' source'+(f.sourceCount>1?'s':'')+'</small></button>'
       ).join('')+
       (s.omitted?'<div class="mc-studio-preview-more">+'+s.omitted+' dossiers actifs non affichés dans cet aperçu</div>':'')+

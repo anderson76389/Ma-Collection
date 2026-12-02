@@ -151,5 +151,4 @@
 /* Ne pas agrandir artificiellement les petits logos ni les déformer. */
 #mc-studio-root .mc-studio-logo-image img{width:auto;height:auto;max-width:100%;max-height:min(100%,125px);object-fit:contain}
 #mc-studio-root .mc-studio-logo-image{overflow:hidden;min-height:0}
-#mc-studio-root .mc-studio-preview-art > img.mc-studio-preview-logo{width:auto;height:auto;max-width:84%;max-height:30%;border-radius:0;object-fit:contain}
 @media(max-width:800px){#mc-studio-root .mc-studio-logo-image{min-height:83px}}
