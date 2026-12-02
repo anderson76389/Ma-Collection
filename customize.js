@@ -428,7 +428,7 @@
         </div>
       </div>
     `;
-    body.innerHTML = getStepWrapper('Region & Language', 'Set your local preferences and region priorities.', html);
+    body.innerHTML = getStepWrapper('Région et langue', 'Choisissez votre région et la langue des catalogues.', html);
     bindNav();
     
     document.getElementById('cust-country').addEventListener('change', (e) => {
@@ -483,7 +483,7 @@
         </div>
         <div class="cust-info-text">
           <strong>Direct Search Remains Unlocked</strong>
-          <p>These filters only tailor your auto-populated home screen rows. You can still search for any title directement dans Kovelyx.</p>
+          <p>Ces filtres s’appliquent aux rangées automatiques de l’accueil. Vous pouvez toujours rechercher un titre dans Kovelyx.</p>
         </div>
       </div>
 
@@ -584,7 +584,7 @@
         <p class="cust-slider-example">Optional. Only raises rows that already require a minimum star score (like Moods). Leave Off unless you want those shelves even choosier.</p>
       </div>
     `;
-    body.innerHTML = getStepWrapper('Negative Filters', 'Select any content types you want excluded from your folders.', html);
+    body.innerHTML = getStepWrapper('Contenus à masquer', 'Choisissez les types de contenus à exclure de vos dossiers.', html);
     bindNav();
     
     ['anime','animation','horror','romance','kids','reality'].forEach(key => {
@@ -666,7 +666,7 @@
       </div>
     `;
     const html = `<div class="cust-visual-grid" id="cat-grid">${catCardsHtml}</div>`;
-    body.innerHTML = getStepWrapper('Catalogs & Categories', 'Everything is selected by default. Uncheck any categories you don\'t want. Drag to reorder rows.', html, extraHeader);
+    body.innerHTML = getStepWrapper('Catégories', 'Décochez les catégories à masquer. Faites glisser les cartes pour réorganiser les rangées.', html, extraHeader);
     bindNav();
     
     const inputs = document.querySelectorAll('#cat-grid input');
@@ -692,6 +692,22 @@
     enableDragReorder(document.getElementById('cat-grid'), 'categoryOrder');
   }
 
+  function renderLogoCard(title, logoUrl, isChecked) {
+    return `
+    <label class="cust-logo-card" data-drag-id="${title}">
+      <input type="checkbox" value="${title}" ${isChecked}>
+      <div class="cust-logo-content">
+        <div class="cust-logo-wrap">
+          ${logoUrl ? `<img src="${logoUrl}" alt="${title}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><span class="cust-logo-fallback" style="display:none;">${title}</span>` : `<span class="cust-logo-fallback">${title}</span>`}
+        </div>
+      </div>
+      <div class="cust-card-check-badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+    </label>
+    `;
+  }
+
   function renderStep4() {
     const data = window.collectionData || window.database || window.NUVIO_DATABASE || [];
     let html = '';
@@ -709,22 +725,7 @@
        orderedForStep(folders,window.customizeState.streamingOrder).forEach(f => {
           const title = f.title || '';
           const isChecked = window.customizeState.selectedStreaming.has(title) ? 'checked' : '';
-          const logoUrl = f.titleLogoUrl || f.coverImageUrl || '';
-          
-          html += `
-            <label class="cust-logo-card" data-drag-id="${title}">
-              <input type="checkbox" value="${title}" ${isChecked}>
-              <div class="cust-logo-content">
-                <div class="cust-logo-wrap">
-                  ${logoUrl ? `<img src="${logoUrl}" alt="${title}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><span class="cust-logo-fallback" style="display:none;">${title}</span>` : `<span class="cust-logo-fallback">${title}</span>`}
-                </div>
-                ${logoUrl ? '' : `<span class="cust-logo-title">${title}</span>`}
-              </div>
-              <div class="cust-card-check-badge">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              </div>
-            </label>
-          `;
+          html += renderLogoCard(title, f.titleLogoUrl || f.coverImageUrl || '', isChecked);
        });
        html += '</div>';
     }
@@ -738,7 +739,7 @@
         <span class="cust-reorder-tip">Drag to reorder</span>
       </div>
     `;
-    body.innerHTML = getStepWrapper('Streaming Services', 'All streaming platforms are included. Uncheck any services you don\'t use. Drag to put favorites first.', html, extraHeader);
+    body.innerHTML = getStepWrapper('Plateformes de streaming', 'Gardez les plateformes que vous utilisez et placez vos préférées en premier.', html, extraHeader);
     bindNav();
     
     const inputs = document.querySelectorAll('#stream-grid input');
@@ -784,22 +785,7 @@
        orderedForStep(netCat.folders,window.customizeState.networkOrder).forEach(f => {
           const title = f.title || '';
           const isChecked = window.customizeState.selectedNetworks.has(title) ? 'checked' : '';
-          const logoUrl = f.titleLogoUrl || f.coverImageUrl || '';
-          
-          html += `
-            <label class="cust-logo-card" data-drag-id="${title}">
-              <input type="checkbox" value="${title}" ${isChecked}>
-              <div class="cust-logo-content">
-                <div class="cust-logo-wrap">
-                  ${logoUrl ? `<img src="${logoUrl}" alt="${title}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><span class="cust-logo-fallback" style="display:none;">${title}</span>` : `<span class="cust-logo-fallback">${title}</span>`}
-                </div>
-                ${logoUrl ? '' : `<span class="cust-logo-title">${title}</span>`}
-              </div>
-              <div class="cust-card-check-badge">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              </div>
-            </label>
-          `;
+          html += renderLogoCard(title, f.titleLogoUrl || f.coverImageUrl || '', isChecked);
        });
        html += '</div>';
     }
@@ -811,7 +797,7 @@
         <span class="cust-reorder-tip">Drag to reorder</span>
       </div>
     `;
-    body.innerHTML = getStepWrapper('TV Networks', 'All TV networks are included. Uncheck any networks you don\'t watch. Drag to reorder.', html, extraHeader);
+    body.innerHTML = getStepWrapper('Chaînes de télévision', 'Décochez les chaînes à masquer. Faites glisser les logos pour modifier leur ordre.', html, extraHeader);
     bindNav();
     
     const inputs = document.querySelectorAll('#net-grid input');
