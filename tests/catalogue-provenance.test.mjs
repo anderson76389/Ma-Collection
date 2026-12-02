@@ -33,3 +33,13 @@ test('le statut rapporté ne peut pas cacher une archive absente',()=>{
   const result=auditCatalogSources(content,new Map(),{expected:1,verified_current:1,failures:[]});
   assert(result.risks.length>0);
 });
+
+import {archiveRetentionStatus} from '../scripts/archive-retention.mjs';
+test('l’audit conserve une liste publique archivée même après disparition de la source',()=>{
+ const archives=new Map([[42,snap(42,[{media_type:'movie',media_id:98}])]]);
+ const status=archiveRetentionStatus([42],archives,[{list_id:42,reason:'TMDB HTTP 404'}]);
+ const report=auditCatalogSources(content,archives,status);
+ assert.equal(report.tmdb.verified,1);assert.deepEqual(report.risks,[]);
+ assert(auditCatalogSources(content,new Map(),status).risks.length>0);
+ assert(auditCatalogSources(content,archives,{...status,retained_after_failure:[]}).risks.length>0);
+});

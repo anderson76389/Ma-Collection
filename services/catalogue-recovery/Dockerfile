@@ -2,7 +2,7 @@
 # Aucun npm, secret, script de déploiement ou connexion à Kaptain/TMDB.
 FROM node:22-alpine
 WORKDIR /app
-COPY --chown=node:node scripts/build-emergency-catalogue.mjs scripts/tmdb-own-lists.mjs ./scripts/
+COPY --chown=node:node scripts/build-emergency-catalogue.mjs scripts/tmdb-own-lists.mjs scripts/archive-retention.mjs ./scripts/
 COPY --chown=node:node data/catalogue-archives/tmdb/ ./data/catalogue-archives/tmdb/
 COPY --chown=node:node collections/*.json ./collections/
 COPY --chown=node:node services/catalogue-recovery/server.mjs ./services/catalogue-recovery/server.mjs

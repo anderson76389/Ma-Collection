@@ -1,5 +1,6 @@
 /** Read-only copies of PUBLIC list contents. Never creates or edits a TMDB list. */
 import {readCollections,inventory,itemKeys} from './tmdb-own-lists.mjs';
+import {validRetainedArchive,archiveRetentionStatus} from './archive-retention.mjs';
 import {createHash} from 'node:crypto';
 import {readFile,writeFile,mkdir,rename} from 'node:fs/promises';
 import {dirname,resolve,join} from 'node:path';
@@ -50,7 +51,7 @@ async function main() {
       const snapshot=await snapshotPublicList(list.oldId,get);
       const file=join(STORE,list.oldId+'.json');
       const previous=await readFile(file,'utf8').then(JSON.parse).catch(e=>{if(e.code==='ENOENT')return null;throw e;});
-      if(previous?.sha256!==snapshot.sha256) {
+      if(!validRetainedArchive(list.oldId,previous)||previous.sha256!==snapshot.sha256) {
         snapshot.captured_at=new Date().toISOString();
         await writeFile(file+'.tmp',JSON.stringify(snapshot)+'\n');
         await rename(file+'.tmp',file);changed++;
@@ -59,10 +60,15 @@ async function main() {
     } catch(error) { failures.push({list_id:list.oldId,reason:String(error.message).slice(0,180)}); }
     await delay(150);
   }
-  const status={schema:1,checked_at:new Date().toISOString(),expected:lists.length,verified_current:archived,changed,failures,
-    limitation:'Instantanés des listes TMDB publiques uniquement ; les collections actives et les listes Trakt restent inchangées.'};
+  const retained=new Map();
+  for(const list of lists){
+    const row=await readFile(join(STORE,list.oldId+'.json'),'utf8').then(JSON.parse).catch(()=>null);
+    if(row)retained.set(list.oldId,row);
+  }
+  const status={schema:1,checked_at:new Date().toISOString(),...archiveRetentionStatus(lists.map(x=>x.oldId),retained,failures),changed,
+    limitation:'Les archives publiques déjà validées restent utilisables en cas de panne ou disparition amont. Fraîcheur et disponibilité locale sont distinctes ; listes Trakt et collections actives inchangées.'};
   await writeFile(join(STORE,'status.json'),JSON.stringify(status,null,2)+'\n');
-  console.log(`Archives publiques TMDB vérifiées : ${archived}/${lists.length} ; fichiers actualisés : ${changed}.`);
+  console.log(`Archives TMDB rafraîchies : ${archived}/${lists.length} ; archives locales vérifiées : ${status.verified_retained}/${lists.length} ; fichiers actualisés : ${changed}.`);
   if(failures.length)throw Error(`${failures.length} listes indisponibles ou non publiables ; anciennes copies préservées, aucune collection remplacée.`);
 }
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url))

@@ -6,6 +6,7 @@ import {resolve,dirname,join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import {readCollections} from './tmdb-own-lists.mjs';
+import {archiveStatusIssues} from './archive-retention.mjs';
 const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const STORE=join(ROOT,'data/catalogue-archives/tmdb');
 const validInt=x=>Number.isSafeInteger(x)&&x>0;
@@ -55,15 +56,7 @@ export function auditCatalogSources(collections,snapshots=new Map(),status=null)
     }
     verified.push(id);
   }
-  if(status){
-    const expected=Number(status.expected), current=Number(status.verified_current);
-    if(expected!==lists.size||current!==verified.length)
-      issues.push('Statut des archives TMDB incohérent avec les fichiers réels');
-    const reported=new Set((status.failures||[]).map(x=>Number(x.list_id)));
-    const actual=new Set([...missing,...invalid]);
-    if(reported.size!==actual.size||[...reported].some(id=>!actual.has(id)))
-      issues.push('Exceptions TMDB non concordantes avec les archives');
-  }
+  issues.push(...archiveStatusIssues(status,[...lists.keys()],verified,[...missing,...invalid]));
   if(invalid.length)issues.push(invalid.length+' archive(s) TMDB altérée(s)');
   return {
     schema:1,baseline:{collections:collectionsCount,folders,sources},
