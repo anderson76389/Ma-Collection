@@ -15,6 +15,7 @@ import {readFile,writeFile, readdir, mkdir} from 'node:fs/promises';
 import {resolve,join,dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {readCollections} from './tmdb-own-lists.mjs';
+import {archiveStatusIssues} from './archive-retention.mjs';
 
 const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const STORE=join(ROOT,'data/catalogue-archives/tmdb');
@@ -83,14 +84,8 @@ export function emergencyRecovery(collections,archiveMap,status){
       items:snapshot.items.map(x=>({media_type:x.media_type,media_id:x.media_id}))
     });
   }
-  const failures=new Set((status?.failures||[]).map(x=>Number(x.list_id)));
-  if(status){
-    if(status.expected!==dependencies.size||status.verified_current!==tmdb.length||
-       failures.size!==notRecoverable.length||
-       notRecoverable.some(x=>!failures.has(x.list_id))){
-      throw Error('Le rapport des archives ne correspond plus aux vrais contenus : export refusé');
-    }
-  }
+  const issues=archiveStatusIssues(status,[...dependencies.keys()],tmdb.map(x=>x.original_list_id),notRecoverable.map(x=>x.list_id));
+  if(issues.length)throw Error('Le rapport des archives ne correspond plus aux vrais contenus : export refusé ('+issues.join('; ')+')');
   const coverage={
     categories,folders,sources:totalSources,
     tmdb_unique:dependencies.size,tmdb_references:tmdbReferences,

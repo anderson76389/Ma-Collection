@@ -16,3 +16,11 @@ test('refuse une page tronquée',async()=>{
 test('refuse une liste changeant de taille pendant son téléchargement',async()=>{
  let page=0;await assert.rejects(snapshotPublicList(42,async()=>({public:true,page:++page,total_pages:2,total_results:page===1?2:3,results:[{id:page,media_type:'movie'}]})),/modifiée/);
 });
+
+import {archiveRetentionStatus} from '../scripts/archive-retention.mjs';
+test('la suppression amont ne rend pas indisponible une ancienne copie valide',async()=>{
+ const old=await snapshotPublicList(42,async()=>({public:true,page:1,total_pages:1,total_results:1,results:[{id:7,media_type:'movie'}]}));
+ const status=archiveRetentionStatus([42,48],new Map([[42,old]]),[{list_id:42,reason:'TMDB HTTP 404'},{list_id:48,reason:'TMDB HTTP 404'}]);
+ assert.equal(status.verified_current,0);assert.equal(status.verified_retained,1);
+ assert.deepEqual(status.retained_after_failure,[42]);assert.deepEqual(status.missing.map(x=>x.list_id),[48]);
+});

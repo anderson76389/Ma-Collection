@@ -49,3 +49,12 @@ test('refuse un rapport mensonger annonçant toutes les archives disponibles',()
   assert.throws(()=>emergencyRecovery(collections,archives,
     {expected:2,verified_current:2,failures:[]}),/correspond/);
 });
+
+import {archiveRetentionStatus} from '../scripts/archive-retention.mjs';
+test('le Worker peut être reconstruit après disparition de la liste d’origine',()=>{
+ const stale=archiveRetentionStatus([42,48],archives,[{list_id:42,reason:'TMDB HTTP 404'},{list_id:48,reason:'TMDB HTTP 404'}]);
+ const result=emergencyRecovery(collections,archives,stale);
+ assert.equal(stale.verified_current,0);assert.equal(stale.verified_retained,1);
+ assert.deepEqual(result.tmdb_lists[0].items,items);
+ assert.deepEqual(result.tmdb_blockers.map(x=>x.list_id),[48]);
+});
