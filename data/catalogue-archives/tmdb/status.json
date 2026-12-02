@@ -1,14 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-30T15:59:03.188Z",
+  "checked_at": "2026-12-02T05:24:12.676Z",
   "expected": 262,
   "verified_current": 261,
-  "changed": 26,
+  "verified_retained": 261,
   "failures": [
     {
       "list_id": 8690687,
       "reason": "Contenu tronqué : instantané refusé"
     }
   ],
-  "limitation": "Instantanés des listes TMDB publiques uniquement ; les collections actives et les listes Trakt restent inchangées."
+  "missing": [
+    {
+      "list_id": 8690687,
+      "reason": "Contenu tronqué : instantané refusé"
+    }
+  ],
+  "retained_after_failure": [],
+  "changed": 163,
+  "limitation": "Les archives publiques déjà validées restent utilisables en cas de panne ou disparition amont. Fraîcheur et disponibilité locale sont distinctes ; listes Trakt et collections actives inchangées."
 }
