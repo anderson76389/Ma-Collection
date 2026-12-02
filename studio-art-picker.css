@@ -249,3 +249,48 @@ html[data-theme="light"] #mc-studio-root .mc-vault-filters input{background:#faf
  #mc-studio-root .mc-studio-workspace .mc-studio-logos .mc-studio-logo-card button{min-height:46px}
  #mc-studio-root .mc-vault-filters select{font-size:16px}
 }
+
+/* Couche commune légère, après les styles de chaque écran.
+   Conserve les couleurs, les cartes, les fonds et le Liquid Glass existants. */
+#mc-profile-suite,#mc-studio-root,.mc-home-overlay{
+ --mc-ui-motion:cubic-bezier(.16,1,.3,1);
+ --mc-ui-fast:160ms;
+}
+#mc-profile-suite button,#mc-studio-root button,.mc-home-overlay button{
+ -webkit-tap-highlight-color:transparent;
+ touch-action:manipulation;
+}
+#mc-profile-suite button:focus-visible,#mc-studio-root button:focus-visible,
+#mc-profile-suite :is(input,select,textarea):focus-visible,
+#mc-studio-root :is(input,select,textarea):focus-visible,
+.mc-home-overlay button:focus-visible{
+ outline:2px solid #a77dff;outline-offset:3px;
+}
+#mc-profile-suite .mcps-main,#mc-studio-root .mc-studio-body{
+ overscroll-behavior:contain;
+}
+@media(min-width:721px){
+ #mc-profile-suite .mcps-main,#mc-studio-root .mc-studio-body{scrollbar-gutter:stable}
+}
+#mc-profile-suite :is(.mcps-art-peek,.mcps-vault-card,.mcps-tile),
+#mc-studio-root :is(.mc-look,.mc-archive-card){
+ transition-timing-function:var(--mc-ui-motion);
+ transition-duration:var(--mc-ui-fast);
+}
+#mc-profile-suite .mcps-vault-preview img,#mc-studio-root .mc-archive-preview img{
+ display:block;max-width:100%;
+}
+/* L'accueil est masqué par les fenêtres Studio : éviter de continuer à
+   composer neuf colonnes animées derrière celles-ci. */
+body:has(#mc-profile-suite:not([hidden]),#mc-studio-root:not([hidden])) .mc-home-overlay .mc-wall-column{
+ animation-play-state:paused;
+}
+@media(prefers-reduced-motion:reduce){
+ #mc-profile-suite *,#mc-studio-root *,.mc-home-overlay *{
+  scroll-behavior:auto!important;
+ }
+ #mc-profile-suite :is(.mcps-art-peek,.mcps-vault-card,.mcps-tile),
+ #mc-studio-root :is(.mc-look,.mc-archive-card){
+  transition:none!important;
+ }
+}
