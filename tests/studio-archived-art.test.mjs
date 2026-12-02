@@ -44,3 +44,24 @@ test('la langue française est explicite et ne mélange jamais les animations',a
  assert.equal(vaultMotion(fr,mixed),frGif);assert.equal(vaultMotion(b,mixed),c);
  for(const style of ['silver','titanium','alabaster','v1'])assert.equal(vaultStyle({style,language:'fr'}),style);
 });
+
+test('recherche multi-mots accentuée : filtre français, style et format restent cohérents',()=>{
+ const fr={...b,path:pathFor(7,'jpg'),language:'fr',pair:'fr/genres/science-fiction/ghost-v2',shape:'LANDSCAPE'};
+ const list=[...inventory,fr];
+ assert.deepEqual(filterVault(list,{query:'science fiction ghost',language:'fr',shape:'landscape'}),[fr]);
+ assert.deepEqual(filterVault(list,{query:'science fiction ghost',language:'fr',shape:'landscape'}),[fr]);
+ assert.deepEqual(filterVault(list,{query:'science fiction ghost',language:'original'}),[b,c]);
+});
+test('la recherche coalesce les frappes et ne redessine pas une page quittée',async()=>{
+ const {createSearchRender}=await import('../site-ui-motion.mjs');
+ let id=0,queue=new Map(),renders=0;
+ const schedule=createSearchRender({setTimer:fn=>{queue.set(++id,fn);return id;},clearTimer:key=>queue.delete(key)});
+ const field={isConnected:true};
+ schedule(field,()=>renders++);schedule(field,()=>renders++);schedule(field,()=>renders++);
+ assert.equal(queue.size,1);
+ for(const fn of queue.values())fn();
+ assert.equal(renders,1);queue.clear();
+ schedule(field,()=>renders++);field.isConnected=false;
+ for(const fn of queue.values())fn();
+ assert.equal(renders,1);
+});

@@ -126,12 +126,23 @@ export function vaultShape(entry){
    return Number(entry.width)>=Number(entry.height)?'landscape':'poster';
  return '';
 }
+// L'inventaire normalisé est stable : ne pas recalculer tous les mots
+// pour chaque frappe ni pour chaque mot d'une même recherche.
+const searchTextCache=new WeakMap();
+function searchableArt(x){
+ let text=searchTextCache.get(x);
+ if(text===undefined){
+   text=artKey([x.key,x.label,x.group,vaultGroupLabel(x.group),...(Array.isArray(x.aliases)?x.aliases:[]),VAULT_STYLES.find(([k])=>k===vaultStyle(x))?.[1]].join(' '));
+   searchTextCache.set(x,text);
+ }
+ return text;
+}
 export function filterVault(entries,{query='',style='all',shape='all',group='all',language='all',favorites=null}={}){
  const words=artKey(query).split(' ').filter(Boolean);
  return entries.filter(x=>(language==='all'||vaultArtLanguage(x)===language)&&(style==='all'||vaultStyle(x)===style)&&
   (shape==='all'||vaultShape(x)===shape)&&
   (group==='all'||x.group===group)&&(!favorites||favorites.has(x.path))&&
-  words.every(w=>artKey([x.key,x.label,x.group,vaultGroupLabel(x.group),...(Array.isArray(x.aliases)?x.aliases:[]),VAULT_STYLES.find(([k])=>k===vaultStyle(x))?.[1]].join(' ')).includes(w)));
+  (!words.length||words.every(w=>searchableArt(x).includes(w))));
 }
 export function vaultRelated(entry,inventory,kind){
  if(!entry?.pair)return null;

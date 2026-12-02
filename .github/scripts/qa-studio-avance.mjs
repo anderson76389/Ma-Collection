@@ -326,6 +326,7 @@ await test('recherche globale : retrouver et ouvrir un dossier du brouillon',asy
   const query='Mon dossier Studio';
   const search=page.locator('[data-global-search]');
   await search.fill(query);
+  await page.locator('.mc-studio-global-item').filter({hasText:query}).first().waitFor();
   assert(await page.locator('.mc-studio-global-item').count()>0);
   await search.evaluate(el=>el.setSelectionRange(3,3));
   await search.press('x');
@@ -339,6 +340,7 @@ await test('recherche globale : retrouver et ouvrir un dossier du brouillon',asy
   assert.equal(cursorState.after,4,'La saisie doit conserver le curseur');
   await search.press('Backspace');
   assert.equal(await search.inputValue(),query,'Le résultat ne doit pas perdre la requête lors du rerendu');
+  await page.locator('.mc-studio-global-item').filter({hasText:query}).first().waitFor();
   assert(await page.locator('.mc-studio-global-item').count()>0);
   await page.locator('.mc-studio-global-item').first().click();
   assert.equal(await page.locator('[data-tab=affiches]').getAttribute('aria-selected'),'true');

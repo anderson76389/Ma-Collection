@@ -27,3 +27,11 @@ test('pictogrammes du Studio : 16 icônes locales accessibles sans fournisseur e
       assert(icon.includes('<path')||icon.includes('<rect')||icon.includes('<circle'));
     }
 });
+
+// Le budget de chargement reste strict : les sources CSS éditables sont
+// assemblées sans réordonner la cascade et sans dépendance de build externe.
+test('la feuille de styles groupée correspond exactement aux sources',async()=>{
+ const {execFileSync}=await import('node:child_process');
+ const {fileURLToPath}=await import('node:url');
+ execFileSync(process.execPath,[fileURLToPath(new URL('../scripts/build-site-layout.mjs',import.meta.url)),'--check']);
+});
