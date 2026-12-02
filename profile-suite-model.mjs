@@ -54,9 +54,9 @@ export const SUITE_SETTINGS=Object.freeze({
 });
 export const SUITE_PRESETS=Object.freeze([
   {id:'general',name:'Grand public',desc:'Des réglages équilibrés pour tous les jours.',changes:{theme:'dark',autoplay:true,skipIntro:false,skipRecap:false,qualityBadges:true}},
-  {id:'cinema',name:'Soirée cinéma',desc:'Image sobre, lecture continue et pas d’enchaînement imposé.',changes:{theme:'dark',playerStyle:'minimal',autoplay:false,skipIntro:false,preferHdr:true}},
-  {id:'binge',name:'Marathon de séries',desc:'Épisode suivant et suppression des interruptions.',changes:{autoplay:true,autoNextAt:95,skipIntro:true,skipRecap:true,skipCredits:true}},
-  {id:'anime',name:'Fan d’animation japonaise',desc:'Audio japonais et sous-titres français, sans exclure les animés.',changes:{subtitleLanguage:'fr',subtitleFallback:'ja',hideAnime:false,hideAnimation:false}},
+  {id:'cinema',name:'Soirée cinéma',desc:'Image sobre et pas d’enchaînement automatique.',changes:{theme:'dark',playerStyle:'minimal',autoplay:false,skipIntro:false,preferHdr:true}},
+  {id:'binge',name:'Marathon de séries',desc:'Épisode suivant et suppression des interruptions.',changes:{autoplay:true,autoNextMode:'percent',autoNextAt:95,skipIntro:true,skipRecap:true,skipCredits:true}},
+  {id:'anime',name:'Fan d’animation japonaise',desc:'Sous-titres français, repli en japonais, sans exclure les animés.',changes:{subtitleLanguage:'fr',subtitleFallback:'ja',hideAnime:false,hideAnimation:false}},
   {id:'family',name:'Famille',desc:'Lecture simple, titres familiaux et lecture automatique coupée.',changes:{autoplay:false,hideHorror:true,hideReality:true,playerStyle:'minimal'}},
   {id:'subs',name:'Sous-titres toujours',desc:'Préférences françaises avec repli en anglais.',changes:{subtitleLanguage:'fr',subtitleFallback:'en',subtitlePreset:'readable'}},
   {id:'fast',name:'Simple et rapide',desc:'Peu d’effets et priorité aux flux efficaces.',changes:{playerStyle:'minimal',loadingScreen:false,preferHdr:false,streamSelection:'first',backdropStyle:'none'}}

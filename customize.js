@@ -3,11 +3,13 @@
   if (!overlay) return;
   const body = document.getElementById('customize-body');
   
+  const escapeMarkup=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
   const roleIds={streaming:'collection-ERFS5GWK',networks:'27bda92a-f626-4093-a2ba-0a32dc09437a',anime:'collection-b530d60c',kids:'collection-NKKHPRKV',reality:'collection-KBP5HRRD'};
   const role=(cat,name)=>cat?.id===roleIds[name]||({streaming:['Streaming Services','Plateformes de Streaming'],networks:['Networks','Chaînes'],anime:['Anime','Animés'],kids:['Kids & Family','Kids and Family','Enfants et famille'],reality:['Reality TV','Télé-Réalité']}[name]||[]).includes(cat?.title);
   let currentStep = 1;
   const TOTAL_STEPS = 5;
-  const STEP_NAMES = ['Region & Lang', 'Filters', 'Categories', 'Streaming', 'Networks'];
+  const STEP_NAMES = ['Région et langue', 'Filtres', 'Catégories', 'Plateformes', 'Chaînes'];
+  let originalState=null, afterCustomize=null, opener=null;
   
   const REGION_OPTIONS = [
     { code: 'US', flag: '🇺🇸', label: 'États-Unis' },
@@ -117,6 +119,13 @@
   }
 
   function finishCustomize() {
+    const data=window.collectionData || [];
+    if (!data.some(cat=>(cat.folders||[]).some(f=>folderIncluded(cat,f)&&f.sources?.length))) {
+      const notice=document.getElementById('cust-validation');
+      if(notice){notice.hidden=false;notice.textContent='Sélectionne au moins une catégorie, plateforme ou chaîne contenant des sources. Reviens aux étapes précédentes pour modifier ta sélection.';notice.focus();}
+      return;
+    }
+    originalState=null;opener=null;
     overlay.hidden = true;
     overlay.classList.remove('open');
     overlay.classList.remove('active');
@@ -135,7 +144,8 @@
     }
 
     // Optional handoff (e.g. Set Up & Send → Guided Customize → Send wizard)
-    const after = window.__maCollectionAfterCustomize;
+    const after = afterCustomize;
+    afterCustomize = null;
     window.__maCollectionAfterCustomize = null;
     if (typeof after === 'function') {
       setTimeout(() => after(), 80);
@@ -148,15 +158,7 @@
     const st = window.customizeState;
 
     if (st.categoryOrder?.length) {
-      const byTitle = new Map(data.map((c) => [c.title, c]));
-      const ordered = [];
-      st.categoryOrder.forEach((t) => {
-        if (byTitle.has(t)) {
-          ordered.push(byTitle.get(t));
-          byTitle.delete(t);
-        }
-      });
-      byTitle.forEach((c) => ordered.push(c));
+      const ordered = orderedByTitles(data,st.categoryOrder);
       data.length = 0;
       ordered.forEach((c) => data.push(c));
       if (window.database && window.database !== data) {
@@ -179,24 +181,60 @@
     }
   }
 
-  function reorderFolders(folders, orderTitles) {
-    const byTitle = new Map(folders.map((f) => [f.title, f]));
-    const ordered = [];
-    orderTitles.forEach((t) => {
-      if (byTitle.has(t)) {
-        ordered.push(byTitle.get(t));
-        byTitle.delete(t);
-      }
-    });
-    byTitle.forEach((f) => ordered.push(f));
-    folders.length = 0;
-    ordered.forEach((f) => folders.push(f));
+  function orderedByTitles(items,orderTitles){
+    const rank=new Map(orderTitles.map((t,i)=>[t,i]));
+    // Le tri stable préserve tous les dossiers, y compris les homonymes.
+    return [...items].sort((a,b)=>(rank.get(a.title)??Number.MAX_SAFE_INTEGER)-(rank.get(b.title)??Number.MAX_SAFE_INTEGER));
+  }
+  function reorderFolders(folders,orderTitles){
+    const ordered=orderedByTitles(folders,orderTitles);
+    folders.splice(0,folders.length,...ordered);
   }
 
   /** HTML5 drag-and-drop reorder for Guided Customize selection grids. */
   function enableDragReorder(gridEl, orderKey) {
     if (!gridEl) return;
     const cards = [...gridEl.querySelectorAll(':scope > label, :scope > .cust-drag-item')];
+    const previous=window.customizeState[orderKey]||[];
+    if(previous.length){
+      const rank=new Map(previous.map((name,i)=>[name,i]));
+      cards.sort((a,b)=>(rank.get(a.dataset.dragId)??Number.MAX_SAFE_INTEGER)-(rank.get(b.dataset.dragId)??Number.MAX_SAFE_INTEGER));
+      cards.forEach(card=>gridEl.appendChild(card));
+    }
+    // Une commande équivalente au glisser-déposer fonctionne au toucher
+    // et au clavier, sans insérer de bouton à l'intérieur d'un label.
+    if(cards.length){
+      const toolbar=document.createElement('div');toolbar.className='cust-order-tools';
+      const label=document.createElement('label');label.textContent='Réorganiser les éléments';
+      const select=document.createElement('select');label.append(select);toolbar.append(label);
+      const up=document.createElement('button'),down=document.createElement('button');
+      up.type=down.type='button';up.className=down.className='cust-mini-btn';
+      up.textContent='↑ Monter';down.textContent='↓ Descendre';
+      up.dataset.orderMove='up';down.dataset.orderMove='down';
+      toolbar.append(up,down);gridEl.before(toolbar);
+      const refresh=(selected='')=>{
+        const current=[...gridEl.querySelectorAll(':scope > label')];
+        select.replaceChildren(...current.map((node,index)=>{
+          const opt=document.createElement('option');opt.value=String(index);
+          opt.textContent=node.dataset.dragId||node.querySelector('input')?.value||'';
+          return opt;
+        }));
+        const i=current.findIndex(node=>node.dataset.dragId===selected);
+        if(i>=0)select.value=String(i);
+        up.disabled=Number(select.value)<=0;down.disabled=Number(select.value)>=current.length-1;
+      };
+      const move=delta=>{
+        const current=[...gridEl.querySelectorAll(':scope > label')],i=Number(select.value),j=i+delta;
+        if(!current[i]||!current[j])return;
+        const name=current[i].dataset.dragId;
+        gridEl.insertBefore(current[i],delta<0?current[j]:current[j].nextSibling);
+        persistGridOrder(gridEl,orderKey);refresh(name);
+      };
+      select.addEventListener('change',()=>{up.disabled=Number(select.value)<=0;down.disabled=Number(select.value)>=select.options.length-1;});
+      up.addEventListener('click',()=>move(-1));down.addEventListener('click',()=>move(1));
+      gridEl.addEventListener('dragend',()=>refresh());
+      refresh();
+    }
     cards.forEach((card) => {
       card.setAttribute('draggable', 'true');
       card.classList.add('cust-drag-item');
@@ -228,58 +266,25 @@
     window.customizeState[orderKey] = titles;
   }
 
-  function applyCustomizeStateToSelectedMap() {
-    const data = window.collectionData || window.database || window.NUVIO_DATABASE;
-    if (!data) return;
-    
-    data.forEach(cat => {
-      const catTitle = cat.title || '';
-      
-      if (role(cat,'streaming')) {
-         cat.folders?.forEach(f => {
-            if (!window.customizeState.selectedStreaming.has(f.title)) {
-               deselectFolder(f);
-            }
-         });
-      } else if (role(cat,'networks')) {
-         cat.folders?.forEach(f => {
-            if (!window.customizeState.selectedNetworks.has(f.title)) {
-               deselectFolder(f);
-            }
-         });
-      } else {
-        if (!window.customizeState.selectedCategories.has(catTitle)) {
-           deselectCategory(cat);
-        }
-      }
-    });
-
-    data.forEach(cat => {
-      const catTitle = cat.title || '';
-      if ((window.customizeState.excludeAnime||window.customizeState.excludeAnimation) && role(cat,'anime')) {
-         deselectCategory(cat);
-      }
-      if (window.customizeState.excludeKids && role(cat,'kids')) {
-         deselectCategory(cat);
-      }
-      
-      cat.folders?.forEach(f => {
-         const fTitle = f.title || '';
-         if (window.customizeState.excludeHorror && ['Horror','Horreur'].includes(fTitle)) {
-            deselectFolder(f);
-         }
-         if (window.customizeState.excludeRomance && ['Romance'].includes(fTitle)) {
-            deselectFolder(f);
-         }
-      });
-      if (window.customizeState.excludeReality && role(cat,'reality')) {
-         deselectCategory(cat);
-      }
-    });
-    
-    window.maCollectionCustomize = window.customizeState;
+  function folderIncluded(cat,f){
+    const st=window.customizeState;
+    if(role(cat,'streaming')){if(!st.selectedStreaming.has(f.title))return false;}
+    else if(role(cat,'networks')){if(!st.selectedNetworks.has(f.title))return false;}
+    else if(!st.selectedCategories.has(cat.title||''))return false;
+    if((st.excludeAnime||st.excludeAnimation)&&role(cat,'anime'))return false;
+    if(st.excludeKids&&role(cat,'kids'))return false;
+    if(st.excludeReality&&role(cat,'reality'))return false;
+    if(st.excludeHorror&&['Horror','Horreur'].includes(f.title))return false;
+    if(st.excludeRomance&&f.title==='Romance')return false;
+    return true;
   }
-  
+  function applyCustomizeStateToSelectedMap() {
+    const data=window.collectionData || window.database || window.NUVIO_DATABASE;
+    if(!data)return;
+    data.forEach(cat=>(cat.folders||[]).forEach(f=>{if(!folderIncluded(cat,f))deselectFolder(f);}));
+    window.maCollectionCustomize=window.customizeState;
+  }
+
   function deselectCategory(cat) {
      cat.folders?.forEach(f => deselectFolder(f));
   }
@@ -310,7 +315,7 @@
         <div class="cust-prog-wrap">
           <div class="cust-prog-track">${progressSegments}</div>
           <div class="cust-prog-meta">
-            <span class="cust-prog-badge">Step ${currentStep} of ${TOTAL_STEPS}</span>
+            <span class="cust-prog-badge">Étape ${currentStep} sur ${TOTAL_STEPS}</span>
             <span class="cust-prog-name">${STEP_NAMES[currentStep-1]}</span>
           </div>
         </div>
@@ -325,14 +330,15 @@
         
         <div class="cust-step-content">${contentHtml}</div>
         
+        <p id="cust-validation" class="cust-validation" role="alert" tabindex="-1" hidden></p>
         <div class="cust-step-footer">
           <button type="button" class="cust-btn-back" id="cust-btn-prev" ${currentStep === 1 ? 'disabled' : ''}>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-            <span>Back</span>
+            <span>Retour</span>
           </button>
           
           <button type="button" class="cust-btn-next" id="cust-btn-next">
-            <span>${currentStep === TOTAL_STEPS ? 'Apply & Build Setup' : 'Continue'}</span>
+            <span>${currentStep === TOTAL_STEPS ? 'Appliquer la configuration' : 'Continuer'}</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
           </button>
         </div>
@@ -360,7 +366,7 @@
             <div class="cust-select-wrap">
               <select id="cust-country" class="cust-select">
                 ${REGION_OPTIONS.map((opt) => {
-                  const selected = (window.customizeState.country === opt.code || (!window.customizeState.country && opt.code === 'US')) ? 'selected' : '';
+                  const selected = (window.customizeState.country === opt.code || (!window.customizeState.country && opt.code === 'FR')) ? 'selected' : '';
                   return `<option value="${opt.code}" ${selected}>${opt.flag} ${opt.label}</option>`;
                 }).join('')}
               </select>
@@ -633,12 +639,12 @@
       const folderCount = cat.folders ? cat.folders.length : 0;
       
       catCardsHtml += `
-        <label class="cust-visual-card" data-drag-id="${title}">
-          <input type="checkbox" value="${title}" ${isChecked}>
+        <label class="cust-visual-card" data-drag-id="${escapeMarkup(title)}">
+          <input type="checkbox" value="${escapeMarkup(title)}" ${isChecked}>
           <div class="cust-visual-card-bg" style="${coverUrl ? `background-image: url('${coverUrl}');` : ''}"></div>
           <div class="cust-visual-card-overlay"></div>
           <div class="cust-visual-card-content">
-            <span class="cust-visual-card-title">${title}</span>
+            <span class="cust-visual-card-title">${escapeMarkup(title)}</span>
             <span class="cust-visual-card-count">${folderCount} folders</span>
           </div>
           <div class="cust-card-check-badge">
@@ -699,16 +705,17 @@
        folders.forEach(f => {
           const title = f.title || '';
           const isChecked = window.customizeState.selectedStreaming.has(title) ? 'checked' : '';
-          const logoUrl = f.titleLogoUrl || f.coverImageUrl || '';
+          const logoUrl = /^https:\/\//i.test(f.titleLogoUrl||'') ? f.titleLogoUrl : '';
+          const label=escapeMarkup(title);
           
           html += `
-            <label class="cust-logo-card" data-drag-id="${title}">
-              <input type="checkbox" value="${title}" ${isChecked}>
+            <label class="cust-logo-card" data-drag-id="${escapeMarkup(title)}">
+              <input type="checkbox" value="${escapeMarkup(title)}" ${isChecked}>
               <div class="cust-logo-content">
                 <div class="cust-logo-wrap">
-                  ${logoUrl ? `<img src="${logoUrl}" alt="${title}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><span class="cust-logo-fallback" style="display:none;">${title}</span>` : `<span class="cust-logo-fallback">${title}</span>`}
+                  ${logoUrl ? `<img src="${escapeMarkup(logoUrl)}" alt="" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false;"><span class="cust-logo-fallback" aria-hidden="true" hidden>${label.slice(0,1)}</span>` : `<span class="cust-logo-fallback" aria-hidden="true">${label.slice(0,1)}</span>`}
                 </div>
-                ${logoUrl ? '' : `<span class="cust-logo-title">${title}</span>`}
+                <span class="cust-logo-title">${label}</span>
               </div>
               <div class="cust-card-check-badge">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
@@ -753,10 +760,12 @@
     });
     document.getElementById('stream-sort-popular')?.addEventListener('click', () => {
       window.customizeState.streamingSort = 'popular';
+      window.customizeState.streamingOrder = [];
       renderStep4();
     });
     document.getElementById('stream-sort-az')?.addEventListener('click', () => {
       window.customizeState.streamingSort = 'az';
+      window.customizeState.streamingOrder = [];
       renderStep4();
     });
     enableDragReorder(document.getElementById('stream-grid'), 'streamingOrder');
@@ -772,16 +781,17 @@
        netCat.folders.forEach(f => {
           const title = f.title || '';
           const isChecked = window.customizeState.selectedNetworks.has(title) ? 'checked' : '';
-          const logoUrl = f.titleLogoUrl || f.coverImageUrl || '';
+          const logoUrl = /^https:\/\//i.test(f.titleLogoUrl||'') ? f.titleLogoUrl : '';
+          const label=escapeMarkup(title);
           
           html += `
-            <label class="cust-logo-card" data-drag-id="${title}">
-              <input type="checkbox" value="${title}" ${isChecked}>
+            <label class="cust-logo-card" data-drag-id="${escapeMarkup(title)}">
+              <input type="checkbox" value="${escapeMarkup(title)}" ${isChecked}>
               <div class="cust-logo-content">
                 <div class="cust-logo-wrap">
-                  ${logoUrl ? `<img src="${logoUrl}" alt="${title}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><span class="cust-logo-fallback" style="display:none;">${title}</span>` : `<span class="cust-logo-fallback">${title}</span>`}
+                  ${logoUrl ? `<img src="${escapeMarkup(logoUrl)}" alt="" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false;"><span class="cust-logo-fallback" aria-hidden="true" hidden>${label.slice(0,1)}</span>` : `<span class="cust-logo-fallback" aria-hidden="true">${label.slice(0,1)}</span>`}
                 </div>
-                ${logoUrl ? '' : `<span class="cust-logo-title">${title}</span>`}
+                <span class="cust-logo-title">${label}</span>
               </div>
               <div class="cust-card-check-badge">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
@@ -825,8 +835,8 @@
     enableDragReorder(document.getElementById('net-grid'), 'networkOrder');
   }
 
-  window.MaCollectionCustomizeTools={role,applySelection:applyCustomizeStateToSelectedMap};
-  window.startCustomize = function() {
+  window.MaCollectionCustomizeTools={role,applySelection:applyCustomizeStateToSelectedMap,orderedByTitles};
+  window.startCustomize = function(options={}) {
     const data = window.collectionData || window.database || window.NUVIO_DATABASE;
     if (!data || !data.length) {
       console.warn('No collection data available yet');
@@ -834,7 +844,14 @@
     }
     window.collectionData = data;
     
-    // Default to everything selected so users only uncheck what they don't want
+    // Le brouillon ne modifie ni les choix actifs ni les préférences exportées.
+    // Une annulation restaure exactement l'objet qui était utilisé auparavant.
+    if(originalState)window.customizeState=originalState;
+    originalState=window.customizeState;
+    window.customizeState={...originalState,countries:[...(originalState.countries||['FR'])]};
+    opener=document.activeElement;
+    afterCustomize=typeof options.onFinish==='function'?options.onFinish:null;
+    window.__maCollectionAfterCustomize=null;
     initSelectAllDefaults(data);
     
     overlay.hidden = false;
@@ -842,12 +859,22 @@
     overlay.classList.add('active');
     currentStep = 1;
     render();
+    document.getElementById('cust-country')?.focus();
   };
 
-  document.getElementById('customize-close')?.addEventListener('click', () => {
-    overlay.hidden = true;
-    overlay.classList.remove('open');
-    overlay.classList.remove('active');
-  });
+  function cancelCustomize(){
+    if(originalState)window.customizeState=originalState;
+    originalState=null;afterCustomize=null;
+    window.__maCollectionAfterCustomize=null;
+    overlay.hidden=true;overlay.classList.remove('open','active');
+    if(body)delete body.dataset.mcMotionStep;
+    opener?.focus?.();opener=null;
+  }
+  document.getElementById('customize-close')?.addEventListener('click',cancelCustomize);
+  document.addEventListener?.('keydown',event=>{
+    if(event.key==='Escape'&&overlay.classList.contains('open')){
+      event.preventDefault();event.stopPropagation();cancelCustomize();
+    }
+  },true);
 
 })();

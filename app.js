@@ -4382,15 +4382,9 @@ function bindGlobalEvents() {
   });
 
   document.getElementById('title-screen-import-all')?.addEventListener('click', () => {
-    // Beginner path: Guided Customize first, then the normal Send-to-Nuvio wizard
-    hideTitleScreen();
-    initializeSelections();
-    renderSidebar();
-    if (isPreviewActive) renderPreviewCollection();
-    window.__maCollectionAfterCustomize = () => {
-      handleImportToKovelyxClick();
-    };
-    if (window.startCustomize) window.startCustomize();
+    // L'assistant travaille en brouillon jusqu'à sa dernière étape :
+    // ne pas effacer une sélection existante au simple clic sur Express.
+    window.startCustomize?.({onFinish:()=>handleImportToKovelyxClick()});
   });
 
   document.getElementById('title-screen-collection-only')?.addEventListener('click', () => {

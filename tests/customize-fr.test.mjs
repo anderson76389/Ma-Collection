@@ -8,3 +8,12 @@ test('guided selection recognizes French and renamed categories by stable IDs',(
  state.selectedStreaming=new Set(['Netflix']);state.selectedCategories=new Set(['Animés']);state.excludeAnime=true;context.window.MaCollectionCustomizeTools.applySelection();
  assert.equal(selection.netflix.Films,true);assert.equal(selection.disney.Films,false);assert.equal(selection.anime.Animés,false);
 });
+
+test('un tri conserve les dossiers portant des titres identiques',()=>{
+ const context={window:{},document:{getElementById:id=>id==='customize-overlay'?{}:null},Set,console};
+ vm.runInNewContext(fs.readFileSync('customize.js','utf8'),context);
+ const rows=[{id:'one',title:'Même titre'},{id:'two',title:'Autre'},{id:'three',title:'Même titre'}];
+ const ordered=context.window.MaCollectionCustomizeTools.orderedByTitles(rows,['Autre','Même titre']);
+ assert.equal(JSON.stringify(ordered.map(x=>x.id)),JSON.stringify(['two','one','three']));
+ assert.equal(rows.length,3);
+});

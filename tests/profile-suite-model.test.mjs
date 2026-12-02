@@ -49,7 +49,10 @@ test('contrôle le nombre de profils et le format importable',()=>{
 });
 test('presets et changements détectés, sans remplacer les autres réglages',()=>{
   const a=fixture(),b=structuredClone(a);
+  b.settings.autoNextMode='minutes';
   b.settings=applySuitePreset(b.settings,'binge');
+  assert.equal(b.settings.autoNextMode,'percent');
+  assert.equal(b.settings.autoNextAt,95);
   assert.equal(b.settings.skipIntro,true);
   assert.equal(b.settings.skipCredits,true);
   assert.equal(b.settings.subtitleLanguage,SUITE_SETTINGS.subtitleLanguage);

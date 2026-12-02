@@ -589,3 +589,55 @@ html[data-theme="high-contrast"] .mc-home-overlay .suite-wall .mc-wall-plane{dis
     transition:none;
   }
 }
+
+
+/* Mur cinématique : mouvement perceptible sans secousse ni téléchargement
+   supplémentaire. Les colonnes glissent en sens alterné; aucun zoom sur
+   les textes ou les commandes. Le bouton permet d'arrêter le mouvement. */
+.mc-home-overlay .suite-wall.mc-wall-local-posters .mc-wall-column{
+ animation:mc-home-poster-float 22s cubic-bezier(.45,0,.55,1) infinite alternate;
+}
+.mc-home-overlay .suite-wall.mc-wall-local-posters .mc-wall-column:nth-child(even){
+ animation-duration:27s;animation-direction:alternate-reverse;
+}
+.mc-home-overlay .suite-wall.mc-wall-local-posters .mc-wall-column:nth-child(3n){
+ animation-duration:25s;animation-delay:-8s;
+}
+@keyframes mc-home-poster-float{
+ from{transform:translate3d(0,calc(var(--col-offset,0px) - 25px),0)}
+ to{transform:translate3d(0,calc(var(--col-offset,0px) + 35px),0)}
+}
+.mc-home-overlay:not(.active) .suite-wall .mc-wall-column,
+.mc-home-overlay .suite-wall.mc-wall-paused .mc-wall-column{
+ animation-play-state:paused;
+}
+/* Priorité sur le masque de thème : garder le centre lisible, révéler
+   les affiches sur les côtés. Le même montage local sert hors réseau. */
+html:not([data-theme="light"]):not([data-theme="high-contrast"]) .mc-home-overlay.active .suite-wall.mc-wall-local-posters::after{
+ background:radial-gradient(ellipse 42% 65% at 50% 44%,rgba(9,6,16,.96) 0%,rgba(9,6,16,.87) 40%,rgba(9,6,16,.40) 79%,rgba(9,6,16,.12) 100%),
+ linear-gradient(180deg,rgba(8,5,14,.18),rgba(8,5,14,.05) 45%,rgba(8,5,14,.78) 100%);
+}
+.mc-home-overlay .mc-home #home-motion-toggle{
+ position:absolute;top:10px;right:6px;z-index:3;
+ display:inline-flex;align-items:center;justify-content:center;
+ min-height:44px;padding:8px 14px;margin:0;max-width:100%;
+ font:650 .75rem/1.35 'Inter',sans-serif;
+ color:var(--text-primary,#eee7ff);background:rgba(18,14,30,.74);
+ border:1px solid rgba(188,151,255,.23);border-radius:999px;
+ cursor:pointer;
+}
+.mc-home-overlay .mc-home #home-motion-toggle[hidden],
+html[data-theme="light"] #home-motion-toggle,
+html[data-theme="high-contrast"] #home-motion-toggle{display:none!important}
+@media(max-width:720px){
+ html:not([data-theme="light"]):not([data-theme="high-contrast"]) .mc-home-overlay.active .suite-wall.mc-wall-local-posters::after{
+  background:radial-gradient(ellipse 73% 59% at 50% 43%,rgba(9,6,16,.95) 0%,rgba(9,6,16,.84) 48%,rgba(9,6,16,.38) 100%),
+  linear-gradient(180deg,rgba(8,5,14,.19),transparent 30%,rgba(8,5,14,.80));
+ }
+ .mc-home-overlay .suite-wall.mc-wall-local-posters .mc-wall-column{animation-duration:26s}
+ .mc-home-overlay .mc-home #home-motion-toggle{top:10px;right:4px}
+}
+@media(prefers-reduced-motion:reduce){
+ .mc-home-overlay .suite-wall.mc-wall-local-posters .mc-wall-column{animation:none!important}
+ #home-motion-toggle{display:none!important}
+}

@@ -30,7 +30,7 @@ function element(tag) {
   };
 }
 
-function render({ online = true, preview = true } = {}) {
+function render({ online = true, preview = true, drift = false } = {}) {
   const host = element('host');
   const doc = {
     readyState: 'complete',
@@ -43,7 +43,7 @@ function render({ online = true, preview = true } = {}) {
   const groups = {};
   for (let group = 0; group < 10; group++) {
     groups['G' + group] = Array.from(
-      { length: 12 }, (_, index) => knownPosters[(index * 10 + group) % 45]
+      { length: 12 }, (_, index) => drift ? '/new-' + group + '-' + index + '.jpg' : knownPosters[(index * 10 + group) % 45]
     );
   }
   runInNewContext(source, {
@@ -80,4 +80,10 @@ test('offline and missing preview data retain the independent local poster wall'
     assert(host.classList.names.includes('mc-wall-local-posters'));
     assert(cards.every(card => card.style['--crop-x'] && card.style['--crop-y']));
   }
+});
+
+test('refresh of preview posters keeps all 45 verified archives instead of blank cards',()=>{
+  const {imgs}=render({drift:true});
+  assert.equal(imgs.length,45);
+  assert.equal(new Set(imgs.map(img=>img.src)).size,45);
 });
