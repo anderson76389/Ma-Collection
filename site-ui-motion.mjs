@@ -38,12 +38,27 @@ export function captureView(body){
  };
 }
 
-export function animateScreen(body){
- for(const animation of body.getAnimations?.()||[])animation.cancel();
- if(typeof body.animate==='function'&&!globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches){
-   body.animate([{opacity:.78,transform:'translateY(4px)'},{opacity:1,transform:'translateY(0)'}],
-    {duration:180,easing:'cubic-bezier(.16,1,.3,1)'});
- }
+// Annuler uniquement notre transition précédente, jamais une autre animation
+// du composant. Pas de délai avant les clics, de lecture de layout ou de timer.
+const screenAnimations=new WeakMap();
+export function animateScreen(body,{translate=true}={}){
+ if(!body)return;
+ screenAnimations.get(body)?.cancel();
+ screenAnimations.delete(body);
+ if(typeof body.animate!=='function'||globalThis.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches)return;
+ const from={opacity:.9},to={opacity:1};
+ if(translate){from.transform='translateY(5px)';to.transform='translateY(0)';}
+ const animation=body.animate([from,to],{duration:220,easing:'cubic-bezier(.22,1,.36,1)'});
+ screenAnimations.set(body,animation);
+ return animation;
+}
+
+// Les scripts historiques utilisent le même mouvement, sans créer de
+// ressource supplémentaire. Le fondu seul préserve les barres fixes.
+if(typeof window!=='undefined'){
+ window.MaCollectionMotion=Object.freeze({
+  screen:body=>animateScreen(body,{translate:false})
+ });
 }
 
 // Ne jamais détacher le champ de recherche actif : sur mobile, même un

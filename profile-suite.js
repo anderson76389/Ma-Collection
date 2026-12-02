@@ -1,4 +1,4 @@
-import {createSearchRender,captureView,animateScreen,renderView} from './site-ui-motion.mjs?v=2';
+import {createSearchRender,captureView,animateScreen,renderView} from './site-ui-motion.mjs?v=3';
 import {
   SUITE_STORAGE,SUITE_SETTINGS,SUITE_SCHEMA,captureSuiteProfile,validateSuiteProfile,
   sanitizeSuiteState,suiteLocalState,migrateLegacyStudioProfiles,suiteSharePayload,suiteRestoreShared,
