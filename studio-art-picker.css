@@ -614,3 +614,24 @@ html body :is(.app-screen,.mc-profile-overlay,#mc-profile-suite,#mc-studio-root,
  #mc-profile-suite .mcps-top button[data-suite-back]{max-width:90px;font-size:.72rem}
  #mc-profile-suite .mcps-top [data-suite-save-top]{font-size:.73rem;padding-inline:6px}
 }
+
+
+/* Les anciennes règles :is() du Studio héritent de la spécificité
+   de leur sélecteur le plus long. Cibler les boutons réels permet
+   d'appliquer les nouvelles dimensions même à 320 px. */
+#mc-profile-suite button:is(.mcps-primary,.mcps-small,.mcps-outline,.mcps-tiny,.mcps-text-button):not([hidden]){
+ min-height:var(--mc-control-height);
+}
+#mc-profile-suite button.mcps-primary:not([hidden]){
+ min-height:var(--mc-control-primary);
+}
+#mc-profile-suite .mcps-top button[data-suite-save-top],
+#mc-profile-suite .mcps-top button[data-suite-back]{
+ min-height:44px;height:auto;
+}
+#mc-profile-suite .mcps-top button[data-suite-close]{
+ width:44px;min-width:44px;height:44px;min-height:44px;
+}
+#mc-studio-root .mc-studio-context .mc-studio-context-actions button.mc-studio-close{
+ width:44px;min-width:44px;height:44px;min-height:44px;flex:0 0 44px;
+}

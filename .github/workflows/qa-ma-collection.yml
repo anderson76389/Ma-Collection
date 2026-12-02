@@ -99,6 +99,7 @@ jobs:
         run: |
           python3 -m http.server 8877 --bind 127.0.0.1 >/tmp/qa-http.log 2>&1 &
           sleep 3
+          node .github/scripts/qa-responsive-controls.mjs
           node .github/scripts/qa-collection-fr.mjs
           node .github/scripts/qa-controls.mjs
           node .github/scripts/qa-accueil-cinematique.mjs
@@ -111,7 +112,6 @@ jobs:
           node .github/scripts/qa-kaptain-disparition.mjs
           node .github/scripts/qa-studio-recovery.mjs
           node .github/scripts/qa-smooth-motion.mjs
-          node .github/scripts/qa-responsive-controls.mjs
           node .github/scripts/qa-performance-budget.mjs
           bash scripts/rehearse-site-disaster.sh
       - name: Captures de validation du nouveau Studio
