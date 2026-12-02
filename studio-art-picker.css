@@ -967,3 +967,17 @@ html body :is(.app-screen,.mc-profile-overlay,#mc-profile-suite,#mc-studio-root,
  #customize-overlay .cust-order-tools select{font-size:16px}
  #customize-overlay .cust-step-footer button{min-height:50px}
 }
+
+#customize-overlay .cust-filter-card input{
+ display:block;position:absolute;opacity:0;width:1px;height:1px;
+ overflow:hidden;pointer-events:none;
+}
+#customize-overlay .cust-filter-card:focus-within{
+ outline:2px solid var(--accent,#8656f4);outline-offset:3px;
+}
+#customize-overlay .cust-logo-fallback[hidden]{display:none!important}
+#customize-overlay .cust-logo-fallback{
+ display:grid;place-items:center;min-width:42px;min-height:42px;
+ border:1px solid var(--border-hover);border-radius:11px;
+ background:var(--bg-elevated);font-size:1.35rem;
+}

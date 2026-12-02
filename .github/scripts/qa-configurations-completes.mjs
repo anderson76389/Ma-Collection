@@ -28,7 +28,8 @@ try{
   await overlay.waitFor();
   await page.locator('#cust-country').selectOption('CA');
   await page.locator('#cust-btn-next').click();
-  await page.locator('#ex-anime').check();
+  await page.locator('.cust-filter-card:has(#ex-anime)').click();
+  assert(await page.locator('#ex-anime').isChecked());
   await page.locator('#customize-close').click();
   await overlay.waitFor({state:'hidden'});
   assert.equal(await current(),before,'Annulation destructive');
@@ -45,7 +46,8 @@ try{
   await step(1);
   assert.equal(await page.locator('#cust-country').inputValue(),'FR');
   await page.locator('#cust-btn-next').click();await step(2);
-  await page.locator('#ex-anime').check();
+  await page.locator('.cust-filter-card:has(#ex-anime)').click();
+  assert(await page.locator('#ex-anime').isChecked());
   await page.locator('#cust-btn-next').click();await step(3);
   const catOrder=()=>page.locator('#cat-grid > label').evaluateAll(nodes=>nodes.map(n=>n.dataset.dragId));
   const order=await catOrder();

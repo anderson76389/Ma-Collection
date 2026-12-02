@@ -9,7 +9,7 @@
   let currentStep = 1;
   const TOTAL_STEPS = 5;
   const STEP_NAMES = ['Région et langue', 'Filtres', 'Catégories', 'Plateformes', 'Chaînes'];
-  let originalState=null, afterCustomize=null;
+  let originalState=null, afterCustomize=null, opener=null;
   
   const REGION_OPTIONS = [
     { code: 'US', flag: '🇺🇸', label: 'États-Unis' },
@@ -125,7 +125,7 @@
       if(notice){notice.hidden=false;notice.textContent='Sélectionne au moins une catégorie, plateforme ou chaîne contenant des sources. Reviens aux étapes précédentes pour modifier ta sélection.';notice.focus();}
       return;
     }
-    originalState=null;
+    originalState=null;opener=null;
     overlay.hidden = true;
     overlay.classList.remove('open');
     overlay.classList.remove('active');
@@ -849,6 +849,7 @@
     if(originalState)window.customizeState=originalState;
     originalState=window.customizeState;
     window.customizeState={...originalState,countries:[...(originalState.countries||['FR'])]};
+    opener=document.activeElement;
     afterCustomize=typeof options.onFinish==='function'?options.onFinish:null;
     window.__maCollectionAfterCustomize=null;
     initSelectAllDefaults(data);
@@ -858,6 +859,7 @@
     overlay.classList.add('active');
     currentStep = 1;
     render();
+    document.getElementById('cust-country')?.focus();
   };
 
   function cancelCustomize(){
@@ -866,7 +868,13 @@
     window.__maCollectionAfterCustomize=null;
     overlay.hidden=true;overlay.classList.remove('open','active');
     if(body)delete body.dataset.mcMotionStep;
+    opener?.focus?.();opener=null;
   }
   document.getElementById('customize-close')?.addEventListener('click',cancelCustomize);
+  document.addEventListener?.('keydown',event=>{
+    if(event.key==='Escape'&&overlay.classList.contains('open')){
+      event.preventDefault();event.stopPropagation();cancelCustomize();
+    }
+  },true);
 
 })();
