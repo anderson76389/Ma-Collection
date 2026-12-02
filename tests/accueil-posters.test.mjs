@@ -81,3 +81,9 @@ test('offline and missing preview data retain the independent local poster wall'
     assert(cards.every(card => card.style['--crop-x'] && card.style['--crop-y']));
   }
 });
+
+test('refresh of preview posters keeps all 45 verified archives instead of blank cards',()=>{
+  const {imgs}=render();
+  assert.equal(imgs.length,45);
+  assert(source.includes('Object.keys(window.MA_ART_HOME_POSTERS || {})'));
+});

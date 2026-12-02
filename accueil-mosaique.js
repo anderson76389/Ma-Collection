@@ -31,10 +31,17 @@
     for (let rank = 0; rank < 12 && posters.length < TOTAL; rank++) {
       for (let group = 0; group < groups.length && posters.length < TOTAL; group++) {
         const path = groups[group][1][rank];
-        if (typeof path !== 'string' || !POSTER_PATH.test(path) || unique.has(path)) continue;
+        if (typeof path !== 'string' || !POSTER_PATH.test(path) || unique.has(path) || !window.MA_ART_HOME_POSTERS?.[path]) continue;
         unique.add(path);
         posters.push(path);
       }
+    }
+    // Le rafraîchissement quotidien de PREVIEW_POSTERS peut devancer
+    // l'archivage des images : compléter avec les vraies affiches déjà copiées.
+    for (const path of Object.keys(window.MA_ART_HOME_POSTERS || {})) {
+      if (posters.length >= TOTAL) break;
+      if (!POSTER_PATH.test(path) || unique.has(path)) continue;
+      unique.add(path); posters.push(path);
     }
     return posters;
   }
@@ -90,6 +97,33 @@
     plane.appendChild(fragment);
     host.insertBefore(plane, host.firstChild);
     host.classList.add('mc-wall-with-cards', 'mc-wall-local-posters');
+    const toggle = document.querySelector('#home-motion-toggle');
+    if (!toggle) return;
+    let paused = false, inView = true;
+    try { paused = localStorage.getItem('ma_collection_home_motion') === 'paused'; } catch {}
+    const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)');
+    function updateMotion() {
+      const stop = paused || !inView || document.hidden || Boolean(reduced?.matches);
+      host.classList.toggle('mc-wall-paused', stop);
+      toggle.setAttribute('aria-pressed', String(paused));
+      toggle.textContent = paused ? 'Reprendre l’animation' : 'Mettre en pause';
+      toggle.hidden = Boolean(reduced?.matches);
+    }
+    toggle.addEventListener('click', () => {
+      paused = !paused;
+      try { localStorage.setItem('ma_collection_home_motion', paused ? 'paused' : 'playing'); } catch {}
+      updateMotion();
+    });
+    document.addEventListener('visibilitychange', updateMotion);
+    reduced?.addEventListener?.('change', updateMotion);
+    const hero = document.querySelector('.mc-home-intro');
+    if (hero && typeof IntersectionObserver === 'function') {
+      new IntersectionObserver(entries => {
+        inView = entries[0]?.isIntersecting !== false;
+        updateMotion();
+      }, {threshold:0.06}).observe(hero);
+    }
+    updateMotion();
   }
 
   if (document.readyState === 'loading')
