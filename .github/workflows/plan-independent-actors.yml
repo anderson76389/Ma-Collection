@@ -1,0 +1,32 @@
+name: Préparer les catalogues acteurs indépendants
+on:
+  pull_request:
+    paths:
+      - scripts/plan-independent-actors.mjs
+      - tests/independent-actors.test.mjs
+      - .github/workflows/plan-independent-actors.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Tester identité, refus des homonymes et export non destructif
+        run: node --test tests/independent-actors.test.mjs
+      - name: Résoudre les identités et crédits via TMDB uniquement
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: node scripts/plan-independent-actors.mjs --output="$RUNNER_TEMP/acteurs-independants"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: acteurs-independants-a-verifier
+          path: ${{ runner.temp }}/acteurs-independants/
+          if-no-files-found: warn
+          retention-days: 30
