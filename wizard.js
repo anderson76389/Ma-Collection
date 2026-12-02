@@ -1816,6 +1816,7 @@
   function close() {
     const overlay = el('wizard-overlay');
     if (overlay) overlay.classList.remove('open');
+    const panel=el('wizard-panel');if(panel)delete panel.dataset.mcMotionStep;
   }
 
   function go(step) { state.step = step; render(); }
@@ -1854,6 +1855,11 @@
     // Every screen's header carries the same help button, so wire it here
     // rather than in each of the ~25 render functions.
     wireHelpButton();
+    const motionKey=state.step+'|'+(panel.querySelector('.wiz-title')?.textContent||'');
+    if(panel.dataset.mcMotionStep!==motionKey){
+      panel.dataset.mcMotionStep=motionKey;
+      window.MaCollectionMotion?.screen(panel);
+    }
   }
 
   function header(title, subtitle, withBack, progressStep) {

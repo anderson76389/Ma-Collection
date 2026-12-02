@@ -294,3 +294,123 @@ body:has(#mc-profile-suite:not([hidden]),#mc-studio-root:not([hidden])) .mc-home
   transition:none!important;
  }
 }
+
+
+/* ===========================================================
+   Ma-Collection : système commun de mouvement et de surlignage
+   Les couleurs et la géométrie des composants restent intactes.
+   =========================================================== */
+:root{
+ --mc-interaction-ease:cubic-bezier(.22,1,.36,1);
+ --mc-interaction-fast:150ms;
+ --mc-interaction-card:220ms;
+ --mc-highlight-hover:rgba(195,160,255,.52);
+ --mc-highlight-active:#b69aff;
+ --mc-highlight-focus:#d6c1ff;
+ --mc-highlight-text:#e0caff;
+ --mc-selection-bg:#6339bc;
+ --mc-selection-fg:#fff;
+}
+html[data-theme="light"]{
+ --mc-highlight-hover:rgba(101,58,185,.48);
+ --mc-highlight-active:#7042c4;
+ --mc-highlight-focus:#6234ad;
+ --mc-highlight-text:#6033aa;
+ --mc-selection-bg:#6339bc;
+}
+html[data-theme="high-contrast"]{
+ --mc-highlight-hover:#fff;
+ --mc-highlight-active:#fff;
+ --mc-highlight-focus:#fff;
+ --mc-highlight-text:#fff;
+ --mc-selection-bg:#fff;
+ --mc-selection-fg:#000;
+}
+::selection{
+ background:var(--mc-selection-bg);
+ color:var(--mc-selection-fg);
+ text-shadow:none;
+}
+/* Aucun transition:all : la taille, les marges et la disposition ne
+   s'animent pas. Les icônes et les états existants restent fonctionnels. */
+html body :is(button,[role="button"],summary,.cat-nav-item,.folder-card,.mcps-tile,
+ .mcps-setting-tile,.mcps-picker-card,.mc-archive-card,.mcps-vault-card,.portfolio-card,
+ .mc-profile-tile,.mc-tools-option,.mc-look,.mcps-art-peek){
+ transition-property:background-color,border-color,color,opacity,box-shadow,outline-color,transform,scale,text-decoration-color!important;
+ transition-duration:var(--mc-interaction-fast)!important;
+ transition-timing-function:var(--mc-interaction-ease)!important;
+}
+html body :is(.folder-card,.mcps-tile,.mcps-setting-tile,.mcps-picker-card,
+ .portfolio-card,.mc-archive-card,.mcps-vault-card,.mc-profile-tile,.mc-look,.mcps-art-peek){
+ transition-duration:var(--mc-interaction-card)!important;
+}
+html body :is(input:not([type="range"]):not([type="checkbox"]):not([type="radio"]):not([type="file"]),select,textarea){
+ transition-property:background-color,border-color,color,box-shadow,outline-color;
+ transition-duration:var(--mc-interaction-fast);
+ transition-timing-function:var(--mc-interaction-ease);
+}
+html body :is(button,[role="button"],summary,.cat-nav-item,.folder-card,.portfolio-card):not(:disabled):not([aria-disabled="true"]){
+ -webkit-tap-highlight-color:transparent;
+ touch-action:manipulation;
+}
+/* La lueur est un contour intérieur : pas de calque sur les affiches,
+   pas de changement de dimensions ni de texte ajouté. */
+@media(hover:hover) and (pointer:fine){
+ html body :is(button,[role="button"],summary,.cat-nav-item,.portfolio-card,.mcps-tile,
+  .mcps-setting-tile,.mcps-picker-card,.mc-tools-option):not(:disabled):not([aria-disabled="true"]):not(:focus-visible):not(.mcps-art-dots button):not(.mc-studio-gallery-pips button):not(.nv-hero-dot):hover{
+  outline:1px solid var(--mc-highlight-hover)!important;
+  outline-offset:-1px!important;
+ }
+ html body :is(.cat-nav-item,.mc-tools-option,.portfolio-card) :is(.port-link,.cat-title){
+  transition:color var(--mc-interaction-fast) var(--mc-interaction-ease);
+ }
+ html body :is(.cat-nav-item,.portfolio-card):hover :is(.port-link,.cat-title){
+  color:var(--mc-highlight-text);
+ }
+ html body a[href]:not([role="button"]):not(.portfolio-card):not(.home-express):hover{
+  text-decoration-color:var(--mc-highlight-active);
+  text-underline-offset:.2em;
+ }
+}
+/* Un retour tactile immédiat, indépendant des transforms de mise en page. */
+html body :is(button,[role="button"],summary):not(:disabled):not([aria-disabled="true"]):not(.nv-hero-dot):not(.mcps-art-dots button):not(.mc-studio-gallery-pips button):active{
+ scale:.98;
+}
+html body :is(.cat-nav-item.active,.mc-studio-tabs button[aria-selected="true"],
+ button[role="tab"][aria-selected="true"],button[data-suite-action="vault-style"][aria-pressed="true"],
+ button[data-suite-action="vault-kind"][aria-pressed="true"],button[data-suite-action="vault-shape"][aria-pressed="true"],
+ button[data-action="archive-style"][aria-pressed="true"],button[data-action="archive-kind"][aria-pressed="true"],
+ button[data-action="archive-shape"][aria-pressed="true"],.mc-profile-section.active,.mc-profile-tile.active,
+ .quiz-pill.selected,.nv-device-opt.active){
+ outline:1px solid var(--mc-highlight-active);
+ outline-offset:-1px;
+}
+html body :is(button,[role="button"],a[href],summary,input,select,textarea,.cat-nav-item,.folder-card):focus-visible{
+ outline:2px solid var(--mc-highlight-focus)!important;
+ outline-offset:3px!important;
+}
+html body :is(input,textarea,select):focus{
+ border-color:var(--mc-highlight-active);
+}
+html body a[href]:not([role="button"]){text-underline-offset:.17em}
+html body :is(input,textarea){caret-color:var(--mc-highlight-active)}
+/* Entrée des fenêtres dont l'affichage repose sur l'attribut hidden.
+   Les panneaux déjà animés via .open gardent leurs propres transforms. */
+@keyframes mc-dialog-arrive{from{opacity:.94}to{opacity:1}}
+html body :is(.mc-profile-overlay,.quick-push-overlay):not([hidden]),
+html body dialog[open]{
+ animation:mc-dialog-arrive 200ms var(--mc-interaction-ease);
+}
+html body :is(.wizard-overlay,.account-overlay,.se-overlay,.drawer-overlay,.popup-overlay,.compat-overlay,
+ .title-screen-overlay){
+ transition-timing-function:var(--mc-interaction-ease);
+}
+@media(prefers-reduced-motion:reduce){
+ html body :is(button,[role="button"],summary,.cat-nav-item,.folder-card,.mcps-tile,
+  .mcps-setting-tile,.mcps-picker-card,.mc-archive-card,.mcps-vault-card,.portfolio-card,
+  .mc-profile-tile,.mc-tools-option,.mc-look,.mcps-art-peek,input,select,textarea){
+  transition:none!important;
+ }
+ html body :is(button,[role="button"],summary):active{scale:1}
+ html body :is(.mc-profile-overlay,.quick-push-overlay):not([hidden]),html body dialog[open]{animation:none!important}
+}
