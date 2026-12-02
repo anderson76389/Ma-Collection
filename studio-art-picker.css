@@ -414,3 +414,203 @@ html body :is(.wizard-overlay,.account-overlay,.se-overlay,.drawer-overlay,.popu
  html body :is(button,[role="button"],summary):active{scale:1}
  html body :is(.mc-profile-overlay,.quick-push-overlay):not([hidden]),html body dialog[open]{animation:none!important}
 }
+
+
+/* Densité confortable commune : commandes réelles, pas les images ni les
+   pastilles de pagination. Pas de zoom global, pas de changement de thème.
+   Le dernier CSS garde les mêmes métriques dans toutes les vues. */
+:root{
+ --mc-control-height:46px;
+ --mc-control-primary:52px;
+ --mc-control-icon:44px;
+ --mc-control-font:.88rem;
+ --mc-control-pad:14px;
+ --mc-control-gap:9px;
+}
+/* Accueil : préserver la hauteur de la barre (54–56 px) et agrandir
+   ses commandes à l'intérieur, sans déborder sur le mur d'affiches. */
+.mc-home-overlay .home-dock.mc-cockpit .mc-cockpit-branch button{
+ min-height:46px;height:46px;font-size:.81rem;padding-inline:12px;
+}
+.mc-home-overlay .home-dock.mc-cockpit #home-tools-menu.mc-cockpit-hub,
+.mc-home-overlay .home-dock.mc-cockpit .mc-header-shortcut{
+ min-height:44px;height:44px;font-size:.81rem;
+}
+.mc-home-overlay .home-dock.mc-cockpit #suite-menu,
+.mc-home-overlay .home-dock.mc-cockpit #title-theme-toggle{
+ width:44px;min-width:44px;height:44px;min-height:44px;flex-shrink:0;
+}
+.mc-home-overlay .mc-home .home-express{
+ box-sizing:border-box;width:min(100%,324px);min-width:0;max-width:100%;
+ height:auto;min-height:56px;padding:12px 22px;
+ font-size:1rem;line-height:1.3;white-space:normal;
+}
+.mc-home-overlay .mc-home .home-search{
+ min-height:54px;height:auto;padding-block:12px;font-size:.94rem;
+}
+.mc-home-overlay .mc-home .home-return{height:auto;min-height:52px;width:min(100%,540px)}
+.mc-home-overlay .mc-home .home-return button,
+.mc-home-overlay .mc-home .home-return button+button{
+ height:auto;min-height:46px;font-size:.82rem;
+ white-space:normal;overflow-wrap:break-word;line-height:1.3;
+}
+.mc-home-overlay .title-test-code-toggle{min-height:44px;font-size:.82rem}
+.mc-home-overlay .title-test-code-apply{min-height:44px;font-size:.84rem}
+.mc-home-overlay .mc-home .portfolio-card .port-card-icon svg{width:24px;height:24px}
+.mc-home-overlay .mc-dock-action{
+ min-height:50px;padding-inline:16px;font-size:.84rem;line-height:1.25;
+}
+.mc-home-overlay .mc-dock-action svg{width:21px;height:21px}
+/* Studio : commandes textuelles, onglets et filtres. Les panneaux
+   conservent leurs propres zones de défilement. */
+#mc-studio-root .mc-studio-workspace .mc-studio-context-actions button,
+#mc-studio-root .mc-studio-workspace .mc-studio-footer button,
+#mc-studio-root .mc-studio-workspace .mc-studio-back,
+#mc-studio-root .mc-studio-workspace :is(.mc-studio-gallery-actions,.mc-studio-actions-grid,.mc-studio-backup-actions,.mc-studio-batch,.mc-studio-saved,.mc-studio-library-target) button,
+#mc-studio-root .mc-studio-logos .mc-studio-logo-card button,
+#mc-studio-root .mc-archive-picker button:not(.mc-vault-zoom){
+ box-sizing:border-box;min-height:var(--mc-control-height);height:auto;
+ font-size:var(--mc-control-font);line-height:1.3;
+ padding:9px var(--mc-control-pad);max-width:100%;
+ overflow-wrap:break-word;
+}
+#mc-studio-root .mc-studio-workspace .mc-studio-footer button.mc-studio-apply{
+ min-height:var(--mc-control-primary);font-size:.92rem;
+}
+#mc-studio-root .mc-studio-workspace .mc-studio-context-actions button.mc-studio-close,
+#mc-studio-root .mc-studio-workspace .mc-studio-stage>button,
+#mc-studio-root .mc-studio-workspace .mc-studio-cockpit .mc-studio-menu-button{
+ width:var(--mc-control-icon);min-width:var(--mc-control-icon);
+ height:var(--mc-control-icon);min-height:var(--mc-control-icon);
+ flex:0 0 var(--mc-control-icon);padding:0;
+}
+#mc-studio-root .mc-studio-cockpit .mc-studio-tools-hub,
+#mc-studio-root .mc-studio-cockpit .mc-studio-account-button{
+ height:44px;min-height:44px;font-size:.8rem;
+}
+#mc-studio-root .mc-studio-cockpit .mc-studio-top-branch button{
+ min-height:46px;height:46px;font-size:.81rem;
+}
+#mc-studio-root .mc-studio-workspace .mc-studio-tabs button,
+#mc-studio-root .mc-studio-workspace .mc-studio-art-nav button{
+ min-height:var(--mc-control-height);font-size:.84rem;
+}
+#mc-studio-root .mc-studio-workspace :is(.mc-studio-gallery-actions,.mc-studio-actions-grid,.mc-studio-backup-actions),
+#mc-studio-root .mc-vault-card-actions,
+#mc-studio-root .mc-vault-heading-actions{
+ flex-wrap:wrap;gap:var(--mc-control-gap);
+}
+#mc-studio-root .mc-vault-styles button{min-height:var(--mc-control-height)}
+#mc-studio-root .mc-vault-filters :is(input,select){
+ min-height:var(--mc-control-height);font-size:.88rem;
+}
+#mc-studio-root .mc-archive-card strong{font-size:.84rem}
+#mc-studio-root .mc-archive-preview .mc-vault-zoom,
+#mc-studio-root .mc-vault-lightbox-content>button{
+ box-sizing:border-box;width:var(--mc-control-icon);min-width:var(--mc-control-icon);
+ height:var(--mc-control-icon);min-height:var(--mc-control-icon);padding:0;
+}
+#mc-studio-root .mc-vault-lightbox-content{padding-top:56px}
+/* Profils et menus. Laisser les noms de profil se tronquer avant les
+   commandes, les boutons de validation et de fermeture restent accessibles. */
+#mc-profile-suite :is(.mcps-primary,.mcps-small,.mcps-outline,.mcps-tiny,.mcps-text-button),
+#mc-profile-suite :is(.mcps-row-actions,.mcps-art-buttons,.mcps-quick-folder,.mcps-picker-account-actions,.mcps-layout-toolbar) button{
+ box-sizing:border-box;min-height:var(--mc-control-height);height:auto;
+ font-size:var(--mc-control-font);line-height:1.3;
+ padding:9px 12px;max-width:100%;overflow-wrap:break-word;
+}
+#mc-profile-suite .mcps-primary{min-height:var(--mc-control-primary);font-size:.92rem}
+#mc-profile-suite .mcps-top{
+ height:auto;min-height:62px;padding-block:5px;
+}
+#mc-profile-suite .mcps-top :is(.mcps-primary,[data-suite-save-top],[data-suite-back]){
+ min-height:44px;height:auto;font-size:.8rem;padding:8px 10px;
+}
+#mc-profile-suite .mcps-top .mcps-close,
+#mc-profile-suite .mcps-art-arrow{
+ width:var(--mc-control-icon);min-width:var(--mc-control-icon);
+ height:var(--mc-control-icon);min-height:var(--mc-control-icon);padding:0;flex-shrink:0;
+}
+#mc-profile-suite :is(.mcps-art-buttons,.mcps-row-actions,.mcps-actions-line,.mcps-layout-toolbar){flex-wrap:wrap;gap:var(--mc-control-gap)}
+#mc-tools .mc-tools-option,
+#mc-tools .mc-tools-footer button{
+ min-height:var(--mc-control-height);font-size:var(--mc-control-font);line-height:1.3;
+}
+/* Editeurs, export et assistant : libellés complets, pas de taille
+   forcée sur les pictogrammes internes, les cartes ou les cases à cocher. */
+html body :is(.btn-primary,.btn-secondary,.se-mini-btn,.se-send-btn,
+ .quick-push-btn-primary,.quick-push-btn-secondary,.wiz-toggle-btn,
+ .wiz-option-pill,.wiz-option-chip,.wiz-pill,.wiz-merge-choice-btn,
+ .wiz-addon-add-btn,.quiz-next,.quiz-pill,.quiz-skip,.account-btn,
+ .cat-action-btn,.compat-btn,.compat-continue,.compat-device-btn,
+ .cust-mini-btn,.wt-btn-nav,.wt-btn-next-primary,.wt-btn-skip,
+ .sidebar-footer-btn,.account-menu-item){
+ box-sizing:border-box;min-height:var(--mc-control-height);
+ max-width:100%;height:auto;font-size:var(--mc-control-font);
+ line-height:1.3;overflow-wrap:break-word;
+}
+html body :is(.btn-primary,.se-send-btn,.quick-push-btn-primary,.quiz-next,.account-btn-primary,.wt-btn-next-primary){
+ min-height:var(--mc-control-primary);font-size:.93rem;
+}
+html body :is(.wiz-btn-row,.drawer-toolbar-actions,.se-topbar-actions,.quiz-actions){gap:var(--mc-control-gap)}
+html body :is(.wiz-btn-row,.drawer-toolbar-actions,.quiz-actions){flex-wrap:wrap}
+html body :is(.mc-folder-dialog,.mc-profile-panel,#mc-profile-editor) button:not([aria-label]):not(.mc-profile-tile){
+ min-height:var(--mc-control-height);max-width:100%;height:auto;font-size:var(--mc-control-font);
+}
+html body :is(.app-screen,.mc-profile-overlay,#mc-profile-suite,#mc-studio-root,.wizard-panel,.se-overlay,.account-overlay,.customize-overlay)
+ :is(input[type="text"],input[type="search"],input[type="email"],input[type="password"],input[type="url"],input[type="number"],select,textarea){
+ box-sizing:border-box;min-height:var(--mc-control-height);max-width:100%;font-size:.9rem;
+}
+/* L'aperçu reproduit une autre application : agrandir seulement ses
+   commandes d'édition, pas les boutons dessinés dans les cartes vidéo. */
+#content-canvas .mc-preview-dock .nv-preview-primary button:not(.nv-device-opt),
+#content-canvas .mc-preview-dock .nv-preview-actions>button{
+ min-height:44px;height:auto;font-size:.82rem;
+}
+@media(max-width:900px){
+ .mc-home-overlay .mc-cockpit-right{gap:4px;min-width:0}
+ #mc-studio-root .mc-studio-workspace .mc-studio-context-actions{gap:5px}
+ #mc-profile-suite .mcps-top-start,#mc-profile-suite .mcps-top-actions{gap:6px}
+}
+@media(max-width:720px){
+ :root{--mc-control-height:48px;--mc-control-primary:54px;--mc-control-font:.87rem;--mc-control-pad:12px;--mc-control-gap:8px}
+ .mc-home-overlay .home-dock.mc-cockpit{padding-inline:7px;gap:4px}
+ .mc-home-overlay .home-dock.mc-cockpit .mc-header-shortcut,
+ .mc-home-overlay .home-dock.mc-cockpit #home-tools-menu.mc-cockpit-hub{
+  width:44px;min-width:44px;max-width:44px;padding:0;justify-content:center;flex-shrink:0;
+ }
+ .mc-home-overlay .mc-cockpit-hub>span:not(.mc-cockpit-hub-logo),
+ .mc-home-overlay .mc-header-shortcut .mc-header-label,
+ .mc-home-overlay .mc-header-shortcut kbd{display:none}
+ .mc-home-overlay .mc-home .home-express{width:min(100%,300px);min-height:54px}
+ .mc-home-overlay .mc-home .home-return{flex-wrap:wrap;padding:6px;gap:3px}
+ .mc-home-overlay .mc-home .home-return>span{width:100%;flex-basis:100%}
+ .mc-home-overlay .mc-home .home-return button{flex:1 1 125px;min-width:0;max-width:none;min-height:46px;padding:8px}
+ .mc-home-overlay .mc-home-bottom-dock{width:min(390px,calc(100% - 20px));gap:4px}
+ .mc-home-overlay .mc-dock-action{min-height:50px;flex:1 1 0;min-width:0;padding:5px;gap:4px;font-size:.75rem;white-space:normal}
+ .mc-home-overlay .mc-dock-action svg{width:19px;height:19px}
+ #mc-studio-root .mc-studio-workspace :is(.mc-studio-gallery-actions,.mc-studio-actions-grid,.mc-studio-backup-actions) button,
+ #mc-studio-root .mc-vault-heading-actions button{
+  flex:1 1 min(100%,136px);min-width:0;white-space:normal;
+ }
+ #mc-studio-root .mc-archive-picker button:not(.mc-vault-zoom){white-space:normal;min-width:0}
+ #mc-studio-root .mc-studio-workspace .mc-studio-context-actions button:not(.mc-studio-close){
+  padding-inline:8px;font-size:.8rem;min-height:44px;
+ }
+ #mc-studio-root .mc-studio-workspace .mc-studio-footer button{min-width:0;white-space:normal}
+ #mc-profile-suite .mcps-top{grid-template-columns:minmax(0,1fr) auto;min-height:58px;padding-inline:6px;gap:5px}
+ #mc-profile-suite .mcps-top button[data-suite-back]{max-width:118px;white-space:normal}
+ #mc-profile-suite .mcps-top-actions button{white-space:normal;min-width:0}
+ #mc-profile-suite .mcps-art-buttons button{flex:1 1 auto;min-width:0}
+ html body :is(.app-screen,.mc-profile-overlay,#mc-profile-suite,#mc-studio-root,.wizard-panel,.se-overlay,.account-overlay,.customize-overlay)
+  :is(input[type="text"],input[type="search"],input[type="email"],input[type="password"],input[type="url"],input[type="number"],select,textarea){
+   font-size:16px; /* évite le zoom automatique iOS à la saisie */
+ }
+ #content-canvas .mc-preview-dock .nv-preview-actions>button>span{white-space:normal;overflow-wrap:break-word}
+}
+@media(max-width:350px){
+ .mc-home-overlay .mc-dock-action{flex-direction:column;gap:3px;font-size:.68rem}
+ .mc-home-overlay .mc-home .home-return button{flex-basis:110px;font-size:.78rem}
+ #mc-profile-suite .mcps-top button[data-suite-back]{max-width:90px;font-size:.72rem}
+ #mc-profile-suite .mcps-top [data-suite-save-top]{font-size:.73rem;padding-inline:6px}
+}
