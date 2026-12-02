@@ -7,7 +7,7 @@
   const role=(cat,name)=>cat?.id===roleIds[name]||({streaming:['Streaming Services','Plateformes de Streaming'],networks:['Networks','Chaînes'],anime:['Anime','Animés'],kids:['Kids & Family','Kids and Family','Enfants et famille'],reality:['Reality TV','Télé-Réalité']}[name]||[]).includes(cat?.title);
   let currentStep = 1;
   const TOTAL_STEPS = 5;
-  const STEP_NAMES = ['Region & Lang', 'Filters', 'Categories', 'Streaming', 'Networks'];
+  const STEP_NAMES = ['Région et langue', 'Filtres', 'Catégories', 'Plateformes', 'Chaînes'];
   
   const REGION_OPTIONS = [
     { code: 'US', flag: '🇺🇸', label: 'États-Unis' },
@@ -320,8 +320,7 @@
         <div class="cust-prog-wrap">
           <div class="cust-prog-track">${progressSegments}</div>
           <div class="cust-prog-meta">
-            <span class="cust-prog-badge">Step ${currentStep} of ${TOTAL_STEPS}</span>
-            <span class="cust-prog-name">${STEP_NAMES[currentStep-1]}</span>
+            <span class="cust-prog-badge">Étape ${currentStep} sur ${TOTAL_STEPS}</span>
           </div>
         </div>
         
@@ -662,7 +661,6 @@
       <div class="cust-quick-toggles">
         <button type="button" class="cust-mini-btn" id="cat-select-all">Select All</button>
         <button type="button" class="cust-mini-btn" id="cat-select-none">Deselect All</button>
-        <span class="cust-reorder-tip">Drag cards to change row order</span>
       </div>
     `;
     const html = `<div class="cust-visual-grid" id="cat-grid">${catCardsHtml}</div>`;
@@ -736,10 +734,9 @@
         <button type="button" class="cust-mini-btn ${window.customizeState.streamingSort === 'az' ? 'is-active' : ''}" id="stream-sort-az">A–Z</button>
         <button type="button" class="cust-mini-btn" id="stream-select-all">Select All</button>
         <button type="button" class="cust-mini-btn" id="stream-select-none">Deselect All</button>
-        <span class="cust-reorder-tip">Drag to reorder</span>
       </div>
     `;
-    body.innerHTML = getStepWrapper('Plateformes de streaming', 'Gardez les plateformes que vous utilisez et placez vos préférées en premier.', html, extraHeader);
+    body.innerHTML = getStepWrapper('Plateformes de streaming', 'Gardez les plateformes que vous utilisez. Faites glisser les logos pour les réorganiser.', html, extraHeader);
     bindNav();
     
     const inputs = document.querySelectorAll('#stream-grid input');
@@ -794,7 +791,6 @@
       <div class="cust-quick-toggles">
         <button type="button" class="cust-mini-btn" id="net-select-all">Select All</button>
         <button type="button" class="cust-mini-btn" id="net-select-none">Deselect All</button>
-        <span class="cust-reorder-tip">Drag to reorder</span>
       </div>
     `;
     body.innerHTML = getStepWrapper('Chaînes de télévision', 'Décochez les chaînes à masquer. Faites glisser les logos pour modifier leur ordre.', html, extraHeader);

@@ -457,3 +457,62 @@
     animation:none!important;
   }
 }
+
+/* Le titre dispose de la largeur du panneau, même avec quatre commandes. */
+#customize-overlay .cust-step-head {
+  flex-direction:column;
+  align-items:stretch;
+  gap:10px;
+}
+@media (max-width:600px) {
+  #customize-overlay .cust-quick-toggles {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  #customize-overlay .cust-mini-btn {
+    min-width:0;
+    padding-inline:5px;
+  }
+}
+@media (max-height:560px) {
+  #customize-overlay .cust-step {
+    overflow-y:auto;
+  }
+  #customize-overlay .cust-step-content {
+    flex:none;
+    overflow:visible;
+  }
+  #customize-overlay .cust-step-footer {
+    margin-top:auto;
+  }
+}
+@media (max-width:720px) {
+  #title-screen-overlay .mc-home-intro :is(.title-test-code,.title-scroll-indicator) {
+    position:relative;
+    inset:auto;
+    transform:none;
+    margin:10px auto 0;
+  }
+  #title-screen-overlay .mc-home-intro .title-test-code-panel {
+    position:static;
+    width:100%;
+  }
+  #title-screen-overlay .mc-home-intro .title-test-code {
+    flex-direction:column;
+    align-items:center;
+    max-width:100%;
+  }
+}
+@media (max-width:480px) {
+  #title-screen-overlay .mc-cockpit-center {
+    position:static;
+    transform:none;
+    margin-right:auto;
+  }
+  #title-screen-overlay .mc-cockpit-right { margin-left:0; }
+  #title-screen-overlay .mc-home-intro .home-search kbd { display:none; }
+  #mc-profile-suite .mcps-picker-card-details small {
+    white-space:normal;
+    overflow-wrap:anywhere;
+  }
+}
