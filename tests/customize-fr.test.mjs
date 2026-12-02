@@ -8,3 +8,24 @@ test('guided selection recognizes French and renamed categories by stable IDs',(
  state.selectedStreaming=new Set(['Netflix']);state.selectedCategories=new Set(['Animés']);state.excludeAnime=true;context.window.MaCollectionCustomizeTools.applySelection();
  assert.equal(selection.netflix.Films,true);assert.equal(selection.disney.Films,false);assert.equal(selection.anime.Animés,false);
 });
+
+
+test('revenir en arrière conserve le classement et les nouvelles entrées',()=>{
+ const context={window:{},document:{getElementById:id=>id==='customize-overlay'?{}:null},console};
+ vm.runInNewContext(fs.readFileSync('customize.js','utf8'),context);
+ const list=[{title:'A',id:1},{title:'B',id:2},{title:'A',id:3},{title:'C',id:4}];
+ const ordered=context.window.MaCollectionCustomizeTools.orderedForStep(list,['B','A']);
+ assert.equal(ordered.map(x=>x.id).join(','),'2,1,3,4');
+ assert.equal(list.map(x=>x.id).join(','),'1,2,3,4');
+});
+test('fermer la configuration annule le transfert différé',()=>{
+ let cancel;
+ const overlay={hidden:false,classList:{remove(){}}};
+ const context={window:{__maCollectionAfterCustomize:()=>{throw Error('Transfert non demandé');}},
+ document:{getElementById:id=>id==='customize-overlay'?overlay:id==='customize-close'?{addEventListener:(event,fn)=>{cancel=fn;}}:null},console};
+ vm.runInNewContext(fs.readFileSync('customize.js','utf8'),context);
+ assert.equal(typeof cancel,'function');
+ cancel();
+ assert.equal(context.window.__maCollectionAfterCustomize,null);
+ assert.equal(overlay.hidden,true);
+});

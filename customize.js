@@ -193,6 +193,16 @@
     ordered.forEach((f) => folders.push(f));
   }
 
+  // Conserver l'ordre choisi lorsque l'utilisateur revient à une étape.
+  // Les éléments nouveaux ou de même titre restent présents.
+  function orderedForStep(items, order) {
+    if (!Array.isArray(order) || !order.length) return items.slice();
+    const ranks = new Map(order.map((title, index) => [title, index]));
+    return items.slice().sort((a,b) =>
+      (ranks.get(a.title) ?? Number.MAX_SAFE_INTEGER) -
+      (ranks.get(b.title) ?? Number.MAX_SAFE_INTEGER));
+  }
+
   /** HTML5 drag-and-drop reorder for Guided Customize selection grids. */
   function enableDragReorder(gridEl, orderKey) {
     if (!gridEl) return;
@@ -624,7 +634,7 @@
     const data = window.collectionData || window.database || window.NUVIO_DATABASE || [];
     let catCardsHtml = '';
     
-    data.forEach(cat => {
+    orderedForStep(data,window.customizeState.categoryOrder).forEach(cat => {
       const title = cat.title || '';
       if (role(cat,'streaming') || role(cat,'networks')) return;
       
@@ -696,7 +706,7 @@
        } else if (typeof window.sortStreamingByPopular === 'function') {
          window.sortStreamingByPopular(folders);
        }
-       folders.forEach(f => {
+       orderedForStep(folders,window.customizeState.streamingOrder).forEach(f => {
           const title = f.title || '';
           const isChecked = window.customizeState.selectedStreaming.has(title) ? 'checked' : '';
           const logoUrl = f.titleLogoUrl || f.coverImageUrl || '';
@@ -753,10 +763,12 @@
     });
     document.getElementById('stream-sort-popular')?.addEventListener('click', () => {
       window.customizeState.streamingSort = 'popular';
+      window.customizeState.streamingOrder = [];
       renderStep4();
     });
     document.getElementById('stream-sort-az')?.addEventListener('click', () => {
       window.customizeState.streamingSort = 'az';
+      window.customizeState.streamingOrder = [];
       renderStep4();
     });
     enableDragReorder(document.getElementById('stream-grid'), 'streamingOrder');
@@ -769,7 +781,7 @@
     
     if (netCat && netCat.folders) {
        html = '<div class="cust-logo-grid" id="net-grid">';
-       netCat.folders.forEach(f => {
+       orderedForStep(netCat.folders,window.customizeState.networkOrder).forEach(f => {
           const title = f.title || '';
           const isChecked = window.customizeState.selectedNetworks.has(title) ? 'checked' : '';
           const logoUrl = f.titleLogoUrl || f.coverImageUrl || '';
@@ -825,7 +837,7 @@
     enableDragReorder(document.getElementById('net-grid'), 'networkOrder');
   }
 
-  window.MaCollectionCustomizeTools={role,applySelection:applyCustomizeStateToSelectedMap};
+  window.MaCollectionCustomizeTools={role,applySelection:applyCustomizeStateToSelectedMap,orderedForStep};
   window.startCustomize = function() {
     const data = window.collectionData || window.database || window.NUVIO_DATABASE;
     if (!data || !data.length) {
@@ -845,6 +857,7 @@
   };
 
   document.getElementById('customize-close')?.addEventListener('click', () => {
+    window.__maCollectionAfterCustomize = null;
     overlay.hidden = true;
     overlay.classList.remove('open');
     overlay.classList.remove('active');

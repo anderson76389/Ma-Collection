@@ -30,7 +30,7 @@ function element(tag) {
   };
 }
 
-function render({ online = true, preview = true } = {}) {
+function render({ online = true, preview = true, archive = posterMap } = {}) {
   const host = element('host');
   const doc = {
     readyState: 'complete',
@@ -47,7 +47,7 @@ function render({ online = true, preview = true } = {}) {
     );
   }
   runInNewContext(source, {
-    window: { PREVIEW_POSTERS: preview ? groups : undefined, MA_ART_HOME_POSTERS: posterMap },
+    window: { PREVIEW_POSTERS: preview ? groups : undefined, MA_ART_HOME_POSTERS: archive },
     document: doc,
     navigator: { onLine: online }
   });
@@ -72,12 +72,27 @@ test('cinematic wall uses 45 distinct posters archived on our own Ma-Art CDN', (
   assert.equal(new Set(Object.values(posterMap)).size, 45);
 });
 
-test('offline and missing preview data retain the independent local poster wall', () => {
-  for (const options of [{ online: false }, { preview: false }]) {
+test('offline and missing archive retain the independent local poster wall', () => {
+  for (const options of [{ online: false }, { archive: {} }]) {
     const { cards, imgs, host } = render(options);
     assert.equal(cards.length, 45);
     assert.equal(imgs.length, 0);
     assert(host.classList.names.includes('mc-wall-local-posters'));
     assert(cards.every(card => card.style['--crop-x'] && card.style['--crop-y']));
   }
+});
+
+
+test('refreshing or removing the dynamic preview catalogue cannot empty the archived wall', () => {
+  const withPreview = render().imgs.map(img => img.src);
+  const withoutPreview = render({ preview: false }).imgs.map(img => img.src);
+  assert.equal(withoutPreview.length, 45);
+  assert.deepEqual(withoutPreview, withPreview);
+});
+test('invalid archive URLs and duplicate files are never requested', () => {
+  const first = Object.values(posterMap)[0];
+  const { imgs, cards } = render({archive:{a:first,b:first,c:'https://example.com/image.jpg',d:'../secret.jpg'}});
+  assert.equal(cards.length,45);
+  assert.equal(imgs.length,1);
+  assert(imgs[0].src.endsWith(first));
 });
