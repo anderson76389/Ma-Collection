@@ -148,3 +148,43 @@ html:not([data-theme="light"]):not([data-theme="high-contrast"]) #title-screen-o
 @media (max-width:660px) {
   #title-portfolio-showcase .portfolio-sec-header {display:grid;gap:4px}
 }
+
+#title-screen-overlay .mc-cockpit-branch button {
+  gap:6px;border:1px solid transparent;border-radius:10px;
+}
+#title-screen-overlay .mc-cockpit-branch button::after {content:none}
+#title-screen-overlay .mc-nav-icon {flex:none;color:inherit}
+#mc-home-more-tools {border-top:0}
+#mc-home-more-tools>summary {
+  color:var(--text-primary);
+  background:var(--bg-elevated);
+  border:1px solid var(--border);
+}
+#mc-home-more-tools[open]>summary {
+  border-color:color-mix(in srgb,var(--accent) 55%,var(--border));
+}
+#title-portfolio-showcase #mc-home-more-tools .port-card-icon {
+  color:var(--ink,var(--accent-light));
+  background:color-mix(in srgb,currentColor 12%,transparent);
+  border:1px solid color-mix(in srgb,currentColor 34%,transparent);
+}
+@media (hover:hover) {
+  #title-screen-overlay .mc-cockpit-branch button:hover,
+  #mc-home-more-tools>summary:hover {
+    background:color-mix(in srgb,var(--accent) 15%,var(--bg-elevated))!important;
+    border-color:var(--accent);
+    color:var(--text-primary);
+  }
+}
+#title-screen-overlay .mc-cockpit-branch button:focus-visible,
+#mc-home-more-tools :is(summary,button):focus-visible {
+  outline:2px solid var(--accent-light);outline-offset:-3px;
+}
+#title-screen-overlay .mc-cockpit-branch button:active,
+#mc-home-more-tools :is(summary,button):active {
+  border-color:var(--accent-light);
+}
+@media(forced-colors:active) {
+  #title-screen-overlay .mc-cockpit-branch button:focus-visible,
+  #mc-home-more-tools :is(summary,button):focus-visible {outline-color:Highlight}
+}

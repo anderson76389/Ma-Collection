@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="theme-kovelyx-violet.css?v=4">
   <link rel="stylesheet" href="preview-layout-fix.css?v=4">
   <link rel="stylesheet" href="studio-art-picker.css?v=9">
-  <link rel="stylesheet" href="accueil-outils.css?v=1">
+  <link rel="stylesheet" href="accueil-outils.css?v=2">
   <script src="scripts/migrate-storage.js?v=1"></script>
   <script>
     (function () {
@@ -61,16 +61,16 @@
       <div class="mc-cockpit-left"><button type="button" id="suite-menu" aria-label="Ouvrir le menu de navigation" aria-haspopup="dialog"><span aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg></span></button></div>
       <div class="mc-cockpit-center">
         <div class="mc-cockpit-branch mc-cockpit-branch-left">
-          <button type="button" data-home-target="title-screen-start">Collection</button>
-          <button type="button" data-home-target="title-screen-studio">Studio</button>
+          <button type="button" data-home-target="title-screen-start"><svg class="mc-nav-icon" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/outils.svg#collection"/></svg>Collection</button>
+          <button type="button" data-home-target="title-screen-studio"><svg class="mc-nav-icon" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/outils.svg#studio"/></svg>Studio</button>
         </div>
         <button type="button" id="home-tools-menu" class="mc-cockpit-hub" aria-label="Mes outils" aria-haspopup="dialog" aria-expanded="false">
           <span class="mc-cockpit-hub-logo"><img src="assets/kovelyx-logo.svg" width="24" height="24" alt=""></span>
           <span>Mes outils</span><span aria-hidden="true">⌄</span>
         </button>
         <div class="mc-cockpit-branch mc-cockpit-branch-right">
-          <button type="button" id="suite-stats">Statistiques</button>
-          <button type="button" data-home-target="home-update-profile">Mise à jour</button>
+          <button type="button" id="suite-stats"><svg class="mc-nav-icon" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/outils.svg#stats"/></svg>Statistiques</button>
+          <button type="button" data-home-target="home-update-profile"><svg class="mc-nav-icon" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 5v5h-5M4 19v-5h5M4.6 9a8 8 0 0 1 13.7-3l1.7 2M4 16l1.7 2a8 8 0 0 0 13.7-3"/></svg>Mise à jour</button>
         </div>
       </div>
       <div class="mc-cockpit-right">
@@ -144,20 +144,20 @@
           <summary><span>Outils supplémentaires</span><small>Affiches, création, profils et sauvegardes</small><span class="mc-more-chevron" aria-hidden="true">⌄</span></summary>
           <div class="mc-home-more-content">
             <section class="portfolio-section mc-home-tool-group">
-          <div class="portfolio-sec-header"><h2 class="portfolio-sec-title">Création et visuels</h2><span class="portfolio-sec-sub">Crée et personnalise ta collection dans le Studio</span></div>
+          <div class="portfolio-sec-header"><h2 class="portfolio-sec-title">Création et visuels</h2><span class="portfolio-sec-sub">Dossiers, affiches et extensions du Studio</span></div>
           <div class="portfolio-grid grid-4">
             <button type="button" id="title-screen-create-folder" class="portfolio-card card-custom mc-home-tool"><span class="port-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/outils.svg#folder"/></svg></span><strong class="port-card-title">Créer un dossier</strong><span class="port-card-desc">Créer un dossier personnel à partir d’une liste, d’un studio ou d’un artiste pris en charge.</span></button>
             <button type="button" id="title-screen-art-library" class="portfolio-card card-custom mc-home-tool"><span class="port-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/outils.svg#gallery"/></svg></span><strong class="port-card-title">Galerie d’affiches</strong><span class="port-card-desc">Choisir les visuels, les variantes françaises et les formats des dossiers.</span></button>
-            <button type="button" id="title-screen-manage-addons" class="portfolio-card card-custom mc-home-tool"><span class="port-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/outils.svg#extensions"/></svg></span><strong class="port-card-title">Mes extensions</strong><span class="port-card-desc">Examiner les sources activées et exporter leurs manifests pour Kovelyx.</span></button>
+            <button type="button" id="title-screen-manage-addons" class="portfolio-card card-custom mc-home-tool"><span class="port-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/outils.svg#extensions"/></svg></span><strong class="port-card-title">Mes extensions</strong><span class="port-card-desc">Examiner les sources activées et exporter leurs manifestes pour Kovelyx.</span></button>
             <button type="button" id="title-screen-studio-settings" class="portfolio-card card-custom mc-home-tool"><span class="port-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/outils.svg#language"/></svg></span><strong class="port-card-title">Préférences et langue</strong><span class="port-card-desc">Thèmes, aperçu par appareil et configuration régionale.</span></button>
           </div>
         </section>
             <section class="portfolio-section mc-home-tool-group">
-          <div class="portfolio-sec-header"><h2 class="portfolio-sec-title">Profils et export</h2><span class="portfolio-sec-sub">Retrouvez et transférez vos collections</span></div>
+          <div class="portfolio-sec-header"><h2 class="portfolio-sec-title">Profils et export</h2><span class="portfolio-sec-sub">Bibliothèque, transferts et sauvegardes</span></div>
           <div class="portfolio-grid grid-4">
             <button type="button" id="home-profile-history" class="portfolio-card card-help mc-home-tool"><span class="port-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/outils.svg#history"/></svg></span><strong class="port-card-title">Bibliothèque et historique</strong><span class="port-card-desc">Consulter les titres enregistrés, vus et en cours sur Kovelyx.</span></button>
             <button type="button" id="title-screen-restore" class="portfolio-card card-help mc-home-tool"><span class="port-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/outils.svg#import"/></svg></span><strong class="port-card-title">Reprendre une collection</strong><span class="port-card-desc">Importer et vérifier un fichier JSON Kovelyx ou Nuvio.</span></button>
-            <button type="button" id="title-screen-collection-only" class="portfolio-card card-help mc-home-tool"><span class="port-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/outils.svg#import"/></svg></span><strong class="port-card-title">Envoi rapide</strong><span class="port-card-desc">Envoyer directement la collection.</span></button>
+            <button type="button" id="title-screen-collection-only" class="portfolio-card card-help mc-home-tool"><span class="port-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 18-7-7 18-3-8-8-3Zm8 3L21 3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong class="port-card-title">Envoi rapide</strong><span class="port-card-desc">Envoyer directement la collection.</span></button>
             <button type="button" id="title-screen-studio-share" class="portfolio-card card-help mc-home-tool"><span class="port-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/outils.svg#share"/></svg></span><strong class="port-card-title">Partager et sauvegarder</strong><span class="port-card-desc">Télécharger le profil, sauvegarder le Studio et transférer vers Kovelyx.</span></button>
           </div>
         </section>
@@ -831,7 +831,7 @@
   <script src="scripts/catalog-utils.js?v=94.0"></script>
   <script src="catalog-labels-fr.js?v=1"></script>
   <script src="debrid-services.js?v=2"></script>
-  <script src="app.js?v=125"></script>
+  <script src="app.js?v=126"></script>
   <script src="kovelyx-export.js?v=12"></script>
   <script>window.MA_COLLECTION_ASSET_VERSION = 92.5;</script>
   <script src="wizard.js?v=101.3"></script>

@@ -2762,7 +2762,8 @@ function attachCardGif(card, selector = '.nv-card-gif') {
   }
 }
 function handlePreviewKeydown(e) {
-  if (!isPreviewActive) return;
+  if (!isPreviewActive || e.defaultPrevented) return;
+  if (document.querySelector('#title-screen-overlay.active, dialog[open], #mc-tools:not([hidden])')) return;
   // Don't hijack arrow keys when the user is interacting with a dropdown/field.
   if (e.target && /^(SELECT|INPUT|TEXTAREA)$/.test(e.target.tagName)) return;
   if (document.getElementById('preview-detail')) {
