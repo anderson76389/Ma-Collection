@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="color-scheme" content="dark"><title>Netflix Addons · Configuration</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;padding:24px;color:#faf7ff;background:radial-gradient(ellipse at 18% 0%,#513080,transparent 58%),#120f1c;font:16px/1.5 system-ui,sans-serif}main{width:min(100%,36rem);padding:clamp(24px,6vw,54px);border:1px solid #ffffff29;border-radius:26px;background:#231b34de;box-shadow:0 24px 80px #08051066}h1{font-size:clamp(36px,7vw,58px);letter-spacing:-.06em;line-height:1;margin:0 0 18px}p,small{color:#d5c9e6}label{display:block;font-weight:650;margin-top:30px}input,button{width:100%;font:inherit;border-radius:12px;padding:13px 15px}input{margin:8px 0 14px;border:1px solid #80708d;background:#17121f;color:white}button{border:0;background:#d6b4ff;color:#26113a;font-weight:750;cursor:pointer}button:hover{background:#e2caff}small{display:block;margin-top:16px}:focus-visible{outline:3px solid white;outline-offset:3px}
+</style><main><h1>Netflix Addons</h1><p>Ouvre ton profil pour choisir les langues, la qualité vidéo et le mode de lecture.</p><form id="open"><label for="server">Adresse de ton serveur ou lien de profil</label><input id="server" type="url" required autocomplete="off" spellcheck="false" placeholder="https://mon-serveur.fr"><button>Ouvrir la configuration</button></form><small>Sur le PC qui héberge l’addon, <a style="color:inherit" href="http://127.0.0.1:7000/configure" rel="noreferrer">ouvrir le serveur local</a>.</small></main>
+<script>
+const input=document.querySelector('#server');
+input.addEventListener('input',()=>input.setCustomValidity(''));
+document.querySelector('#open').addEventListener('submit',event=>{
+  event.preventDefault();
+  try {
+    const url=new URL(input.value.trim());
+    const local=['localhost','127.0.0.1','[::1]'].includes(url.hostname);
+    if ((url.protocol!=='https:' && !(local && url.protocol==='http:')) || url.username || url.password || url.search || url.hash) throw Error();
+    const profile=url.pathname.match(/^\/p\/([A-Za-z0-9_-]{43})\/(?:manifest\.json|configure)\/?$/);
+    if (!profile && !['/','/configure','/configure/'].includes(url.pathname)) throw Error();
+    url.pathname=profile?'/p/'+profile[1]+'/configure':'/configure';
+    window.location.assign(url.href);
+  } catch {
+    input.setCustomValidity('Entre l’adresse HTTPS de ton serveur ou le lien de profil Netflix Addons.');input.reportValidity();
+  }
+});
+</script></html>
