@@ -20,6 +20,23 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Détecter les fichiers locaux sensibles suivis par Git
+        run: |
+          python3 - <<'PY'
+          import os, subprocess
+          from pathlib import PurePath
+          files = subprocess.check_output(["git", "ls-files", "-z"]).split(b"\0")
+          blocked = []
+          for raw in filter(None, files):
+              path = PurePath(os.fsdecode(raw))
+              local = path.name in {".env", ".dev.vars"} or path.name.startswith((".env.", ".dev.vars."))
+              if (local and not path.name.endswith((".example", ".sample"))) or path.suffix in {".key", ".p12", ".pfx", ".jks"}:
+                  blocked.append(str(path))
+          if blocked:
+              raise SystemExit("Fichiers locaux à retirer du commit : " + ", ".join(blocked))
+          PY
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
