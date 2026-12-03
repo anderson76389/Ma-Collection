@@ -39,8 +39,7 @@ on:
         required: true
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 concurrency:
   group: ma-collection-tmdb-own-lists
@@ -53,6 +52,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -62,18 +63,25 @@ jobs:
           node --test tests/tmdb-own-lists.test.mjs
           node scripts/tmdb-own-lists.mjs --plan --scope=all > /tmp/plan.json
 
+      - name: Inventaire sans appel reseau
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.operation == 'plan')
+        env:
+          SCOPE: ${{ inputs.scope || 'all' }}
+        run: node scripts/tmdb-own-lists.mjs --plan --scope="$SCOPE"
+
   migration:
     name: Copie controlee sur le compte TMDB
     needs: test
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.operation != 'plan'
+    permissions:
+      contents: write
+      pull-requests: write
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
-      TMDB_V4_USER_ACCESS_TOKEN: ${{ secrets.TMDB_V4_USER_ACCESS_TOKEN }}
       OPERATION: ${{ github.event_name == 'schedule' && 'plan' || inputs.operation }}
       SCOPE: ${{ github.event_name == 'schedule' && 'all' || inputs.scope }}
       LIMIT: ${{ github.event_name == 'schedule' && '3' || inputs.max_lists }}
-      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -83,18 +91,19 @@ jobs:
         with:
           node-version: '22'
       - name: Refuser toute creation sans secret utilisateur
-        if: env.OPERATION != 'plan'
+        if: env.OPERATION == 'copy'
+        env:
+          TMDB_V4_USER_ACCESS_TOKEN: ${{ secrets.TMDB_V4_USER_ACCESS_TOKEN }}
         shell: bash
         run: |
           if [[ -z "$TMDB_V4_USER_ACCESS_TOKEN" ]]; then
             echo "::error::Ajoute TMDB_V4_USER_ACCESS_TOKEN dans Settings > Secrets and variables > Actions. Aucun compte ou liste modifie."
             exit 2
           fi
-      - name: Inventaire sans appel reseau
-        if: env.OPERATION == 'plan'
-        run: node scripts/tmdb-own-lists.mjs --plan --scope="$SCOPE"
       - name: Copier et verifier sans modifier les catalogues publics
         if: env.OPERATION == 'copy'
+        env:
+          TMDB_V4_USER_ACCESS_TOKEN: ${{ secrets.TMDB_V4_USER_ACCESS_TOKEN }}
         run: node scripts/tmdb-own-lists.mjs --copy --scope="$SCOPE" --limit="$LIMIT"
       - name: Sauver la progression meme si TMDB bloque temporairement une creation
         if: always() && env.OPERATION == 'copy'
@@ -117,6 +126,8 @@ jobs:
           fi
       - name: Creer une branche de publication sans toucher au site
         if: env.OPERATION == 'publish'
+        env:
+          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
