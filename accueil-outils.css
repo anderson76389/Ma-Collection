@@ -89,3 +89,62 @@ html[data-theme="light"] :is(#mc-tools .mc-tools-group,#mc-home-more-tools .mc-h
     to {opacity:1;translate:0 0}
   }
 }
+
+/* Le mur reste en mouvement aux bords du premier écran. */
+#title-screen-overlay .suite-wall .mc-wall-column {
+  animation-duration: 58s;
+  animation-direction: alternate;
+}
+#title-screen-overlay .suite-wall .mc-wall-column:nth-child(even) {
+  animation-duration: 66s;
+  animation-direction: alternate-reverse;
+}
+html:not([data-theme="light"]):not([data-theme="high-contrast"]) #title-screen-overlay .suite-wall.mc-wall-local-posters::after {
+  background: radial-gradient(ellipse 52% 72% at 50% 46%, #0c0817f7 10%, #100b1fd9 53%, #100b1f26 100%),
+              linear-gradient(0deg,#0d091de6,transparent 23% 82%,#0d091d80);
+}
+#title-screen-overlay #mc-home-title span {
+  display:block;
+  color:var(--accent-light);
+}
+#title-screen-overlay #mc-home-title {
+  font-size:clamp(2.6rem,5.4vw,4.2rem);
+  line-height:.97;
+}
+#title-portfolio-showcase .portfolio-sec-header {
+  align-items:baseline;
+  flex-wrap:wrap;
+  gap:4px 16px;
+  border-bottom:1px solid var(--border);
+}
+#title-portfolio-showcase .mc-home-tool-group .portfolio-card {
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 10%,var(--bg-elevated)),var(--bg-elevated) 64%);
+}
+#title-portfolio-showcase .mc-home-tool-group .port-card-icon {
+  border-radius:12px;
+  color:var(--accent-light);
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  #title-portfolio-showcase .mc-home-tool-group .portfolio-card {
+    transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;
+  }
+  #title-portfolio-showcase .mc-home-tool-group .portfolio-card:hover {
+    transform:translateY(-3px);
+    border-color:var(--accent);
+    box-shadow:0 12px 26px #0e072527;
+  }
+}
+@media (prefers-reduced-motion:no-preference) {
+  #title-screen-overlay.active #mc-home-title {
+    animation:mc-title-arrive .55s cubic-bezier(.2,.8,.2,1) both;
+  }
+  @keyframes mc-title-arrive {
+    from {opacity:0;translate:0 10px}
+    to {opacity:1;translate:0}
+  }
+}
+@media (max-width:660px) {
+  #title-portfolio-showcase .portfolio-sec-header {display:grid;gap:4px}
+}
