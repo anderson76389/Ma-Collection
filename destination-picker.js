@@ -49,7 +49,7 @@
     </div>
     <p>Le fichier contient vos catégories, sous-catégories, sources et affiches personnalisées.</p>
     <p class="mc-destinations-caption">Import manuel : dans Nuvio, ouvrez la rubrique Collections puis Importer, et collez le JSON ou chargez le fichier selon votre version. Sur le site, utilisez <a href="https://nuvio.tv/" target="_blank" rel="noopener noreferrer">nuvio.tv</a> puis ouvrez Compte et Collections.</p>
-    <p class="mc-destinations-caption">Les clés API saisies dans l'assistant ne figurent pas dans le fichier exporté. Vous devrez les configurer dans Nuvio et ses extensions.</p>
+    <p class="mc-destinations-caption">Les clés API se configurent directement dans Nuvio et ses extensions.</p>
     <div class="mc-nuvio-actions">
       <button type="button" id="mc-nuvio-copy" class="mc-nuvio-primary">Copier le JSON</button>
       <button type="button" id="mc-nuvio-download" class="mc-nuvio-primary">Télécharger le JSON</button>
@@ -61,12 +61,12 @@
   css.textContent=`
     #mc-destinations[hidden], #mc-nuvio-export[hidden]{display:none!important}
     #mc-destinations, #mc-nuvio-export {z-index:11020}
-    .mc-destinations-panel{width:min(680px,calc(100vw - 28px));max-width:680px;padding:24px;text-align:left}
+    .mc-destinations-panel{width:min(680px,calc(100vw - 28px));max-width:680px;max-height:calc(100dvh - 24px);overflow-y:auto;overscroll-behavior:contain;box-sizing:border-box;padding:24px;text-align:left}
     .mc-destinations-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
     .mc-destinations-head h2{margin:0;font-size:1.4rem;color:var(--text-primary,#f7f7ff)}
     .mc-destinations-head button{border:1px solid #aaa6;border-radius:9px;background:transparent;color:inherit;font-size:1.3rem;cursor:pointer;padding:3px 11px}
     .mc-destinations-panel p{color:var(--text-muted,#c2bfd2);line-height:1.55}
-    .mc-destinations-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:20px 0}
+    .mc-destinations-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0}
     .mc-destination-card{display:flex;flex-direction:column;gap:13px;text-align:left;min-height:142px;border:1px solid #a78bfa66;
       background:rgba(120,100,190,.10);border-radius:16px;padding:21px 17px;color:inherit;cursor:pointer}
     .mc-destination-card:hover,.mc-destination-card:focus-visible{outline:2px solid #a78bfa;outline-offset:2px;background:rgba(120,100,190,.19)}
@@ -77,13 +77,12 @@
     .mc-nuvio-primary{border:1px solid #a78bfa;background:#7751b8;color:#fff;border-radius:10px;padding:12px 18px;cursor:pointer;font-weight:650}
     .mc-nuvio-primary:disabled{opacity:.55;cursor:wait}
     #mc-nuvio-export-status[data-error="true"]{color:#ffb4b4}
-    @media(max-width:560px){.mc-destinations-grid{grid-template-columns:1fr}.mc-destinations-panel{padding:16px}}
+    @media(max-width:640px){.mc-destinations-grid{grid-template-columns:1fr}.mc-destination-card{min-height:0;padding:14px;gap:5px}.mc-destinations-panel{padding:16px}}
     @media(prefers-reduced-motion:reduce){.mc-destination-card{transition:none}}
   `;
   document.head.appendChild(css);
 
   let lastFocus=null;
-  let nuvioSettings=null;
   function closeChoice() {
     chooser.hidden=true;
     if (!result.hidden) return;
@@ -128,8 +127,7 @@
   }
   function startNuvio() {
     chooser.hidden=true;
-    const proceed=settings=>{
-      nuvioSettings=settings||{};
+    const proceed=()=>{
       result.hidden=false;
       const status=byId("mc-nuvio-export-status");
       if(status){status.textContent="Votre configuration est prête. Copiez ou téléchargez les catalogues pour les importer dans Nuvio.";status.dataset.error="false";}

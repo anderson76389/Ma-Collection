@@ -516,3 +516,26 @@
     overflow-wrap:anywhere;
   }
 }
+
+@media (max-height:680px) {
+  #title-screen-overlay {scroll-padding-block:60px 82px}
+  #title-screen-overlay .title-screen-panel.mc-home .mc-home-intro {
+    padding-top:clamp(16px,5vh,32px);
+  }
+}
+@media (orientation:landscape) and (max-height:440px) {
+  #title-screen-overlay .mc-home-bottom-dock {
+    position:relative;
+    inset:auto;
+    transform:none;
+    flex-shrink:0;
+    margin:8px auto;
+  }
+  #title-screen-overlay .title-screen-panel {order:1}
+  #title-screen-overlay .mc-home-intro .title-screen-logo {font-size:2rem;margin-bottom:8px}
+  #title-screen-overlay .mc-home-intro :is(.title-screen-tagline,.home-search,.home-collection-count) {margin-bottom:10px}
+}
+
+body:has(:is(#mc-destinations,#mc-import-studio,#mc-nuvio-export,#kovelyx-export-overlay,#mc-kovelyx-cloud):not([hidden])) #account-chrome {
+  visibility:hidden;
+}

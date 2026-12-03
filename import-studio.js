@@ -4,8 +4,12 @@
   "use strict";
   const byId = id => document.getElementById(id);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  const STEPS = ["Catalogues", "Métadonnées", "Affiches notées", "Débridage", "Extensions", "Confirmation"];
-  const CLOUD_STEPS = ["Catalogues", "Affiches notées", "Confirmation"];
+  const stepTitles = ["Catalogues", "Métadonnées", "Affiches notées", "Débridage", "Extensions", "Confirmation", "Confirmation"];
+  const stepsByDestination = {
+    kovelyx: [0, 1, 2, 3, 4, 5],
+    cloud: [0, 2, 6],
+    nuvio: [0, 5],
+  };
   const state = {
     destination: "kovelyx", step: 0, selectedFolder: "", onFinish: null,
     artwork: {}, tmdbKey: "", mdblistKey: "", traktToken: "",
@@ -34,7 +38,7 @@
     .mc-import-head h2{margin:0 0 5px;font-size:1.5rem;color:var(--text-primary,#f7f7ff)}
     .mc-import-head p{margin:0 0 12px;color:var(--text-muted,#9ca3af);font-size:.91rem}
     .mc-import-close{background:transparent;border:1px solid #7776;border-radius:10px;color:inherit;cursor:pointer;font-size:1.4rem;padding:2px 11px}
-    .mc-import-progress{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin:10px 0 18px}
+    .mc-import-progress{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:5px;margin:10px 0 18px}
     .mc-import-progress span{height:5px;background:#aaa3;border-radius:8px}
     .mc-import-progress span.active{background:#a78bfa}
     .mc-import-card{background:rgba(120,120,150,.08);border:1px solid rgba(150,150,180,.21);padding:14px;border-radius:13px;margin:12px 0}
@@ -149,13 +153,12 @@
       : "";
     return `<label for="mc-${id}">${label}<input id="mc-${id}" data-key="${key}" type="${type}" autocomplete="off" spellcheck="false" placeholder="${esc(placeholder)}" value="${esc(state[key])}"></label>` + controls;
   }
-  function stepHtml() {
+  function stepHtml(step) {
     const rows = folders();
-    const step = state.destination === "cloud" ? [0, 2, 6][state.step] : state.step;
     if (step === 0) return `
       <div class="mc-import-card"><strong>${selected.length} catégories • ${rows.length} dossiers sélectionnés</strong>
       <p>Les sélections et filtres déjà faits dans Ma-Collection sont conservés. Vous pouvez encore modifier les catalogues avant l'import.</p></div>
-      ${state.destination === "kovelyx" ? `<div class="mc-import-card"><strong>1. Choisir votre mode de connexion</strong>
+      ${state.destination === "kovelyx" ? `<div class="mc-import-card"><strong>Choisir le mode de connexion</strong>
          <p>Vous pouvez utiliser Kovelyx avec ou sans compte. La connexion à un compte se fait dans Kovelyx PC, avec un serveur de comptes que vous avez configuré. Si aucun serveur n'est disponible, choisissez Sans connexion.</p>
          <div class="mc-import-form"><label>Mode d'importation<select data-key="importMode">
            <option value="local" ${state.importMode==="local"?"selected":""}>Sans connexion — importer dans le profil local actif</option>
@@ -229,13 +232,7 @@
         <p>${selected.length} catégories • ${rows.length} dossiers.</p>
         <p>Les réglages seront transmis uniquement à votre application locale ; aucun mot de passe de compte n'est demandé par le site.</p></div>
         <div class="mc-import-form">
-          <label>Comment souhaitez-vous importer ?
-            <select id="mc-import-mode" data-key="importMode">
-              <option value="local" ${state.importMode==="local"?"selected":""}>Sans compte — profil local actif</option>
-              <option value="account" ${state.importMode==="account"?"selected":""}>Avec mon compte Kovelyx — choisir un profil synchronisé</option>
-            </select>
-          </label>
-          <p class="mc-import-note">Avec compte : identifiez-vous directement dans Kovelyx, jamais sur ce site. Kovelyx affichera les profils accessibles avant toute modification.</p>
+          <p>Profil choisi : ${state.importMode==="account"?"compte Kovelyx":"profil local actif"}.</p>
           <label>Que faire des collections existantes ?
             <select id="mc-import-action" data-key="importAction">
               <option value="replace" ${state.importAction==="replace"?"selected":""}>Remplacer toute l'ancienne collection (sauvegarde avant)</option>
@@ -294,23 +291,24 @@
     });
 
   }
-  function draw() {
+  function draw(focusStep=false) {
     selected = getSelected();
     const panel = current();
-    const steps = state.destination === "cloud" ? CLOUD_STEPS : STEPS;
-    panel.innerHTML = `<div class="mc-import-head"><div><h2 id="mc-import-title">${state.destination==="nuvio"?"🔵 Nuvio":state.destination==="cloud"?"🟣 Kovelyx Cloud":"🟣 Kovelyx PC"} — Personnaliser</h2>
-      <p>Étape ${state.step+1} sur ${steps.length} · ${steps[state.step]}</p></div><button type="button" class="mc-import-close" id="mc-import-close" aria-label="Fermer">×</button></div>
+    const steps = stepsByDestination[state.destination];
+    const step = steps[state.step];
+    panel.innerHTML = `<div class="mc-import-head"><div><h2 id="mc-import-title" tabindex="-1">${state.destination==="nuvio"?"🔵 Nuvio":state.destination==="cloud"?"🟣 Kovelyx Cloud":"🟣 Kovelyx PC"} — Personnaliser</h2>
+      <p>Étape ${state.step+1} sur ${steps.length} · ${stepTitles[step]}</p></div><button type="button" class="mc-import-close" id="mc-import-close" aria-label="Fermer">×</button></div>
       <div class="mc-import-progress" aria-label="Progression">${steps.map((_,i)=>`<span class="${i<=state.step?"active":""}"></span>`).join("")}</div>
-      ${stepHtml()}
+      ${stepHtml(step)}
       <p id="mc-import-error" class="mc-import-error" role="alert"></p>
       <div class="mc-import-actions">
         <button class="secondary" id="mc-import-back" type="button">${state.step?"← Retour":"Annuler"}</button>
         <button class="primary" id="mc-import-next" type="button">${state.step===steps.length-1?(state.destination==="cloud"?"Configurer le profil Cloud →":"Continuer vers "+(state.destination==="nuvio"?"Nuvio":"Kovelyx")+" →"):"Continuer →"}</button>
       </div>`;
     byId("mc-import-close").onclick=close;
-    byId("mc-import-back").onclick=() => { if (state.step) { state.step--; draw(); } else close(); };
+    byId("mc-import-back").onclick=() => { if (state.step) { state.step--; draw(true); } else close(); };
     byId("mc-import-next").onclick=() => {
-      if (state.step===4) {
+      if (step===4) {
         const urls = state.addonManifests.split(/\r?\n/).map(s=>s.trim()).filter(Boolean);
         if (urls.length > 15 || urls.some(value => {
           try { const url=new URL(value); return url.protocol!=="https:" || !!url.username || !!url.password ||
@@ -321,13 +319,17 @@
           return;
         }
       }
-      if (state.step<steps.length-1) { state.step++; draw(); return; }
+      if (state.step<steps.length-1) { state.step++; draw(true); return; }
       if (!folders().length) { byId("mc-import-error").textContent="Sélectionnez au moins un dossier."; return; }
       const done = state.onFinish, payload = settings();
       close();
       if (typeof done==="function") done(payload);
     };
     bind();
+    if (focusStep) {
+      panel.parentElement.scrollTop = 0;
+      byId("mc-import-title").focus({preventScroll:true});
+    }
   }
   function open(destination, onFinish, reset=true) {
     state.destination = destination==="nuvio" ? "nuvio" : destination==="cloud" ? "cloud" : "kovelyx";
