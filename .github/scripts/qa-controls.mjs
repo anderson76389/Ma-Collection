@@ -684,7 +684,8 @@ try {
     assert((await page.locator("#mc-import-title").textContent()).includes("Nuvio"));
     // Le formulaire spécifique au compte Kovelyx ne doit pas apparaître sur Nuvio.
     assert.equal(await page.locator("#mc-import-studio [data-key=importMode]").count(),0);
-    for(let step=0;step<5;step++)await page.locator("#mc-import-next").click();
+    assert((await page.locator("#mc-import-inner").innerText()).includes("Étape 1 sur 2"));
+    await page.locator("#mc-import-next").click();
     const nuvioFinal=await page.locator("#mc-import-inner").innerText();
     assert(nuvioFinal.includes("Destination Nuvio — export JSON manuel"));
     assert(!nuvioFinal.includes("Destination Kovelyx PC"));
