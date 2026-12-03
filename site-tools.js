@@ -2,22 +2,22 @@
 (()=>{
  let modal=null,opener=null;
  const tools=[
-  ['Statistiques','Rangées, dossiers et sources du catalogue',()=>showStats()],
-  ['Collection','Parcourir et sélectionner les dossiers',()=>window.hideTitleScreen?.()],
-  ['Assistant guidé','Collection, compte, profil, préférences et streaming',()=>window.MaCollectionProfileSuite?.open('onboarding')],
-  ['Éditeur rapide','Activer les dossiers et les sources',()=>window.openSimpleEditor?.()],
-  ['Studio complet','Profils, rangées, affiches, lecture et tous les paramètres',()=>window.MaCollectionProfileSuite?.open('profiles')],
-  ['Mon profil Kovelyx','Lire, créer, réordonner et publier un profil complet',()=>window.MaCollectionProfileEditor?.open()],
-  ['Bibliothèque et historique','Titres enregistrés, vus et en cours sur Kovelyx',()=>window.MaCollectionProfileHistory?.open()],
-  ['Créer un dossier','Saga, liste, studio, réseau, acteur ou réalisateur',()=>window.MaCollectionCustomFolders?.open()],
-  ['Importer et synchroniser','Choisir un fichier, le PC ou le compte Kovelyx',()=>window.MaCollectionDestination?.open()],
-  ['Auto-hébergement AIO','Exporter une configuration pour ton instance',()=>window.showSelfHostStartChoice?.()],
-  ['Affiches des médias','Configurer Bttr, RPDB ou un lien personnel avant envoi',()=>window.MaCollectionImportStudio?.open('kovelyx')],
-  ['Aide et dépendances','Comprendre les catégories vides et les mises à jour',()=>window.showUpdateFaqModal?.()],
-  ['Garde-robe des affiches','Choisir les variantes visuelles dans le profil en cours',()=>window.MaCollectionProfileSuite?.open('vault')],
-  ['Extensions du Studio','Préparer les manifests utiles à Kovelyx',()=>window.MaCollectionStudio?.open('extensions')],
-  ['Langues et préférences','Personnaliser l’apparence et les aperçus locaux',()=>window.MaCollectionStudio?.open('parametres')],
-  ['Partager ma collection','Exporter, sauvegarder et transférer les profils',()=>window.MaCollectionStudio?.open('partage')]
+  ['stats','Statistiques','Rangées, dossiers et sources du catalogue',()=>showStats()],
+  ['collection','Collection','Parcourir et sélectionner les dossiers',()=>window.hideTitleScreen?.()],
+  ['guide','Assistant guidé','Collection, compte, profil, préférences et streaming',()=>window.MaCollectionProfileSuite?.open('onboarding')],
+  ['edit','Éditeur rapide','Activer les dossiers et les sources',()=>window.openSimpleEditor?.()],
+  ['studio','Studio complet','Profils, rangées, affiches, lecture et tous les paramètres',()=>window.MaCollectionProfileSuite?.open('profiles')],
+  ['profile','Mon profil Kovelyx','Lire, créer, réordonner et publier un profil complet',()=>window.MaCollectionProfileEditor?.open()],
+  ['history','Bibliothèque et historique','Titres enregistrés, vus et en cours sur Kovelyx',()=>window.MaCollectionProfileHistory?.open()],
+  ['folder','Créer un dossier','Saga, liste, studio, réseau, acteur ou réalisateur',()=>window.MaCollectionCustomFolders?.open()],
+  ['import','Importer et synchroniser','Choisir un fichier, le PC ou le compte Kovelyx',()=>window.MaCollectionDestination?.open()],
+  ['server','Auto-hébergement AIO','Exporter une configuration pour ton instance',()=>window.showSelfHostStartChoice?.()],
+  ['poster','Affiches des médias','Choisir les affiches d’origine ou les notes Bttr',()=>window.MaCollectionImportStudio?.open('kovelyx')],
+  ['help','Aide et dépendances','Comprendre les catégories vides et les mises à jour',()=>window.showUpdateFaqModal?.()],
+  ['gallery','Galerie d’affiches','Choisir les variantes visuelles dans le profil en cours',()=>window.MaCollectionProfileSuite?.open('vault')],
+  ['extensions','Extensions du Studio','Préparer les manifests utiles à Kovelyx',()=>window.MaCollectionStudio?.open('extensions')],
+  ['language','Langues et préférences','Personnaliser l’apparence et les aperçus locaux',()=>window.MaCollectionStudio?.open('parametres')],
+  ['share','Partager ma collection','Exporter, sauvegarder et transférer les profils',()=>window.MaCollectionStudio?.open('partage')]
  ];
  function showStats(){
   const rows=window.collectionData||window.NUVIO_DATABASE||[];
@@ -52,11 +52,9 @@
      modal.innerHTML='<section class="mc-profile-panel mc-tools-panel" role="dialog" aria-modal="true" aria-labelledby="mc-tools-title">'+
        '<header class="mc-tools-header"><div class="mc-tools-brand">'+
        '<img src="assets/kovelyx-logo.svg" width="36" height="36" alt="">'+
-       '<div><small>MA-COLLECTION · OUTILS</small><h2 id="mc-tools-title">Tout personnaliser</h2></div></div>'+
+       '<div><h2 id="mc-tools-title">Tout personnaliser</h2></div></div>'+
        '<button type="button" class="mc-tools-close" data-tools-close aria-label="Fermer les outils">×</button></header>'+
-       '<p class="mc-tools-intro">Retrouve tous les parcours de ta collection. Chaque bouton ouvre un outil Ma-Collection ou ton propre compte Kovelyx.</p>'+
        '<div class="mc-tools-grid"></div>'+
-       '<footer class="mc-tools-footer">Studio en français · Ressources du site et visuels indépendants de Kaptain</footer>'+
        '</section>';
      document.body.appendChild(modal);
      modal.querySelector('[data-tools-close]').addEventListener('click',close);
@@ -64,26 +62,27 @@
      // Les entrées sont regroupées par usage. Toutes les actions existantes
      // restent présentes : aucun raccourci factice ou menu perdu.
      const groups=[
-       ['Parcourir et configurer','Collection, assistant et éditeurs',[1,2,3,4]],
-       ['Personnaliser le Studio','Créer des dossiers, choisir les affiches et les extensions',[7,12,10,13]],
-       ['Profils et synchronisation','Compte Kovelyx, bibliothèque, import et sauvegardes',[5,6,8,15]],
-       ['Hébergement et préférences','Services personnels, réglages, statistiques et aide',[9,14,0,11]]
+       ['Parcourir et configurer',[1,2,3,4]],
+       ['Personnaliser le Studio',[7,12,10,13]],
+       ['Profils et synchronisation',[5,6,8,15]],
+       ['Hébergement et préférences',[9,14,0,11]]
      ];
      const grid=modal.querySelector('.mc-tools-grid');
-     for(const [title,subtitle,indices]of groups){
+     for(const [title,indices]of groups){
        const section=document.createElement('section');
        section.className='mc-tools-group';
        const header=document.createElement('header');
-       const heading=document.createElement('h3'),small=document.createElement('small');
-       heading.textContent=title;small.textContent=subtitle;
-       header.append(heading,small);section.appendChild(header);
+       const heading=document.createElement('h3');
+       heading.textContent=title;
+       header.append(heading);section.appendChild(header);
        const choices=document.createElement('div');
        choices.className='mc-tools-options';
        for(const index of indices){
-         const [name,description,run]=tools[index];
+         const [icon,name,description,run]=tools[index];
          const button=document.createElement('button'),strong=document.createElement('strong'),text=document.createElement('span');
          button.type='button';button.className='mc-tools-option';button.dataset.mcTool=String(index);
          strong.textContent=name;text.textContent=description;
+         button.innerHTML='<svg class="mc-tool-glyph" aria-hidden="true" focusable="false"><use href="assets/outils.svg#'+icon+'"/></svg>';
          button.append(strong,text);
          button.addEventListener('click',()=>{close();run();});
          choices.appendChild(button);
@@ -91,11 +90,11 @@
        section.appendChild(choices);grid.appendChild(section);
      }
    }
-   opener=document.activeElement?.closest('.home-dock button');
+   opener=document.activeElement?.closest('button');
    modal.classList.toggle('suite-drawer',opener?.id==='suite-menu');
    modal.classList.toggle('mc-tools-dock',opener?.id==='home-tools-menu');
    opener?.setAttribute('aria-expanded','true');
-   modal.hidden=false;modal.querySelector('[data-tools-close]').focus();
+   modal.hidden=false;modal.querySelector(".mc-tools-grid").scrollTop=0;modal.querySelector('[data-tools-close]').focus();
  }
  function install(){
   const accountButton=document.getElementById('home-header-account');
