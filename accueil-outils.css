@@ -188,3 +188,23 @@ html:not([data-theme="light"]):not([data-theme="high-contrast"]) #title-screen-o
   #title-screen-overlay .mc-cockpit-branch button:focus-visible,
   #mc-home-more-tools :is(summary,button):focus-visible {outline-color:Highlight}
 }
+
+#title-screen-overlay #title-scroll-indicator {
+  flex-direction:row;align-items:center;justify-content:center;gap:.55rem;
+  padding:6px 12px;min-height:44px;line-height:1.25;
+  border:0;border-radius:999px;box-shadow:none;background:transparent;
+  color:var(--text-primary);
+}
+#title-screen-overlay #title-scroll-indicator span {
+  width:.5rem;height:.5rem;font-size:0;border:solid currentColor;
+  border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg);
+}
+#title-screen-overlay :is(#title-scroll-indicator,#title-test-code-toggle):hover {
+  text-decoration:underline;text-underline-offset:.25em;
+}
+#title-screen-overlay :is(#title-scroll-indicator,#title-test-code-toggle):focus-visible {
+  outline:2px solid currentColor;outline-offset:-2px;
+}
+#title-screen-overlay #title-portfolio-showcase {
+  scroll-margin-block-start:64px;
+}
