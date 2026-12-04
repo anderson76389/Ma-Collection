@@ -1,8 +1,4 @@
-/* Mur d'affiches Ma-Collection.
- * Source : catalogues déjà intégrés à Ma-Collection, et non Kaptain.
- * Les affiches viennent des copies Ma-Art sur notre CDN Cloudflare :
- * en cas de réseau absent/erreur, chaque carte garde son fond LOCAL.
- */
+/* Mur animé : les affiches et le fond de secours sont servis avec le site. */
 (() => {
   'use strict';
 
@@ -14,9 +10,7 @@
     [0,48],[25,48],[50,48],[75,48],[100,48],
     [0,100],[20,100],[40,100],[60,100],[80,100],[100,100]
   ];
-  const ARCHIVE_PATH = /^media\/image[.]tmdb[.]org\/[a-f0-9]{24}[.](?:jpg|jpeg|png|webp)$/i;
-
-  const MA_ART_CDN = 'https://ma-art-images-static.mailpromahe.workers.dev/';
+  const ARCHIVE_PATH = /^assets\/affiches-accueil\/[a-f0-9]{24}\.jpg$/;
 
   // Le mur ne doit pas changer ou disparaître quand les catalogues
   // dynamiques sont actualisés. L'inventaire archivé est la source de vérité.
@@ -66,7 +60,7 @@
           img.fetchPriority = 'low';
           img.addEventListener('load', () => card.classList.add('mc-wall-loaded'), { once:true });
           img.addEventListener('error', () => img.remove(), { once:true });
-          img.src = MA_ART_CDN + path;
+          img.src = path;
           card.appendChild(img);
         }
         column.appendChild(card);

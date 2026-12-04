@@ -722,16 +722,13 @@ window.collectionData = database;
   // Initialize: everything selected by default (Full Mega Bundle)
   initializeSelections();
 
-  // Render UI — the preview emulator is the main (and only) view now.
-  renderSidebar();
+  // Afficher l’accueil avant de préparer la vue du catalogue.
+  showTitleScreen();
   isPreviewActive = true;
   isGuideActive = false;
   switchCategory(-2);
   updateControlCenterStats();
 
-  // Title screen is the first thing every visitor sees; it offers the
-  // walkthrough or a straight path in, so nothing auto-starts the tour anymore.
-  showTitleScreen();
 }
 
 function initializeSelections() {
@@ -1727,7 +1724,13 @@ function toggleWholeFolderSelection(folder, targetState) {
 // 5b. PREVIEW COLLECTION VIEW
 // ==========================================================================
 
+let previewRenderDeferred = false;
 function renderPreviewCollection() {
+  if (document.getElementById('title-screen-overlay')?.classList.contains('active')) {
+    previewRenderDeferred = true;
+    return;
+  }
+  previewRenderDeferred = false;
   const canvas = document.getElementById('content-canvas');
   if (!canvas) return;
 
@@ -2405,7 +2408,6 @@ function buildMobileTabBar() {
 }
 
 // ---- Preview poster helpers ---------------------------------------------
-const LIVE_PREVIEW_TMDB_KEY = '97e867f60ed428b711be2eab1e107a9d';
 
 // camelCase filter key → TMDB API param name (mirrors scripts/refresh_previews.js)
 const LIVE_MOVIE_FILTER_MAP = {
@@ -2446,12 +2448,15 @@ async function fetchLiveTitles(folder, source) {
   const isLandscape = (folder.tileShape || '').toUpperCase() === 'LANDSCAPE';
   const type = (source.tmdbSourceType || '').toUpperCase();
 
+  const keys = window.MaCollectionServices?.peekVaultFields?.()?.keys;
+  const apiKey = seSettings.tmdbKey || keys?.tmdbKey || keys?.aioTmdbKey;
+  if (!apiKey) return null;
   let url;
   try {
     if (type === 'DISCOVER') {
       const endpoint = isTV ? 'https://api.themoviedb.org/3/discover/tv' : 'https://api.themoviedb.org/3/discover/movie';
       const filterMap = isTV ? LIVE_TV_FILTER_MAP : LIVE_MOVIE_FILTER_MAP;
-      const params = new URLSearchParams({ api_key: LIVE_PREVIEW_TMDB_KEY, page: '1', include_adult: 'false' });
+      const params = new URLSearchParams({ api_key: apiKey, page: '1', include_adult: 'false' });
       if (source.sortBy) params.set('sort_by', source.sortBy);
       for (const [key, val] of Object.entries(source.filters || {})) {
         const tmdbKey = filterMap[key];
@@ -2461,14 +2466,14 @@ async function fetchLiveTitles(folder, source) {
     } else if (type === 'COMPANY') {
       if (!source.tmdbId) return null;
       const endpoint = isTV ? 'https://api.themoviedb.org/3/discover/tv' : 'https://api.themoviedb.org/3/discover/movie';
-      const params = new URLSearchParams({ api_key: LIVE_PREVIEW_TMDB_KEY, page: '1', with_companies: String(source.tmdbId) });
+      const params = new URLSearchParams({ api_key: apiKey, page: '1', with_companies: String(source.tmdbId) });
       url = `${endpoint}?${params}`;
     } else if (type === 'LIST') {
       if (!source.tmdbId) return null;
-      url = `https://api.themoviedb.org/3/list/${source.tmdbId}?api_key=${LIVE_PREVIEW_TMDB_KEY}`;
+      url = `https://api.themoviedb.org/3/list/${source.tmdbId}?api_key=${encodeURIComponent(apiKey)}`;
     } else if (type === 'COLLECTION') {
       if (!source.tmdbId) return null;
-      url = `https://api.themoviedb.org/3/collection/${source.tmdbId}?api_key=${LIVE_PREVIEW_TMDB_KEY}`;
+      url = `https://api.themoviedb.org/3/collection/${source.tmdbId}?api_key=${encodeURIComponent(apiKey)}`;
     } else {
       return null;
     }
@@ -2508,7 +2513,7 @@ async function fillFauxTiles(folder, source, container) {
       paths = livePreviewCache[key];
     } else {
       paths = await fetchLiveTitles(folder, source);
-      livePreviewCache[key] = paths;
+      if (paths) livePreviewCache[key] = paths;
     }
   }
   if (!paths || !paths.length) return false;
@@ -2523,7 +2528,7 @@ async function fillFauxTiles(folder, source, container) {
     img.alt = '';
     img.addEventListener('load',  () => img.classList.add('loaded'));
     img.addEventListener('error', () => img.remove());
-    img.src = baseUrl + p;
+    img.src = (!isLandscape && window.MA_ART_HOME_POSTERS?.[p]) || baseUrl + p;
     if (img.complete && img.naturalWidth) img.classList.add('loaded');
     tiles[i].appendChild(img);
   });
@@ -4494,6 +4499,9 @@ function showTitleScreen() {
 
 function hideTitleScreen() {
   document.getElementById('title-screen-overlay')?.classList.remove('active');
+  if (previewRenderDeferred) requestAnimationFrame(() => {
+    if (previewRenderDeferred && isPreviewActive) renderPreviewCollection();
+  });
 }
 
 function getLastSeenVersion() {
