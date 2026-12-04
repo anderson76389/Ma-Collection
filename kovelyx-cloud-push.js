@@ -384,6 +384,7 @@
     for (let offset = 0; offset <= 100000; offset += 25) {
       let path = "/v1/sync?profileId=" + encodeURIComponent(profileId) + "&offset=" + offset + "&limit=25";
       if (kind) path += "&snapshotKind=" + kind + "&snapshotHash=" + hash;
+      else path += "&mode=collection-settings";
       const page = await cloud(path);
       if (!Array.isArray(page.items)) throw new Error("Réponse de synchronisation invalide.");
       rows.push(...page.items);
@@ -507,8 +508,12 @@
       const parts = split(payload);
       const hash = await sha256(bytes);
       if (old?.sha256 === hash) {
-        // Une empreinte déclarée n'est pas une preuve que tous les blocs sont lisibles.
-        await readCurrent(profileId, old);
+        // La fusion a déjà relu et vérifié tous les blocs. Confirmer la révision
+        // évite de les transférer deux fois si le profil est toujours à jour.
+        if (mode !== "merge") await readCurrent(profileId, old);
+        const confirmed = await existingHead(profileId);
+        if (confirmed?.sha256 !== hash || confirmed.revision !== old.revision)
+          throw new Error("La collection du profil a changé. Actualisez avant de réessayer.");
         await finishPosterPreference(profileId, "Catalogues déjà présents et relus intégralement sur ce profil. Aucun remplacement nécessaire.");
         return;
       }

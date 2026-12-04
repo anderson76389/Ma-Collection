@@ -292,8 +292,12 @@ test("une nouvelle option Bttr est envoyée même si les catalogues étaient dé
   const h=harness();
   await h.api.open();
   await h.api.publish();
+  const start=h.calls.length;
   h.elements.get("mc-kovelyx-cloud-poster-provider").value="bttr";
   await h.api.publish();
+  const reads=h.calls.slice(start).filter(x=>x.path.startsWith("/v1/sync?"));
+  assert.equal(reads.filter(x=>x.path.includes("snapshotHash=")).length,1);
+  assert(reads.every(x=>x.path.includes("snapshotHash=")||x.path.includes("mode=collection-settings")));
   assert.equal(h.calls.filter(x=>x.path==="/v1/catalogue-manifest").length,1);
   assert.equal(h.calls.filter(x=>x.path==="/v1/sync" && x.options.method==="POST").length,1);
   assert.equal(h.elements.get("mc-kovelyx-cloud-status").dataset.error,"false");
