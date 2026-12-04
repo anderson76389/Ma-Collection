@@ -13,6 +13,7 @@ try{
   page.on('pageerror',e=>errors.push(e.message));
   page.on('request',req=>{const u=new URL(req.url()),host=u.hostname;if(host==='kaptain.stream'||host.endsWith('.kaptain.stream')||host==='imkaptain.github.io'||(host==='raw.githubusercontent.com'&&/^\/ImKaptain\//i.test(u.pathname)))forbidden.push(req.url());});
   await page.goto('http://127.0.0.1:8877/',{waitUntil:'domcontentloaded',timeout:60000});
+  await page.locator('#title-screen-start').click();
   await page.waitForFunction(()=>window.collectionData?.length>=16&&document.querySelectorAll('.nv-card').length>20&&window.MaCollectionStudio?.open,null,{timeout:60000});
   const facts=await page.evaluate(()=>{
    const cards=[...document.querySelectorAll('.nv-card')],withLogo=cards.filter(c=>c.__folder?.titleLogoUrl);
@@ -25,7 +26,6 @@ try{
   assert.equal(facts.wrongCaptions,0,'Aucun titre ne doit être dupliqué sur une couverture disponible');
   assert(facts.heroSrc.includes('ma-art-images-static.mailpromahe.workers.dev'),'Logo du bandeau conservé');
   assert(facts.viewport.includes(size.width<=800?'device-mobile':'device-tv'));
-  await page.evaluate(()=>window.hideTitleScreen?.());
   const card=page.locator('.nv-card:has(.nv-card-img)').first();
   await card.scrollIntoViewIfNeeded();
   await card.locator('.nv-card-img').evaluate(el=>{el.dispatchEvent(new Event('load'));});
