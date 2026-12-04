@@ -7474,6 +7474,7 @@ kbd {
 .account-menu-item-quiet { color: #b0b0b0; font-weight: 500; font-size: 0.82rem; }
 .account-menu-item-danger { color: #f0a0a0; font-weight: 500; font-size: 0.82rem; }
 .account-fab-dot[hidden] { display: none !important; }
+body:has(#preview-detail) #account-chrome,
 .account-chrome[hidden] { display: none !important; }
 
 .account-overlay {
