@@ -62,13 +62,14 @@ test('cinematic wall uses 45 distinct local posters shipped alongside the site',
   assert.equal(columns.length, 9);
   assert.equal(cards.length, 45);
   assert.equal(imgs.length, 45);
-  assert.equal(new Set(imgs.map(img => img.src)).size, 45);
-  for (const img of imgs) {
-    assert.match(img.src, /^assets\/affiches-accueil\/[a-f0-9]{24}\.jpg$/);
-    const file = readFileSync(new URL('../' + img.src, import.meta.url));
+  assert.equal(new Set(imgs.map(img => [img.style['--poster-x'], img.style['--poster-y']].join(','))).size, 45);
+  for (const path of Object.values(posterMap)) {
+    assert.match(path, /^assets\/affiches-accueil\/[a-f0-9]{24}\.jpg$/);
+    const file = readFileSync(new URL('../' + path, import.meta.url));
     assert.equal(file.readUInt16BE(0), 0xffd8);
   }
-  assert(imgs.every(img => img.loading === 'lazy' && img.decoding === 'async'));
+  const atlas = readFileSync(new URL('../assets/affiches-mosaique.webp', import.meta.url));
+  assert.equal(atlas.toString('ascii', 8, 12), 'WEBP');
   assert(cards.every(card => card.style['--crop-x'] && card.style['--crop-y']));
   assert(!source.includes('kaptain.stream/'));
   assert(!source.includes('https://image.tmdb.org/t/p/'));
@@ -88,8 +89,8 @@ test('offline and missing archive retain the independent local poster wall', () 
 
 
 test('refreshing or removing the dynamic preview catalogue cannot empty the archived wall', () => {
-  const withPreview = render().imgs.map(img => img.src);
-  const withoutPreview = render({ preview: false }).imgs.map(img => img.src);
+  const withPreview = render().imgs.map(img => [img.style['--poster-x'], img.style['--poster-y']].join(','));
+  const withoutPreview = render({ preview: false }).imgs.map(img => [img.style['--poster-x'], img.style['--poster-y']].join(','));
   assert.equal(withoutPreview.length, 45);
   assert.deepEqual(withoutPreview, withPreview);
 });
@@ -98,5 +99,5 @@ test('invalid archive URLs and duplicate files are never requested', () => {
   const { imgs, cards } = render({archive:{a:first,b:first,c:'https://example.com/image.jpg',d:'../secret.jpg'}});
   assert.equal(cards.length,45);
   assert.equal(imgs.length,1);
-  assert(imgs[0].src.endsWith(first));
+  assert.equal(imgs[0].style.backgroundImage, 'url("' + first + '")');
 });

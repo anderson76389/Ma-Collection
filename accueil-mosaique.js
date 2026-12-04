@@ -32,17 +32,6 @@
     plane.className = 'mc-wall-plane';
     plane.setAttribute('aria-hidden', 'true');
     const fragment = document.createDocumentFragment();
-    const observer = typeof IntersectionObserver === 'function'
-      ? new IntersectionObserver(entries => {
-          for (const entry of entries) {
-            if (!entry.isIntersecting) continue;
-            const img = entry.target;
-            img.src = img.dataset.poster;
-            observer.unobserve(img);
-          }
-        })
-      : null;
-
     for (let columnIndex = 0; columnIndex < COLUMNS; columnIndex++) {
       const column = document.createElement('div');
       column.className = 'mc-wall-column';
@@ -60,23 +49,17 @@
 
         const path = posters[columnIndex * ROWS + row];
         if (path) {
-          const img = document.createElement('img');
-          img.className = 'mc-wall-art';
-          img.alt = '';
-          img.width = 342;
-          img.height = 513;
-          img.loading = 'lazy';
-          img.decoding = 'async';
-          img.fetchPriority = 'low';
-          img.addEventListener('load', () => card.classList.add('mc-wall-loaded'), { once:true });
-          img.addEventListener('error', () => img.remove(), { once:true });
-          if (observer) {
-            img.dataset.poster = path;
-            observer.observe(img);
-          } else {
-            img.src = path;
+          const slot = columnIndex * ROWS + row;
+          const art = document.createElement('span');
+          art.className = 'mc-wall-art';
+          art.style.setProperty('--poster-x', (slot % COLUMNS) * 100 / (COLUMNS - 1) + '%');
+          art.style.setProperty('--poster-y', Math.floor(slot / COLUMNS) * 100 / (ROWS - 1) + '%');
+          if (posters.length !== TOTAL) {
+            art.style.backgroundImage = 'url("' + path + '")';
+            art.style.backgroundSize = 'cover';
+            art.style.backgroundPosition = 'center';
           }
-          card.appendChild(img);
+          card.appendChild(art);
         }
         column.appendChild(card);
       }
