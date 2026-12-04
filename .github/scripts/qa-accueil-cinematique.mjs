@@ -13,9 +13,10 @@ let passed=0;
 try{
   for(const width of [2048,1440,768,390]){
     const page=await browser.newPage({viewport:{width,height:width===2048?1031:900}});
-    const broken=[],upstream=[];
+    const broken=[],upstream=[],cloudflare=[];
     page.on('pageerror',e=>broken.push(e.message));
     page.on('request',r=>{
+      if (new URL(r.url()).hostname.endsWith('.workers.dev')) cloudflare.push(r.url());
       if(/(^|\.)kaptain\.stream(?:\/|:|$)/i.test(new URL(r.url()).hostname))
         upstream.push(r.url());
     });
@@ -130,6 +131,7 @@ try{
     assert(data.ctaGradient!=='none'&&data.ctaGradient===data.expectedCtaBg,'Le bouton principal ne reprend pas le dégradé violet du thème : '+data.ctaGradient);
     assert(data.ctaLabel.includes('Configuration express'));
     assert(!broken.length,'Erreur JS : '+broken.join('; '));
+    assert.equal(cloudflare.length,0,'L’accueil a contacté un Worker : '+cloudflare[0]);
     assert(!upstream.length,'Image ou script Kaptain chargé : '+upstream.join('; '));
     if(width===2048) {
       // Le titre et le CTA doivent reprendre la position de la référence 2048×1031.

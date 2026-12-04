@@ -57,13 +57,17 @@ function render({ online = true, preview = true, archive = posterMap } = {}) {
   return { columns, cards, imgs, host };
 }
 
-test('cinematic wall uses 45 distinct posters archived on our own Ma-Art CDN', () => {
+test('cinematic wall uses 45 distinct local posters shipped alongside the site', () => {
   const { columns, cards, imgs } = render();
   assert.equal(columns.length, 9);
   assert.equal(cards.length, 45);
   assert.equal(imgs.length, 45);
   assert.equal(new Set(imgs.map(img => img.src)).size, 45);
-  assert(imgs.every(img => img.src.startsWith('https://ma-art-images-static.mailpromahe.workers.dev/media/image.tmdb.org/')));
+  for (const img of imgs) {
+    assert.match(img.src, /^assets\/affiches-accueil\/[a-f0-9]{24}\.jpg$/);
+    const file = readFileSync(new URL('../' + img.src, import.meta.url));
+    assert.equal(file.readUInt16BE(0), 0xffd8);
+  }
   assert(imgs.every(img => img.loading === 'lazy' && img.decoding === 'async'));
   assert(cards.every(card => card.style['--crop-x'] && card.style['--crop-y']));
   assert(!source.includes('kaptain.stream/'));

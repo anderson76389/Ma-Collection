@@ -448,10 +448,6 @@
   }
 
   // ---- Live preview: today's most popular TMDB movie, cached once per day ----
-  // Preview-only fallback key so the widget works before a visitor has typed
-  // their own TMDB key — never used for the actual submitted AIO Metadata
-  // config, which only ever uses the real tmdbKey argument in generateAIOStreamsBuild.
-  const PREVIEW_FALLBACK_TMDB_KEY = '97e867f60ed428b711be2eab1e107a9d';
   let previewMovieCache = null; // in-memory copy of whatever's in localStorage
   let posterPreviewGeneration = 0; // guards against out-of-order preload completions
 
@@ -467,13 +463,17 @@
       }
     } catch (e) { /* fall through to fetch */ }
 
-    const effectiveKey = tmdbKey || PREVIEW_FALLBACK_TMDB_KEY;
-    const popRes = await fetch(`https://api.themoviedb.org/3/movie/popular?api_key=${encodeURIComponent(effectiveKey)}`);
+    if (!tmdbKey) {
+      const movie = { tmdbId: 27205, imdbId: 'tt1375666', title: 'Inception' };
+      previewMovieCache = { date: null, movie };
+      return movie;
+    }
+    const popRes = await fetch(`https://api.themoviedb.org/3/movie/popular?api_key=${encodeURIComponent(tmdbKey)}`);
     if (!popRes.ok) throw new Error('TMDB request failed (check your API key).');
     const popData = await popRes.json();
     const top = popData.results && popData.results[0];
     if (!top) throw new Error('TMDB returned no popular movies.');
-    const extRes = await fetch(`https://api.themoviedb.org/3/movie/${top.id}/external_ids?api_key=${encodeURIComponent(effectiveKey)}`);
+    const extRes = await fetch(`https://api.themoviedb.org/3/movie/${top.id}/external_ids?api_key=${encodeURIComponent(tmdbKey)}`);
     const extData = extRes.ok ? await extRes.json() : {};
     const movie = { tmdbId: top.id, imdbId: extData.imdb_id || null, title: top.title };
 
