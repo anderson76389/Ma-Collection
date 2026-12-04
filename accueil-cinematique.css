@@ -343,8 +343,7 @@ html[data-theme="light"] .mc-home-overlay .mc-home .home-return button{color:#3d
   .mc-home-overlay .mc-home .home-return button{padding-inline:6px;font-size:.69rem}
 }
 @media(max-width:720px) and (max-height:740px){
-  .mc-home-overlay .mc-home-intro .title-hero-logo-emblem,
-  .mc-home-overlay .mc-home-intro .title-scroll-indicator{display:none}
+  .mc-home-overlay .mc-home-intro .title-hero-logo-emblem{display:none}
 }
 @media(max-height:720px) and (min-width:721px){
   .mc-home-overlay .title-screen-panel.mc-home .mc-home-intro{

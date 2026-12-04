@@ -2996,8 +2996,7 @@ html[data-theme="light"] .mc-home-overlay .mc-home .home-return button{color:#3d
   .mc-home-overlay .mc-home .home-return button{padding-inline:6px;font-size:.69rem}
 }
 @media(max-width:720px) and (max-height:740px){
-  .mc-home-overlay .mc-home-intro .title-hero-logo-emblem,
-  .mc-home-overlay .mc-home-intro .title-scroll-indicator{display:none}
+  .mc-home-overlay .mc-home-intro .title-hero-logo-emblem{display:none}
 }
 @media(max-height:720px) and (min-width:721px){
   .mc-home-overlay .title-screen-panel.mc-home .mc-home-intro{
@@ -7962,8 +7961,10 @@ html:not([data-theme="light"]):not([data-theme="high-contrast"]) #title-screen-o
   width:.5rem;height:.5rem;font-size:0;border:solid currentColor;
   border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg);
 }
-#title-screen-overlay :is(#title-scroll-indicator,#title-test-code-toggle):hover {
-  text-decoration:underline;text-underline-offset:.25em;
+@media (hover:hover) and (pointer:fine) {
+  #title-screen-overlay :is(#title-scroll-indicator,#title-test-code-toggle):hover {
+    color:var(--accent-light);
+  }
 }
 #title-screen-overlay :is(#title-scroll-indicator,#title-test-code-toggle):focus-visible {
   outline:2px solid currentColor;outline-offset:-2px;

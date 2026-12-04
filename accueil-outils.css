@@ -197,8 +197,10 @@ html:not([data-theme="light"]):not([data-theme="high-contrast"]) #title-screen-o
   width:.5rem;height:.5rem;font-size:0;border:solid currentColor;
   border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg);
 }
-#title-screen-overlay :is(#title-scroll-indicator,#title-test-code-toggle):hover {
-  text-decoration:underline;text-underline-offset:.25em;
+@media (hover:hover) and (pointer:fine) {
+  #title-screen-overlay :is(#title-scroll-indicator,#title-test-code-toggle):hover {
+    color:var(--accent-light);
+  }
 }
 #title-screen-overlay :is(#title-scroll-indicator,#title-test-code-toggle):focus-visible {
   outline:2px solid currentColor;outline-offset:-2px;
