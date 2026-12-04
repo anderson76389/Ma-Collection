@@ -1353,19 +1353,11 @@ function renderCategoryActions() {
 
 // Escape for safe HTML insertion (folder titles are controlled data, but the
 // search query is user input, so both go through this before highlighting).
-function buildFolderDescription(folder, category) {
+function buildFolderDescription(folder) {
   const sources = folder.sources || [];
-  const providers = [...new Set(sources.map(providerDisplayName))];
-  const providerStr = providers.length >= 2
-    ? providers.slice(0, -1).join(', ') + ' and ' + providers[providers.length - 1]
-    : providers[0] || 'TMDB';
-  const hasMovies = sources.some(s => s.type === 'movie' || !s.type);
-  const hasSeries = sources.some(s => s.type === 'series');
-  const contentType = hasMovies && hasSeries ? 'movies and shows'
-    : hasSeries ? 'shows'
-    : 'movies';
-  const catName = (category && category.title) ? category.title.toLowerCase() : 'your collection';
-  return `${folder.title} draws from ${providerStr} and keeps your ${catName} section stocked with ${contentType}.`;
+  const providers = [...new Set(sources.map(providerDisplayName))].filter(Boolean);
+  if (!providers.length) return 'Aucune source configurée pour ce dossier.';
+  return 'Sources du dossier : ' + new Intl.ListFormat('fr').format(providers) + '.';
 }
 
 const ADDON_CATALOG_LABELS = {
@@ -1401,7 +1393,7 @@ function providerDisplayName(source) {
     const catalogId = String(source.catalogId || '');
     if (catalogId.indexOf('mdblist.') === 0) return 'MDBList';
     if (catalogId.indexOf('trakt.') === 0) return 'Trakt';
-    return 'your recommendation service';
+    return 'votre service de recommandation';
   }
   const provider = String(source.provider || 'tmdb').toLowerCase();
   if (provider === 'tmdb') return 'TMDB';
@@ -1413,14 +1405,14 @@ function providerDisplayName(source) {
 function getSourceName(source) {
   if (source.title) return source.title;
   if (source.provider === 'addon') {
-    return ADDON_CATALOG_LABELS[source.catalogId] || (isBingecatAddonId(source.addonId) ? 'Bingecat AI' : 'Trakt-powered');
+    return ADDON_CATALOG_LABELS[source.catalogId] || (isBingecatAddonId(source.addonId) ? 'Bingecat AI' : 'Source de l’extension');
   }
   return 'Source';
 }
 
 function getProviderLabel(source) {
   if (source.provider === 'addon') {
-    return ADDON_CATALOG_LABELS[source.catalogId] || (isBingecatAddonId(source.addonId) ? 'Bingecat AI' : 'Trakt-powered');
+    return ADDON_CATALOG_LABELS[source.catalogId] || (isBingecatAddonId(source.addonId) ? 'Bingecat AI' : 'Source de l’extension');
   }
   const provider = (source.provider || 'tmdb').toUpperCase();
   const title = (source.title || '').toLowerCase();
@@ -1937,7 +1929,7 @@ function previewLayoutFromViewMode() {
   return 'classic';
 }
 function previewLayoutLabel(layout) {
-  return layout === 'grid' ? 'Grid layout' : layout === 'modern' ? 'Modern layout' : 'Classic rows';
+  return layout === 'grid' ? 'Grille' : layout === 'modern' ? 'Disposition moderne' : 'Rangées classiques';
 }
 
 // Flat list of every selected folder with its category, in display order.
@@ -2493,14 +2485,13 @@ async function fetchLiveTitles(folder, source) {
 }
 
 function formatPreviewAge(isoStr) {
-  const diffMs = Date.now() - new Date(isoStr).getTime();
-  const diffH = Math.floor(diffMs / 3600000);
-  const diffD = Math.floor(diffMs / 86400000);
-  if (diffH < 1)  return 'just now';
-  if (diffH < 24) return `${diffH} hour${diffH > 1 ? 's' : ''} ago`;
-  if (diffD === 1) return 'yesterday';
-  if (diffD < 7)  return `${diffD} days ago`;
-  return new Date(isoStr).toLocaleDateString('en-US', { month: 'long', day: 'numeric' });
+  const date = new Date(isoStr);
+  if (!isoStr || !Number.isFinite(date.getTime())) return '';
+  const hours = Math.max(0, Math.floor((Date.now() - date.getTime()) / 3600000));
+  if (hours < 1) return 'à l’instant';
+  if (hours < 24) return new Intl.RelativeTimeFormat('fr').format(-hours, 'hour');
+  if (hours < 168) return new Intl.RelativeTimeFormat('fr', { numeric: 'auto' }).format(-Math.floor(hours / 24), 'day');
+  return 'le ' + date.toLocaleDateString('fr-FR', { dateStyle: 'long' });
 }
 
 async function fillFauxTiles(folder, source, container) {
@@ -2548,7 +2539,7 @@ function openPreviewDetail(folder, category) {
     const on = selectedMap[folderKey] && selectedMap[folderKey][getSourceKey(src)];
     const provider = src.provider ? src.provider.toLowerCase() : 'tmdb';
     return `<span class="nv-chip ${on ? 'on' : 'off'}"><span class="nv-chip-dot provider-${provider}"></span>${escapeHtml(getSourceName(src))}</span>`;
-  }).join('') || '<span class="nv-detail-empty">No individual sources.</span>';
+  }).join('') || '<span class="nv-detail-empty">Aucune source individuelle.</span>';
 
   // Layout demo: the View Mode controls how the folder's own catalogs lay out
   // once you open it — NOT how the home-screen cards look. Show that here.
@@ -2558,13 +2549,14 @@ function openPreviewDetail(folder, category) {
   const tile = () => '<div class="nv-faux-tile"></div>';
   let layoutDemo;
   if (layout === 'grid') {
-    const tabs = (demoSources.length ? demoSources : [{ title: 'All' }])
-      .map((s, i) => `<span class="nv-faux-tab ${i === 0 ? 'on' : ''}">${s.title || 'List'}</span>`).join('');
+    const tabs = demoSources.map((source, i) =>
+      `<button type="button" class="nv-faux-tab ${i === 0 ? 'on' : ''}" aria-pressed="${i === 0}">${escapeHtml(source.title || 'Liste')}</button>`
+    ).join('');
     layoutDemo = `<div class="nv-faux-tabs">${tabs}</div><div class="nv-faux-grid">${Array.from({ length: 12 }).map(tile).join('')}</div>`;
   } else {
-    layoutDemo = (demoSources.length ? demoSources : [{ title: 'Catalog' }]).map(s => `
+    layoutDemo = (demoSources.length ? demoSources : [{ title: 'Catalogue' }]).map(s => `
       <div class="nv-faux-row">
-        <span class="nv-faux-row-label">${s.title || 'Catalog'}</span>
+        <span class="nv-faux-row-label">${escapeHtml(s.title || 'Catalogue')}</span>
         <div class="nv-faux-strip">${Array.from({ length: 8 }).map(tile).join('')}</div>
       </div>`).join('');
   }
@@ -2575,39 +2567,36 @@ function openPreviewDetail(folder, category) {
     : `<h2 class="nv-detail-title">${escapeHtml(folder.title)}</h2>`;
 
   const generatedAt = window.PREVIEW_POSTERS && window.PREVIEW_POSTERS._generatedAt;
-  const hasAnyPosters = window.PREVIEW_POSTERS && demoSources.some(s => {
-    const k = `${folder.id}::${s.title}`;
-    return window.PREVIEW_POSTERS[k] && window.PREVIEW_POSTERS[k].length > 0;
-  });
-  const noteText = hasAnyPosters
-    ? `Real titles from your sources · Updated ${formatPreviewAge(generatedAt)}`
-    : (demoSources.length ? 'Loading titles from your sources…' : 'Aperçu : les listes se rempliront avec vos sources configurées dans Kovelyx.');
+  const hasPosters = source => Boolean(window.PREVIEW_POSTERS?.[`${folder.id}::${source.title}`]?.length);
+  const age = formatPreviewAge(generatedAt);
+  const emptyNote = 'Aucun titre disponible pour cet aperçu.';
+  const noteText = demoSources.length ? 'Chargement des titres…' : emptyNote;
 
   const overlay = document.createElement('div');
   overlay.id = 'preview-detail';
   overlay.className = 'nv-detail-overlay';
   overlay.innerHTML = `
-    <div class="nv-detail-sheet" role="dialog" aria-label="${folder.title}">
-      <button class="nv-detail-close" aria-label="Close">&times;</button>
+    <div class="nv-detail-sheet" role="dialog" aria-label="${escapeHtml(folder.title)}">
+      <button class="nv-detail-close" aria-label="Fermer">&times;</button>
       <div class="nv-detail-banner">
         <div class="nv-detail-bg" style="background-image:url('${backdrop}')"></div>
         <div class="nv-detail-scrim"></div>
       </div>
       <div class="nv-detail-scrollable">
         ${logoHtml}
-        <p class="nv-detail-meta">${category.title} · ${stats.active}/${stats.total} sources active</p>
-        <p class="nv-detail-desc">${folder.description || buildFolderDescription(folder, category)}</p>
-        <p class="nv-detail-section-label">Sources feeding this folder · ${stats.active}/${stats.total}</p>
+        <p class="nv-detail-meta">${escapeHtml(category.title)} · Sources actives : ${stats.active}/${stats.total}</p>
+        <p class="nv-detail-desc">${escapeHtml(folder.description || buildFolderDescription(folder))}</p>
+        <p class="nv-detail-section-label">Sources du dossier · ${stats.active}/${stats.total}</p>
         <div class="nv-detail-chips">${sourceChips}</div>
         <div class="nv-detail-inside">
-          <p class="nv-detail-inside-head">Inside this folder · ${previewLayoutLabel(layout)} <span class="nv-inside-hint">(this folder's internal layout, set by your View Mode, not the home screen)</span></p>
+          <p class="nv-detail-inside-head">Dans ce dossier · ${previewLayoutLabel(layout)} <span class="nv-inside-hint">(selon le mode d’affichage choisi)</span></p>
           <div class="nv-faux-stage layout-${layout}">${layoutDemo}</div>
           <p class="nv-faux-note">${noteText}</p>
         </div>
         <div class="nv-detail-actions">
-          <button class="nv-hero-btn nv-hero-play" data-act="toggle">${isIncluded ? 'Remove from collection' : 'Add to collection'}</button>
-          <button class="nv-hero-btn nv-hero-info" data-act="feature">${isFeatured ? '★ Featured' : '☆ Set as featured'}</button>
-          <button class="nv-hero-btn nv-hero-info" data-act="sources">Customize sources</button>
+          <button class="nv-hero-btn nv-hero-play" data-act="toggle">${isIncluded ? 'Retirer de la collection' : 'Ajouter à la collection'}</button>
+          <button class="nv-hero-btn nv-hero-info" data-act="feature" ${isFeatured ? 'disabled' : ''}>${isFeatured ? '★ Déjà en avant' : '☆ Mettre en avant'}</button>
+          <button class="nv-hero-btn nv-hero-info" data-act="sources">Personnaliser les sources</button>
         </div>
       </div>
     </div>
@@ -2618,31 +2607,36 @@ function openPreviewDetail(folder, category) {
   // Fill live preview tiles — pre-baked TMDB cache first, then a live TMDB fetch as fallback
   if (demoSources.length) {
     const noteEl = overlay.querySelector('.nv-faux-note');
-    const markLoaded = (ok) => {
-      if (hasAnyPosters || !noteEl) return;
+    const markLoaded = (ok, cached) => {
       noteEl.textContent = ok
-        ? 'Real titles from your sources'
-        : 'Aperçu : les listes se rempliront avec vos sources configurées dans Kovelyx.';
+        ? 'Titres issus de vos sources' + (cached && age ? ' · Mise à jour ' + age : '')
+        : emptyNote;
     };
     if (layout === 'grid') {
-      const gridEl = overlay.querySelector('.nv-faux-grid');
-      const tabEls = overlay.querySelectorAll('.nv-faux-tab');
-      tabEls.forEach((tabEl, i) => {
-        tabEl.style.cursor = 'pointer';
-        tabEl.addEventListener('click', () => {
-          tabEls.forEach(t => t.classList.remove('on'));
-          tabEl.classList.add('on');
-          if (gridEl) {
-            gridEl.innerHTML = Array.from({ length: 12 }).map(() => '<div class="nv-faux-tile"></div>').join('');
-            fillFauxTiles(folder, demoSources[i], gridEl).then(markLoaded);
-          }
+      let grid = overlay.querySelector('.nv-faux-grid');
+      const tabs = overlay.querySelectorAll('.nv-faux-tab');
+      const showSource = async index => {
+        tabs.forEach((tab, i) => {
+          tab.classList.toggle('on', i === index);
+          tab.setAttribute('aria-pressed', String(i === index));
         });
-      });
-      fillFauxTiles(folder, demoSources[0], gridEl).then(markLoaded);
+        const next = grid.cloneNode(false);
+        next.innerHTML = Array.from({ length: 12 }, tile).join('');
+        grid.replaceWith(next);
+        grid = next;
+        noteEl.textContent = 'Chargement des titres…';
+        const source = demoSources[index];
+        const ok = await fillFauxTiles(folder, source, next);
+        if (next.isConnected) markLoaded(ok, hasPosters(source));
+      };
+      tabs.forEach((tab, index) => tab.addEventListener('click', () => {
+        if (tab.getAttribute('aria-pressed') !== 'true') showSource(index);
+      }));
+      showSource(0);
     } else {
       const strips = overlay.querySelectorAll('.nv-faux-strip');
       Promise.all(demoSources.map((src, i) => strips[i] ? fillFauxTiles(folder, src, strips[i]) : Promise.resolve(false)))
-        .then(results => markLoaded(results.some(Boolean)));
+        .then(results => markLoaded(results.some(Boolean), demoSources.some(hasPosters)));
     }
   }
 

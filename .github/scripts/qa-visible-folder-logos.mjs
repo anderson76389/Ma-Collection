@@ -46,6 +46,21 @@ try{
   await page.evaluate(()=>{const card=[...document.querySelectorAll('.nv-card')].find(x=>x.__folder?.titleLogoUrl);window.openPreviewDetail(card.__folder,card.__category);});
   assert(await page.locator('#preview-detail .nv-detail-logo').count()>0,'Logo distinct dans la fiche détail conservé');
   await page.evaluate(()=>document.querySelector('#preview-detail .nv-detail-close')?.click());
+  await page.evaluate(()=>{
+    selectedViewMode = 'TABBED_GRID';
+    const folder = {id:'qa-grille',title:'Dossier de test',sources:[
+      {provider:'addon',title:'Premier aperçu'}, {provider:'addon',title:'Second aperçu'}
+    ]};
+    window.openPreviewDetail(folder,{title:'Collection de test'});
+  });
+  const choices=page.locator('#preview-detail .nv-faux-tab');
+  assert.equal(await choices.count(),2);
+  await choices.nth(1).focus();
+  await page.keyboard.press('Enter');
+  assert.equal(await choices.nth(1).getAttribute('aria-pressed'),'true');
+  assert.equal(await choices.first().getAttribute('aria-pressed'),'false');
+  assert.equal(await page.locator('#preview-detail .nv-faux-note').innerText(),'Aucun titre disponible pour cet aperçu.');
+  await page.locator('#preview-detail').getByRole('button',{name:'Fermer',exact:true}).click();
   await page.evaluate(()=>window.MaCollectionStudio.open('accueil'));
   await page.locator('#mc-studio-root [data-action="canvas-open"]').first().click();
   assert(await page.locator('#mc-studio-root .mc-cinema-art img').count()>0);
