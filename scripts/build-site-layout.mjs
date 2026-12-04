@@ -11,7 +11,16 @@ const names=[
   "profile-suite.css",
   "custom-folders.css",
   "profile-editor.css",
-  "profile-canvas.css"
+  "profile-canvas.css",
+  "accueil-cinematique.css",
+  "ma-art-logos-mobile.css",
+  "boutons-visuel.css",
+  "barre-liquid-glass.css",
+  "boutons-anti-debordement.css",
+  "theme-kovelyx-violet.css",
+  "preview-layout-fix.css",
+  "studio-art-picker.css",
+  "accueil-outils.css"
 ];
 const files=names.map(n=>[n,readFileSync(new URL(n,root),'utf8')]);
 for(const [n,css] of files)if(/^\s*@(import|charset|namespace)\b/m.test(css))throw Error('CSS non concaténable : '+n);

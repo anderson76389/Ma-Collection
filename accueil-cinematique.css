@@ -426,7 +426,7 @@ html[data-theme="high-contrast"] .mc-home-overlay .suite-wall .mc-wall-plane{dis
 /* Les petits écrans conservent leur mise en page actuelle. */
 @media(min-width:721px){
   .mc-home-overlay .title-screen-panel.mc-home .mc-home-intro {
-    padding-top:clamp(155px,20vh,220px);
+    padding-top:clamp(145px,18vh,200px);
   }
   .mc-home-overlay .mc-home .title-screen-logo {margin-bottom:18px}
   .mc-home-overlay .mc-home .title-screen-tagline {margin-bottom:42px}

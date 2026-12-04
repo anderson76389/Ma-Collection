@@ -249,7 +249,10 @@ try {
     const folder = {tileShape:'POSTER'};
     const base = {provider:'tmdb',tmdbSourceType:'DISCOVER',
       sortBy:'popularity.desc',filters:{year:2027,withGenres:'16'}};
+    const withoutKey = await fetchLiveTitles(folder,{...base,mediaType:'TV'});
+    seSettings.tmdbKey = 'qa-local-preview';
     return {
+      withoutKey,
       tv:await fetchLiveTitles(folder,{...base,mediaType:'TV'}),
       tvShow:await fetchLiveTitles(folder,{...base,mediaType:'TV_SHOW'}),
       film:await fetchLiveTitles(folder,{...base,mediaType:'MOVIE'}),
@@ -257,6 +260,8 @@ try {
         structuredClone(window.NUVIO_DATABASE),2027)
     };
   });
+  await page.evaluate(() => { seSettings.tmdbKey = ''; });
+  assert.equal(previewPaths.withoutKey,null);
   assert.deepEqual(previewPaths.tv,['/qa-poster.jpg']);
   assert.deepEqual(previewPaths.tvShow,['/qa-poster.jpg']);
   assert.deepEqual(previewPaths.film,['/qa-poster.jpg']);

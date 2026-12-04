@@ -92,11 +92,9 @@ html[data-theme="light"] :is(#mc-tools .mc-tools-group,#mc-home-more-tools .mc-h
 
 /* Le mur reste en mouvement aux bords du premier écran. */
 #title-screen-overlay .suite-wall .mc-wall-column {
-  animation-duration: 58s;
   animation-direction: alternate;
 }
 #title-screen-overlay .suite-wall .mc-wall-column:nth-child(even) {
-  animation-duration: 66s;
   animation-direction: alternate-reverse;
 }
 html:not([data-theme="light"]):not([data-theme="high-contrast"]) #title-screen-overlay .suite-wall.mc-wall-local-posters::after {
