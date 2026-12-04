@@ -15,8 +15,8 @@ async function run(label, fn) {
 }
 const origin="http://127.0.0.1:8877/";
 const manifestFixtures=origin+"qa-addons";
-async function buildPage({width,height}) {
-  const page=await browser.newPage({viewport:{width,height},acceptDownloads:true});
+async function buildPage({width,height,hasTouch=false}) {
+  const page=await browser.newPage({viewport:{width,height},hasTouch,acceptDownloads:true});
   // Limiter les attentes pour distinguer rapidement bouton inactif et lenteur du navigateur.
   page.setDefaultTimeout(7000);
   const jsErrors=[],localErrors=[];
@@ -155,7 +155,12 @@ try {
     await page.keyboard.press("Escape");
   });
   await run("rubriques FAQ, Bingecat et auto-hébergement : vrais boutons ouvrables",async()=>{
-    await page.locator("#title-scroll-indicator").click();
+    const discover = page.locator("#title-scroll-indicator");
+    await discover.focus();
+    await page.keyboard.press("Enter");
+    assert(await page.locator("#title-screen-walkthrough").evaluate(el=>el === document.activeElement));
+    await page.keyboard.press("Tab");
+    assert(await page.locator("#title-screen-faq").evaluate(el=>el === document.activeElement));
     await page.locator("#title-screen-faq").click();
     assert(await page.locator("#faq-overlay").evaluate(el=>el.classList.contains("open")));
     const faq=await page.locator("#faq-overlay .faq-body").innerText();
@@ -731,6 +736,17 @@ try {
     assert.deepEqual(desktop.localErrors,[]);
   });
   await page.close();
+
+  await run("Découvrir les outils sur petit écran tactile",async()=>{
+    const {page:phone}=await buildPage({width:320,height:568,hasTouch:true});
+    try {
+      await phone.emulateMedia({reducedMotion:"reduce"});
+      const discover=phone.locator("#title-scroll-indicator");
+      await discover.tap();
+      assert(await phone.locator("#title-screen-walkthrough").evaluate(el=>el === document.activeElement));
+      assert((await discover.boundingBox()).height >= 44);
+    } finally {await phone.close();}
+  });
 
   const mobile=await buildPage({width:390,height:844});
   const mp=mobile.page;

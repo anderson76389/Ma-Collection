@@ -4346,7 +4346,9 @@ function bindGlobalEvents() {
 
   if (scrollIndicator && showcase) {
     scrollIndicator.addEventListener('click', () => {
-      showcase.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      showcase.querySelector('button')?.focus({ preventScroll: true });
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      showcase.scrollIntoView({ behavior: reducedMotion ? 'instant' : 'smooth', block: 'start' });
     });
   }
 
