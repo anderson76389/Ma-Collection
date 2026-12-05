@@ -58,9 +58,15 @@ export async function awaitPublicHealth(origin,fetcher=fetch,options={}){
 }
 
 async function requestJSON(fetcher,origin,path,expectedStatus=200){
-  const response=await fetcher(origin+path,{
+  const read=()=>fetcher(origin+path,{
     method:'GET',cache:'no-store',redirect:'error',signal:AbortSignal.timeout(12000)
   });
+  let response=await read();
+  if(response.status===429 && response.headers.get('retry-after')==='60'){
+    await response.body?.cancel();
+    await new Promise(resolve=>setTimeout(resolve,61000));
+    response=await read();
+  }
   assert.equal(response.status,expectedStatus,path+' : HTTP '+response.status+' au lieu de '+expectedStatus);
   assert.match(response.headers.get('content-type')||'',/application\/json/i,path+' : JSON requis');
   assert.equal(response.headers.get('access-control-allow-origin'),'*',path+' : CORS public absent');

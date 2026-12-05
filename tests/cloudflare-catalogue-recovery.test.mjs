@@ -146,3 +146,13 @@ test('refuser les archives corrompues et les manifests falsifiés',async()=>{
     await writeFile(modified,originalManifest,'utf8');
   }
 });
+
+test('une limite atteinte refuse la lecture avant de charger les archives',async()=>{
+  const keys=[];
+  const bindings={CATALOGUE_READ_LIMIT:{async limit({key}){keys.push(key);return {success:false};}}};
+  const result=await cloudWorker.fetch(req('/v1/tmdb/lists',{headers:{'CF-Connecting-IP':'192.0.2.3'}}),bindings);
+  assert.deepEqual(keys,['192.0.2.3']);
+  assert.equal(result.status,429);
+  assert.equal(result.headers.get('Retry-After'),'60');
+  assert.equal(result.headers.get('Cache-Control'),'no-store');
+});

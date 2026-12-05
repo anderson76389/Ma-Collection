@@ -11,3 +11,8 @@ workers_dev = true
 # Générer les 261 snapshots avant qu'esbuild ne résolve l'import ESM.
 [build]
 command = "node services/catalogue-recovery-cloudflare/prepare-inline.mjs"
+
+[[ratelimits]]
+name = "CATALOGUE_READ_LIMIT"
+namespace_id = "7638901"
+simple = { limit = 600, period = 60 }
