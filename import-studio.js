@@ -296,7 +296,7 @@
     const panel = current();
     const steps = stepsByDestination[state.destination];
     const step = steps[state.step];
-    panel.innerHTML = `<div class="mc-import-head"><div><h2 id="mc-import-title" tabindex="-1">${state.destination==="nuvio"?"🔵 Nuvio":state.destination==="cloud"?"🟣 Kovelyx Cloud":"🟣 Kovelyx PC"} — Personnaliser</h2>
+    panel.innerHTML = `<div class="mc-import-head"><div><h2 id="mc-import-title" tabindex="-1">${state.destination==="nuvio"?"Nuvio":state.destination==="cloud"?"Kovelyx Cloud":"Kovelyx PC"} — Personnaliser</h2>
       <p>Étape ${state.step+1} sur ${steps.length} · ${stepTitles[step]}</p></div><button type="button" class="mc-import-close" id="mc-import-close" aria-label="Fermer">×</button></div>
       <div class="mc-import-progress" aria-label="Progression">${steps.map((_,i)=>`<span class="${i<=state.step?"active":""}"></span>`).join("")}</div>
       ${stepHtml(step)}
