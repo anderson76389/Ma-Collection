@@ -17,7 +17,7 @@
   view.innerHTML = [
     '<div class="quick-push-panel" style="max-width:540px;max-height:92vh;overflow:auto;text-align:left">',
     '<h2 id="mc-kovelyx-cloud-title">Synchroniser avec Kovelyx</h2>',
-    '<p>Envoyez les catalogues sur votre compte Kovelyx Cloudflare pour les retrouver sur PC, mobile et Android TV, avec le même profil connecté.</p>',
+    '<p>Publiez vos catalogues sur le profil de votre choix. Vous pourrez ensuite ouvrir Kovelyx sur ce téléphone, cette tablette ou cet ordinateur.</p>',
     '<p id="mc-kovelyx-cloud-account"></p>',
     '<div class="quick-push-actions"><button type="button" class="quick-push-btn-secondary" id="mc-kovelyx-cloud-login">Compte Kovelyx</button>',
     '<button type="button" class="quick-push-btn-secondary" id="mc-kovelyx-cloud-reload">Charger les profils</button></div>',
@@ -34,7 +34,7 @@
     '<label for="mc-kovelyx-cloud-poster-provider">Affiches sur ce profil</label>',
     '<select id="mc-kovelyx-cloud-poster-provider" style="width:100%;padding:12px;margin:7px 0 14px;background:#191628;color:white;border-radius:9px;border:1px solid #8b5cf6">',
     '<option value="keep">Conserver les affiches et réglages existants</option>',
-    '<option value="bttr">Activer Bttr Posters sur PC, mobile et TV</option>',
+    '<option value="bttr">Activer Bttr Posters pour ce profil</option>',
     '</select>',
     '<div id="mc-kovelyx-cloud-bttr" hidden style="padding:12px;margin:0 0 14px;border:1px solid #8b5cf680;border-radius:10px">',
     '<p>Personnalisez Bttr Posters avant de publier. Ces options utilisent le réglage d’affiches déjà synchronisé par Kovelyx.</p>',
@@ -55,7 +55,7 @@
     '<span id="mc-kovelyx-cloud-bttr-preview-status" style="font-size:.85rem">Aperçu avant publication</span></div>',
     '</div>',
     '<p id="mc-kovelyx-cloud-sources" style="font-size:.86rem;line-height:1.5"></p>',
-    '<p>Les sources TMDB demandent une clé TMDB fonctionnelle sur chaque appareil si aucune clé intégrée ne fonctionne. Les listes Trakt demandent leur accès, et les extensions doivent être installées sur PC, mobile et TV. Aucune clé privée n’est envoyée.</p>',
+    '<p>Les sources TMDB demandent une clé TMDB fonctionnelle sur chaque appareil si aucune clé intégrée ne fonctionne. Les listes Trakt demandent leur accès, et les extensions doivent être installées sur chaque appareil utilisé. Aucune clé privée n’est envoyée.</p>',
     '<p id="mc-kovelyx-cloud-status" role="status" aria-live="polite"></p>',
     '<div id="mc-kovelyx-cloud-launch" hidden><a class="quick-push-btn-primary" href="kovelyx://">Ouvrir Kovelyx sur cet appareil</a><p>Si le navigateur ne lance pas Kovelyx, ouvrez l’application et sélectionnez le profil publié.</p></div>',
     '<div class="quick-push-actions"><button type="button" id="mc-kovelyx-cloud-cancel" class="quick-push-btn-secondary">Fermer</button>',
@@ -469,7 +469,7 @@
           (count.addonIds.length ? " · Extensions à installer sur chaque appareil : " +
             count.addonIds.slice(0, 6).join(", ") + (count.addonIds.length > 6 ? "…" : "") : "") +
           (count.missing ? " · Attention : " + count.missing + " dossiers sans source" : "") +
-          ". Seules les définitions sont synchronisées ; les films et séries doivent être chargés par ces fournisseurs sur mobile et TV.";
+          ". Seules les définitions sont synchronisées ; les films et séries doivent être chargés par ces fournisseurs sur chaque appareil.";
       } catch (_) { info.textContent = "Le contrôle des sources sera effectué à la publication."; }
     }
     $("mc-kovelyx-cloud-send").focus();
@@ -557,7 +557,7 @@
         status("Envoi accepté par Kovelyx, mais la relecture complète n'est pas encore vérifiée. Vérifiez la synchronisation du profil avant de réessayer.", true);
         return;
       }
-      await finishPosterPreference(profileId, "Catalogues publiés et relus intégralement sur ce profil Kovelyx. Sur PC, mobile et TV, ouvrez le même profil pour synchroniser.");
+      await finishPosterPreference(profileId, "Catalogues publiés et relus intégralement sur ce profil Kovelyx. Ouvrez ce même profil dans l’application pour synchroniser vos catalogues.");
     } catch (error) {
       status(error.message || "Publication impossible ; les catalogues existants sont conservés.",true);
     } finally { setBusy(false); }
