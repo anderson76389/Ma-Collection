@@ -15,4 +15,6 @@
   <symbol id="extensions" viewBox="0 0 24 24"><path d="M4 4h6a2.5 2.5 0 1 1 5 0h5v6a2.5 2.5 0 0 0 0 5v5h-6a2.5 2.5 0 1 0-5 0H4v-6a2.5 2.5 0 1 0 0-5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="language" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 .1 0z M3 12h18 M12 3c-5 5-5 13 0 18 5-5 5-13 0-18z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="share" viewBox="0 0 24 24"><path d="M18 3a2.5 2.5 0 1 0 .1 0z M5 10a2.5 2.5 0 1 0 .1 0z M18 17a2.5 2.5 0 1 0 .1 0z M7.5 11l8-4m-8 7 8 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="nuvio-player" viewBox="0 0 24 24"><path d="M5 4.5h14A2.5 2.5 0 0 1 21.5 7v10a2.5 2.5 0 0 1-2.5 2.5H5A2.5 2.5 0 0 1 2.5 17V7A2.5 2.5 0 0 1 5 4.5z M10 8.5l5.5 3.5-5.5 3.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="catalogue-file" viewBox="0 0 24 24"><path d="M13.5 2.5H6A1.5 1.5 0 0 0 4.5 4v16A1.5 1.5 0 0 0 6 21.5h12a1.5 1.5 0 0 0 1.5-1.5V8.5z M13.5 3v5.5H19 M8 13h8 M8 16.5h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
