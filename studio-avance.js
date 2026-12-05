@@ -423,6 +423,7 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     if(!root)return;
     setNavigation(false);
     root.querySelector('.mc-vault-lightbox')?.remove();
+    archiveObserver?.disconnect();
     root.hidden=true;
     document.removeEventListener('keydown',onStudioKeydown,true);
   }
@@ -814,11 +815,15 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     box.addEventListener('click',e=>{if(e.target===box)box.remove();});
   }
 
+  let archiveObserver;
   function bindArchivedPreviews(body){
+    archiveObserver?.disconnect();
+    archiveObserver=null;
     for(const card of body.querySelectorAll('[data-archive-card]')){
       const path=card.dataset.path,media=card.querySelector('[data-archive-media]'),status=card.querySelector('[data-archive-state]'),btn=card.querySelector('[data-action="archive-use"]');
-      let host=0;
-      const load=()=>{media.src=archivedUrl(path,host);};
+      let url=artPreviewUrl(path);
+      let retried=false;
+      const load=()=>{if(media.getAttribute('src')!==url)media.src=url;};
       const ready=()=>{
         if(!card.isConnected)return;
         btn.dataset.url=media.currentSrc||media.src;
@@ -831,11 +836,22 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
       media.addEventListener(media.tagName==='VIDEO'?'loadedmetadata':'load',ready);
       media.addEventListener('error',()=>{
         if(!card.isConnected)return;
-        if(host===0){host=1;load();return;}
+        if(!retried){
+          retried=true;url=archivedUrl(path,url===archivedUrl(path,0)?1:0);load();return;
+        }
         status.textContent='Fichier non disponible sur ton hébergement';
         card.classList.add('unavailable');btn.disabled=true;
       });
-      load();
+      if(media.tagName==='VIDEO' && 'IntersectionObserver' in window){
+        if(!archiveObserver)archiveObserver=new IntersectionObserver((entries,observer)=>{
+          for(const entry of entries)if(entry.isIntersecting){
+            observer.unobserve(entry.target);
+            entry.target.src=entry.target.dataset.previewUrl;
+          }
+        },{rootMargin:'160px'});
+        media.dataset.previewUrl=url;
+        archiveObserver.observe(media);
+      }else load();
     }
   }
 

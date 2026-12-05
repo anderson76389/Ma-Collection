@@ -700,7 +700,10 @@ function updateMaArtTitleLogos(collections) {
 }
 function initializeDatabase() {
   if (window.NUVIO_DATABASE && Array.isArray(window.NUVIO_DATABASE)) {
-    database = window.NUVIO_DATABASE;
+    const priority = ['collection-ERFS5GWK','27bda92a-f626-4093-a2ba-0a32dc09437a'];
+    database = [...priority.flatMap(id => window.NUVIO_DATABASE.filter(row => row.id === id)),
+      ...window.NUVIO_DATABASE.filter(row => !priority.includes(row.id))];
+    window.database = database;
     updateMaArtTitleLogos(database);
     // Actualiser uniquement les selections annuelles, jamais les decennies historiques.
     window.MaCollectionCatalogUtils?.updateRollingYearFilters(database);
@@ -1509,7 +1512,7 @@ function renderFolderGrid() {
     const hoverGif = folder.focusGifUrl || baseImg;
     const hoverMarkup = folder.focusGifUrl && folder.focusGifEnabled !== false && gifsAllowedForCategory(category)
       ? isMotionVideoUrl(hoverGif)
-        ? `<video class="card-gif-img" data-video="${hoverGif}" poster="${baseImg}" muted loop playsinline preload="none" aria-hidden="true"></video>`
+        ? `<video class="card-gif-img" data-video="${hoverGif}" muted loop playsinline preload="none" aria-hidden="true"></video>`
         : `<img data-gif="${hoverGif}" class="card-gif-img" alt="" aria-hidden="true">`
       : '';
 
@@ -2203,7 +2206,7 @@ function buildNuvioCard(folder, category, catIdx) {
   // hundreds of GIF requests when the preview first opens.
   const gifHtml = (folder.focusGifUrl && folder.focusGifEnabled !== false && gifsAllowedForCategory(category))
     ? isMotionVideoUrl(folder.focusGifUrl)
-      ? `<video class="nv-card-gif" data-gif="${folder.focusGifUrl}" poster="${imgSrc}" muted loop playsinline preload="none" aria-hidden="true"></video>`
+      ? `<video class="nv-card-gif" data-gif="${folder.focusGifUrl}" muted loop playsinline preload="none" aria-hidden="true"></video>`
       : `<img class="nv-card-gif" data-gif="${folder.focusGifUrl}" alt="">`
     : '';
 
