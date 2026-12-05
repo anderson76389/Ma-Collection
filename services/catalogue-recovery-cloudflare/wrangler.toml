@@ -11,3 +11,8 @@ directory = "./dist/assets"
 binding = "ASSETS"
 run_worker_first = true
 not_found_handling = "none"
+
+[[ratelimits]]
+name = "CATALOGUE_READ_LIMIT"
+namespace_id = "7638901"
+simple = { limit = 600, period = 60 }

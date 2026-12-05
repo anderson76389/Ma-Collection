@@ -23,6 +23,7 @@ function respond(request,status,object){
       'Content-Security-Policy':"default-src 'none'",
       'X-Content-Type-Options':'nosniff',
       'Content-Length':String(new TextEncoder().encode(body).byteLength),
+      ...(status===429?{'Retry-After':'60'}:{}),
       ...(status===405?{'Allow':'GET, HEAD, OPTIONS'}:{}),
     }
   });
@@ -107,6 +108,12 @@ export default {
       return respond(request,405,{error:'lecture_seule'});
     if(!route)return respond(request,404,{error:'route_inconnue'});
 
+    // CF-Connecting-IP est fixé par Cloudflare sur les requêtes publiques.
+    const client=request.headers.get('CF-Connecting-IP');
+    if(client && env.CATALOGUE_READ_LIMIT){
+      const {success}=await env.CATALOGUE_READ_LIMIT.limit({key:client});
+      if(!success)return respond(request,429,{error:'trop_de_requetes'});
+    }
     let manifest;
     try{
       manifest=await staticJSON(request,env,'/_mc_data/manifest.json');
@@ -120,6 +127,7 @@ export default {
         schema:1,service:'ma-collection-offline-tmdb-recovery',
         available:manifest.lists.length,expected:manifest.coverage.tmdb_unique,
         complete:manifest.missing.length===0,
+        read_rate_limit_bound:typeof env.CATALOGUE_READ_LIMIT?.limit==='function',
         missing:manifest.missing.map(x=>x.list_id).sort((a,b)=>a-b),
         network_required:false,artwork_available:false,
         third_party_trakt_archived:false,addons_self_hosted:false,
