@@ -21,11 +21,11 @@
     <div class="mc-destinations-grid">
       <button type="button" id="mc-choice-kovelyx-cloud" class="mc-destination-card">
         <strong>🟣 Kovelyx Cloud</strong>
-        <span>Personnaliser Bttr Posters avant la publication vers PC, Android et TV (même profil).</span>
+        <span>Envoyer au profil Kovelyx choisi. Sa collection se synchronise sur PC, mobile et TV. Les affiches Bttr sont facultatives.</span>
       </button>
       <button type="button" id="mc-choice-kovelyx" class="mc-destination-card">
         <strong>💻 Kovelyx PC local</strong>
-        <span>Transférer uniquement sur le PC ouvert, avec confirmation dans l'application.</span>
+        <span>Envoyer à Kovelyx ouvert sur ce PC. Confirme l’import dans l’application.</span>
       </button>
       <button type="button" id="mc-choice-nuvio" class="mc-destination-card">
         <strong>🔵 Nuvio</strong>

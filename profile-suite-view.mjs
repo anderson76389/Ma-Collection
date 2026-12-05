@@ -14,8 +14,9 @@ const settingLabels={
   backdropStyle:'Décors',loadingScreen:'Écran de chargement'
 };
 const displayValue=value=>typeof value==='boolean'?(value?'Activé':'Désactivé'):String(value);
+const profilePicture=p=>p.avatar || p.rows?.find?.(row=>row.enabled && row.folders?.some(f=>f.enabled&&f.cover))?.folders.find(f=>f.enabled&&f.cover)?.cover || '';
 const avatarMarkup=p=>'<span class="mcps-profile-mark">'+
-    (p.avatar?'<img src="'+attr(p.avatar)+'" alt="">':h(p.name.charAt(0).toUpperCase()))+'</span>';
+    (profilePicture(p)?'<img decoding="async" src="'+attr(profilePicture(p))+'" alt="">':h(p.name.charAt(0).toUpperCase()))+'</span>';
 const path={
   house:'M3 10.5 12 3l9 7.5V21H3V10.5z M9 21v-7h6v7',palette:'M12 3a9 9 0 1 0 0 18c1.7 0 2.5-1.9 1.5-3.2-1-1.2-.3-2.8 1.4-2.8H18a3 3 0 0 0 3-3 9 9 0 0 0-9-9z M8 8h.01 M12 6h.01 M16 8h.01 M7 13h.01',
   'list-check':'M9 6h12 M9 12h12 M9 18h12 M3 6l1.5 1.5L7 4 M3 12l1.5 1.5L7 10 M3 18l1.5 1.5L7 16',
@@ -32,7 +33,7 @@ const path={
   settings:'M12 8a4 4 0 1 0 0 8 4 4 0 1 0 0-8z M12 2v3 M12 19v3 M4 4l2 2 M18 18l2 2 M2 12h3 M19 12h3 M4 20l2-2 M18 6l2-2',
   copy:'M8 8h13v13H8z M4 16H3V3h13v2',link:'M10 13a5 5 0 0 0 7 .2l3-3a5 5 0 0 0-7-7l-1 1 M14 11a5 5 0 0 0-7-.2l-3 3a5 5 0 0 0 7 7l1-1',
   'user-round':'M12 12a4 4 0 1 0 0-8 4 4 0 1 0 0 8z M4 21a8 8 0 0 1 16 0',
-  check:'M4 12l5 5L20 6',arrow:'M4 12h16 M13 5l7 7-7 7'
+  check:'M4 12l5 5L20 6',arrow:'M9 5l7 7-7 7'
 };
 export const suiteIcon=name=>'<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="'+(path[name]||path.layers)+'"/></svg>';
 const go=(screen,label,classes='')=>'<button type="button" class="'+classes+'" data-suite-go="'+attr(screen)+'">'+h(label)+'</button>';
@@ -45,7 +46,7 @@ const choice=(key,value,label,selected,description='')=>
   (description?'<small>'+h(description)+'</small>':'')+'</button>';
 const toggle=(key,label,checked,desc='',disabled=false)=>'<label class="mcps-toggle"><input type="checkbox" data-suite-field="'+attr(key)+'" '+(checked?'checked':'')+(disabled?' disabled':'')+'><span><b>'+h(label)+'</b>'+
   (desc?'<small>'+h(desc)+'</small>':'')+'</span></label>';
-const range=(key,label,value,min,max,step=1,suffix='')=>'<label class="mcps-range"><span>'+h(label)+' <b data-suite-range-label="'+attr(key)+'">'+h(value)+h(suffix)+'</b></span><input type="range" min="'+min+'" max="'+max+'" step="'+step+'" value="'+h(value)+'" data-suite-field="'+attr(key)+'"></label>';
+const range=(key,label,value,min,max,step=1,suffix='')=>'<label class="mcps-range"><span>'+h(label)+' <b data-unit="'+attr(suffix)+'" data-suite-range-label="'+attr(key)+'">'+h(value)+h(suffix)+'</b></span><input type="range" min="'+min+'" max="'+max+'" step="'+step+'" value="'+h(value)+'" data-suite-field="'+attr(key)+'"></label>';
 const row=(heading,content,more='')=>'<section class="mcps-card"><h3>'+h(heading)+'</h3>'+content+more+'</section>';
 const title=(heading,description='',wide=false)=>'<header class="mcps-title '+(wide?'wide':'')+'"><h1>'+h(heading)+'</h1>'+(description?'<p>'+h(description)+'</p>':'')+'</header>';
 const appStatus=(ctx,mode='settings')=>{
@@ -65,7 +66,7 @@ export function renderSuiteDashboard(ctx){
   const groups=[['collection','Collections'],['style','Apparence'],['streaming','Streaming et extensions'],['settings','Lecture et préférences'],['profile','Profil et sauvegardes']];
   const tile=([key,name,desc,group,icon])=>'<button type="button" class="mcps-tile" data-suite-go="'+attr(key)+'"><span class="mcps-icon">'+suiteIcon(icon)+'</span><span class="mcps-tile-copy"><strong>'+h(name)+'</strong><small>'+h(desc)+'</small></span><span class="mcps-tile-arrow">'+suiteIcon('arrow')+'</span></button>';
   return '<section class="mcps-dashboard"><div class="mcps-profile-strip">'+
-    avatarMarkup(ctx.draft)+
+    avatarMarkup(ctx.activeAvatar?{...ctx.draft,avatar:ctx.activeAvatar}:ctx.draft)+
     '<div class="mcps-profile-title"><strong>'+h(ctx.draft.name)+'</strong><span>'+s.rows+' rangées · '+s.folders+' dossiers actifs</span>'+
     (ctx.draft.id.startsWith('mcps-cloud-')?'<small>Copie locale du profil Kovelyx · publication distincte</small>':'')+'</div>'+
     (ctx.draft.id.startsWith('mcps-cloud-')?action('edit-remote-profile','Ouvrir l’éditeur Kovelyx','mcps-small'):'')+
@@ -79,7 +80,7 @@ export function renderSuiteProfiles(ctx){
   const cloudIds=new Set(cloud.map(p=>'mcps-cloud-'+p.id));
   const local=ctx.profiles.filter(p=>!signed||!cloudIds.has(p.id));
   const localVisible=!signed||cloud.length===0||!!ctx.showLocalProfiles;
-  const avatar=p=>p.avatar?'<span class="mcps-picker-avatar"><img src="'+attr(p.avatar)+'" alt="" loading="lazy"></span>':
+  const avatar=p=>profilePicture(p)?'<span class="mcps-picker-avatar"><img src="'+attr(profilePicture(p))+'" alt="" decoding="async"></span>':
     '<span class="mcps-picker-avatar mcps-picker-initial" aria-hidden="true">'+h(p.name.charAt(0).toUpperCase())+'</span>';
   const profileCard=(p,kind)=>{
     const stats=kind==='cloud'?p:{rows:p.rows.length,folders:profileSuiteStats(p).available};
@@ -184,9 +185,9 @@ export function renderSuiteArtwork(ctx){
   const ready=!item.archive||ctx.artReady?.has(item.archive.path);
   const motion=ctx.vaultMotion?.(item.archive,ctx.artInventory||[]);
   const pathAttr=entry=>entry?' data-suite-art-path="'+attr(entry.path)+'"':'';
-  const picture=(candidate,alt='')=>{
+  const picture=(candidate,alt='',main=false)=>{
     const url=ctx.coverFor(candidate?.url||'');
-    return url?'<img src="'+attr(url)+'" alt="'+attr(alt)+'" decoding="async"'+pathAttr(candidate.archive)+'>':'';
+    return url?'<img src="'+attr(url)+'" alt="'+attr(alt)+'" decoding="async" '+(main?'fetchpriority="high"':'loading="lazy" fetchpriority="low"')+pathAttr(candidate.archive)+'>':'';
   };
   const peek=(offset,layer)=>{
     if(images.length<Math.abs(offset)+1)return '';
@@ -196,7 +197,7 @@ export function renderSuiteArtwork(ctx){
   };
   const motionUrl=motion&&ctx.artAnimate?ctx.artPreviewUrl(motion.path):'';
   const animated=motionUrl?(ctx.isMotionVideo(motionUrl)?'<video muted autoplay loop playsinline preload="metadata" src="'+attr(motionUrl)+'"'+pathAttr(motion)+'></video>':'<img src="'+attr(motionUrl)+'" alt="Animation de l’affiche"'+pathAttr(motion)+'>'):'';
-  const current=animated||picture(item,ctx.artFolder?.name||'');
+  const current=animated||picture(item,ctx.artFolder?.name||'',true);
   const statusText=status.state==='ready'?status.count+' références Ma-Art · médias vérifiés au chargement':status.state==='loading'?'Chargement de Ma-Art…':status.state==='unavailable'?'Index Ma-Art distant indisponible : affiches déjà connues seulement.':'Catalogue Ma-Art';
   const disabled=ctx.artBusy||!item.url||(!ready&&!animated);
   return '<section class="mcps-artwork">'+
@@ -209,10 +210,10 @@ export function renderSuiteArtwork(ctx){
     '<div class="mcps-art-stage"><div class="mcps-art-heading"><h1>'+h(ctx.artFolder?.name||'Affiches')+'</h1>'+
     '<p>'+h(ctx.artRow?.name||'')+' · Variante '+(images.length?idx+1:0)+' sur '+images.length+' · '+h(item.label||'')+'</p>'+
     '<small role="status">'+h(statusText)+'</small></div>'+
-    '<div class="mcps-art-theatre">'+action('art-prev','‹','mcps-art-arrow',images.length<2?'disabled':'')+
+    '<div class="mcps-art-theatre">'+action('art-prev','‹','mcps-art-arrow','aria-label="Affiche précédente" '+(images.length<2?'disabled':''))+
     peek(-2,'far')+peek(-1,'previous')+peek(1,'next')+
     '<div class="mcps-art-main" data-art-format="'+attr(ctx.vaultShape?.(item.archive)||'')+'">'+(current||'<div class="mcps-art-missing">'+(ctx.artLanguageFilter==='fr'?'Aucune variante française disponible pour ce dossier.':'Aucune image disponible')+'</div>')+'</div>'+
-    action('art-next','›','mcps-art-arrow',images.length<2?'disabled':'')+'</div>'+
+    action('art-next','›','mcps-art-arrow','aria-label="Affiche suivante" '+(images.length<2?'disabled':''))+'</div>'+
     '<div class="mcps-art-dots">'+images.map((x,i)=>'<button type="button" data-suite-art-index="'+i+'" class="'+(i===idx?'active':'')+'" aria-label="Voir le style '+attr(x.label)+'"></button>').join('')+'</div>'+
     '<div class="mcps-art-buttons">'+action('art-browse','Explorer toute la bibliothèque','mcps-small')+
     action('art-refresh','Actualiser Ma-Art','mcps-small',status.state==='loading'?'disabled':'')+
@@ -286,7 +287,14 @@ export function renderSuiteAllSettings(ctx){
     ['Fiches des médias','Bandes-annonces, épisodes et acteurs','details','image'],
     ['Reprise de lecture','Ordre de reprise et progression','continue','skip-forward'],
     ['Alertes','Notifications des nouveaux épisodes','alerts','history'],
-    ['Services connectés','Extensions et compte Kovelyx','streaming','link']
+    ['Streaming','Débridage et préférences de recherche','streaming','play'],
+    ['Extensions','Services et manifests','addons','boxes'],
+    ['Sélection des flux','Priorité et qualité','stream-picker','list-video'],
+    ['Performance des appareils','Appareil et débit','performance','gauge'],
+    ['Filtres de contenu','Popularité et exclusions','filters','sliders'],
+    ['Langue','Affiches et catalogues','language','globe'],
+    ['Lecture et épisode suivant','Enchaînement, intros et génériques','autoplay','skip-forward'],
+    ['Configuration rapide','Préréglages du profil','presets','zap']
   ];
   return title('Tous les paramètres','Tout est regroupé par usage, avec des modifications annulables.')+
     '<div class="mcps-setting-tiles">'+entries.map(([name,description,id,icon])=>
@@ -448,9 +456,9 @@ export function renderSuiteFilters(ctx){
       range('minVotes','Votes minimum',s.minVotes,0,1000,10,'')+
       toggle('qualityFloor','Exiger une meilleure note',s.qualityFloor))+
     row('Région et langue',
-      field('region','Pays de streaming',select('region',[['FR','France'],['BE','Belgique'],['CH','Suisse'],['CA','Canada'],['US','États-Unis']],s.region))+
+      field('region','Pays de streaming',select('region',[['FR','France'],['BE','Belgique'],['CH','Suisse'],['CA','Canada'],['US','États-Unis'],['GB','Royaume-Uni']],s.region))+
       toggle('onlyOriginalLanguage','Uniquement la langue d’origine',s.onlyOriginalLanguage)+
-      field('catalogueLanguage','Langue',select('catalogueLanguage',[['fr','Français'],['en','Anglais']],s.catalogueLanguage)))+
+      field('catalogueLanguage','Langue',select('catalogueLanguage',[['fr','Français'],['en','Anglais'],['es','Espagnol']],s.catalogueLanguage)))+
     row('Exclure',
       toggle('hideAnime','Animés japonais',s.hideAnime)+toggle('hideAnimation','Animation',s.hideAnimation)+
       toggle('hideBollywood','Cinéma indien',s.hideBollywood)+toggle('hideHorror','Horreur',s.hideHorror)+
@@ -465,7 +473,7 @@ export function renderSuitePerformance(ctx){
     '<div class="mcps-columns-2">'+row('1. Choisir l’appareil',
       '<div class="mcps-radio-stack">'+hardware.map(([id,label])=>
         choice('device',id,label,s.device)).join('')+'</div>'+
-      range('networkMbps','Débit disponible',s.networkMbps,1,500,1,' Mbit/s')+
+      range('networkMbps','Débit disponible',s.networkMbps,1,1000,1,' Mbit/s')+
       '<p class="mcps-muted">La valeur est indicative : elle ne mesure pas ta connexion internet.</p>')+
     row('2. Réglages recommandés',
       '<p>Appareil sélectionné : <strong>'+h(hardware.find(x=>x[0]===s.device)?.[1]||'')+'</strong></p>'+
@@ -497,7 +505,13 @@ export function renderSuiteStreaming(ctx){
       choice('streamPreset','best','Meilleure qualité',s.streamPreset,'Priorité à 4K/1080p si disponibles.')+
       choice('streamPreset','fast','Le plus rapide',s.streamPreset,'Préférer les réponses rapides et les flux légers.')+
       choice('streamPreset','coverage','Couverture maximale',s.streamPreset,'Conserver davantage d’options de recherche.')+'</div></div>'+
-    '<div class="mcps-card"><h3>3. Mes quatre extensions</h3>'+
+    go('addons','Gérer mes extensions','mcps-small')+
+    '<div class="mcps-inline-save">'+appStatus(ctx)+'</div>';
+}
+export function renderSuiteAddons(ctx){
+  const s=ctx.draft.settings;
+  return title('Extensions','Choisis les extensions à préparer pour ce profil.')+
+    '<div class="mcps-card"><h3>Mes quatre extensions</h3>'+
       '<div class="mcps-addon-grid">'+[
         ['streamFusion','StreamFusion'],['comet','Comet'],['aioMetadata','AIOMetadata'],['subtitlesAddon','Sous-titres']
       ].map(([k,n])=>toggle(k,n,s[k])).join('')+'</div>'+
@@ -598,7 +612,8 @@ export function renderSuiteScreen(screen,ctx){
   if(screen==='filters')return renderSuiteFilters(ctx);
   if(screen==='performance')return renderSuitePerformance(ctx);
   if(screen==='poster')return renderSuitePoster(ctx);
-  if(screen==='streaming'||screen==='addons')return renderSuiteStreaming(ctx);
+  if(screen==='streaming')return renderSuiteStreaming(ctx);
+  if(screen==='addons')return renderSuiteAddons(ctx);
   if(screen==='backups')return renderSuiteBackups(ctx);
   if(screen==='history')return renderSuiteHistory(ctx);
   if(screen==='copy')return renderSuiteCopy(ctx);

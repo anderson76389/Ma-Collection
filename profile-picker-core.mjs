@@ -21,6 +21,7 @@ export function normalizeKovelyxProfiles(payload){
     return [{
       id,
       name:text(raw.displayName||raw.name||raw.title,60)||'Profil Kovelyx',
+      avatarVersion:/^[a-f0-9]{64}$/.test(raw.avatarPath||'')?raw.avatarPath:'',
       avatar:safeProfileImage(raw.avatarUrl||raw.avatar||raw.imageUrl||''),
       rows:number(raw.categoriesCount,raw.rowCount,raw.rowsCount,raw.categories),
       folders:number(raw.foldersCount,raw.folderCount,raw.totalFolders),

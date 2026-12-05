@@ -4,13 +4,13 @@ import {
   sanitizeSuiteState,suiteLocalState,migrateLegacyStudioProfiles,suiteSharePayload,suiteRestoreShared,
   moveSuiteItem,profileSuiteStats,applySuitePreset,suiteProfileChanges,cleanSuiteArtwork,suiteCloudHead,suiteSameHead
 } from './profile-suite-model.mjs';
-import {renderSuiteScreen} from './profile-suite-view.mjs?v=10';
+import {renderSuiteScreen} from './profile-suite-view.mjs?v=11';
 import {captureDraft} from './studio-avance-core.mjs?v=2';
 import {isGeneratedFolderArt} from './studio-art-generator.mjs';
 import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,alternateArtUrl,folderArtChoices,matchingStyle,prepareArtPack,resolveArt} from './studio-art-provider.mjs?v=7';
 import {vaultStyle,vaultMotion,isMotionVideo,archivedChoices,filterVault,VAULT_STYLES,vaultShape,vaultGroupLabel,readArtFavorites,writeArtFavorites,vaultArtLanguage} from './studio-archived-art.mjs?v=9';
 import {mergeMaArtLogoInventory,enrichMaArtLogos} from './studio-ma-art-logos.mjs?v=5';
-import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from './profile-picker-core.mjs';
+import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from './profile-picker-core.mjs?v=2';
 
 /* Espace de travail indépendant. Les paramètres du lecteur non pris en charge
    sont enregistrés localement et exportables, jamais faussement synchronisés. */
@@ -146,18 +146,44 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
     const account=window.MaCollectionAccount;
     const status=account?.status?.()||{};
     return {draft,saved,profiles:store.profiles,backups:store.backups,dirty,search,preset,
-      cloudProfiles,showLocalProfiles,account:{signedIn:!!status.cloudSignedIn,loading:cloudLoading,
+      activeAvatar:avatars.get(draft.id.replace(/^mcps-cloud-/,''))?.url,
+      cloudProfiles:cloudProfiles.map(p=>avatars.has(p.id)?{...p,avatar:avatars.get(p.id).url}:p),showLocalProfiles,account:{signedIn:!!status.cloudSignedIn,loading:cloudLoading,
       error:cloudError,email:accountDisplayName(status.cloudEmail)},
       artSearch,artIndex,artLanguageFilter,artRowId:row?.id||'',artRow:row,artFolder:folder,
       artVariants:screen==='artwork'?looks():[],artIndexState:artIndexState(),artBusy:artBusy||reviewBusy,artAnimate,artReady:suiteArtReady,artInventory:screen==='artwork'?artInventory():[],artPreviewUrl,vaultMotion,vaultStyle,vaultShape,vaultArtLanguage,isMotionVideo,coverFor,copyName,copyTarget,wizardStep,streamSamples,streamTestResult,vault:screen==='vault'?galleryData():null};
   }
+  // Ces URL temporaires ne doivent jamais être sauvegardées dans un profil.
+  const avatars=new Map();
+  let avatarOwner='';
+  function clearAvatars(){
+    cloudRequest++;
+    for(const entry of avatars.values())URL.revokeObjectURL(entry.url);
+    avatars.clear();avatarOwner='';
+    cloudProfiles=[];
+  }
+  async function readAvatar(profile,request,account){
+    if(!profile.avatarVersion)return;
+    try{
+      const path='/v1/profile-media?kind=avatar&profileId='+profile.id+'&version='+profile.avatarVersion;
+      const response=await account.cloudFetch(path);
+      if(!response.ok||!/^image\/(png|jpeg|webp|gif)$/i.test(response.headers.get('content-type')||''))return;
+      const blob=await response.blob();
+      if(request!==cloudRequest||!account.status().cloudSignedIn)return;
+      if(account.status().cloudEmail!==avatarOwner)return;
+      avatars.set(profile.id,{version:profile.avatarVersion,url:URL.createObjectURL(blob)});
+      if(!root.hidden && (screen==='profiles'||screen==='dashboard'))render();
+    }catch{ /* Une image indisponible laisse la couverture ou l’initiale visible. */ }
+  }
   async function refreshCloudProfiles(){
     const account=window.MaCollectionAccount;
-    if(!account?.status?.().cloudSignedIn){
+    const session=account?.status?.();
+    if(!session?.cloudSignedIn || session.cloudEmail!==avatarOwner)clearAvatars();
+    if(!session?.cloudSignedIn){
       cloudProfiles=[];cloudError='';cloudLoading=false;cloudRequest++;
       if(root&&!root.hidden&&screen==='profiles')render();
       return;
     }
+    avatarOwner=session.cloudEmail;
     const request=++cloudRequest;
     cloudLoading=true;cloudError='';
     if(root&&!root.hidden&&screen==='profiles')render();
@@ -168,6 +194,16 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
       const result=normalizeKovelyxProfiles(await response.json());
       if(request!==cloudRequest)return;
       cloudProfiles=result;
+      for(const [id,entry] of avatars){
+        if(!result.some(p=>p.id===id && p.avatarVersion===entry.version)){
+          URL.revokeObjectURL(entry.url);avatars.delete(id);
+        }
+      }
+      const pending=result.filter(p=>p.avatarVersion&&!avatars.has(p.id));
+      const loadNext=async()=>{
+        while(request===cloudRequest && pending.length)await readAvatar(pending.shift(),request,account);
+      };
+      for(let i=0;i<Math.min(3,result.length);i++)void loadNext();
     }catch(e){
       if(request!==cloudRequest)return;
       cloudProfiles=[];
@@ -317,6 +353,7 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
     if(vaultPreview?.open){closeVaultPreview();return;}
     if(dirty&&!confirm('Quitter sans enregistrer les changements ?'))return;
     vaultJob++;reviewRequest++;reviewBusy=false;artBusy=false;root.hidden=true;document.removeEventListener('keydown',keydown,true);
+    clearAvatars();
     opener?.focus?.();opener=null;
   }
   function keydown(e){
@@ -750,10 +787,20 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
       case 'test-streams':{
         const all=streamSamples.split('\n').map(x=>x.trim()).filter(Boolean);
         if(!all.length)return flash('Entre au moins un exemple de flux.');
-        const score=x=>(/2160p|4k/i.test(x)?3:/1080p/i.test(x)?2:/720p/i.test(x)?1:0)+(/HDR/i.test(x)?0.2:0);
-        const best=draft.settings.streamSelection==='quality'?[...all].sort((a,b)=>score(b)-score(a))[0]:all[0];
-        streamTestResult=draft.settings.streamSelection==='ask'?
-          'Sélection manuelle : '+all.length+' exemples disponibles.':'Exemple retenu : '+best;
+        const settings=draft.settings;
+        const eligible=all.map(name=>{
+          const quality=/\b(2160p|4k|1080p|720p|480p)\b/i.exec(name)?.[1]?.toLowerCase();
+          const size=/([\d]+(?:[.,]\d+)?)\s*(go|gb|mo|mb)\b/i.exec(name);
+          const height=quality==='4k'?2160:parseInt(quality,10);
+          const gb=size?Number(size[1].replace(',','.'))/(/^m/i.test(size[2])?1000:1):null;
+          return {name,height,gb,hdr:/\bHDR(?:10)?\b/i.test(name)};
+        }).filter(x=>(!Number.isFinite(x.height)||x.height>=parseInt(settings.streamMinQuality,10)) &&
+          (x.gb===null||x.gb<=settings.streamMaxGb));
+        if(settings.streamSelection==='quality')eligible.sort((a,b)=>
+          (b.height||0)-(a.height||0) || (settings.preferHdr?Number(b.hdr)-Number(a.hdr):0));
+        streamTestResult=!eligible.length?'Aucun exemple compatible avec ces critères.':
+          settings.streamSelection==='ask'?'Sélection manuelle : '+eligible.length+' exemples disponibles.':
+          'Exemple retenu : '+eligible[0].name;
         break;
       }
       case 'open-original-studio':return openExternal('studio');
@@ -823,7 +870,7 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
     if(el.matches('[data-suite-field]')&&el.type==='range'){
       setting(el.dataset.suiteField,Number(el.value));
       const label=root.querySelector('[data-suite-range-label="'+el.dataset.suiteField+'"]');
-      if(label)label.textContent=el.value;
+      if(label)label.textContent=el.value+(label.dataset.unit||'');
       const sub=root.querySelector('.mcps-subtitle-scene span');
       if(sub){sub.style.fontSize=draft.settings.subtitleFontSize+'px';sub.style.bottom=draft.settings.subtitleVertical*2+'px';
         sub.style.backgroundColor='rgba(0,0,0,'+draft.settings.subtitleBackOpacity/100+')';}

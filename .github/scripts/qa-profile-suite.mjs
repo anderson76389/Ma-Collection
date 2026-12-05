@@ -35,6 +35,42 @@ try{
    }
    assert.equal(errors.length,0,errors.join('\n'));
  });
+ await run('catégories prioritaires et préférences des onze rubriques',async()=>{
+   const original=await page.evaluate(()=>localStorage.getItem('ma_collection_profile_suite_v1'));
+   const ids=await page.evaluate(()=>window.collectionData.slice(0,2).map(row=>row.id));
+   assert.deepEqual(ids,['collection-ERFS5GWK','27bda92a-f626-4093-a2ba-0a32dc09437a']);
+   const open=id=>page.evaluate(id=>window.MaCollectionProfileSuite.open(id),id);
+   const scenarios=[
+     ['addons','streamFusion',false],['streaming','debrid','torbox'],['stream-picker','streamSelection','quality'],
+     ['performance','networkMbps',75],['filters','catalogueLanguage','es'],['language','region','GB'],
+     ['subtitles','subtitleLanguage','de'],['autoplay','autoNextMode','minutes'],['player','playerStyle','minimal']
+   ];
+   for(const [screen,key,value] of scenarios){
+     await open(screen);
+     const field=root.locator('[data-suite-field="'+key+'"]');
+     if(await field.count()){
+       if(typeof value==='boolean')await field.setChecked(value);
+       else if(typeof value==='number')await field.fill(String(value));
+       else await field.selectOption(value);
+     }else await root.locator('[data-suite-choice="'+key+'"][data-value="'+value+'"]').click();
+     const save=root.locator('[data-suite-save-top]');
+     if(await save.isEnabled())await save.click();
+     assert.equal(await page.evaluate(key=>window.MaCollectionProfileSuite.saved().settings[key],key),value);
+   }
+   await open('all-settings');
+   for(const [screen] of scenarios)assert(await root.locator('[data-suite-go="'+screen+'"]').count());
+   await open('stream-picker');
+   await root.locator('[data-suite-stream-samples]').fill('Film 4K HDR 99 Go\nFilm 720p 1 Go\nFilm 1080p 4 Go');
+   await root.locator('[data-suite-action="test-streams"]').click();
+   assert.match(await root.locator('.mcps-feedback').innerText(),/retenu : Film 1080p 4 Go/);
+   await open('presets');
+   await root.locator('[data-suite-preset="general"]').click();
+   await root.locator('[data-suite-action="apply-preset"]').click();
+   await root.locator('[data-suite-save-top]').click();
+   await page.evaluate(original=>{if(original)localStorage.setItem('ma_collection_profile_suite_v1',original);else localStorage.removeItem('ma_collection_profile_suite_v1');},original);
+   await page.reload({waitUntil:'domcontentloaded'});
+   await page.waitForFunction(()=>window.MaCollectionProfileSuite?.open&&window.collectionData?.length>15);
+ });
  await run('galerie native : mêmes profils, 48 vrais visuels, filtres, favoris et formats',async()=>{
    await page.evaluate(()=>window.MaCollectionProfileSuite.open('artwork'));
    await root.locator('[data-suite-action="art-browse"]').click();
@@ -126,9 +162,10 @@ try{
      window.__qaCloudSigned=true;
      window.MaCollectionAccount.status=()=>({cloudSignedIn:window.__qaCloudSigned,cloudEmail:'profile@example.org'});
      window.MaCollectionAccount.cloudFetch=async path=>{
+       if(path==='/v1/profile-media?kind=avatar&profileId='+a+'&version='+'a'.repeat(64))return fetch('assets/mur-affiches.webp');
        if(path!=='/v1/profiles')throw Error('Route inattendue '+path);
        return {ok:true,json:async()=>({profiles:[
-         {id:a,name:'MAHÉ',categoriesCount:16,foldersCount:695},
+         {id:a,name:'MAHÉ',avatarPath:'a'.repeat(64),categoriesCount:16,foldersCount:695},
          {id:b,name:'MAMAN',categoriesCount:12,foldersCount:609},
          {id:c,name:'Autre profil',categoriesCount:14,foldersCount:756}
        ]})};
@@ -148,6 +185,8 @@ try{
    assert.equal(await root.locator('[data-suite-cloud-select]').count(),3);
    assert.equal(await root.locator('[aria-label="Profils locaux"]').count(),0,
      'Les profils locaux ne doivent pas encombrer le sélecteur connecté');
+   await page.waitForFunction(()=>document.querySelector('[data-suite-cloud-select] img')?.naturalWidth>0);
+   assert((await root.locator('[data-suite-cloud-select] img').first().getAttribute('src')).startsWith('blob:'));
    const measures=await root.evaluate(el=>{
      const banner=el.querySelector('.mcps-picker-banner').getBoundingClientRect();
      const cards=[...el.querySelectorAll('[data-suite-cloud-select]')].map(c=>c.getBoundingClientRect());
