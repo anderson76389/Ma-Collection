@@ -99,7 +99,8 @@ export function planFrenchPack(draft,pack,options={}){
       const item=match.get(JSON.stringify([String(s.id),String(f.id)]));
       if(!item)continue;
       available++;
-      if(String(f.artwork?.coverImageUrl||'')===item.coverImageUrl){
+      const sameAnimation=!item.focusGifUrl || (item.focusGifUrl===f.artwork?.focusGifUrl && f.focusGifEnabled);
+      if(String(f.artwork?.coverImageUrl||'')===item.coverImageUrl && sameAnimation){
         unchanged++;continue;
       }
       changes.push({sectionId:s.id,folderId:f.id,label:f.label,
@@ -120,9 +121,9 @@ export function applyFrenchPack(draft,pack,options={}){
     const f=targets.get(JSON.stringify([item.sectionId,item.folderId]));
     f.artwork ||= {};
     f.artwork.coverImageUrl=item.after;
-    if(item.focusGifUrl)f.artwork.focusGifUrl=item.focusGifUrl;
+    if(item.focusGifUrl){f.artwork.focusGifUrl=item.focusGifUrl;f.focusGifEnabled=true;}
     f.looks ||= [];
-    if(item.before&&!f.looks.some(v=>v.url===item.before)&&f.looks.length<24)
+    if(item.before&&item.before!==item.after&&!f.looks.some(v=>v.url===item.before)&&f.looks.length<24)
       f.looks.push({label:'Affiche avant pack français',url:item.before});
   }
   return {...plan,changed:plan.changes.length};

@@ -129,7 +129,10 @@ export function planSuiteProfileLayout(existing,suiteRows){
    const pack=choice.artPack;
    if(pack&&cover&&safeProfileImage(pack.coverImageUrl)===cover){
     const checked=(key)=>{const value=pack[key];const safe=safeProfileImage(value);if(value&&!safe)throw Error('Visuel non autorisé dans '+folder.title);return safe;};
-    folder.focusGifUrl=checked('focusGifUrl');folder.focusGifEnabled=!!folder.focusGifUrl&&pack.focusGifEnabled===true;
+    if(pack.keepExistingAnimation!==true){
+      folder.focusGifUrl=checked('focusGifUrl');
+      folder.focusGifEnabled=!!folder.focusGifUrl&&pack.focusGifEnabled===true;
+    }
     const backdrop=checked('heroBackdropUrl');if(backdrop)folder.heroBackdropUrl=backdrop;
     folder.titleLogoUrl=checked('titleLogoUrl');
     if(['POSTER','LANDSCAPE','SQUARE'].includes(pack.shape))folder.tileShape=pack.shape.toLowerCase();

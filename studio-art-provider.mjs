@@ -148,16 +148,21 @@ export async function prepareArtPack(cover,inventory,{probe=probeMedia,motion=tr
   ]);
   return {coverImageUrl:url,focusGifUrl:animation,heroBackdropUrl:backdrop,titleLogoUrl:logo,
     shape:vaultShape(cover)==='poster'?'POSTER':vaultShape(cover)==='landscape'?'LANDSCAPE':'',
+    ...(motion && !animation && vaultArtLanguage(cover)==='fr' ? {keepExistingAnimation:true} : {}),
     hideTitle:!logo,focusGifEnabled:!!animation};
 }
 export function applyArtPack(folder,pack){
   if(!folder||!pack?.coverImageUrl)return false;
-  folder.artwork={...(folder.artwork||{}),coverImageUrl:pack.coverImageUrl,focusGifUrl:pack.focusGifUrl||''};
+  folder.artwork={...(folder.artwork||{}),coverImageUrl:pack.coverImageUrl};
   // Ne pas effacer un fond indépendant si le style n'en fournit pas.
   if(pack.heroBackdropUrl)folder.artwork.heroBackdropUrl=pack.heroBackdropUrl;
   // Une ancienne superposition de logo ne doit pas recouvrir une illustration déjà titrée.
   folder.artwork.titleLogoUrl=pack.titleLogoUrl||'';
   if(pack.shape)folder.shape=pack.shape;
-  folder.hideTitle=pack.hideTitle;folder.focusGifEnabled=pack.focusGifEnabled;
+  folder.hideTitle=pack.hideTitle;
+  if(!pack.keepExistingAnimation){
+    folder.artwork.focusGifUrl=pack.focusGifUrl||'';
+    folder.focusGifEnabled=pack.focusGifEnabled;
+  }
   return true;
 }

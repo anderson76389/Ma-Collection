@@ -118,6 +118,7 @@ export function captureSuiteProfile(studioDraft,name='Mon profil'){
 function sanitizeSuiteArtPack(pack){
   return {
     coverImageUrl:cleanCover(pack.coverImageUrl),
+    ...(pack.keepExistingAnimation===true?{keepExistingAnimation:true}:{}),
     focusGifUrl:cleanCover(pack.focusGifUrl),
     heroBackdropUrl:cleanCover(pack.heroBackdropUrl),
     titleLogoUrl:cleanCover(pack.titleLogoUrl),

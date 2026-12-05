@@ -526,7 +526,7 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
             // Un pack déjà validé côté profil doit garder sa vidéo, son format et son logo.
             const p=folder.artPack;
             if(p&&typeof p==='object'&&assetUrl(p.coverImageUrl||'')===url){
-              const pack={coverImageUrl:url,focusGifUrl:assetUrl(p.focusGifUrl||''),
+              const pack={coverImageUrl:url,keepExistingAnimation:p.keepExistingAnimation===true,focusGifUrl:assetUrl(p.focusGifUrl||''),
                 heroBackdropUrl:assetUrl(p.heroBackdropUrl||''),titleLogoUrl:assetUrl(p.titleLogoUrl||''),
                 shape:STUDIO_SHAPES.includes(p.shape)?p.shape:'',
                 hideTitle:p.hideTitle===true,focusGifEnabled:p.focusGifEnabled===true&&!!p.focusGifUrl};
