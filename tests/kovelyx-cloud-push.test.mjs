@@ -38,7 +38,7 @@ function harness({ready=true, cloudError=null, readbackCorrupt=false, readbackUn
     "mc-kovelyx-cloud-bttr-quality","mc-kovelyx-cloud-bttr-age",
     "mc-kovelyx-cloud-bttr-preview","mc-kovelyx-cloud-bttr-preview-status",
     "mc-kovelyx-cloud-backup", "mc-kovelyx-cloud-compare", "mc-kovelyx-cloud-comparison",
-    "mc-kovelyx-cloud-sources"
+    "mc-kovelyx-cloud-sources", "mc-kovelyx-cloud-launch"
   ];
   for(const id of ids) elements.set(id,new Element(id.includes("mode")||id.includes("profile")?"select":"div"));
   elements.get("mc-kovelyx-cloud-mode").value="merge";
@@ -160,6 +160,7 @@ test("publication réelle : profil UUID, blocs, empreinte, manifest validé en d
   const hash=Array.from(new Uint8Array(await webcrypto.subtle.digest("SHA-256",new TextEncoder().encode(h.exportText))),
     b=>b.toString(16).padStart(2,"0")).join("");
   assert.equal(head.sha256,hash);
+  assert.equal(h.elements.get("mc-kovelyx-cloud-launch").hidden,false);
   assert.match(h.elements.get("mc-kovelyx-cloud-status").textContent,/publiés/);
 });
 
@@ -169,6 +170,7 @@ test("un accusé HTTP 201 ne suffit pas : tous les blocs doivent être relus et 
   await h.api.publish();
   assert.equal(h.published.length,1,"Le Worker a bien enregistré le manifeste");
   assert.equal(h.elements.get("mc-kovelyx-cloud-status").dataset.error,"true");
+  assert.equal(h.elements.get("mc-kovelyx-cloud-launch").hidden,true);
   assert.match(h.elements.get("mc-kovelyx-cloud-status").textContent,/relecture complète/);
   assert.doesNotMatch(h.elements.get("mc-kovelyx-cloud-status").textContent,/publiés et relus/);
 });

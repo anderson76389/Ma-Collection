@@ -20,19 +20,20 @@
     <p>Votre sélection et votre personnalisation sont conservées. Choisissez l'application destinataire.</p>
     <div class="mc-destinations-grid">
       <button type="button" id="mc-choice-kovelyx-cloud" class="mc-destination-card">
-        <strong>🟣 Kovelyx Cloud</strong>
-        <span>Envoyer au profil Kovelyx choisi. Sa collection se synchronise sur PC, mobile et TV. Les affiches Bttr sont facultatives.</span>
-      </button>
-      <button type="button" id="mc-choice-kovelyx" class="mc-destination-card">
-        <strong>💻 Kovelyx PC local</strong>
-        <span>Envoyer à Kovelyx ouvert sur ce PC. Confirme l’import dans l’application.</span>
+        <strong>Kovelyx Cloud</strong>
+        <span>Publier sur un profil, puis ouvrir Kovelyx sur cet appareil. Retrouvez la collection sur vos autres appareils avec le même profil.</span>
       </button>
       <button type="button" id="mc-choice-nuvio" class="mc-destination-card">
-        <strong>🔵 Nuvio</strong>
+        <strong>Nuvio</strong>
         <span>Préparer le fichier JSON compatible, puis le copier ou le télécharger pour l'importer dans Nuvio.</span>
       </button>
+      <button type="button" id="mc-choice-file" class="mc-destination-card">
+        <strong>Fichier complet</strong>
+        <span>Télécharger toute la sélection en un seul fichier JSON pour une application compatible avec les collections Nuvio ou Kovelyx.</span>
+      </button>
     </div>
-    <p class="mc-destinations-caption">L'export Nuvio n'envoie aucun identifiant ni clé API vers un serveur distant.</p>
+    <p id="mc-file-status" role="status" aria-live="polite"></p>
+    <button type="button" id="mc-choice-kovelyx" class="quick-push-btn-secondary">Transférer directement sur ce PC</button>
   </div>`;
   document.body.appendChild(chooser);
   const result = document.createElement("div");
@@ -101,7 +102,8 @@
     lastFocus=document.activeElement;
     result.hidden=true;
     chooser.hidden=false;
-    byId("mc-choice-kovelyx")?.focus();
+    byId("mc-file-status").textContent="";
+    byId("mc-choice-kovelyx-cloud").focus();
   }
   function startKovelyx() {
     chooser.hidden=true;
@@ -159,6 +161,29 @@
     try{area.select();if(!document.execCommand("copy"))throw Error("Presse-papiers refusé par le navigateur.");}
     finally{area.remove();}
   }
+  function downloadJSON(json, prefix) {
+    const url = URL.createObjectURL(new Blob([json], {type:"application/json;charset=utf-8"}));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = prefix + new Date().toISOString().slice(0,10) + ".json";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 30000);
+  }
+  async function downloadPortable() {
+    const button = byId("mc-choice-file");
+    const status = byId("mc-file-status");
+    button.disabled = true;
+    try {
+      downloadJSON(await buildNuvioJSON(), "ma_collection_complete_");
+      status.textContent = "Fichier prêt. Dans l’application de destination, ouvrez l’import de collections et choisissez ce fichier.";
+    } catch (error) {
+      status.textContent = error.message || "Téléchargement impossible.";
+    } finally {
+      button.disabled = false;
+    }
+  }
   async function exportAction(kind) {
     const button=byId(kind==="copy"?"mc-nuvio-copy":"mc-nuvio-download");
     const status=byId("mc-nuvio-export-status");
@@ -167,11 +192,7 @@
       const json=await buildNuvioJSON();
       if(kind==="copy"){await copyText(json);if(status)status.textContent="JSON copié. Collez-le dans l'import de collections de Nuvio.";}
       else{
-        const url=URL.createObjectURL(new Blob([json],{type:"application/json;charset=utf-8"}));
-        const link=document.createElement("a");link.href=url;
-        link.download="ma_collection_nuvio_fr_"+new Date().toISOString().slice(0,10)+".json";
-        document.body.appendChild(link);link.click();link.remove();
-        setTimeout(()=>URL.revokeObjectURL(url),30000);
+        downloadJSON(json, "ma_collection_nuvio_fr_");
         if(status)status.textContent="JSON téléchargé. Importez ce fichier avec la fonction d'import de Nuvio.";
       }
       if(status)status.dataset.error="false";
@@ -182,6 +203,7 @@
   byId("mc-nuvio-close").addEventListener("click",closeNuvio);
   byId("mc-choice-kovelyx").addEventListener("click",startKovelyx);
   byId("mc-choice-kovelyx-cloud").addEventListener("click",startCloud);
+  byId("mc-choice-file").addEventListener("click",downloadPortable);
   byId("mc-choice-nuvio").addEventListener("click",startNuvio);
   byId("mc-nuvio-copy").addEventListener("click",()=>exportAction("copy"));
   byId("mc-nuvio-download").addEventListener("click",()=>exportAction("download"));

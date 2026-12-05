@@ -57,6 +57,7 @@
     '<p id="mc-kovelyx-cloud-sources" style="font-size:.86rem;line-height:1.5"></p>',
     '<p>Les sources TMDB demandent une clé TMDB fonctionnelle sur chaque appareil si aucune clé intégrée ne fonctionne. Les listes Trakt demandent leur accès, et les extensions doivent être installées sur PC, mobile et TV. Aucune clé privée n’est envoyée.</p>',
     '<p id="mc-kovelyx-cloud-status" role="status" aria-live="polite"></p>',
+    '<div id="mc-kovelyx-cloud-launch" hidden><a class="quick-push-btn-primary" href="kovelyx://">Ouvrir Kovelyx sur cet appareil</a><p>Si le navigateur ne lance pas Kovelyx, ouvrez l’application et sélectionnez le profil publié.</p></div>',
     '<div class="quick-push-actions"><button type="button" id="mc-kovelyx-cloud-cancel" class="quick-push-btn-secondary">Fermer</button>',
     '<button type="button" id="mc-kovelyx-cloud-send" class="quick-push-btn-primary">Publier sur ce profil</button></div>',
     '</div>'
@@ -180,6 +181,7 @@
     return true;
   }
   async function finishPosterPreference(profileId, successMessage) {
+    $("mc-kovelyx-cloud-launch").hidden = false;
     try {
       const changed = await applyPosterPreference(profileId);
       status(successMessage + ( $("mc-kovelyx-cloud-poster-provider")?.value === "bttr"
@@ -344,6 +346,7 @@
     finally { setBusy(false); }
   }
   function clearComparison() {
+    $("mc-kovelyx-cloud-launch").hidden = true;
     const el = $("mc-kovelyx-cloud-comparison");
     if (el) el.textContent = "";
   }
@@ -480,6 +483,7 @@
     const mode = $("mc-kovelyx-cloud-mode").value;
     if (mode === "replace" && !window.confirm("Remplacer toutes les collections de ce profil sur vos appareils ? Les autres profils ne seront pas touchés."))
       return;
+    $("mc-kovelyx-cloud-launch").hidden = true;
     setBusy(true);
     try {
       // /ready ne contient jamais de données de compte : refus précoce des Workers obsolètes.
