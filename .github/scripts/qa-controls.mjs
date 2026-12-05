@@ -683,6 +683,11 @@ try {
     const preview=await page.locator("#preview-send").isVisible();
     await page.locator(preview?"#preview-send":"#btn-import-kovelyx").click();
     assert.equal(await page.locator("#mc-destinations").evaluate(n=>n.hidden),false);
+    assert.equal(await page.locator(".mc-destinations-grid button").count(),3);
+    const portableDownload = page.waitForEvent("download");
+    await page.locator("#mc-choice-file").click();
+    const portable = await portableDownload;
+    assert.match(portable.suggestedFilename(), /^ma_collection_complete_.*\.json$/);
     assert.equal(await page.locator("#mc-choice-nuvio").count(),1);
     await page.locator("#mc-choice-nuvio").click();
     assert.equal(await page.locator("#mc-import-studio").evaluate(n=>n.hidden),false);
@@ -710,6 +715,7 @@ try {
     assert(/^ma_collection_nuvio_fr_\d{4}-\d\d-\d\d\.json$/.test(file.suggestedFilename()));
     const {readFile}=await import("node:fs/promises");
     assert.deepEqual(JSON.parse(await readFile(await file.path(),"utf8")),payload);
+    assert.deepEqual(JSON.parse(await readFile(await portable.path(),"utf8")),payload);
     await page.locator("#mc-nuvio-close").click();
     assert.equal(await page.locator("#mc-nuvio-export").evaluate(n=>n.hidden),true);
   });
