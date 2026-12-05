@@ -65,3 +65,16 @@ test('la recherche coalesce les frappes et ne redessine pas une page quittée',a
  for(const fn of queue.values())fn();
  assert.equal(renders,1);
 });
+
+test('une affiche française garde le GIF existant si son animation est indisponible',async()=>{
+ const {prepareArtPack,applyArtPack}=await import('../studio-art-provider.mjs');
+ const cover={...a,path:pathFor(700),language:'fr'};
+ const pack=await prepareArtPack(cover,[cover],{probe:async()=>true});
+ const folder={artwork:{focusGifUrl:archivedUrl(c.path)},focusGifEnabled:true};
+ applyArtPack(folder,pack);
+ assert.equal(folder.artwork.focusGifUrl,archivedUrl(c.path));
+ assert.equal(folder.focusGifEnabled,true);
+ const fixed=await prepareArtPack(cover,[cover],{motion:false,probe:async()=>true});
+ applyArtPack(folder,fixed);
+ assert.equal(folder.focusGifEnabled,false);
+});

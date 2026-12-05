@@ -367,6 +367,18 @@ test('Packs FR : sélection du style, sections ciblées, aucune image inventée'
   assert.deepEqual(sel,fixture().sel);
 });
 
+test('Pack français : appliquer le GIF même si la même affiche est déjà sélectionnée',()=>{
+  const {data,sel}=fixture(),draft=captureDraft(data,sel),raw=frenchPackTemplate(draft);
+  const folder=draft.sections[0].folders[0],entry=raw.entries[0];
+  entry.coverImageUrl=folder.artwork.coverImageUrl='https://ma-art.mailpromahe.workers.dev/media/fr.jpg';
+  entry.focusGifUrl='https://ma-art.mailpromahe.workers.dev/media/fr.gif';
+  const pack=validateFrenchPack(raw,draft);
+  assert.equal(applyFrenchPack(draft,pack).changed,1);
+  assert.equal(folder.artwork.focusGifUrl,entry.focusGifUrl);
+  assert.equal(folder.focusGifEnabled,true);
+  assert.equal(applyFrenchPack(draft,pack).changed,0);
+});
+
 test('Packs FR : refus des URL Kaptain et des styles malformés',()=>{
   const {data,sel}=fixture(),draft=captureDraft(data,sel),raw=frenchPackTemplate(draft);
   raw.entries[0].coverImageUrl='https://art.kaptain.stream/genres/abc/cover.png';

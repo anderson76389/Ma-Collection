@@ -139,6 +139,11 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
   }
   function storePack(folder,pack){
     if(!folder||!pack?.coverImageUrl)return false;
+    if(pack.keepExistingAnimation){
+      const animation=folder.artPatch?.focusGifUrl || folder.artPack?.focusGifUrl;
+      if(animation)pack={...pack,keepExistingAnimation:false,focusGifUrl:animation,
+        focusGifEnabled:folder.artPatch?.focusGifUrl?true:folder.artPack.focusGifEnabled};
+    }
     folder.cover=pack.coverImageUrl;folder.artPack=pack;delete folder.artPatch;dirty=true;return true;
   }
   function context(){
