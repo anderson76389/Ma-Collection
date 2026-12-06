@@ -10,12 +10,12 @@ Ma-Collection conserve son identité, ses couleurs, ses 20 grandes catégories e
 
 | Espace du site de référence | Parcours autonome Ma-Collection | État vérifiable / limites |
 |---|---|---|
-| Accueil et présentation des outils | `index.html`, `accueil.css`, `site-tools.js` | Accès aux outils en français, cartes ajoutées pour création, affiches, extensions, préférences et partage. Tester clavier et mobile |
+| Accueil et présentation des outils | `index.html`, `styles/accueil.css`, `site-tools.js` | Accès aux outils en français, cartes ajoutées pour création, affiches, extensions, préférences et partage. Tester clavier et mobile |
 | Recherche universelle et aides | Palette existante, visite guidée, FAQ | Présent ; exhaustivité des recherches et contenu FAQ à améliorer |
 | Assistant express et guidé | `wizard.js`, `customize.js` | Présent pour catégories, langues, région et plateformes ; options spécifiques du poster studio encore partielles |
 | Éditeur rapide | `app.js`, écran de sélection | Présent ; conserver les sources et l'ordre dans l'export |
 | Éditeur cinématique | `app.js`, réorganisation, tiroir des sources | Présent ; parité d'ergonomie à approfondir |
-| Studio : page dédiée et espace de travail | `studio.html` → lien direct, `studio-avance.js`, `studio-workspace-nav.mjs`, `studio-workspace.css` | **Nouveau** : écran plein viewport, navigation latérale en français / onglets tactiles, 14 fonctions, footer d'application |
+| Studio : page dédiée et espace de travail | `studio.html` → lien direct, `studio-avance.js`, `studio-workspace-nav.mjs`, `styles/studio-workspace.css` | **Nouveau** : écran plein viewport, navigation latérale en français / onglets tactiles, 14 fonctions, footer d'application |
 | Studio : hub, sélection du profil | `studio-avance.js`, `profile-editor.js` | Présent pour profil local et compte Kovelyx ; l'auth réelle exige une session personnelle |
 | Écran d'accueil, rangées et dossiers | `studio-avance-core.mjs`, `profile-editor-core.mjs` | Ordre, activation, libellés, déplacement et sauvegarde ; parité du canvas de Kaptain encore partielle |
 | Aperçu TV / téléphone | `renderPreview` | Présent, simulation locale ; n'imite pas un client distant connecté |

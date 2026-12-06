@@ -41,7 +41,7 @@ Un test GitHub Pages ou une suite de tests Node ne vaut pas vérification réell
 - **Kovelyx PC local** : import via http://127.0.0.1:38761 avec confirmation dans Windows, qui reste disponible sans compte.
 - **Nuvio** : uniquement export JSON volontaire pour import manuel sur une application différente.
 
-Aucune migration forcée des comptes ou des données existantes. L'ancien fichier docs/sql/ma_collection_vaults.sql reste conservé uniquement comme référence historique Supabase ; il ne doit pas être appliqué à D1.
+Aucune migration forcée des comptes ou des données existantes. L’ancien script SQL Supabase, incompatible avec D1, a été retiré de l’arborescence active. Il reste récupérable dans l’historique Git si nécessaire.
 
 ## Un catalogue apparaît sur mobile mais reste vide
 
