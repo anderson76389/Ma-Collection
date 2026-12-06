@@ -22,7 +22,7 @@ const names=[
   "studio-art-picker.css",
   "accueil-outils.css"
 ];
-const files=names.map(n=>[n,readFileSync(new URL(n,root),'utf8')]);
+const files=names.map(n=>[n,readFileSync(new URL('styles/'+n,root),'utf8')]);
 for(const [n,css] of files)if(/^\s*@(import|charset|namespace)\b/m.test(css))throw Error('CSS non concaténable : '+n);
 const bundle="/* Généré par scripts/build-site-layout.mjs — ne pas modifier directement. */\n"+files.map(([n,css])=>"\n/* === "+n+" === */\n"+css.trimEnd()+"\n").join("");
 let hash=2166136261;
