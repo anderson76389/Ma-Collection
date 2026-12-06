@@ -117,25 +117,22 @@
     preferredDebridProvider:state.preferredDebridProvider,
     addonManifests:state.addonManifests.split(/\r?\n/).map(s=>s.trim()).filter(Boolean),
   });
-  // Le même format de lien BetterPosters est utilisé dans Kovelyx PC.
-  function bttrPreviewUrl() {
-    let modifiers="";
-    if (!state.bttrGenre && !state.bttrRating) modifiers+="n";
-    else { if (!state.bttrGenre) modifiers+="r"; if (!state.bttrRating) modifiers+="g"; }
-    if (state.bttrQuality) modifiers+="q";
-    if (state.bttrAge) modifiers+="a";
-    const format=modifiers?"poster-"+modifiers:"poster";
-    const params=[];
-    if (state.bttrLanguage!=="en") params.push("lang="+encodeURIComponent(state.bttrLanguage));
-    if (state.bttrSource!=="Average") params.push("rs="+encodeURIComponent(state.bttrSource));
-    return "https://btttr.cc/"+format+"/imdb/poster-default/tt0137523.jpg"+(params.length?"?"+params.join("&"):"");
+  // Partage le même motif et la même gestion d'aperçu que la publication Cloud.
+  function bttrPreviewPattern() {
+    return window.MaCollectionCloudPush.bttrPattern({
+      genre:state.bttrGenre, rating:state.bttrRating, quality:state.bttrQuality,
+      age:state.bttrAge, source:state.bttrSource, language:state.bttrLanguage
+    });
   }
   function updateBttrPreview() {
-    const image=byId("mc-bttr-preview");
-    if (!image || state.posterProvider!=="bttr") return;
-    image.src=bttrPreviewUrl();
-    const caption=byId("mc-bttr-status");
-    if (caption) caption.textContent="Chargement de l’aperçu Bttr…";
+    const active = state.posterProvider === "bttr";
+    for (const id of ["mc-poster-bttr","mc-bttr-card"]) {
+      const panel = byId(id);
+      if (panel) panel.hidden = !active;
+    }
+    if (!active) return;
+    window.MaCollectionCloudPush?.showBttrPreview(byId("mc-bttr-preview"),
+      byId("mc-bttr-status"), bttrPreviewPattern());
   }
   // Pages officielles de création des clés, ouvertes sans transmettre de secret.
   const apiKeyPages = Object.freeze({
@@ -193,12 +190,13 @@
           </div>
         </div>
       </div>
-      ${state.posterProvider==="bttr" ? `<div class="mc-import-card">
-        <strong>Aperçu Bttr en direct</strong>
+      <div class="mc-import-card" id="mc-bttr-card" ${state.posterProvider==="bttr"?"":"hidden"}>
+        <strong>Aperçu Better Posters</strong>
         <div class="mc-import-art-layout" style="margin-top:12px">
-          <img id="mc-bttr-preview" class="mc-import-image" src="${esc(bttrPreviewUrl())}" alt="Aperçu BetterPosters" referrerpolicy="no-referrer">
-          <p id="mc-bttr-status" class="mc-import-note">Test avec un film connu. Si l'image ne charge pas, le fournisseur Bttr est peut-être indisponible ; Kovelyx conservera son affiche d'origine lorsqu'un chargement échoue.</p>
-        </div></div>` : "" }`;
+          <img id="mc-bttr-preview" class="mc-import-image" alt="Aperçu Better Posters" referrerpolicy="no-referrer">
+          <div><p id="mc-bttr-status" class="mc-import-note" role="status" aria-live="polite">Aperçu des affiches notées.</p>
+            <button type="button" class="mc-import-action secondary" id="mc-bttr-retry">Essayer un autre film</button></div>
+        </div></div>`;
     if (step === 3) return `<p class="mc-import-note">AllDebrid en priorité et Real-Debrid en secours, selon les possibilités de vos extensions. Les clés ne sont jamais intégrées au JSON public des catalogues.</p>
       <div class="mc-import-form">
         ${field("ad","Clé API AllDebrid (prioritaire)","allDebridKey","Clé AllDebrid")}
@@ -256,7 +254,7 @@
   function bind() {
     const keyControls = current().querySelectorAll("[data-key]");
     keyControls.forEach(input => {
-      const update = () => { state[input.dataset.key] = input.value; if (input.dataset.key === "posterProvider") draw(); else if (["bttrSource","bttrLanguage"].includes(input.dataset.key)) updateBttrPreview(); };
+      const update = () => { state[input.dataset.key] = input.value; if (["posterProvider","bttrSource","bttrLanguage"].includes(input.dataset.key)) updateBttrPreview(); };
       input.addEventListener("change", update);
       if (input.tagName === "INPUT" || input.tagName === "TEXTAREA") input.addEventListener("input", update);
     });
@@ -281,8 +279,11 @@
       } catch (_) { label.textContent="Service injoignable : résultat indéterminé."; }
       finally { button.disabled=false; }
     }));
-    byId("mc-bttr-preview")?.addEventListener("load", () => { const label=byId("mc-bttr-status"); if(label) label.textContent="Aperçu reçu depuis BetterPosters."; });
-    byId("mc-bttr-preview")?.addEventListener("error", () => { const label=byId("mc-bttr-status"); if(label) label.textContent="Impossible de charger l’aperçu Bttr. Vérifiez la disponibilité du fournisseur. L’import des catalogues reste possible."; });
+    if (byId("mc-bttr-preview")) {
+      window.MaCollectionCloudPush?.bindBttrPreview(byId("mc-bttr-preview"), byId("mc-bttr-status"),
+        byId("mc-bttr-retry"), bttrPreviewPattern);
+      updateBttrPreview();
+    }
     byId("mc-edit-collections")?.addEventListener("click", () => {
       close();
       if (typeof window.startCustomize !== "function") return;
