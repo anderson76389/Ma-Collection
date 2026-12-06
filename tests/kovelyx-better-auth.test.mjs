@@ -48,13 +48,16 @@ test("le compte web se connecte au véritable protocole Better Auth et la sessio
   const saved=JSON.parse(sessionStorage.getItem("ma_collection_account_auth"));
   assert.equal(saved.provider,"cloudflare-better-auth");
   assert.equal(saved.server,base);
+  const epoch=window.MaCollectionAccount.status().cloudSessionEpoch;
+  await Promise.all(Array.from({length:3},()=>window.MaCollectionAccount.cloudFetch("/v1/profiles")));
   await window.MaCollectionAccount.cloudFetch("/v1/profiles");
-  await window.MaCollectionAccount.cloudFetch("/v1/profiles");
+  assert.equal(window.MaCollectionAccount.status().cloudSessionEpoch,epoch);
   assert.equal(calls.filter(c=>c.url.endsWith("/v1/me")).length,1,
     "Ne pas doubler toutes les écritures sur /v1/me");
   await assert.rejects(window.MaCollectionAccount.cloudFetch("https://evil.example/collect"),/Route Kovelyx/);
   await window.MaCollectionAccount.cloudLogout();
   assert.equal(sessionStorage.getItem("ma_collection_account_auth"),null);
   assert.equal(window.MaCollectionAccount.status().cloudSignedIn,false);
+  assert.notEqual(window.MaCollectionAccount.status().cloudSessionEpoch,epoch);
   assert.equal(calls.filter(c=>c.url.endsWith("/rest/v1/")).length,0);
 });

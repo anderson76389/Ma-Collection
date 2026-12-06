@@ -24,7 +24,7 @@
         <span>Publier sur un profil, puis ouvrir Kovelyx sur cet appareil. Retrouvez la collection sur vos autres appareils avec le même profil.</span>
       </button>
       <button type="button" id="mc-choice-nuvio" class="mc-destination-card">
-        <strong><svg aria-hidden="true" focusable="false" width="34" height="34"><use href="assets/outils.svg?v=2#nuvio-player"/></svg>Nuvio</strong>
+        <strong><img src="assets/nuvio-logo.png" alt="" width="34" height="34">Nuvio</strong>
         <span>Préparer le fichier JSON compatible, puis le copier ou le télécharger pour l'importer dans Nuvio.</span>
       </button>
       <button type="button" id="mc-choice-file" class="mc-destination-card">
@@ -73,7 +73,7 @@
     .mc-destination-card:hover,.mc-destination-card:focus-visible{outline:2px solid #a78bfa;outline-offset:2px;background:rgba(120,100,190,.19)}
     .mc-destination-card strong{display:flex;align-items:center;gap:10px;font-size:1.1rem;line-height:1.2}
     .mc-destination-card strong :is(img,svg){flex:none;color:#bba5ff}
-    #mc-choice-nuvio svg{color:#99bbff}
+    #mc-choice-nuvio img{object-fit:contain;border-radius:8px}
     .mc-destination-card span{font-size:.92rem;line-height:1.45}
     .mc-destinations-caption{font-size:.84rem}
     .mc-nuvio-actions{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 12px}

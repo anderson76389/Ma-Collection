@@ -1,5 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
 import {
   normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName
 } from '../profile-picker-core.mjs';
@@ -77,4 +79,19 @@ test('Ne divulgue pas les champs de sessions et ne recrée pas les profils Kapta
   assert(!html.includes('PASSWORD'));
   assert(!html.includes('https://kaptain.stream'));
   assert.equal(accountDisplayName('pas-un-email'),'Compte connecté');
+});
+
+test('un compte connecté privilégie uniquement les profils Cloud même si la lecture échoue',()=>{
+ const html=renderSuiteProfiles(viewContext({account:{signedIn:true,loading:false,error:'Quota temporaire',email:'Compte connecté'}}));
+ assert(html.includes('Quota temporaire'));
+ assert(html.includes('Mon compte Kovelyx Cloud'));
+ assert(!html.includes('Utiliser un autre compte'));
+ assert(!html.includes('aria-label="Profils locaux"'));
+ assert(html.includes('data-suite-action="show-local"'));
+});
+test('le logo Nuvio officiel est embarqué localement sans chargement distant',()=>{
+ const png=readFileSync(new URL('../assets/nuvio-logo.png',import.meta.url));
+ const sha=createHash('sha1').update('blob '+png.length+'\0').update(png).digest('hex');
+ assert.equal(sha,'782b0961276eea2ce287cfd322e5e9d721a25607');
+ assert.match(readFileSync(new URL('../destination-picker.js',import.meta.url),'utf8'),/src="assets\/nuvio-logo\.png"/);
 });

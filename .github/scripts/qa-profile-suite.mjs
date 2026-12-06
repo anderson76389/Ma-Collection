@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
+import {readFile} from 'node:fs/promises';
 
 const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
 const page=await browser.newPage({viewport:{width:1800,height:900},acceptDownloads:true});
@@ -152,6 +153,72 @@ try{
    assert.equal(await old.locator('[data-tab="modifications"]').getAttribute('aria-selected'),'true');
    assert.equal(await page.evaluate(()=>JSON.stringify(window.collectionData)),initial);
    await old.locator('[data-action="close"]').click();
+ });
+ await run('connexion depuis le sélecteur : retour automatique, vrais endpoints et avatars privés',async()=>{
+   const testPage=await browser.newPage({viewport:{width:1440,height:900}});
+   const origin='http://127.0.0.1:8877/',host='https://qa-profiles.example.org';
+   const id='123e4567-e89b-42d3-a456-426614174000';
+   const ids=[id,'123e4567-e89b-42d3-a456-426614174001','123e4567-e89b-42d3-a456-426614174002'];
+   const versions=['a'.repeat(64),'b'.repeat(64),'c'.repeat(64)];
+   const token='qa-profile-auth-token-123456789';
+   const user={id:'qa-owner',email:'qa@example.org'};
+   const png=await readFile(new URL('../../assets/nuvio-logo.png',import.meta.url));
+   const calls=[];
+   try{
+     await testPage.route('**/*',async route=>{
+       const req=route.request(),url=new URL(req.url());
+       if(url.origin===new URL(origin).origin)return route.continue();
+       if(url.origin!==host)return route.abort();
+       const headers={'access-control-allow-origin':new URL(origin).origin,
+         'access-control-allow-headers':'content-type, authorization',
+         'access-control-allow-methods':'GET, POST, OPTIONS',
+         'access-control-expose-headers':'set-auth-token'};
+       if(req.method()==='OPTIONS')return route.fulfill({status:204,headers});
+       calls.push({path:url.pathname,query:url.search,method:req.method(),authorization:req.headers().authorization});
+       const json=body=>route.fulfill({status:200,headers,contentType:'application/json',body:JSON.stringify(body)});
+       if(url.pathname==='/api/auth/sign-in/email')return json({user,token});
+       if(req.headers().authorization!=='Bearer '+token)return route.fulfill({status:401,headers});
+       if(url.pathname==='/v1/me')return json(user);
+       if(url.pathname==='/v1/profiles')return json({profiles:ids.map((id,i)=>({
+         id,displayName:'Profil Cloud '+(i+1),avatarPath:versions[i]
+       }))});
+       if(url.pathname==='/v1/profile-media'){
+         const i=ids.indexOf(url.searchParams.get('profileId'));
+         if(i<0||url.searchParams.get('kind')!=='avatar'||url.searchParams.get('version')!==versions[i])return route.fulfill({status:404,headers});
+         return route.fulfill({status:200,headers,contentType:'image/png',body:png});
+       }
+       if(url.pathname==='/v1/sync'&&url.searchParams.get('profileId')===ids[1])return json({items:[],nextOffset:null});
+       return route.abort();
+     });
+     await testPage.goto(origin,{waitUntil:'domcontentloaded'});
+     await testPage.waitForFunction(()=>window.MaCollectionProfileSuite?.open&&window.MaCollectionAccountUi?.openModal&&window.collectionData?.length>10);
+     await testPage.evaluate(host=>{window.MaCollectionBackendConfig.save(host);window.MaCollectionProfileSuite.open('profiles');},host);
+     const suite=testPage.locator('#mc-profile-suite');
+     await suite.locator('[data-suite-action="open-account"]').click();
+     await testPage.locator('#account-overlay.open').waitFor();
+     // Annulation : le même sélecteur réapparaît.
+     await testPage.locator('#account-close').click();
+     await suite.waitFor({state:'visible'});
+     await suite.locator('[data-suite-action="open-account"]').click();
+     await testPage.locator('#account-cloud-email').fill(user.email);
+     await testPage.locator('#account-cloud-password').fill('motdepasse-de-test-123');
+     await testPage.locator('#account-cloud-login').click();
+     await suite.waitFor({state:'visible'});
+     await testPage.waitForFunction(()=>[...document.querySelectorAll('[data-suite-cloud-select] img')].length===3 &&
+       [...document.querySelectorAll('[data-suite-cloud-select] img')].every(img=>img.naturalWidth>0));
+     assert.equal(await suite.locator('[data-suite-cloud-select]').count(),3);
+     assert.equal(await suite.locator('[aria-label="Profils locaux"]').count(),0);
+     assert.equal(calls.filter(x=>x.path==='/v1/profiles').length,1);
+     assert.equal(calls.filter(x=>x.path==='/v1/profile-media').length,3);
+     assert.equal(calls.filter(x=>x.path==='/v1/me').length,1);
+     assert.equal(calls.filter(x=>x.path==='/v1/sync').length,0);
+     assert(calls.filter(x=>x.path.startsWith('/v1/')).every(x=>x.authorization==='Bearer '+token));
+     await suite.locator('[data-suite-cloud-select="'+ids[1]+'"]').click();
+     await suite.locator('.mcps-dashboard').waitFor();
+     assert((await suite.locator('.mcps-profile-title').innerText()).includes('Profil Cloud 2'));
+     assert.equal(calls.filter(x=>x.path==='/v1/sync').length,1);
+     assert(calls.filter(x=>x.method==='POST').every(x=>x.path==='/api/auth/sign-in/email'));
+   }finally{await testPage.close();}
  });
  await run('sélecteur fidèle : 3 profils de compte, mesures et ouverture réelle en brouillon',async()=>{
    await page.setViewportSize({width:1780,height:900});
