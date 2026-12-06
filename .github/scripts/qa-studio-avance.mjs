@@ -274,7 +274,7 @@ await test('affiches, sources, format et titre personnalisables',async()=>{
   const alt=await page.evaluate(()=>{
     const current=window.collectionData[0]?.folders[0]?.coverImageUrl;
     return window.collectionData.flatMap(c=>c.folders||[]).map(f=>f.coverImageUrl)
-      .find(u=>u&&u!==current&&u.startsWith('https://ma-art.mailpromahe.workers.dev/'));
+      .find(u=>u&&u!==current&&u.startsWith('https://ma-art-images-static.mailpromahe.workers.dev/'));
   });
   assert(alt,'Une deuxième image hébergée sur Ma-Art doit exister');
   page.once('dialog',dialog=>dialog.accept(alt));
@@ -554,9 +554,11 @@ await test('packs FR : modèle, import local, aperçu et application sans mutati
         schema:1,language:'fr',name:'Ma galerie française',
         styles:[{id:'fr-test',label:'Style français'}],
         entries:[{sectionId:String(section.id),folderId:String(folder.id),style:'fr-test',
-          coverImageUrl:'https://ma-art.mailpromahe.workers.dev/media/mon-affiche-fr.png'}]
+          coverImageUrl:window.collectionData.flatMap(c=>c.folders||[]).map(f=>f.coverImageUrl)
+            .find(u=>u&&u!==folder.coverImageUrl&&u.startsWith('https://ma-art-images-static.mailpromahe.workers.dev/'))}]
       };
     });
+    assert(pack.entries[0].coverImageUrl,'Une affiche archivée sur le CDN statique doit exister');
     await french.locator('[data-fr-file]').setInputFiles({
       name:'pack-fr.json',mimeType:'application/json',
       buffer:Buffer.from(JSON.stringify(pack),'utf8')
