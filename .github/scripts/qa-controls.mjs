@@ -668,6 +668,63 @@ try {
     assert.equal(await page.locator("#mc-kovelyx-cloud-bttr-source").inputValue(),"IM");
     assert.equal(await page.locator("#mc-kovelyx-cloud-bttr-lang").inputValue(),"en");
     assert(!((await page.locator("#mc-kovelyx-cloud").innerText()).includes("qa-kovelyx-tmdb")));
+    // Connexion simulée : aucune clé ou session réelle, aucune publication.
+    const host="https://qa-resume.example.org";
+    const user={id:"qa-resume-user",email:"resume@example.org"};
+    const profile="11111111-1111-4111-8111-111111111111";
+    await page.evaluate(host=>{
+      window.MaCollectionAccount.signOutCloud();
+      window.MaCollectionBackendConfig.save(host);
+    },host);
+    let authCalls=0, profileCalls=0;
+    await page.route(host+"/**",async route=>{
+      const req=route.request(), path=new URL(req.url()).pathname;
+      const headers={"access-control-allow-origin":new URL(origin).origin,
+        "access-control-allow-headers":"content-type, authorization",
+        "access-control-allow-methods":"GET, POST, OPTIONS",
+        "access-control-expose-headers":"set-auth-token"};
+      if(req.method()==="OPTIONS")return route.fulfill({status:204,headers});
+      if(path==="/api/auth/sign-in/email") {
+        authCalls++;
+        return route.fulfill({status:200,headers,contentType:"application/json",
+          body:JSON.stringify({user,token:"qa-resume-token-1234567890"})});
+      }
+      if(path==="/v1/me")return route.fulfill({status:200,headers,contentType:"application/json",body:JSON.stringify(user)});
+      if(path==="/v1/profiles"){
+        profileCalls++;
+        return route.fulfill({status:200,headers,contentType:"application/json",
+          body:JSON.stringify({profiles:[{id:profile,displayName:"Profil test"}]})});
+      }
+      return route.abort();
+    });
+    try {
+      await page.locator("#mc-kovelyx-cloud-mode").selectOption("replace");
+      await page.locator("#mc-kovelyx-cloud-login").click();
+      await page.locator("#account-overlay.open").waitFor();
+      await page.locator("#account-close").click();
+      await page.locator("#mc-kovelyx-cloud").waitFor({state:"visible"});
+      assert.equal(await page.locator("#mc-kovelyx-cloud-mode").inputValue(),"replace");
+      assert.equal(await page.locator("#mc-kovelyx-cloud-bttr-source").inputValue(),"IM");
+      await page.locator("#mc-kovelyx-cloud-login").click();
+      await page.locator("#account-cloud-email").fill(user.email);
+      await page.locator("#account-cloud-password").fill("motdepasse-de-test-123");
+      await page.locator("#account-cloud-login").click();
+      await page.waitForFunction(()=>!document.querySelector("#mc-kovelyx-cloud").hidden &&
+        document.querySelector("#mc-kovelyx-cloud-profile").value==="11111111-1111-4111-8111-111111111111");
+      assert.equal(await page.locator("#account-overlay").getAttribute("aria-hidden"),"true");
+      assert.equal(await page.locator("#account-cloud-password").inputValue(),"");
+      assert.equal(await page.locator("#mc-kovelyx-cloud-mode").inputValue(),"replace");
+      assert.equal(await page.locator("#mc-kovelyx-cloud-poster-provider").inputValue(),"bttr");
+      assert.equal(await page.locator("#mc-kovelyx-cloud-bttr-lang").inputValue(),"en");
+      assert.equal(authCalls,1);
+      assert.equal(profileCalls,1);
+    } finally {
+      await page.evaluate(()=>{
+        window.MaCollectionAccount.signOutCloud();
+        window.MaCollectionBackendConfig.clear();
+      });
+      await page.unroute(host+"/**");
+    }
     await page.locator("#mc-kovelyx-cloud-cancel").click();
     await page.evaluate(()=>{isPreviewActive=false;isGuideActive=false;switchCategory(0);});
     await page.locator("#btn-export-kovelyx").click();

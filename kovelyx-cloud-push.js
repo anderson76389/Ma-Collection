@@ -51,8 +51,8 @@
     '<label><input type="checkbox" id="mc-kovelyx-cloud-bttr-age"> Classification d’âge</label>',
     '</div>',
     '<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">',
-    '<img id="mc-kovelyx-cloud-bttr-preview" alt="Aperçu Bttr Posters" style="height:134px;width:90px;object-fit:cover;border-radius:8px">',
-    '<span id="mc-kovelyx-cloud-bttr-preview-status" style="font-size:.85rem">Aperçu avant publication</span></div>',
+    '<img id="mc-kovelyx-cloud-bttr-preview" alt="Aperçu Better Posters" referrerpolicy="no-referrer" style="height:150px;width:100px;object-fit:cover;border-radius:10px;background:var(--bg-secondary,#24232f)">',
+    '<div style="flex:1;min-width:150px"><p id="mc-kovelyx-cloud-bttr-preview-status" role="status" aria-live="polite" style="font-size:.85rem">Aperçu avant publication</p><button type="button" class="quick-push-btn-secondary" id="mc-kovelyx-cloud-bttr-retry">Essayer un autre film</button></div></div>',
     '</div>',
     '<p id="mc-kovelyx-cloud-sources" style="font-size:.86rem;line-height:1.5"></p>',
     '<p>Les sources TMDB demandent une clé TMDB fonctionnelle sur chaque appareil si aucune clé intégrée ne fonctionne. Les listes Trakt demandent leur accès, et les extensions doivent être installées sur chaque appareil utilisé. Aucune clé privée n’est envoyée.</p>',
@@ -135,6 +135,35 @@
     updatePosterPreview();
     return true;
   }
+  // Un seul aperçu par combinaison : ni proxy Cloudflare, ni requêtes répétées
+  // quand on retrouve la même image après connexion. Le second film est demandé
+  // uniquement par l'utilisateur, ce qui distingue un titre indisponible d'une panne.
+  const PREVIEW_FILMS = Object.freeze(["tt0137523","tt1375666"]);
+  const PREVIEW_NAMES = Object.freeze(["Fight Club","Inception"]);
+  function showBttrPreview(image, caption, pattern, retry = false) {
+    if (!image || !caption) return;
+    const previous = image.dataset.bttrSample === "1" ? 1 : 0;
+    const sample = retry ? 1 - previous : previous;
+    image.dataset.bttrSample = String(sample);
+    const url = pattern.replace("{imdb_id}", PREVIEW_FILMS[sample]);
+    image.alt = "Aperçu Better Posters — " + PREVIEW_NAMES[sample];
+    if (image.src === url) {
+      if (image.complete) caption.textContent = image.naturalWidth > 0
+        ? "Aperçu Better Posters reçu."
+        : "Aperçu indisponible. Essayez un autre film ; les réglages sont conservés.";
+      return;
+    }
+    caption.textContent = "Chargement de l’aperçu : " + PREVIEW_NAMES[sample] + "…";
+    image.src = url;
+  }
+  function bindBttrPreview(image, caption, retryButton, getPattern) {
+    if (!image || !caption) return;
+    image.addEventListener("load", () => { caption.textContent = "Aperçu Better Posters reçu."; });
+    image.addEventListener("error", () => {
+      caption.textContent = "Aperçu indisponible. Essayez un autre film ; les réglages sont conservés.";
+    });
+    retryButton?.addEventListener("click", () => showBttrPreview(image, caption, getPattern(), true));
+  }
   function updatePosterPreview() {
     const chosen = $("mc-kovelyx-cloud-poster-provider")?.value === "bttr";
     const panel = $("mc-kovelyx-cloud-bttr");
@@ -142,8 +171,7 @@
     if (!chosen) return;
     const image = $("mc-kovelyx-cloud-bttr-preview");
     const caption = $("mc-kovelyx-cloud-bttr-preview-status");
-    if (image) image.src = bttrPattern(selectedPoster()).replace("{imdb_id}", "tt0137523");
-    if (caption) caption.textContent = "Chargement de l’aperçu Better Posters…";
+    showBttrPreview(image, caption, bttrPattern(selectedPoster()));
   }
 
   function sourceSummary(data) {
@@ -432,6 +460,7 @@
       const result = await cloud("/v1/profiles");
       profiles = (result.profiles || []).filter(row => uuid(row.id));
       const list = $("mc-kovelyx-cloud-profile");
+      const previous = list.value;
       list.replaceChildren();
       for (const row of profiles) {
         const option = document.createElement("option");
@@ -439,6 +468,7 @@
         option.textContent = row.displayName || "Profil Kovelyx";
         list.appendChild(option);
       }
+      if (profiles.some(row => row.id === previous)) list.value = previous;
       const s = account().status();
       $("mc-kovelyx-cloud-account").textContent = "Compte connecté : " + (s.cloudEmail || "Kovelyx");
       status(profiles.length ? "Choisissez le profil à synchroniser." : "Aucun profil. Créez-le dans Kovelyx, puis actualisez.");
@@ -458,6 +488,10 @@
       "Connectez-vous au compte Kovelyx Cloudflare utilisé sur vos appareils.";
     status(signed ? "Chargement des profils…" : "Cliquez sur « Compte Kovelyx » pour vous connecter.");
     if (signed) await loadProfiles();
+    else {
+      profiles = [];
+      $("mc-kovelyx-cloud-profile").replaceChildren();
+    }
     updatePosterPreview();
     const info = $("mc-kovelyx-cloud-sources");
     if (info) {
@@ -472,7 +506,7 @@
           ". Seules les définitions sont synchronisées ; les films et séries doivent être chargés par ces fournisseurs sur chaque appareil.";
       } catch (_) { info.textContent = "Le contrôle des sources sera effectué à la publication."; }
     }
-    $("mc-kovelyx-cloud-send").focus();
+    if (!view.hidden) $(signed && profiles.length ? "mc-kovelyx-cloud-profile" : "mc-kovelyx-cloud-login").focus();
   }
 
   async function publish() {
@@ -567,18 +601,19 @@
   for (const field of ["source","lang","genre","rating","quality","age"]) {
     $("mc-kovelyx-cloud-bttr-" + field)?.addEventListener("change", updatePosterPreview);
   }
-  $("mc-kovelyx-cloud-bttr-preview")?.addEventListener("load", () => {
-    const caption = $("mc-kovelyx-cloud-bttr-preview-status");
-    if (caption) caption.textContent = "Aperçu Better Posters reçu.";
-  });
-  $("mc-kovelyx-cloud-bttr-preview")?.addEventListener("error", () => {
-    const caption = $("mc-kovelyx-cloud-bttr-preview-status");
-    if (caption) caption.textContent = "Aperçu indisponible : vérifiez le fournisseur. La publication reste possible.";
-  });
+  bindBttrPreview($("mc-kovelyx-cloud-bttr-preview"), $("mc-kovelyx-cloud-bttr-preview-status"),
+    $("mc-kovelyx-cloud-bttr-retry"), () => bttrPattern(selectedPoster()));
   $("mc-kovelyx-cloud-login").addEventListener("click", () => {
     if (busy) return;
+    const accountUi = window.MaCollectionAccountUi;
+    if (!accountUi?.openModal) return status("Le dialogue de connexion est indisponible.", true);
+    // Garder les sélections et l'état du formulaire en mémoire ; ne pas relancer
+    // l'assistant, même si la connexion est annulée ou le mot de passe refusé.
     view.hidden = true;
-    window.MaCollectionAccountUi?.openModal("cloud");
+    if (accountUi.openModal("cloud", {onClose: () => open()}) === false) {
+      view.hidden = false;
+      status("Le dialogue de connexion est indisponible.", true);
+    }
   });
   $("mc-kovelyx-cloud-reload").addEventListener("click", () => { clearComparison(); return loadProfiles(); });
   $("mc-kovelyx-cloud-backup")?.addEventListener("click", backupProfile);
@@ -589,5 +624,5 @@
   $("mc-kovelyx-cloud-send").addEventListener("click", publish);
   view.addEventListener("click", event => { if (event.target === view) close(); });
   document.addEventListener("keydown", event => { if (event.key === "Escape" && !view.hidden) close(); });
-  window.MaCollectionCloudPush = Object.freeze({ open, publish, configurePoster, split, mergeCollections, validateContent, bttrPattern, sourceSummary, compareCollections, compareProfile, readProfile, writeProfile, backupProfile });
+  window.MaCollectionCloudPush = Object.freeze({ open, publish, configurePoster, split, mergeCollections, validateContent, bttrPattern, showBttrPreview, bindBttrPreview, sourceSummary, compareCollections, compareProfile, readProfile, writeProfile, backupProfile });
 })();

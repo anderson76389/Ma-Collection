@@ -10533,3 +10533,31 @@ body:has(#preview-detail) #account-chrome,
 }
 .genre-caption strong { font: 800 clamp(.76rem,1.5vw,1.3rem)/1.05 Inter,sans-serif; }
 .genre-caption small { font: 600 clamp(.5rem,.68vw,.65rem)/1.2 Inter,sans-serif; letter-spacing: .035em; }
+
+/* Focus des formulaires : anneau unique et doux, sans double contour.
+   Les thèmes à contraste élevé gardent leur indicateur de navigation d'origine. */
+html:not([data-theme="high-contrast"]) :is(#account-overlay,#mc-import-studio,#mc-kovelyx-cloud) :is(input:not([type="checkbox"]):not([type="radio"]),select,textarea):focus {
+  outline: none;
+  border-color: #b69af7;
+  border-radius: 10px;
+  box-shadow: 0 0 0 3px rgba(167,139,250,.20);
+  transition: border-color .16s ease, box-shadow .16s ease;
+}
+html:not([data-theme="high-contrast"]) :is(#account-overlay,#mc-import-studio,#mc-kovelyx-cloud) :is(button,a,input[type="checkbox"],input[type="radio"]):focus-visible {
+  outline: 2px solid #b69af7;
+  outline-offset: 2px;
+  border-radius: 9px;
+  box-shadow: none;
+}
+#account-overlay .account-panel .account-input {
+  box-sizing: border-box;
+  min-height: 44px;
+}
+#account-overlay .account-panel {
+  overscroll-behavior: contain;
+}
+@media (prefers-reduced-motion: reduce) {
+  html:not([data-theme="high-contrast"]) :is(#account-overlay,#mc-import-studio,#mc-kovelyx-cloud) :is(input,select,textarea):focus {
+    transition: none;
+  }
+}

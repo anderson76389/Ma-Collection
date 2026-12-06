@@ -105,9 +105,13 @@
     if (err) { err.hidden = true; err.textContent = ''; }
   }
 
-  function openModal(view) {
+  let modalReturn = null;
+  let authBusy = false;
+
+  function openModal(view, options = {}) {
     const ov = $('account-overlay');
-    if (!ov) return;
+    if (!ov) return false;
+    modalReturn = typeof options.onClose === 'function' ? options.onClose : null;
     setMenuOpen(false);
     const moreToggle = $('title-more-toggle');
     const morePanel = $('title-more-panel');
@@ -124,15 +128,23 @@
     showView(next);
     if (next === 'keys') fillKeysForm();
     if (next === 'cloud') refreshCloudForm();
+    if (modalReturn && next === 'cloud') {
+      ($('account-cloud-email')?.disabled ? $('account-close') : $('account-cloud-email'))?.focus({preventScroll:true});
+    }
+    return true;
   }
 
   function closeModal() {
     const ov = $('account-overlay');
-    if (ov) {
-      ov.classList.remove('open');
-      ov.setAttribute('aria-hidden', 'true');
-    }
+    if (!ov || !ov.classList.contains('open')) return;
+    const resume = modalReturn;
+    modalReturn = null;
+    ov.classList.remove('open');
+    ov.setAttribute('aria-hidden', 'true');
+    if ($('account-cloud-password')) $('account-cloud-password').value = '';
     refreshChrome();
+    // Reprendre uniquement le parcours qui avait explicitement ouvert ce dialogue.
+    if (resume) return resume({signedIn:!!st().cloudSignedIn});
   }
 
   function showError(msg) {
@@ -181,7 +193,7 @@
   function setAuthButtonsBusy(busy) {
     for (const id of ['account-cloud-signup','account-cloud-login','account-cloud-server-save']) {
       const el = $(id);
-      if (el) el.disabled = busy;
+      if (el) el.disabled = busy || (id !== 'account-cloud-server-save' && (!st().cloudConfigured || st().cloudSignedIn));
     }
   }
   async function configureCloud() {
@@ -198,6 +210,9 @@
     }
   }
   async function runCloudAuth(action) {
+    if (authBusy) return;
+    const continuation = modalReturn;
+    let resumeAfterAuth = false;
     const account = window.MaCollectionAccount;
     const email = ($('account-cloud-email')?.value || "").trim();
     const passwordField = $('account-cloud-password');
@@ -205,6 +220,7 @@
     if (!account?.cloudConfigured()) return cloudStatus("Configurez d'abord le serveur Kovelyx.",true);
     if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return cloudStatus("Renseignez une adresse e-mail valide.",true);
     if (!pass || (action === "signup" && pass.length < 12)) return cloudStatus("Pour l'inscription, choisissez au moins douze caractères.",true);
+    authBusy = true;
     setAuthButtonsBusy(true);
     cloudStatus(action === "signup" ? "Inscription en cours…" : "Connexion en cours…");
     try {
@@ -217,12 +233,15 @@
         ? result.message
         : "Connecté ! Retrouvez ce compte dans Kovelyx PC en utilisant le même serveur et les mêmes identifiants.");
       toast(action === "signup" ? "Inscription envoyée." : "Compte Kovelyx connecté.");
+      resumeAfterAuth = action === 'login' && !!continuation && continuation === modalReturn && !!st().cloudSignedIn;
     } catch (e) {
       if (passwordField) passwordField.value = "";
       cloudStatus("Opération impossible : " + (e.message || "serveur indisponible"),true);
     } finally {
+      authBusy = false;
       setAuthButtonsBusy(false);
       refreshChrome();
+      if (resumeAfterAuth && continuation === modalReturn) closeModal();
     }
   }
   function fillKeysForm() {
@@ -436,9 +455,13 @@
       if (e.key === 'Escape') {
         setMenuOpen(false);
         const ov = $('account-overlay');
-        if (ov && ov.classList.contains('open')) closeModal();
+        if (ov && ov.classList.contains('open')) {
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          closeModal();
+        }
       }
-    });
+    }, true);
 
     document.querySelectorAll('[data-account-action]').forEach((el) => {
       el.addEventListener('click', (e) => {
@@ -467,6 +490,14 @@
     });
     $('account-cloud-signup')?.addEventListener('click', () => runCloudAuth('signup'));
     $('account-cloud-login')?.addEventListener('click', () => runCloudAuth('login'));
+    for (const id of ['account-cloud-email','account-cloud-password']) {
+      $(id)?.addEventListener('keydown', e => {
+        if (e.key === 'Enter' && !$('account-cloud-login')?.disabled) {
+          e.preventDefault();
+          runCloudAuth('login');
+        }
+      });
+    }
     $('account-cloud-logout')?.addEventListener('click', async () => {
       await window.MaCollectionAccount.cloudLogout();
       refreshCloudForm();

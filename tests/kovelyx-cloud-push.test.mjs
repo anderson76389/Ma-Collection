@@ -36,7 +36,7 @@ function harness({ready=true, cloudError=null, readbackCorrupt=false, readbackUn
     "mc-kovelyx-cloud-bttr-source","mc-kovelyx-cloud-bttr-lang",
     "mc-kovelyx-cloud-bttr-genre","mc-kovelyx-cloud-bttr-rating",
     "mc-kovelyx-cloud-bttr-quality","mc-kovelyx-cloud-bttr-age",
-    "mc-kovelyx-cloud-bttr-preview","mc-kovelyx-cloud-bttr-preview-status",
+    "mc-kovelyx-cloud-bttr-preview","mc-kovelyx-cloud-bttr-preview-status","mc-kovelyx-cloud-bttr-retry",
     "mc-kovelyx-cloud-backup", "mc-kovelyx-cloud-compare", "mc-kovelyx-cloud-comparison",
     "mc-kovelyx-cloud-sources", "mc-kovelyx-cloud-launch"
   ];
@@ -459,4 +459,52 @@ test("profil vide : la comparaison fonctionne et la sauvegarde n'invente aucun f
   assert.equal((await h.api.compareProfile()).addedCategories,1);
   await h.api.backupProfile();assert.equal(h.downloads.length,0);
   assert.match(h.elements.get("mc-kovelyx-cloud-status").textContent,/aucune collection/);
+});
+
+
+test("reprise de la configuration Cloud après annulation puis connexion",async()=>{
+  const h=harness();
+  const el=id=>h.elements.get("mc-kovelyx-cloud-"+id);
+  let signed=false, resume;
+  h.window.MaCollectionAccount.status=()=>({cloudSignedIn:signed,cloudEmail:signed?"test@example.test":null});
+  h.window.MaCollectionAccountUi={openModal:(name,options)=>{assert.equal(name,"cloud");resume=options.onClose;return true;}};
+  h.api.configurePoster({posterProvider:"bttr",bttrGenre:false,bttrQuality:true,bttrSource:"IM",bttrLanguage:"en"});
+  await h.api.open();
+  el("mode").value="replace";
+  el("login").listeners.click();
+  assert.equal(h.view.hidden,true);
+  await resume({signedIn:false});
+  assert.equal(h.view.hidden,false);
+  assert.equal(h.calls.filter(x=>x.path==="/v1/profiles").length,0);
+  el("login").listeners.click();
+  signed=true;
+  await resume({signedIn:true});
+  assert.equal(h.view.hidden,false);
+  assert.equal(el("profile").value,h.profile);
+  assert.equal(el("mode").value,"replace");
+  assert.equal(el("poster-provider").value,"bttr");
+  assert.equal(el("bttr-genre").checked,false);
+  assert.equal(el("bttr-quality").checked,true);
+  assert.equal(el("bttr-source").value,"IM");
+  assert.equal(el("bttr-lang").value,"en");
+  assert.equal(h.calls.filter(x=>x.path==="/v1/profiles").length,1);
+  assert.equal(h.published.length,0);
+});
+
+test("l’aperçu Bttr garde le même motif, annonce le cache et peut essayer un autre film",()=>{
+  const h=harness(), image=h.elements.get("mc-kovelyx-cloud-bttr-preview");
+  const caption=h.elements.get("mc-kovelyx-cloud-bttr-preview-status");
+  h.api.configurePoster({posterProvider:"bttr",bttrLanguage:"fr",bttrSource:"IM"});
+  assert.match(image.src,/tt0137523\.jpg\?lang=fr&rs=IM$/);
+  image.complete=true; image.naturalWidth=500;
+  h.api.showBttrPreview(image,caption,h.api.bttrPattern({source:"IM",language:"fr"}));
+  assert.match(caption.textContent,/reçu/);
+  image.listeners.error();
+  assert.match(caption.textContent,/indisponible/);
+  h.elements.get("mc-kovelyx-cloud-bttr-retry").listeners.click();
+  assert.match(image.src,/tt1375666\.jpg\?lang=fr&rs=IM$/);
+  assert.match(caption.textContent,/Chargement.*Inception/);
+  image.listeners.load();
+  assert.match(caption.textContent,/reçu/);
+  assert.equal(h.calls.length,0);
 });
