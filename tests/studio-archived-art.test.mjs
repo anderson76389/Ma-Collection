@@ -78,3 +78,9 @@ test('une affiche française garde le GIF existant si son animation est indispon
  applyArtPack(folder,fixed);
  assert.equal(folder.focusGifEnabled,false);
 });
+
+test("le format GIFV historique Ma-Art est un GIF et non une vidéo",async()=>{
+ const {isMotionVideo}=await import('../studio-archived-art.mjs');
+ assert.equal(isMotionVideo('media/64.media.tumblr.com/d599011a75789ff2cdf903ff.gifv'),false);
+ assert.equal(isMotionVideo('media/archive.example/0123456789abcdef01234567.mp4'),true);
+});

@@ -15,56 +15,96 @@
   view.setAttribute("aria-modal", "true");
   view.setAttribute("aria-labelledby", "mc-kovelyx-cloud-title");
   view.innerHTML = [
-    '<div class="quick-push-panel" style="max-width:540px;max-height:92vh;overflow:auto;text-align:left">',
-    '<h2 id="mc-kovelyx-cloud-title">Synchroniser avec Kovelyx</h2>',
-    '<p>Publiez vos catalogues sur le profil de votre choix. Vous pourrez ensuite ouvrir Kovelyx sur ce téléphone, cette tablette ou cet ordinateur.</p>',
-    '<p id="mc-kovelyx-cloud-account"></p>',
+    '<div class="quick-push-panel mc-cloud-panel">',
+    '<header class="mc-cloud-head"><img src="assets/kovelyx-logo.svg" alt="" width="44" height="44"><div><h2 id="mc-kovelyx-cloud-title">Kovelyx Cloud</h2><p>Synchroniser mes catalogues</p></div></header>',
+    '<div class="mc-cloud-body">',
+    '<section class="mc-cloud-card"><h3>1. Compte et profil</h3>',
+    '<p id="mc-kovelyx-cloud-account" class="mc-cloud-account"></p>',
     '<div class="quick-push-actions"><button type="button" class="quick-push-btn-secondary" id="mc-kovelyx-cloud-login">Compte Kovelyx</button>',
     '<button type="button" class="quick-push-btn-secondary" id="mc-kovelyx-cloud-reload">Charger les profils</button></div>',
     '<label for="mc-kovelyx-cloud-profile">Profil de destination</label>',
     '<select id="mc-kovelyx-cloud-profile" style="width:100%;padding:12px;margin:7px 0 14px;background:#191628;color:white;border-radius:9px;border:1px solid #8b5cf6"></select>',
     '<div class="quick-push-actions"><button type="button" class="quick-push-btn-secondary" id="mc-kovelyx-cloud-backup">Sauvegarder ce profil (.json)</button>',
     '<button type="button" class="quick-push-btn-secondary" id="mc-kovelyx-cloud-compare">Comparer avant publication</button></div>',
-    '<p id="mc-kovelyx-cloud-comparison" role="status" aria-live="polite"></p>',
+    '<p id="mc-kovelyx-cloud-comparison" role="status" aria-live="polite"></p></section>',
+    '<section class="mc-cloud-card"><h3>2. Collections et langue</h3>',
     '<label for="mc-kovelyx-cloud-mode">Comment publier ?</label>',
     '<select id="mc-kovelyx-cloud-mode" style="width:100%;padding:12px;margin:7px 0 14px;background:#191628;color:white;border-radius:9px;border:1px solid #8b5cf6">',
     '<option value="merge">Fusionner : conserver les catégories/dossiers existants</option>',
     '<option value="replace">Remplacer les collections du profil (après confirmation)</option>',
     '</select>',
+    '<label for="mc-kovelyx-cloud-language">Langue des métadonnées TMDB</label>',
+    '<select id="mc-kovelyx-cloud-language"><option value="fr">Français</option><option value="en">Anglais</option><option value="keep">Conserver le réglage du profil</option></select>',
+    '<p class="mc-cloud-muted">Les titres de collections exportés restent en français.</p></section>',
+    '<section class="mc-cloud-card"><h3>3. Affiches personnalisées</h3>',
     '<label for="mc-kovelyx-cloud-poster-provider">Affiches sur ce profil</label>',
     '<select id="mc-kovelyx-cloud-poster-provider" style="width:100%;padding:12px;margin:7px 0 14px;background:#191628;color:white;border-radius:9px;border:1px solid #8b5cf6">',
     '<option value="keep">Conserver les affiches et réglages existants</option>',
     '<option value="bttr">Activer Bttr Posters pour ce profil</option>',
     '</select>',
-    '<div id="mc-kovelyx-cloud-bttr" hidden style="padding:12px;margin:0 0 14px;border:1px solid #8b5cf680;border-radius:10px">',
-    '<p>Personnalisez Bttr Posters avant de publier. Ces options utilisent le réglage d’affiches déjà synchronisé par Kovelyx.</p>',
-    '<label for="mc-kovelyx-cloud-bttr-source">Source des notes</label>',
+    '<div id="mc-kovelyx-cloud-bttr" hidden class="mc-cloud-bttr">',
+    '<p class="mc-cloud-muted">Choisissez les notes et les visuels des œuvres. Les affiches et animations des dossiers sont conservées.</p>',
+    '<div class="mc-cloud-bttr-grid">',
+    '<div><label for="mc-kovelyx-cloud-bttr-source">Source des notes</label>',
     '<select id="mc-kovelyx-cloud-bttr-source" style="width:100%;padding:10px;margin:7px 0 10px;background:#191628;color:white;border:1px solid #8b5cf6;border-radius:8px">',
-    '<option value="Average">Moyenne</option><option value="TM">TMDB</option><option value="IM">IMDb</option><option value="RT">Rotten Tomatoes</option><option value="TR">Trakt</option></select>',
-    '<label for="mc-kovelyx-cloud-bttr-lang">Langue des affiches</label>',
+    '<option value="Average">Moyenne</option><option value="TM">TMDB</option><option value="IM">IMDb</option><option value="RT">Rotten Tomatoes</option><option value="TR">Trakt</option></select></div>',
+    '<div><label for="mc-kovelyx-cloud-bttr-lang">Langue des affiches</label>',
     '<select id="mc-kovelyx-cloud-bttr-lang" style="width:100%;padding:10px;margin:7px 0 10px;background:#191628;color:white;border:1px solid #8b5cf6;border-radius:8px">',
-    '<option value="fr">Français</option><option value="en">Anglais</option><option value="es">Espagnol</option><option value="de">Allemand</option></select>',
-    '<div style="display:flex;flex-wrap:wrap;gap:9px 15px;margin:9px 0">',
+    '<option value="fr">Français</option><option value="en">Anglais</option><option value="es">Espagnol</option><option value="de">Allemand</option></select></div></div>',
+    '<div class="mc-cloud-toggles">',
     '<label><input type="checkbox" id="mc-kovelyx-cloud-bttr-genre" checked> Genres</label>',
     '<label><input type="checkbox" id="mc-kovelyx-cloud-bttr-rating" checked> Notes</label>',
     '<label><input type="checkbox" id="mc-kovelyx-cloud-bttr-quality"> Qualité</label>',
     '<label><input type="checkbox" id="mc-kovelyx-cloud-bttr-age"> Classification d’âge</label>',
     '</div>',
-    '<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">',
+    '<div class="mc-cloud-preview">',
     '<img id="mc-kovelyx-cloud-bttr-preview" alt="Aperçu Better Posters" referrerpolicy="no-referrer" style="height:150px;width:100px;object-fit:cover;border-radius:10px;background:var(--bg-secondary,#24232f)">',
     '<div style="flex:1;min-width:150px"><p id="mc-kovelyx-cloud-bttr-preview-status" role="status" aria-live="polite" style="font-size:.85rem">Aperçu avant publication</p><button type="button" class="quick-push-btn-secondary" id="mc-kovelyx-cloud-bttr-retry">Essayer un autre film</button></div></div>',
     '</div>',
-    '<p id="mc-kovelyx-cloud-sources" style="font-size:.86rem;line-height:1.5"></p>',
-    '<p>Les sources TMDB demandent une clé TMDB fonctionnelle sur chaque appareil si aucune clé intégrée ne fonctionne. Les listes Trakt demandent leur accès, et les extensions doivent être installées sur chaque appareil utilisé. Aucune clé privée n’est envoyée.</p>',
+    '</section><section class="mc-cloud-card mc-cloud-summary"><h3>4. Récapitulatif</h3>',
+    '<p id="mc-kovelyx-cloud-sources"></p>',
+    '<details><summary>Informations sur la synchronisation</summary><p>TMDB, Trakt et les extensions chargent les œuvres sur chaque appareil. Aucune clé privée n’est envoyée. Les GIF des dossiers sont conservés lorsqu’ils sont activés.</p></details></section></div>',
+    '<footer class="mc-cloud-footer"><progress id="mc-kovelyx-cloud-progress" max="100" value="0" hidden aria-label="Progression du transfert"></progress>',
     '<p id="mc-kovelyx-cloud-status" role="status" aria-live="polite"></p>',
     '<div id="mc-kovelyx-cloud-launch" hidden><a class="quick-push-btn-primary" href="kovelyx://">Ouvrir Kovelyx sur cet appareil</a><p>Si le navigateur ne lance pas Kovelyx, ouvrez l’application et sélectionnez le profil publié.</p></div>',
     '<div class="quick-push-actions"><button type="button" id="mc-kovelyx-cloud-cancel" class="quick-push-btn-secondary">Fermer</button>',
-    '<button type="button" id="mc-kovelyx-cloud-send" class="quick-push-btn-primary">Publier sur ce profil</button></div>',
+    '<button type="button" id="mc-kovelyx-cloud-send" class="quick-push-btn-primary">Publier sur ce profil</button></div></footer>',
     '</div>'
   ].join("");
   document.body.appendChild(view);
   const style = document.createElement("style");
-  style.textContent = '#mc-kovelyx-cloud[hidden]{display:none!important}#mc-kovelyx-cloud{z-index:11150}#mc-kovelyx-cloud-status[data-error="true"]{color:#fca5a5}';
+  style.textContent = `
+    #mc-kovelyx-cloud[hidden],#mc-kovelyx-cloud [hidden]{display:none!important}
+    #mc-kovelyx-cloud{z-index:11150;padding:12px;box-sizing:border-box}
+    #mc-kovelyx-cloud .mc-cloud-panel{width:min(720px,100%);max-width:720px;max-height:calc(100dvh - 24px);display:flex;flex-direction:column;padding:0;overflow:hidden;text-align:left;border:1px solid #a78bfa38;border-radius:20px;box-sizing:border-box}
+    .mc-cloud-head{display:flex;align-items:center;gap:13px;padding:18px 22px;background:#a78bfa0b;border-bottom:1px solid #a78bfa24;flex:none}
+    .mc-cloud-head h2{margin:0;font-size:1.3rem;line-height:1.25}
+    .mc-cloud-head p{margin:4px 0 0;color:#a8a5b9;font-size:.86rem}
+    .mc-cloud-body{min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:14px 20px;display:grid;gap:12px}
+    .mc-cloud-card{padding:14px 16px;border:1px solid #a78bfa26;background:#a78bfa07;border-radius:13px;min-width:0}
+    .mc-cloud-card h3{margin:0 0 12px;font-size:.96rem;letter-spacing:.01em}
+    .mc-cloud-card p{font-size:.83rem;line-height:1.5;margin:6px 0;overflow-wrap:anywhere}
+    .mc-cloud-account{color:#bca9fb}
+    .mc-cloud-card>label,.mc-cloud-bttr-grid label{display:block;font-size:.85rem;font-weight:600;margin:8px 0 2px}
+    #mc-kovelyx-cloud select{box-sizing:border-box;width:100%;min-height:42px;min-width:0;margin:6px 0 9px!important;padding:9px 11px!important;border:1px solid #a78bfa55!important;background:var(--bg-secondary,#211e2c)!important;border-radius:10px!important;color:var(--text-primary,#fff)!important;font:inherit;font-size:.86rem}
+    #mc-kovelyx-cloud select:focus-visible{outline:2px solid #a78bfa;outline-offset:2px}
+    #mc-kovelyx-cloud .quick-push-actions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin:8px 0}
+    #mc-kovelyx-cloud button,#mc-kovelyx-cloud a.quick-push-btn-primary{font-size:.82rem;padding:10px 13px;border-radius:10px;min-height:40px}
+    .mc-cloud-bttr-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .mc-cloud-toggles{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+    .mc-cloud-toggles label{display:flex;align-items:center;gap:6px;padding:7px 9px;border:1px solid #a78bfa33;border-radius:8px;font-size:.82rem}
+    .mc-cloud-toggles input{accent-color:#9667ed}
+    .mc-cloud-preview{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px;background:#0002;border-radius:12px}
+    #mc-kovelyx-cloud-bttr-preview{width:78px!important;height:117px!important}
+    .mc-cloud-muted,.mc-cloud-summary details{color:var(--text-muted,#b0adbf);font-size:.82rem}
+    .mc-cloud-summary summary{cursor:pointer;margin-top:8px}
+    .mc-cloud-footer{flex:none;padding:12px 20px;background:var(--bg-primary,#181622);border-top:1px solid #a78bfa28}
+    #mc-kovelyx-cloud-status{font-size:.83rem;line-height:1.5;margin:0 0 5px;max-height:130px;overflow:auto}
+    #mc-kovelyx-cloud-status[data-error="true"]{color:#fca5a5}
+    #mc-kovelyx-cloud-progress{height:7px;width:100%;margin-bottom:8px;accent-color:#a78bfa}
+    #mc-kovelyx-cloud .mc-cloud-footer .quick-push-actions{margin-bottom:0}
+    @media(max-width:520px){.mc-cloud-head{padding:14px}.mc-cloud-body{padding:10px;gap:9px}.mc-cloud-card{padding:12px}.mc-cloud-footer{padding:10px 12px}.mc-cloud-bttr-grid{grid-template-columns:1fr}#mc-kovelyx-cloud .mc-cloud-footer .quick-push-actions button{flex:1}}
+  `;
   document.head.appendChild(style);
   let busy = false;
   let profiles = [];
@@ -73,12 +113,19 @@
   function status(message, error = false) {
     const el = $("mc-kovelyx-cloud-status");
     if (el) { el.textContent = message; el.dataset.error = String(error); }
+    const bar = $("mc-kovelyx-cloud-progress");
+    if (bar) {
+      const transfer = /:\s*(\d+)\/(\d+) blocs\./.exec(message);
+      if (transfer) {bar.hidden=false;bar.max=Number(transfer[2]);bar.value=Number(transfer[1]);}
+      else if (error || !busy) bar.hidden=true;
+    }
   }
   function setBusy(value) {
     busy = value;
+    if (!value && $("mc-kovelyx-cloud-progress")) $("mc-kovelyx-cloud-progress").hidden=true;
     for (const id of ["mc-kovelyx-cloud-backup", "mc-kovelyx-cloud-compare"])
       if ($(id)) $(id).disabled = value;
-    for (const id of ["mc-kovelyx-cloud-reload", "mc-kovelyx-cloud-send", "mc-kovelyx-cloud-profile", "mc-kovelyx-cloud-mode", "mc-kovelyx-cloud-poster-provider", "mc-kovelyx-cloud-bttr-source", "mc-kovelyx-cloud-bttr-lang", "mc-kovelyx-cloud-bttr-genre", "mc-kovelyx-cloud-bttr-rating", "mc-kovelyx-cloud-bttr-quality", "mc-kovelyx-cloud-bttr-age"])
+    for (const id of ["mc-kovelyx-cloud-reload", "mc-kovelyx-cloud-send", "mc-kovelyx-cloud-profile", "mc-kovelyx-cloud-mode", "mc-kovelyx-cloud-poster-provider", "mc-kovelyx-cloud-bttr-source", "mc-kovelyx-cloud-bttr-lang", "mc-kovelyx-cloud-bttr-genre", "mc-kovelyx-cloud-bttr-rating", "mc-kovelyx-cloud-bttr-quality", "mc-kovelyx-cloud-bttr-age", "mc-kovelyx-cloud-language", "mc-kovelyx-cloud-login", "mc-kovelyx-cloud-cancel"])
       if ($(id)) $(id).disabled = value;
   }
   function close() { if (!busy) view.hidden = true; }
@@ -116,6 +163,8 @@
   function configurePoster(config = {}) {
     if (busy) return false;
     // Les clés TMDB, MDBList, debrid et les sessions ne sont JAMAIS copiées ici.
+    const language = $("mc-kovelyx-cloud-language");
+    if (language && ["fr","en","keep"].includes(config?.tmdbLanguage)) language.value = config.tmdbLanguage;
     const provider = $("mc-kovelyx-cloud-poster-provider");
     if (provider) provider.value = config?.posterProvider === "bttr" ? "bttr" : "keep";
     const checkboxes = [
@@ -208,17 +257,38 @@
       throw new Error("Le réglage Better Posters n’a pas été confirmé après relecture.");
     return true;
   }
-  async function finishPosterPreference(profileId, successMessage) {
-    $("mc-kovelyx-cloud-launch").hidden = false;
+  async function applyLanguagePreference(profileId, supported) {
+    const language = $("mc-kovelyx-cloud-language")?.value;
+    if (!["fr","en"].includes(language)) return "";
+    if (!supported) return "Le Worker actuel ne prend pas encore en charge la langue Cloud ; conservez ou choisissez la langue dans Kovelyx.";
+    const key="metadata_language_v1";
+    const find=rows=>rows.find(row=>row.category==="profile_settings"&&row.itemKey===key);
+    const existing=find(await pagedSync(profileId));
+    if (!existing?.deleted && existing?.payload?.language===language) return "Langue des métadonnées déjà synchronisée.";
+    await cloud("/v1/sync",{method:"POST",body:{
+      profileId,category:"profile_settings",itemKey:key,revision:existing?.revision||0,deleted:false,payload:{language}
+    }});
+    const confirmed=find(await pagedSync(profileId));
+    if (confirmed?.deleted || confirmed?.payload?.language!==language) throw Error("Langue des métadonnées non confirmée.");
+    return "Langue des métadonnées synchronisée.";
+  }
+  async function finishPosterPreference(profileId, successMessage, languageSupported=false) {
+    let details=[], failures=[];
     try {
       const changed = await applyPosterPreference(profileId);
-      status(successMessage + ( $("mc-kovelyx-cloud-poster-provider")?.value === "bttr"
-        ? (changed ? " Better Posters est aussi synchronisé." : " Better Posters est déjà configuré.") : "" ) +
-        " Les contenus doivent ensuite être chargés sur chaque appareil par TMDB, Trakt ou les extensions.");
+      if ($("mc-kovelyx-cloud-poster-provider")?.value === "bttr") details.push(changed
+        ? "Better Posters est aussi synchronisé." : "Better Posters est déjà configuré.");
     } catch (error) {
-      status(successMessage + " Attention : le réglage Better Posters n’a PAS été synchronisé (" +
-        (error.message || "erreur inconnue") + "). Les catalogues restent enregistrés ; réessayez.", true);
+      failures.push("Le réglage Better Posters n’a PAS été synchronisé ("+(error.message||"erreur inconnue")+").");
     }
+    try {
+      const language=await applyLanguagePreference(profileId, languageSupported);
+      if (language) (languageSupported?details:failures).push(language);
+    } catch(error) {
+      failures.push("Langue des métadonnées non synchronisée ("+(error.message||"erreur inconnue")+").");
+    }
+    $("mc-kovelyx-cloud-launch").hidden = false;
+    status([successMessage,...details,...failures].join(" "), failures.length>0);
   }
 
   function validateContent(value, depth = 0) {
@@ -552,7 +622,7 @@
         const confirmed = await existingHead(profileId);
         if (confirmed?.sha256 !== hash || confirmed.revision !== old.revision)
           throw new Error("La collection du profil a changé. Actualisez avant de réessayer.");
-        await finishPosterPreference(profileId, "Catalogues déjà présents et relus intégralement sur ce profil. Aucun remplacement nécessaire.");
+        await finishPosterPreference(profileId, "Catalogues déjà présents et relus intégralement sur ce profil. Aucun remplacement nécessaire.", ready.metadataLanguageSchema === 1);
         return;
       }
       for (let i = 0; i < parts.length; i++) {
@@ -591,7 +661,7 @@
         status("Envoi accepté par Kovelyx, mais la relecture complète n'est pas encore vérifiée. Vérifiez la synchronisation du profil avant de réessayer.", true);
         return;
       }
-      await finishPosterPreference(profileId, "Catalogues publiés et relus intégralement sur ce profil Kovelyx. Ouvrez ce même profil dans l’application pour synchroniser vos catalogues.");
+      await finishPosterPreference(profileId, "Catalogues publiés et relus intégralement sur ce profil Kovelyx. Ouvrez ce même profil dans l’application pour synchroniser vos catalogues.", ready.metadataLanguageSchema === 1);
     } catch (error) {
       status(error.message || "Publication impossible ; les catalogues existants sont conservés.",true);
     } finally { setBusy(false); }
