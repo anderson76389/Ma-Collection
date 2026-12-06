@@ -36,7 +36,7 @@ def expected_url(original):
         suffix = ".bin"
     digest = hashlib.sha256(original.encode("utf-8")).hexdigest()[:24]
     host = re.sub(r"[^a-z0-9.-]", "_", parsed.hostname.lower())
-    return f"{BASE}/media/{host}/{digest}{suffix}"
+    return f"{STATIC}/media/{host}/{digest}{suffix}"
 
 def read_previous(path):
     return subprocess.check_output(["git", "show", f"origin/main:{path}"], text=True, encoding="utf-8")
@@ -81,7 +81,7 @@ def compare(old, new, location="", field=None):
     if field in FIELDS and isinstance(old, str) and isinstance(new, str):
         # Migration exacte d'un logo vers nos Static Assets : le fichier
         # conserve son chemin et ses octets, seul le sous-domaine change.
-        if field == "titleLogoUrl" and old.startswith(BASE + "/media/") and new == STATIC + old[len(BASE):]:
+        if old.startswith(BASE + "/media/") and new == STATIC + old[len(BASE):]:
             replaced.append(new)
             return
         broken = "https://i.ibb.co/0pDkBjh5/New-Movies-Hover.png" * 2

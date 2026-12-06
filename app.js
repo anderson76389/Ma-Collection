@@ -681,20 +681,22 @@ function bindTestCodeUi() {
   });
 }
 
-/* Normaliser les logos de la base préconstruite vers notre Static Assets.
- * Les images de la bibliothèque et les exports Kovelyx utilisent donc le CDN
- * indépendant, même si database.js a été généré avant cette migration.
+/* Normaliser les cinq champs de médias Ma-Art, y compris les anciens
+ * profils et animations, sans changer les identifiants ni les sources.
  */
-function updateMaArtTitleLogos(collections) {
+function updateMaArtMedia(collections) {
   const legacy='https://ma-art.mailpromahe.workers.dev/';
   const staticAssets='https://ma-art-images-static.mailpromahe.workers.dev/';
-  const allowed=/^media\/[a-z0-9.-]+\/[a-f0-9]{24}\.(?:png|jpe?g|webp|avif|svg)$/i;
+  const allowed=/^media\/[a-z0-9.-]+\/[a-f0-9]{24}\.(?:png|jpe?g|webp|gifv?|avif|svg|bmp|mp4|webm|bin)$/i;
+  const fields=['coverImageUrl','heroBackdropUrl','titleLogoUrl','focusGifUrl','backdropImageUrl'];
   for(const section of collections) {
     for(const node of [section,...(section.folders||[])]) {
-      const current=node?.titleLogoUrl;
-      if(typeof current!=='string'||!current.startsWith(legacy))continue;
-      const path=current.slice(legacy.length);
-      if(allowed.test(path))node.titleLogoUrl=staticAssets+path;
+      for(const field of fields){
+        const current=node?.[field];
+        if(typeof current!=='string'||!current.startsWith(legacy))continue;
+        const path=current.slice(legacy.length);
+        if(allowed.test(path))node[field]=staticAssets+path;
+      }
     }
   }
 }
@@ -704,7 +706,7 @@ function initializeDatabase() {
     database = [...priority.flatMap(id => window.NUVIO_DATABASE.filter(row => row.id === id)),
       ...window.NUVIO_DATABASE.filter(row => !priority.includes(row.id))];
     window.database = database;
-    updateMaArtTitleLogos(database);
+    updateMaArtMedia(database);
     // Actualiser uniquement les selections annuelles, jamais les decennies historiques.
     window.MaCollectionCatalogUtils?.updateRollingYearFilters(database);
       // Nouveautés, sorties récentes et séries des chaînes : fenêtres recalculées chaque semaine.

@@ -18,7 +18,7 @@ const staticAssets = "https://ma-art-images-static.mailpromahe.workers.dev/";
 // Refuser les chemins externes, même sur un domaine ressemblant au nôtre.
 const isOwnMedia = url => url.startsWith(own) ||
   (url.startsWith(staticAssets) &&
-   /^media\/[a-z0-9.-]+\/[a-f0-9]{24}\.(?:png|jpe?g|webp|gif|avif|svg)$/i.test(url.slice(staticAssets.length)));
+   /^media\/[a-z0-9.-]+\/[a-f0-9]{24}\.(?:png|jpe?g|webp|gifv?|avif|svg|bmp|mp4|webm|bin)$/i.test(url.slice(staticAssets.length)));
 
 const fields = ["coverImageUrl", "focusGifUrl", "heroBackdropUrl", "titleLogoUrl", "backdropImageUrl"];
 const names = [

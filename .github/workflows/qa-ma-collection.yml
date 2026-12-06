@@ -76,6 +76,7 @@ jobs:
           node --test tests/kaptain-url-security.test.mjs
           node --test tests/accueil-posters.test.mjs
           node --test tests/ma-art-logos.test.mjs
+          node --test tests/ma-art-static-migration.test.mjs
           node --test tests/ma-art-cdn-live.test.mjs
           node --test tests/studio-recovery.test.mjs
           node --test tests/catalogue-provenance.test.mjs tests/triage-catalogue-dependencies.test.mjs

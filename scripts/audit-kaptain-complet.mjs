@@ -56,7 +56,7 @@ assert(merged.reduce((n,c)=>n+c.folders.reduce((v,f)=>v+(f.sources||[]).length,0
 for(const c of merged)for(const f of c.folders){
   for(const field of ["coverImageUrl","focusGifUrl","heroBackdropUrl","titleLogoUrl","backdropImageUrl"]){
     const url=f[field];
-    if(typeof url==="string"&&url.startsWith("http"))assert(url.startsWith("https://ma-art.mailpromahe.workers.dev/"),"Ancien média Mega Collection : "+url);
+    if(typeof url==="string"&&url.startsWith("http"))assert(url.startsWith("https://ma-art-images-static.mailpromahe.workers.dev/"),"Ancien média Mega Collection : "+url);
   }
 }
 assert(!read("wizard.js").includes("Kaptain_Catalog_Template.json"),"L'assistant charge encore le modèle Kaptain");

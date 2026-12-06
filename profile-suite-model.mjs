@@ -1,5 +1,6 @@
 import {isGeneratedFolderArt} from './studio-art-generator.mjs';
 import {isKaptainUrl} from './scripts/kaptain-url-policy.mjs';
+import {normalizeMaArtUrl} from './scripts/ma-art-url.mjs';
 
 /**
  * Ma-Collection — Suite Profil. Modèle local indépendant.
@@ -68,7 +69,7 @@ export const cleanSuiteArtwork=value=>{
   if(!s||isKaptainUrl(s))return '';
   if(s.startsWith('data:'))return isGeneratedFolderArt(s)?s:'';
   if(/^(?:\.\/)?assets\/[a-z0-9_./-]+$/i.test(s)&&!s.includes('..'))return s;
-  if(/^https:\/\/[^<>"'\s]+$/i.test(s)&&!s.includes(String.fromCharCode(96))){try{const u=new URL(s);if(!u.username&&!u.password&&u.hostname!=='api.nuvio.tv')return s;}catch{}}
+  if(/^https:\/\/[^<>"'\s]+$/i.test(s)&&!s.includes(String.fromCharCode(96))){try{const u=new URL(s);if(!u.username&&!u.password&&u.hostname!=='api.nuvio.tv')return normalizeMaArtUrl(s);}catch{}}
   return '';
 };
 const cleanCover=cleanSuiteArtwork;

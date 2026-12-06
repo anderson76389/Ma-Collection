@@ -10,12 +10,12 @@ import {
   folderId, sourceKey, captureDraft, validateDraft, applyDraft,
   originalsFor, decorateExport, previewLayout, searchDraft,
   captureStudioUndo, restoreStudioUndo, compareStudioDrafts, uid
-} from './studio-avance-core.mjs?v=2';
+} from './studio-avance-core.mjs?v=3';
 import {createStudioBackupStore,makeStudioBackup} from './studio-backups.mjs';
 import {studioFolderKey,studioTidy,studioApplyBatch} from './studio-workshop-core.mjs';
 import {ARTWORK_KINDS,listStudioArtworks,searchStudioArtworks,useStudioArtwork} from './studio-art-library.mjs?v=2';
 import {archivedChoices,archivedUrl,isArchivedSelection,isMotionVideo,VAULT_STYLES,vaultStyle,vaultShape,filterVault,vaultMotion,vaultGroupLabel,readArtFavorites,writeArtFavorites,vaultArtLanguage} from './studio-archived-art.mjs?v=9';
-import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,folderArtChoices,matchingStyle,prepareArtPack,applyArtPack} from './studio-art-provider.mjs?v=7';
+import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,folderArtChoices,matchingStyle,prepareArtPack,applyArtPack} from './studio-art-provider.mjs?v=8';
 import {enrichMaArtLogos,searchMaArtLogos,applyMaArtLogo,mergeMaArtLogoInventory} from './studio-ma-art-logos.mjs?v=5';
 import {frenchPackTemplate,validateFrenchPack,planFrenchPack,applyFrenchPack} from './studio-fr-art.mjs';
 import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './studio-recovery-core.mjs';
@@ -869,7 +869,7 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
       ['titleLogoUrl','Logo du titre','Logo transparent facultatif'],
       ['focusGifUrl','GIF au survol','Animation facultative']
     ].map(([key,label,tip])=>'<label class="mc-studio-field">'+esc(label)+
-       '<input type="url" data-art="'+key+'" value="'+esc(f.artwork[key]||'')+'" placeholder="https://ma-art.mailpromahe.workers.dev/media/...">'+
+       '<input type="url" data-art="'+key+'" value="'+esc(f.artwork[key]||'')+'" placeholder="https://ma-art-images-static.mailpromahe.workers.dev/media/...">'+
        '<small>'+esc(tip)+'</small></label>').join('');
     return '<div class="mc-studio-artwork-screen">'+artTheater(f,orig)+renderArchivedChoices(f,orig)+'<div class="mc-studio-art-layout"><div class="mc-studio-art-preview">'+
       (f.artwork.heroBackdropUrl?'<img class="mc-studio-hero" src="'+esc(f.artwork.heroBackdropUrl)+'" alt="Fond du dossier">':'')+
@@ -1540,7 +1540,7 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     }
     else if(a==='art-add'){
       const f=folder();if(!f)return;
-      const input=window.prompt('Adresse HTTPS de ta nouvelle affiche (Ma-Art recommandé) :','https://ma-art.mailpromahe.workers.dev/media/');
+      const input=window.prompt('Adresse HTTPS de ta nouvelle affiche (Ma-Art recommandé) :','https://ma-art-images-static.mailpromahe.workers.dev/media/');
       if(input===null)return;
       try{
         const url=assetUrl(input);

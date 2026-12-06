@@ -24,7 +24,7 @@
     try {
       const url = new URL(value);
       if (url.protocol !== 'https:' || url.username || url.password) return false;
-      if (url.hostname === 'ma-art.mailpromahe.workers.dev') {
+      if (['ma-art.mailpromahe.workers.dev','ma-art-images-static.mailpromahe.workers.dev'].includes(url.hostname)) {
         return /^\/(?:media|collection-cards)\//.test(url.pathname);
       }
       if (url.hostname === 'image.tmdb.org') {
@@ -32,6 +32,12 @@
       }
     } catch (_) {}
     return false;
+  }
+  function staticArtwork(value){
+    const legacy='https://ma-art.mailpromahe.workers.dev/';
+    const path=value.startsWith(legacy)?value.slice(legacy.length):'';
+    return /^media\/[a-z0-9.-]+\/[a-f0-9]{24}\.(?:png|jpe?g|webp|gifv?|avif|svg|bmp|mp4|webm|bin)$/i.test(path)
+      ? 'https://ma-art-images-static.mailpromahe.workers.dev/'+path : value;
   }
   function validateRecord(raw) {
     if (!raw || typeof raw !== 'object') return null;
@@ -53,7 +59,7 @@
         !/^[A-Z]{2}$/.test(region) ||
         !['POSTER','LANDSCAPE','SQUARE'].includes(tileShape) ||
         !validateArtwork(coverImageUrl) || !validateArtwork(heroBackdropUrl)) return null;
-    return {id,title,categoryId,type,tmdbId,mediaType,region,coverImageUrl,heroBackdropUrl,tileShape};
+    return {id,title,categoryId,type,tmdbId,mediaType,region,coverImageUrl:staticArtwork(coverImageUrl),heroBackdropUrl:staticArtwork(heroBackdropUrl),tileShape};
   }
 
   function readRecords() {

@@ -66,7 +66,8 @@ export async function loadArtIndex({refresh=false,fetcher=globalThis.fetch}={}){
       loaded=true;source='local';state='ready';
       if(!refresh)return artIndexState();
     }catch{}
-    for(let i=0;i<ART_HOSTS.length;i++){
+    // Ne jamais réactiver automatiquement l'ancien Worker/R2.
+    for(let i=0;i<1;i++){
       try{
         const response=await fetcher(ART_HOSTS[i]+'studio-variants.json',{cache:'no-cache',signal:timeoutSignal(12000)});
         if(!response.ok)continue;
@@ -85,8 +86,8 @@ export async function loadArtIndex({refresh=false,fetcher=globalThis.fetch}={}){
   try{return await pending;}finally{pending=null;}
 }
 export function artPreviewUrl(path){return resolved.get(path)||archivedUrl(path,hostIndex);}
-export function rememberArt(path,url){if(isArchivedSelection(url,path))resolved.set(path,url);}
-export function alternateArtUrl(path,url){return ART_HOSTS.map((_,i)=>archivedUrl(path,i)).find(u=>u&&u!==url)||'';}
+export function rememberArt(path,url){if(url===archivedUrl(path))resolved.set(path,url);}
+export function alternateArtUrl(path,url){const primary=archivedUrl(path);return primary&&primary!==url&&isArchivedSelection(url,path)?primary:'';}
 export function probeMedia(url){
   if(!url)return Promise.resolve(false);
   return new Promise(resolve=>{

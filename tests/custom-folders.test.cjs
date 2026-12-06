@@ -65,3 +65,12 @@ test('affiches Ma-Art et TMDB autorisées sans dépendance aux anciens serveurs'
     coverImageUrl:'https://raw.githubusercontent.com/ImKaptain/nuvio-art/main/test.png'
   })),null);
 });
+
+
+test('les dossiers personnalisés acceptent le CDN statique et migrent les anciens chemins archivés',()=>{
+  const s=session();
+  const path='media/raw.githubusercontent.com/0123456789abcdef01234567.webp';
+  const url='https://ma-art-images-static.mailpromahe.workers.dev/'+path;
+  assert.equal(s.api.validateRecord(record({coverImageUrl:url})).coverImageUrl,url);
+  assert.equal(s.api.validateRecord(record({coverImageUrl:'https://ma-art.mailpromahe.workers.dev/'+path})).coverImageUrl,url);
+});

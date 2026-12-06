@@ -5,6 +5,7 @@
  */
 import {isGeneratedFolderArt} from './studio-art-generator.mjs';
 import {isKaptainUrl} from './scripts/kaptain-url-policy.mjs';
+import {normalizeMaArtUrl} from './scripts/ma-art-url.mjs';
 
 export const STUDIO_SCHEMA = 1;
 export const STUDIO_LIMIT = 10;
@@ -25,7 +26,7 @@ export function assetUrl(value) {
   if (!/\.(?:jpe?g|png|webp|gif|avif|svg)(?:$|[?#])/i.test(url.pathname+url.search+url.hash) &&
       !url.hostname.endsWith('workers.dev'))
     throw Error('Le lien doit pointer vers une image');
-  return url.href;
+  return normalizeMaArtUrl(url.href);
 }
 export function cleanLabel(value, limit = 85) {
   const text = String(value ?? '').trim().replace(/[\u0000-\u001f<>]/g, '');
@@ -36,7 +37,7 @@ export const folderId = folder => String(folder?.id || folder?.title || '');
 export const sourceKey = source => String(source?.title || source?.catalogId || 'Default Source');
 const plain = o => o && typeof o === 'object' && !Array.isArray(o);
 export const uid = () => 'mc-'+Math.random().toString(36).slice(2,10)+Date.now().toString(36);
-const fields = folder => Object.fromEntries(STUDIO_FIELDS.map(k => [k, String(folder?.[k] || '')]));
+const fields = folder => Object.fromEntries(STUDIO_FIELDS.map(k => [k, normalizeMaArtUrl(String(folder?.[k] || ''))]));
 export function captureDraft(categories, selection, name = 'Mon profil') {
   const selected = plain(selection) ? selection : {};
   return {
