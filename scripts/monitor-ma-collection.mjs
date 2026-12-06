@@ -35,6 +35,7 @@ export async function checkWorkerPublic({fetcher=fetch,origin=MONITORED_ORIGIN,r
   assert.deepEqual(health.missing,missing);
   assert.equal(health.complete,missing.length===0);
   assert.equal(health.network_required,false);
+  assert.equal(health.read_rate_limit_bound,true,'Limiteur Cloudflare absent : vérifier le binding CATALOGUE_READ_LIMIT');
   assert.equal(health.artwork_available,false);
 
   const deps=await readJSON(fetcher,origin,'/v1/dependencies');
