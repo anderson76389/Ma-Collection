@@ -14,7 +14,7 @@ const settingLabels={
   backdropStyle:'Décors',loadingScreen:'Écran de chargement'
 };
 const displayValue=value=>typeof value==='boolean'?(value?'Activé':'Désactivé'):String(value);
-const profilePicture=p=>p.avatar || p.rows?.find?.(row=>row.enabled && row.folders?.some(f=>f.enabled&&f.cover))?.folders.find(f=>f.enabled&&f.cover)?.cover || '';
+const profilePicture=p=>p.avatar || (p.kind==='cloud'||String(p.id).startsWith('mcps-cloud-')?'':p.rows?.find?.(row=>row.enabled && row.folders?.some(f=>f.enabled&&f.cover))?.folders.find(f=>f.enabled&&f.cover)?.cover) || '';
 const avatarMarkup=p=>'<span class="mcps-profile-mark">'+
     (profilePicture(p)?'<img decoding="async" src="'+attr(profilePicture(p))+'" alt="">':h(p.name.charAt(0).toUpperCase()))+'</span>';
 const path={
@@ -68,10 +68,11 @@ export function renderSuiteDashboard(ctx){
   return '<section class="mcps-dashboard"><div class="mcps-profile-strip">'+
     avatarMarkup(ctx.activeAvatar?{...ctx.draft,avatar:ctx.activeAvatar}:ctx.draft)+
     '<div class="mcps-profile-title"><strong>'+h(ctx.draft.name)+'</strong><span>'+s.rows+' rangées · '+s.folders+' dossiers actifs</span>'+
-    (ctx.draft.id.startsWith('mcps-cloud-')?'<small>Copie locale du profil Kovelyx · publication distincte</small>':'')+'</div>'+
+    (ctx.draft.id.startsWith('mcps-cloud-')?'<small>Profil Kovelyx Cloud · brouillon local avant publication</small>':'')+'</div>'+
     (ctx.draft.id.startsWith('mcps-cloud-')?action('edit-remote-profile','Ouvrir l’éditeur Kovelyx','mcps-small'):'')+
     go('profiles','Changer de profil','mcps-small')+'</div>'+
-    '<div class="mcps-dashboard-shortcuts">'+go('layout','Organiser mon accueil','mcps-primary')+go('vault','Explorer Ma-Art','mcps-small')+go('quick','Modifier mes dossiers','mcps-small')+'</div>'+
+    '<div class="mcps-dashboard-shortcuts">'+go('layout','Organiser mon accueil','mcps-primary')+go('vault','Explorer Ma-Art','mcps-small')+go('quick','Modifier mes dossiers','mcps-small')+
+    (ctx.draft.id.startsWith('mcps-cloud-')?action('review-layout','Vérifier et publier sur Kovelyx','mcps-small'):'')+'</div>'+
     '<div class="mcps-tiles">'+groups.map(([group,label])=>'<section class="mcps-dash-group" aria-label="'+attr(label)+'"><h2>'+h(label)+'</h2><div class="mcps-dash-grid">'+SUITE_PAGES.filter(page=>page[3]===group).map(tile).join('')+'</div></section>').join('')+'</div>'+
     '<footer class="mcps-dashboard-footer">Profil personnel indépendant · Aucune connexion à Kaptain</footer></section>';
 }
@@ -79,7 +80,7 @@ export function renderSuiteProfiles(ctx){
   const account=ctx.account||{},signed=!!account.signedIn,cloud=ctx.cloudProfiles||[];
   const cloudIds=new Set(cloud.map(p=>'mcps-cloud-'+p.id));
   const local=ctx.profiles.filter(p=>!signed||!cloudIds.has(p.id));
-  const localVisible=!signed||cloud.length===0||!!ctx.showLocalProfiles;
+  const localVisible=!signed||!!ctx.showLocalProfiles;
   const avatar=p=>profilePicture(p)?'<span class="mcps-picker-avatar"><img src="'+attr(profilePicture(p))+'" alt="" decoding="async"></span>':
     '<span class="mcps-picker-avatar mcps-picker-initial" aria-hidden="true">'+h(p.name.charAt(0).toUpperCase())+'</span>';
   const profileCard=(p,kind)=>{
@@ -100,18 +101,19 @@ export function renderSuiteProfiles(ctx){
   return '<section class="mcps-profile-picker"><div class="mcps-picker-inner">'+
     '<div class="mcps-picker-banner"><div><h1>Choisir un profil à organiser</h1>'+
     '<p>Choisis le profil que tu souhaites personnaliser ou réorganiser.</p></div></div>'+
-    '<section class="mcps-picker-account"><div><h2>Plusieurs comptes Kovelyx ?</h2>'+
+    '<section class="mcps-picker-account"><div><h2>Mon compte Kovelyx Cloud</h2>'+
     '<p>'+(signed?
-      'Tu es connecté à ton propre compte Kovelyx. Les profils sont chargés depuis ton serveur ; aucune modification n’est publiée automatiquement.':
+      'Connecté à '+h(account.email||'Kovelyx')+'. Tous les profils proviennent de ton serveur. Choisis celui que tu souhaites organiser.':
       'Connecte ton compte Kovelyx pour retrouver ses profils sur tes appareils. Sans connexion, tes profils locaux restent disponibles.')+
     '</p></div><div class="mcps-picker-account-actions">'+
       action('open-account',signed?'Gérer mon compte':'Se connecter à Kovelyx','mcps-small')+
       (signed?action('refresh-cloud','Actualiser','mcps-small'):'')+
-      (signed&&cloud.length?action('show-local',localVisible?'Masquer les profils locaux':'Profils locaux','mcps-small'):'')+
+      (signed?action('show-local',localVisible?'Masquer les profils locaux':'Profils locaux','mcps-small'):'')+
     '</div></section>'+
     (signed?'<div class="mcps-picker-section-title mcps-picker-cloud-heading"><strong>Profils de mon compte</strong>'+
       '<span>'+cloud.length+' profil'+(cloud.length>1?'s':'')+'</span></div>'+
       cloudStatus+
+      (account.avatarFailures?'<p class="mcps-picker-status" role="status">'+account.avatarFailures+' photo(s) indisponible(s). Utilise Actualiser pour réessayer.</p>':'')+
       '<div class="mcps-picker-grid" aria-label="Profils Kovelyx">'+cloud.map(p=>profileCard(p,'cloud')).join('')+'</div>':'')+
     (localVisible?'<div class="mcps-picker-section-title"><strong>'+(signed?'Profils sur cet appareil':'Mes profils locaux')+'</strong>'+
       '<span>'+local.length+' profil'+(local.length>1?'s':'')+'</span></div>'+
@@ -120,7 +122,6 @@ export function renderSuiteProfiles(ctx){
         action('new-profile','Créer un profil local','mcps-small')+
         action('import','Importer une sauvegarde JSON','mcps-small')+'</div>':'')+
     '<footer class="mcps-picker-footer">'+
-      action('open-account','Utiliser un autre compte','mcps-text-button')+
       (signed?action('sign-out','Se déconnecter de '+(account.email||'Kovelyx'),'mcps-text-button'):'')+
     '</footer></div></section>';
 }

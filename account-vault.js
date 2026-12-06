@@ -21,6 +21,8 @@
   let authSession = null;        // Better Auth bearer token, only in this browser tab
   let validatedSession = null;   // Cache court : évite un /v1/me par bloc de 6 Ko
   let validatedAt = 0;
+  let validatingSession = null;
+  let cloudSessionEpoch = 0;
   let lastPayload = null;
   let lastSyncError = null;
 
@@ -169,6 +171,7 @@
       server: cfg().cloudUrl
     };
     persistAuthSession();
+    cloudSessionEpoch++;
     return authSession;
   }
 
@@ -213,18 +216,25 @@
     }
     const before = authSession;
     if (validatedSession === before && Date.now() - validatedAt < 30_000) return before;
-    const response = await apiRequest("/v1/me", { token: before.access_token, acceptError: true });
-    if (response.status === 401 || response.status === 403) {
-      if (authSession === before) signOutCloud();
-      throw new Error("Session Kovelyx expirée, reconnectez-vous.");
-    }
-    if (!response.ok) throw new Error("Serveur Kovelyx inaccessible (HTTP " + response.status + ").");
-    const me = await response.json();
-    if (me.id !== before.user_id || authSession !== before)
-      throw new Error("Le compte Kovelyx a changé. Réessayez.");
-    validatedSession = before;
-    validatedAt = Date.now();
-    return before;
+    if (validatingSession?.session === before) return validatingSession.promise;
+    // Les téléchargements parallèles des avatars partagent une seule validation.
+    const promise = (async () => {
+      const response = await apiRequest("/v1/me", { token: before.access_token, acceptError: true });
+      if (response.status === 401 || response.status === 403) {
+        if (authSession === before) signOutCloud();
+        throw new Error("Session Kovelyx expirée, reconnectez-vous.");
+      }
+      if (!response.ok) throw new Error("Serveur Kovelyx inaccessible (HTTP " + response.status + ").");
+      const me = await response.json();
+      if (me.id !== before.user_id || authSession !== before)
+        throw new Error("Le compte Kovelyx a changé. Réessayez.");
+      validatedSession = before;
+      validatedAt = Date.now();
+      return before;
+    })();
+    validatingSession = {session:before,promise};
+    try { return await promise; }
+    finally { if (validatingSession?.promise === promise) validatingSession = null; }
   }
 
   // Les jetons restent internes au module ; aucun appel vers une URL externe.
@@ -289,6 +299,9 @@
       cloudConfigured: cloudConfigured(),
       cloudSignedIn: !!(authSession && authSession.access_token),
       cloudEmail: authSession && authSession.email || null,
+      cloudSessionEpoch,
+      cloudServer: authSession?.server || null,
+      cloudUserId: authSession?.user_id || null,
       lastSyncError,
       vaultCloudAvailable: false,
       unlocked: isUnlocked(),
@@ -388,6 +401,7 @@
     validatedAt = 0;
     lastSyncError = null;
     authSession = null;
+    cloudSessionEpoch++;
     persistAuthSession();
   }
 

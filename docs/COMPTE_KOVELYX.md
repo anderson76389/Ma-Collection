@@ -11,6 +11,12 @@ Ma-Collection prend en charge l'API indépendante de Kovelyx : **Cloudflare Work
 
 Le site est servi depuis https://anderson76389.github.io, autorisé par le CORS du Worker. Une copie du site sur un autre domaine doit disposer d'un CORS explicitement autorisé, sans assouplir la sécurité.
 
+## Profils du Studio
+
+Le Studio revient automatiquement au sélecteur après authentification. Il lit tous les profils renvoyés par `GET /v1/profiles` du compte connecté (jusqu'à huit sur le serveur actuel). Les photos privées sont lues via `GET /v1/profile-media` avec le jeton du même compte, puis affichées avec des URL temporaires en mémoire. Les collections ne sont lues que lorsqu'un profil est choisi ; aucune écriture automatique. Les paramètres du Studio non pris en charge par l'API restent locaux. Pour synchroniser les collections, vérifier puis publier explicitement sur le profil concerné.
+
+L'icône Nuvio de l'export manuel est une copie locale du fichier officiel `NuvioMedia/NuvioTV/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png` (blob Git `782b0961276eea2ce287cfd322e5e9d721a25607`), utilisée pour identifier cette application tierce. Aucun chargement de logo depuis Nuvio.
+
 ## Publier pour PC + Android + Android TV
 
 1. Sélectionnez les catalogues, catégories et affiches voulus sur Ma-Collection.
