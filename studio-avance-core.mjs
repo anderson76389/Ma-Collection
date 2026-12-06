@@ -5,7 +5,7 @@
  */
 import {isGeneratedFolderArt} from './studio-art-generator.mjs';
 import {isKaptainUrl} from './scripts/kaptain-url-policy.mjs';
-import {normalizeMaArtUrl} from './scripts/ma-art-url.mjs';
+import {normalizeMaArtUrl, MA_ART_LEGACY, MA_ART_STATIC} from './scripts/ma-art-url.mjs';
 
 export const STUDIO_SCHEMA = 1;
 export const STUDIO_LIMIT = 10;
@@ -23,7 +23,9 @@ export function assetUrl(value) {
   if (url.protocol !== 'https:' || url.username || url.password ||
       url.hostname.toLowerCase() === 'api.nuvio.tv' || isKaptainUrl(url.href))
     throw Error('Image HTTPS indépendante requise (pas de lien Kaptain)');
-  if (!/\.(?:jpe?g|png|webp|gif|avif|svg)(?:$|[?#])/i.test(url.pathname+url.search+url.hash) &&
+  const ownMedia = [MA_ART_LEGACY,MA_ART_STATIC].some(base=>url.href.startsWith(base)) &&
+    /^\/media\/[a-z0-9.-]+\/[a-f0-9]{24}\.(?:png|jpe?g|webp|gifv?|avif|svg|bmp|mp4|webm|bin)$/i.test(url.pathname);
+  if (!ownMedia && !/\.(?:jpe?g|png|webp|gif|avif|svg)(?:$|[?#])/i.test(url.pathname+url.search+url.hash) &&
       !url.hostname.endsWith('workers.dev'))
     throw Error('Le lien doit pointer vers une image');
   return normalizeMaArtUrl(url.href);

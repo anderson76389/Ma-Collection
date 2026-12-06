@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Prepare a RESTORED copy of Ma-Collection for a new self-controlled media host.
 
-Only replaces the exact Ma-Art origin, preserving all path suffixes and file
+Replaces both exact Ma-Art origins and their quoted hostname allowlist entries,
+preserving all path suffixes and file
 bytes apart from that origin. Requires an explicit --apply; the original Git
 working tree is protected. Does not transfer images or publish anything.
 """
@@ -10,9 +11,23 @@ import argparse
 from pathlib import Path
 from urllib.parse import urlsplit
 import os
+import re
 import sys
 
 OLD = "https://ma-art.mailpromahe.workers.dev"
+STATIC = "https://ma-art-images-static.mailpromahe.workers.dev"
+ORIGINS = (OLD, STATIC)
+HOSTS = tuple(urlsplit(origin).hostname for origin in ORIGINS)
+# Match complete origins, not lookalike domains, userinfo, or path fragments.
+ORIGIN_PATTERN = re.compile(
+    rb"(?:" + b"|".join(re.escape(origin.encode()) for origin in ORIGINS)
+    + rb")(?=$|[/\s\"'`?#<>,;)\]}])"
+)
+HOST_PATTERN = re.compile(
+    rb"(?P<quote>['\"])(?:" + b"|".join(re.escape(host.encode()) for host in HOSTS)
+    + rb")(?P=quote)"
+)
+RUNTIME_SCRIPTS = {"scripts/ma-art-url.mjs"}
 ALLOWED_SUFFIXES = {".html", ".css", ".js", ".mjs", ".json"}
 SKIP_DIRS = {"docs", "tests", "scripts", ".github", ".git", "node_modules", ".venv", "__pycache__"}
 
@@ -28,6 +43,17 @@ def new_origin(raw):
     return "https://" + u.netloc.lower()
 
 
+def rewrite_media_origins(content, replacement):
+    """Preserve exact paths and update both the URLs and quoted host allowlists."""
+    target = replacement.encode()
+    host = urlsplit(replacement).hostname.encode()
+    rewritten, urls = ORIGIN_PATTERN.subn(lambda _match: target, content)
+    rewritten, hosts = HOST_PATTERN.subn(
+        lambda match: match.group("quote") + host + match.group("quote"), rewritten
+    )
+    return rewritten, urls + hosts
+
+
 def changes(root, replacement):
     root = root.resolve()
     if not (root / "index.html").is_file() or not (root / "collections" / "database.js").is_file():
@@ -37,10 +63,11 @@ def changes(root, replacement):
         if not p.is_file() or p.is_symlink():
             continue
         rel = p.relative_to(root)
-        if any(part in SKIP_DIRS for part in rel.parts) or p.suffix.lower() not in ALLOWED_SUFFIXES:
+        if p.suffix.lower() not in ALLOWED_SUFFIXES:
             continue
-        old = p.read_bytes()
-        occurrences = old.count(OLD.encode("utf-8"))
+        if any(part in SKIP_DIRS for part in rel.parts) and rel.as_posix() not in RUNTIME_SCRIPTS:
+            continue
+        _, occurrences = rewrite_media_origins(p.read_bytes(), replacement)
         if occurrences:
             found.append((p, occurrences))
     if not found:
@@ -63,7 +90,7 @@ def main():
     print(f"MA_ART_REHOST_PLAN files={len(edits)} url_references={total} new_origin={origin}")
     if args.apply:
         for p, _ in edits:
-            content = p.read_bytes().replace(OLD.encode(), origin.encode())
+            content, _ = rewrite_media_origins(p.read_bytes(), origin)
             tmp = p.with_name(p.name + ".rehost-tmp")
             tmp.write_bytes(content)
             os.replace(tmp, p)

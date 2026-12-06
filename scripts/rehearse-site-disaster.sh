@@ -27,8 +27,20 @@ from pathlib import Path
 import sys
 root=Path(sys.argv[1])
 body=(root/'collections/database.js').read_text(encoding='utf-8')
-assert 'https://ma-art.mailpromahe.workers.dev' not in body, 'Ancien hébergement conservé'
+for host in ('https://ma-art.mailpromahe.workers.dev', 'https://ma-art-images-static.mailpromahe.workers.dev'):
+    assert host not in body, 'Ancien hébergement conservé : '+host
+    assert host not in (root/'scripts/ma-art-url.mjs').read_text(encoding='utf-8'), 'Module runtime non migré'
 assert 'https://images-backup.example.invalid/media/' in body, 'Chemins des médias perdus'
 assert (root/'index.html').is_file(), 'Index perdu'
 print('REPRISE_SITE_OK : archive complète, site local et nouvelle origine visuelle préparée')
 PY
+node --input-type=module - "$root/restore" <<'JS'
+import assert from 'node:assert/strict';
+import {pathToFileURL} from 'node:url';
+import {resolve} from 'node:path';
+const root=process.argv[2];
+const {assetUrl}=await import(pathToFileURL(resolve(root,'studio-avance-core.mjs')).href);
+const url='https://images-backup.example.invalid/media/raw.githubusercontent.com/0123456789abcdef01234567.gifv';
+assert.equal(assetUrl(url),url,'Le Studio restauré doit conserver les animations sur le nouveau CDN');
+console.log('REPRISE_ANIMATION_OK');
+JS

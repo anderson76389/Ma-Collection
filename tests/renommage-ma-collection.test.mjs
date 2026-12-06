@@ -32,11 +32,18 @@ test('les anciennes préférences et comptes restent importables sans être effa
   assert.match(migration,/storage\.getItem\(newKey\) !== null/);
 });
 
-test('aucune URL externe ni réorganisation des scripts',()=>{
+test('les scripts essentiels restent locaux, versionnés et dans leur ordre de chargement',()=>{
   const html=read('index.html');
-  assert.match(html,/style\.css\?v=\d+(?:\.\d+)?/);
-  assert.match(html,/collections\/test-channels\.js\?v=95\.1/);
-  assert.match(html,/src="wizard\.js\?v=\d+(?:\.\d+)?"/);
-  assert.match(html,/collections\/database\.js\?v=96\.0/);
-  assert.match(html,/src="app\.js\?v=\d+(?:\.\d+)?"/);
+  assert.match(html,/<link\b[^>]*\bhref="style\.css\?v=\d+(?:\.\d+)?"/);
+  const scripts=[...html.matchAll(/<script\b[^>]*\bsrc="([^"]+)"/g)].map(m=>m[1]);
+  const essential=['collections/database.js','collections/test-channels.js','app.js','wizard.js'];
+  let previous=-1;
+  for(const path of essential){
+    const matches=scripts.map((src,i)=>({src,i})).filter(({src})=>src.split('?')[0]===path);
+    assert.equal(matches.length,1,path+' doit être chargé exactement une fois');
+    const {src,i}=matches[0];
+    assert.match(src.slice(path.length),/^\?v=\d+(?:\.\d+)?$/,path+' doit être versionné');
+    assert(i>previous,path+' est chargé dans le mauvais ordre');
+    previous=i;
+  }
 });
