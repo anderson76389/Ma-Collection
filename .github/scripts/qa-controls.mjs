@@ -62,6 +62,41 @@ try {
     assert(counts.uniqueButtons>=55);
     assert.deepEqual(counts.duplicateButtonIds,[]);
   });
+  await run("plateformes et chaînes en haut après restauration et personnalisation",async()=>{
+    for (const width of [390,1440]) {
+      const check=await browser.newPage({viewport:{width,height:840}});
+      try {
+        await check.route("**/*",route=>new URL(route.request().url()).origin===new URL(origin).origin
+          ?route.continue():route.abort());
+        await check.goto(origin,{waitUntil:"domcontentloaded",timeout:60000});
+        await check.waitForFunction(()=>window.MaCollectionAccountBridge?.apply&&window.collectionData?.length>10);
+        const result=await check.evaluate(()=>{
+          const ids=['collection-ERFS5GWK','27bda92a-f626-4093-a2ba-0a32dc09437a'];
+          const data=window.collectionData;
+          const before=data.length;
+          const others=data.filter(c=>!ids.includes(c.id));
+          const old=[...others.map(c=>c.id),...ids];
+          window.MaCollectionAccountBridge.apply({collection:{categoryOrder:old}});
+          const restored=data.slice(0,2).map(c=>c.id);
+          // La prochaine configuration doit aussi corriger un ordre ancien.
+          window.MaCollectionAccountBridge.apply({collection:{categoryOrder:old,categoryOrderVersion:2}});
+          const manualPreserved=data.at(-1).id===ids[1];
+          window.customizeState.categoryOrder=others.slice().reverse().map(c=>c.title);
+          window.MaCollectionCustomizeTools.applyOrder();
+          hideTitleScreen();isGuideActive=false;isPreviewActive=true;switchCategory(-2);
+          const rendered=[...document.querySelectorAll('.nv-scroll>.nv-row')].slice(0,2)
+            .map(row=>row.querySelector('.nv-row-title').textContent);
+          return {ids,restored,actual:data.slice(0,2).map(c=>c.id),
+            expectedTitles:data.slice(0,2).map(c=>c.title),rendered,manualPreserved,before,after:data.length};
+        });
+        assert.deepEqual(result.restored,result.ids);
+        assert.deepEqual(result.actual,result.ids);
+        assert.deepEqual(result.rendered,result.expectedTitles);
+        assert.equal(result.before,result.after);
+        assert(result.manualPreserved,'Le réordonnancement manuel reste possible');
+      } finally {await check.close();}
+    }
+  });
   await run("accueil et outils lisibles sur ordinateur et mobile",async()=>{
     for (const width of [1440,960,390]) {
       await page.setViewportSize({width,height:835});

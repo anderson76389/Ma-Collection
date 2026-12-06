@@ -29,3 +29,24 @@ test('fermer la configuration annule le transfert différé',()=>{
  assert.equal(context.window.__maCollectionAfterCustomize,null);
  assert.equal(overlay.hidden,true);
 });
+
+test('l’assistant conserve plateformes et chaînes devant les catégories réordonnées',()=>{
+ const stream={id:'collection-ERFS5GWK',title:'Mes services',folders:[]};
+ const networks={id:'27bda92a-f626-4093-a2ba-0a32dc09437a',title:'Mes chaînes',folders:[]};
+ const a={id:'a',title:'Même titre',folders:[]},b={id:'b',title:'Films',folders:[]};
+ const c={id:'c',title:'Même titre',folders:[]};
+ const data=[a,b,c,networks,stream],raw=data.slice();
+ const context={window:{collectionData:data,database:data,NUVIO_DATABASE:raw},
+ document:{getElementById:id=>id==='customize-overlay'?{}:null},console};
+ vm.runInNewContext(fs.readFileSync('customize.js','utf8'),context);
+ context.window.customizeState.categoryOrder=['Films','Même titre'];
+ context.window.MaCollectionCustomizeTools.applyOrder();
+ assert.equal(data.map(x=>x.id).join(','),[stream.id,networks.id,'b','a','c'].join(','));
+ assert.deepEqual(raw,data);
+ assert.strictEqual(data[0],stream);
+ assert.equal(new Set(data).size,5);
+ context.window.customizeState.categoryOrder=[];
+ context.window.MaCollectionCustomizeTools.applyOrder();
+ assert.equal(data[0],stream);
+ assert.equal(data[1],networks);
+});

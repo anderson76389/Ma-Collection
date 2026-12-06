@@ -142,31 +142,29 @@
     }
   }
 
+  // Les plateformes et chaînes sont configurées dans leurs propres étapes.
+  // Les garder devant les autres catégories, même si leur titre a été modifié.
+  function prioritizeSourceCategories(items) {
+    if (!Array.isArray(items)) return items;
+    const streaming = [], networks = [], others = [];
+    for (const cat of items) {
+      if (role(cat,'streaming')) streaming.push(cat);
+      else if (role(cat,'networks')) networks.push(cat);
+      else others.push(cat);
+    }
+    items.splice(0, items.length, ...streaming, ...networks, ...others);
+    return items;
+  }
+
   function applyCustomizeOrderToDatabase() {
     const data = window.collectionData || window.database || window.NUVIO_DATABASE;
     if (!data || !Array.isArray(data)) return;
     const st = window.customizeState;
 
-    if (st.categoryOrder?.length) {
-      const byTitle = new Map(data.map((c) => [c.title, c]));
-      const ordered = [];
-      st.categoryOrder.forEach((t) => {
-        if (byTitle.has(t)) {
-          ordered.push(byTitle.get(t));
-          byTitle.delete(t);
-        }
-      });
-      byTitle.forEach((c) => ordered.push(c));
-      data.length = 0;
-      ordered.forEach((c) => data.push(c));
-      if (window.database && window.database !== data) {
-        window.database.length = 0;
-        data.forEach((c) => window.database.push(c));
-      }
-      if (window.NUVIO_DATABASE && window.NUVIO_DATABASE !== data) {
-        window.NUVIO_DATABASE.length = 0;
-        data.forEach((c) => window.NUVIO_DATABASE.push(c));
-      }
+    const ordered = prioritizeSourceCategories(orderedForStep(data, st.categoryOrder));
+    data.splice(0, data.length, ...ordered);
+    for (const target of [window.database, window.NUVIO_DATABASE]) {
+      if (Array.isArray(target) && target !== data) target.splice(0, target.length, ...ordered);
     }
 
     const streamCat = data.find((c) => role(c,'streaming'));
@@ -819,7 +817,7 @@
     enableDragReorder(document.getElementById('net-grid'), 'networkOrder');
   }
 
-  window.MaCollectionCustomizeTools={role,applySelection:applyCustomizeStateToSelectedMap,orderedForStep};
+  window.MaCollectionCustomizeTools={role,applySelection:applyCustomizeStateToSelectedMap,orderedForStep,prioritizeSourceCategories,applyOrder:applyCustomizeOrderToDatabase};
   window.startCustomize = function() {
     const data = window.collectionData || window.database || window.NUVIO_DATABASE;
     if (!data || !data.length) {

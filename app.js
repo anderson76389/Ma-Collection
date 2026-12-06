@@ -2047,9 +2047,15 @@ const HERO_CAROUSEL_MAX = 6;
 const HERO_CAROUSEL_MS = 6000;
 
 function getHeroCarouselFolders() {
-  return getAllFolders()
-    .filter(p => getFolderSourceCountStats(p.folder).active > 0)
-    .slice(0, HERO_CAROUSEL_MAX);
+  const slides = [];
+  for (let catIdx = 0; catIdx < database.length; catIdx++) {
+    const category = database[catIdx];
+    for (const folder of category.folders || []) {
+      if (getFolderSourceCountStats(folder).active > 0) slides.push({folder,category,catIdx});
+      if (slides.length === HERO_CAROUSEL_MAX) return slides;
+    }
+  }
+  return slides;
 }
 
 function renderHeroDots() {
@@ -2085,9 +2091,12 @@ function showHeroSlide(i) {
 function startHeroCarousel() {
   stopHeroCarousel();
   renderHeroDots();
-  if (document.hidden || reducePreviewMotion.matches || getHeroCarouselFolders().length < 2) return;
+  if (document.hidden || reducePreviewMotion.matches || !document.getElementById('nv-hero-bg') ||
+      document.getElementById('title-screen-overlay')?.classList.contains('active') ||
+      getHeroCarouselFolders().length < 2) return;
   heroCarouselTimer = setInterval(() => {
-    if (heroCarouselPaused || document.getElementById('preview-detail')) return;
+    if (heroCarouselPaused || document.hidden || document.getElementById('preview-detail') ||
+        document.querySelector('#title-screen-overlay.active, #customize-overlay.open, #account-overlay.open, .wizard-overlay.open, .drawer-overlay.open, #mc-import-studio:not([hidden]), #mc-kovelyx-cloud:not([hidden])')) return;
     showHeroSlide(heroCarouselIdx + 1);
   }, HERO_CAROUSEL_MS);
 }
@@ -2240,7 +2249,7 @@ function buildNuvioCard(folder, category, catIdx) {
   `;
 
   bindCardArtworkFallback(card, '.nv-card-img');
-  card.addEventListener('mouseenter', () => { attachCardGif(card); setCinematicWallpaper(folder); focusPreviewElement(card); });
+  card.addEventListener('mouseenter', () => focusPreviewElement(card));
   card.addEventListener('mouseleave', () => {
     const video = card.querySelector('video.nv-card-gif');
     if (video && !card.classList.contains('is-focused')) video.pause();
@@ -2748,8 +2757,10 @@ function startHoverVideo(card) {
     video.src = video.dataset.gif;
     delete video.dataset.gif;
   }
-  const promise = video.play();
-  if (promise?.catch) promise.catch(() => {});
+  if (video.paused) {
+    const promise = video.play();
+    if (promise?.catch) promise.catch(() => {});
+  }
 }
 function attachCardGif(card, selector = '.nv-card-gif') {
   if (document.hidden || reducePreviewMotion.matches) return;
@@ -2900,7 +2911,11 @@ function setCinematicWallpaper(folder) {
   const activeLayer = isLayer1Active ? bg1 : bg2;
   const hiddenLayer = isLayer1Active ? bg2 : bg1;
 
-  hiddenLayer.style.backgroundImage = `url(${imgUrl})`;
+  // Un même survol peut être relayé par le moteur de focus. Éviter de
+  // relancer le fondu (et de redéclencher le décodage) pour un fond identique.
+  if (activeLayer.dataset.mcWallpaper === imgUrl && activeLayer.style.backgroundImage) return;
+  hiddenLayer.style.backgroundImage = `url(${JSON.stringify(imgUrl)})`;
+  hiddenLayer.dataset.mcWallpaper = imgUrl;
   hiddenLayer.classList.add('active');
   activeLayer.classList.remove('active');
 }
@@ -3971,6 +3986,7 @@ function accountSnapshot() {
     collection: {
       selectedMap: JSON.parse(JSON.stringify(selectedMap || {})),
       categoryOrder,
+      categoryOrderVersion: 2,
       folderOrder,
       sourceOrder,
       categorySort: Object.assign({}, categorySort),
@@ -4027,6 +4043,10 @@ function accountApply(payload) {
 
   if (Array.isArray(coll.categoryOrder) && coll.categoryOrder.length && Array.isArray(database)) {
     accountReorderByKeys(database, (c) => c && c.id, coll.categoryOrder);
+    // Les anciennes versions de l'assistant envoyaient ces deux sections en bas.
+    // Migrer une fois les anciens ordres ; les futurs réordonnancements manuels
+    // restent respectés grâce à la version enregistrée avec le nouveau brouillon.
+    if (coll.categoryOrderVersion !== 2) window.MaCollectionCustomizeTools?.prioritizeSourceCategories(database);
   }
   if (coll.folderOrder && typeof coll.folderOrder === "object") {
     (database || []).forEach((cat) => {
@@ -4049,7 +4069,12 @@ function accountApply(payload) {
 
   if (coll.categorySort && typeof coll.categorySort === "object") {
     Object.keys(categorySort).forEach((k) => delete categorySort[k]);
-    Object.assign(categorySort, coll.categorySort);
+    if (Array.isArray(coll.categoryOrder) && coll.categoryOrder.length) {
+      const byId = new Map(coll.categoryOrder.map((id, idx) => [id, coll.categorySort[idx]]));
+      database.forEach((cat, idx) => {
+        if (byId.has(cat.id) && byId.get(cat.id) != null) categorySort[idx] = byId.get(cat.id);
+      });
+    } else Object.assign(categorySort, coll.categorySort);
   }
 
   if (typeof coll.gifDisableStreaming === "boolean") {
@@ -4476,6 +4501,7 @@ function bindGlobalEvents() {
 // ==========================================================================
 
 function showTitleScreen() {
+  stopHeroCarousel();
   const overlay = document.getElementById('title-screen-overlay');
   const versionEl = document.getElementById('title-screen-version');
   if (versionEl) versionEl.textContent = MA_COLLECTION_UPDATED;
@@ -4499,10 +4525,13 @@ function showTitleScreen() {
 }
 
 function hideTitleScreen() {
-  document.getElementById('title-screen-overlay')?.classList.remove('active');
+  const overlay = document.getElementById('title-screen-overlay');
+  const wasActive = overlay?.classList.contains('active');
+  overlay?.classList.remove('active');
   if (previewRenderDeferred) requestAnimationFrame(() => {
     if (previewRenderDeferred && isPreviewActive) renderPreviewCollection();
   });
+  else if (wasActive && isPreviewActive) startHeroCarousel();
 }
 
 function getLastSeenVersion() {

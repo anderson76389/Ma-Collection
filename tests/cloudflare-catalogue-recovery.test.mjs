@@ -78,7 +78,12 @@ test('HTTP Cloudflare natif : santé, listing, pagination, filtre et CORS',async
   const head=await cloudWorker.fetch(req('/v1/tmdb/lists/'+id,{method:'HEAD'}),env);
   assert.equal(head.status,200);
   assert.equal(await head.text(),'');
-  assert.equal((await cloudWorker.fetch(req('/health',{method:'OPTIONS'}),env)).status,204);
+  const preflight=await cloudWorker.fetch(req('/health',{method:'OPTIONS'}),env);
+  assert.equal(preflight.status,204);
+  assert.equal(preflight.headers.get('Access-Control-Max-Age'),'600');
+  assert.equal(page.headers.get('Cache-Control'),'public, max-age=300');
+  assert.equal(page.headers.get('X-Frame-Options'),'DENY');
+  assert.equal(page.headers.get('Referrer-Policy'),'no-referrer');
 });
 
 test('aucune copie Trakt/addons fictive, archive manquante = 503',async()=>{
@@ -104,6 +109,8 @@ test('ne permet ni écriture ni consultation directe des Static Assets',async()=
   assert.equal((await cloudWorker.fetch(req('/v1/tmdb/lists/8659010?limit=101'),env)).status,400);
   assert.equal((await cloudWorker.fetch(req('/v1/tmdb/lists/8659010?offset=-1'),env)).status,400);
   assert.equal((await cloudWorker.fetch(req('/v1/tmdb/lists/8659010?type=poster'),env)).status,400);
+  assert.equal((await cloudWorker.fetch(req('/v1/tmdb/lists/999999999999999999999'),env)).status,400);
+  assert.equal(env.ASSETS.calls.length,prior,'Requêtes invalides rejetées sans lire le manifeste ni les archives');
   assert.equal((await cloudWorker.fetch(req('/v1/tmdb/lists/12345'),env)).status,404);
   assert.equal(env.ASSETS.calls[prior],'/_mc_data/manifest.json');
 });

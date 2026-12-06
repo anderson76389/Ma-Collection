@@ -18,10 +18,12 @@ before(async()=>{
   recovery=emergencyRecovery(collections,archives,status);
 });
 after(async()=>{if(directory)await rm(directory,{recursive:true,force:true})});
-function mockWorker(calls=[]){
+function mockWorker(calls=[],protectedWorker=true){
   return async (url,options={})=>{
     calls.push(url);
-    return worker.fetch(new Request(url,options),{ASSETS:{async fetch(request){
+    return worker.fetch(new Request(url,options),{
+      ...(protectedWorker?{CATALOGUE_READ_LIMIT:{async limit(){return {success:true}}}}:{}),
+      ASSETS:{async fetch(request){
       const path=join(assets,new URL(request.url).pathname.slice(1));
       assert(path.startsWith(assets+sep));
       try{return new Response(await readFile(path),{
@@ -74,4 +76,8 @@ test('un catalogue témoin modifié est détecté sans publication ni écriture'
     }
     return response;
   }}),/Expected values to be strictly equal|source_sha256/);
+});
+
+test('la surveillance échoue si le limiteur Cloudflare disparaît',async()=>{
+  await assert.rejects(checkWorkerPublic({fetcher:mockWorker([],false),recovery}),/Limiteur Cloudflare absent/);
 });

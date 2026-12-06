@@ -19,9 +19,12 @@ function respond(request,status,object){
       'Access-Control-Allow-Origin':'*',
       'Access-Control-Allow-Methods':'GET, HEAD, OPTIONS',
       'Access-Control-Allow-Headers':'Content-Type',
-      'Cache-Control':status===200?'public, max-age=60':'no-store',
+      'Cache-Control':status===200?(idPath.test(new URL(request.url).pathname)
+        ?'public, max-age=300':'public, max-age=60'):'no-store',
       'Content-Security-Policy':"default-src 'none'",
       'X-Content-Type-Options':'nosniff',
+      'X-Frame-Options':'DENY',
+      'Referrer-Policy':'no-referrer',
       'Content-Length':String(new TextEncoder().encode(body).byteLength),
       ...(status===429?{'Retry-After':'60'}:{}),
       ...(status===405?{'Allow':'GET, HEAD, OPTIONS'}:{}),
@@ -100,7 +103,8 @@ export default {
         status:204,headers:{
           'Access-Control-Allow-Origin':'*',
           'Access-Control-Allow-Methods':'GET, HEAD, OPTIONS',
-          'Access-Control-Allow-Headers':'Content-Type'
+          'Access-Control-Allow-Headers':'Content-Type',
+          'Access-Control-Max-Age':'600'
         }
       });
     }
@@ -113,6 +117,21 @@ export default {
     if(client && env.CATALOGUE_READ_LIMIT){
       const {success}=await env.CATALOGUE_READ_LIMIT.limit({key:client});
       if(!success)return respond(request,429,{error:'trop_de_requetes'});
+    }
+    // Rejeter les paramètres invalides avant la lecture et le contrôle SHA
+    // des archives. Un client hostile ne peut pas forcer ce travail inutile.
+    const match=idPath.exec(path);
+    const id=match?strictInt(match[1],1,Number.MAX_SAFE_INTEGER):null;
+    let type=null,offset=0,limit=50;
+    if(match){
+      if(id===null)return respond(request,400,{error:'id_invalide'});
+      type=url.searchParams.get('type');
+      if(type!==null&&!['movie','tv'].includes(type))
+        return respond(request,400,{error:'type_invalide',allowed:['movie','tv']});
+      offset=strictInt(url.searchParams.get('offset')??'0',0,1_000_000);
+      limit=strictInt(url.searchParams.get('limit')??'50',1,100);
+      if(offset===null||limit===null)
+        return respond(request,400,{error:'pagination_invalide',max_limit:100});
     }
     let manifest;
     try{
@@ -146,9 +165,6 @@ export default {
         trakt_archived:false,addons_self_hosted:false
       });
 
-    const match=idPath.exec(path);
-    const id=match&&strictInt(match[1],1,Number.MAX_SAFE_INTEGER);
-    if(id===null)return respond(request,400,{error:'id_invalide'});
     const missing=manifest.missing.find(x=>x.list_id===id);
     if(missing)return respond(request,503,{
       error:'archive_tmdb_indisponible',list_id:id,reason:missing.reason
@@ -156,13 +172,7 @@ export default {
     const entry=manifest.lists.find(x=>x.list_id===id);
     if(!entry)return respond(request,404,{error:'liste_inconnue',list_id:id});
 
-    const type=url.searchParams.get('type');
-    if(type!==null&&!['movie','tv'].includes(type))
-      return respond(request,400,{error:'type_invalide',allowed:['movie','tv']});
-    const offset=strictInt(url.searchParams.get('offset')??'0',0,1_000_000);
-    const limit=strictInt(url.searchParams.get('limit')??'50',1,100);
-    if(offset===null||limit===null)
-      return respond(request,400,{error:'pagination_invalide',max_limit:100});
+
 
     let snapshot;
     try{
