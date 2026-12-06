@@ -94,7 +94,10 @@ export function archivedUrl(path,host=0){
 export function isArchivedSelection(url,path){
   return ART_HOSTS.some((_,i)=>archivedUrl(path,i)===url);
 }
-export function isMotionVideo(path){return /\.(?:mp4|webm|gifv)$/i.test(path);}
+export function isMotionVideo(path){
+  if(/(?:^|\/)media\/64\.media\.tumblr\.com\/[a-f0-9]{24}\.gifv(?:[?#]|$)/i.test(path))return false;
+  return /\.(?:mp4|webm|gifv)(?:[?#]|$)/i.test(path);
+}
 
 
 // Les noms et l'ordre correspondent à la bibliothèque de référence.

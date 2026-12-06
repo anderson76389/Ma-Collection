@@ -7,7 +7,7 @@ import { webcrypto } from "node:crypto";
 const source = readFileSync(new URL("../kovelyx-cloud-push.js", import.meta.url), "utf8");
 const read = path => readFileSync(new URL("../"+path, import.meta.url), "utf8");
 
-function harness({ready=true, cloudError=null, readbackCorrupt=false, readbackUnavailable=false, chunkErrorStatus=null, manifestErrorStatus=null, posterErrorStatus=null, confirmReplace=true}={}) {
+function harness({metadataLanguageSchema=false,ready=true, cloudError=null, readbackCorrupt=false, readbackUnavailable=false, chunkErrorStatus=null, manifestErrorStatus=null, posterErrorStatus=null, confirmReplace=true}={}) {
   const elements = new Map();
   const downloads = [], blobs = new Map();
   class Element {
@@ -38,10 +38,11 @@ function harness({ready=true, cloudError=null, readbackCorrupt=false, readbackUn
     "mc-kovelyx-cloud-bttr-quality","mc-kovelyx-cloud-bttr-age",
     "mc-kovelyx-cloud-bttr-preview","mc-kovelyx-cloud-bttr-preview-status","mc-kovelyx-cloud-bttr-retry",
     "mc-kovelyx-cloud-backup", "mc-kovelyx-cloud-compare", "mc-kovelyx-cloud-comparison",
-    "mc-kovelyx-cloud-sources", "mc-kovelyx-cloud-launch"
+    "mc-kovelyx-cloud-sources", "mc-kovelyx-cloud-launch", "mc-kovelyx-cloud-language", "mc-kovelyx-cloud-progress"
   ];
   for(const id of ids) elements.set(id,new Element(id.includes("mode")||id.includes("profile")?"select":"div"));
   elements.get("mc-kovelyx-cloud-mode").value="merge";
+  elements.get("mc-kovelyx-cloud-language").value="keep";
   elements.get("mc-kovelyx-cloud-poster-provider").value="keep";
   elements.get("mc-kovelyx-cloud-bttr-source").value="Average";
   elements.get("mc-kovelyx-cloud-bttr-lang").value="fr";
@@ -54,7 +55,7 @@ function harness({ready=true, cloudError=null, readbackCorrupt=false, readbackUn
     addEventListener(){}
   };
   const calls=[],published=[],chunks=new Map();
-  let activeHead=null, posterRow=null;
+  let activeHead=null; const preferenceRows=new Map();
   const profile="11111111-1111-4111-8111-111111111111";
   const initial=[{id:"discover",title:"Découverte",folders:[{id:"trending",title:"Ancien",sources:[{provider:"tmdb",tmdbSourceType:"DISCOVER",mediaType:"movie"}]}]}];
   const exportText=JSON.stringify(initial);
@@ -67,7 +68,7 @@ function harness({ready=true, cloudError=null, readbackCorrupt=false, readbackUn
         return new Response(JSON.stringify({profiles:[{id:profile,displayName:"Principal"}]}),{status:200});
       if(path==="/v1/sync" && options.method==="POST") {
         if(posterErrorStatus) return new Response(JSON.stringify({error:"Préférence refusée"}),{status:posterErrorStatus});
-        posterRow={category:"profile_settings",itemKey:options.body.itemKey,deleted:false,revision:1,payload:options.body.payload};
+        preferenceRows.set(options.body.itemKey,{category:"profile_settings",itemKey:options.body.itemKey,deleted:false,revision:1,payload:options.body.payload});
         return new Response(JSON.stringify({revision:1}),{status:201});
       }
       if(path.includes("/v1/sync")) {
@@ -81,7 +82,7 @@ function harness({ready=true, cloudError=null, readbackCorrupt=false, readbackUn
         const items=activeHead?[{category:"preferences",itemKey:"catalogue_collections",
           deleted:false,revision:1,payload:{schema:1,sha256:activeHead.sha256,
             parts:activeHead.parts,utf8Bytes:activeHead.utf8Bytes}}]:[];
-        if(posterRow) items.push(posterRow);
+        items.push(...preferenceRows.values());
         return new Response(JSON.stringify({items,nextOffset:null}),{status:200});
       }
       if(path==="/v1/catalogue-manifest") {
@@ -110,7 +111,7 @@ function harness({ready=true, cloudError=null, readbackCorrupt=false, readbackUn
     TextEncoder,structuredClone,Response,
     fetch:async url=>{
       assert.equal(url,"https://worker.example/ready");
-      return new Response(JSON.stringify({status:"ok",catalogueSnapshotSchema:ready?1:undefined}),{status:200});
+      return new Response(JSON.stringify({status:"ok",catalogueSnapshotSchema:ready?1:undefined,metadataLanguageSchema:metadataLanguageSchema?1:undefined}),{status:200});
     }
   };
   vm.runInNewContext(source,context);
@@ -507,4 +508,23 @@ test("l’aperçu Bttr garde le même motif, annonce le cache et peut essayer un
   image.listeners.load();
   assert.match(caption.textContent,/reçu/);
   assert.equal(h.calls.length,0);
+});
+
+test("le Cloud publie la langue française indépendamment de Better Posters",async()=>{
+  const h=harness({metadataLanguageSchema:true});
+  h.api.configurePoster({posterProvider:"bttr",tmdbLanguage:"fr"});
+  await h.api.open();await h.api.publish();
+  const writes=h.calls.filter(x=>x.path==="/v1/sync"&&x.options.method==="POST");
+  assert.equal(writes.length,2);
+  assert(writes.some(x=>x.options.body.itemKey==="visual_custom_poster_v1"));
+  assert.deepEqual(JSON.parse(JSON.stringify(writes.find(x=>x.options.body.itemKey==="metadata_language_v1").options.body.payload)),{language:"fr"});
+  assert.match(h.elements.get("mc-kovelyx-cloud-status").textContent,/Langue des métadonnées synchronisée/);
+});
+test("ancien Worker : ne pas annoncer une langue synchronisée ni empêcher la publication",async()=>{
+  const h=harness();
+  h.api.configurePoster({posterProvider:"bttr",tmdbLanguage:"fr"});
+  await h.api.open();await h.api.publish();
+  assert.equal(h.published.length,1);
+  assert.equal(h.calls.filter(x=>x.path==="/v1/sync"&&x.options.method==="POST").length,1);
+  assert.match(h.elements.get("mc-kovelyx-cloud-status").textContent,/ne prend pas encore en charge la langue Cloud/);
 });

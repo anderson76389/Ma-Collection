@@ -105,7 +105,8 @@ let lastExportOptimize = false;  // decided per-export by the mobile-compat gate
 let gifDisableStreaming = (() => { try { return localStorage.getItem('ma_collection_gif_disable_streaming') === '1'; } catch (e) { return false; } })();
 let gifDisableOther = (() => { try { return localStorage.getItem('ma_collection_gif_disable_other') === '1'; } catch (e) { return false; } })();
 function gifsAllowedForCategory(category) {
-  const isStreaming = category && category.title === 'Streaming Services';
+  const isStreaming = category && (category.id === 'collection-ERFS5GWK' ||
+    ['Streaming Services','Plateformes de Streaming','Plateformes de streaming'].includes(category.title));
   return isStreaming ? !gifDisableStreaming : !gifDisableOther;
 }
 
@@ -2742,8 +2743,9 @@ function setPreviewFocus(r, c, scroll = true) {
   }
 }
 
-// Les fichiers .gifv historiques sont servis en video/mp4 et non en image.
+// Les neuf .gifv historiques de Ma-Art ont une signature GIF89a vérifiée.
 function isMotionVideoUrl(url) {
+  if (/\/media\/64\.media\.tumblr\.com\/[a-f0-9]{24}\.gifv(?:[?#]|$)/i.test(url || '')) return false;
   return /\.(?:gifv|mp4|webm)(?:[?#]|$)/i.test(url || '');
 }
 function startHoverVideo(card) {
@@ -3773,7 +3775,12 @@ function assembleFilteredDatabase(optimize) {
       if (activeSources.length > 0) {
         const folderClone = { ...folder };
         folderClone.sources = activeSources;
-        if (!gifsAllowedForCategory(category)) delete folderClone.focusGifUrl;
+        // La préférence de catégorie est évaluée sur l'identifiant stable,
+        // y compris si le nom de la section a été traduit ou personnalisé.
+        if (!gifsAllowedForCategory(category)) {
+          delete folderClone.focusGifUrl;
+          folderClone.focusGifEnabled = false;
+        }
         filteredFolders.push(folderClone);
       }
     });

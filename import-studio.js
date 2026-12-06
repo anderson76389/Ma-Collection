@@ -215,6 +215,10 @@
       <div class="mc-import-card"><strong>Prêt pour Kovelyx Cloud</strong>
         <p>${selected.length} catégories et ${rows.length} dossiers sélectionnés.</p>
         <p>Affiches des œuvres : ${esc(state.posterProvider === "bttr" ? "Bttr Posters personnalisé" : "Conserver les réglages existants")}.</p>
+        <div class="mc-import-form"><label>Langue des métadonnées TMDB<select data-key="tmdbLanguage">
+          <option value="fr" ${state.tmdbLanguage==="fr"?"selected":""}>Français</option>
+          <option value="en" ${state.tmdbLanguage==="en"?"selected":""}>Anglais</option>
+        </select></label></div>
         <p>Choisissez ensuite le compte, le profil et la fusion ou le remplacement dans la fenêtre de publication Cloud.</p>
       </div>
       <p class="mc-import-note">Important : Cloudflare synchronise les définitions et les sources, pas les films ou séries eux-mêmes. Chaque appareil devra disposer des accès TMDB, Trakt et extensions nécessaires. Aucune clé saisie précédemment dans l'assistant n'est envoyée au Cloud.</p>`;
