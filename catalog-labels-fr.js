@@ -46,6 +46,18 @@
     }
     return label.replace(/\s{2,}/g," ").replace(/\s+—\s+—\s+/g," — ").trim();
   }
-  root.MaCollectionFrenchLabels=Object.freeze({naturalizeTitle});
-  if(typeof module!=="undefined"&&module.exports)module.exports={naturalizeTitle};
+  // Le genre d'une extension est un argument d'API, pas un texte d'interface.
+  // Le titre traduit est exporté séparément, y compris pour les sources historiques sans title.
+  function localizeSource(source, translate) {
+    if (!source || typeof source !== "object") return source;
+    const addon = String(source.provider || (source.tmdbSourceType ? "tmdb" : "addon")).toLowerCase() === "addon";
+    const originalTitle = [source.title, source.name, source.genre].find(value =>
+      typeof value === "string" && value.trim() && !/^none$/i.test(value.trim()));
+    if (source.title || (addon && originalTitle)) source.title = translate(originalTitle || source.title, true);
+    if (source.name) source.name = translate(source.name, true);
+    if (source.genre && !addon) source.genre = translate(source.genre, true);
+    return source;
+  }
+  root.MaCollectionFrenchLabels=Object.freeze({naturalizeTitle,localizeSource});
+  if(typeof module!=="undefined"&&module.exports)module.exports={naturalizeTitle,localizeSource};
 })(typeof window!=="undefined"?window:globalThis);
