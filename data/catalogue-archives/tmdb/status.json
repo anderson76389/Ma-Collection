@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-02T05:24:12.676Z",
+  "checked_at": "2026-12-07T15:59:10.720Z",
   "expected": 262,
   "verified_current": 261,
   "verified_retained": 261,
@@ -17,6 +17,6 @@
     }
   ],
   "retained_after_failure": [],
-  "changed": 163,
+  "changed": 28,
   "limitation": "Les archives publiques déjà validées restent utilisables en cas de panne ou disparition amont. Fraîcheur et disponibilité locale sont distinctes ; listes Trakt et collections actives inchangées."
 }
