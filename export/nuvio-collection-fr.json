@@ -68914,27 +68914,27 @@
             "provider": "addon",
             "catalogId": "trakt.recommendations.shows",
             "id": "src-SBBDTLE0",
-            "name": "Série recommandée",
+            "name": "Séries recommandées",
             "filters": {}
           },
           {
             "type": "series",
-            "genre": "Suivant",
+            "genre": "À suivre",
             "addonId": "aio-metadata",
             "provider": "addon",
             "catalogId": "trakt.upnext",
             "id": "src-VM4YS718",
-            "name": "Suivant",
+            "name": "À suivre",
             "filters": {}
           },
           {
             "type": "series",
-            "genre": "Non surveillé",
+            "genre": "Non visionnés",
             "addonId": "aio-metadata",
             "provider": "addon",
             "catalogId": "trakt.unwatched",
             "id": "src-9KLZUNWO",
-            "name": "Non surveillé",
+            "name": "Non visionnés",
             "filters": {}
           },
           {
@@ -68949,22 +68949,22 @@
           },
           {
             "type": "movie",
-            "genre": "Liste de surveillance des films",
+            "genre": "Films à regarder",
             "addonId": "aio-metadata",
             "provider": "addon",
             "catalogId": "trakt.watchlist.movies",
             "id": "src-B4HRQZ4N",
-            "name": "Liste de surveillance des films",
+            "name": "Films à regarder",
             "filters": {}
           },
           {
             "type": "series",
-            "genre": "Liste de surveillance des séries",
+            "genre": "Séries à regarder",
             "addonId": "aio-metadata",
             "provider": "addon",
             "catalogId": "trakt.watchlist.series",
             "id": "src-B545L12W",
-            "name": "Liste de surveillance des séries",
+            "name": "Séries à regarder",
             "filters": {}
           },
           {
