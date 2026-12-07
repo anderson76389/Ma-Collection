@@ -153,7 +153,7 @@ async function handle(button){
     if(!window.confirm('La sauvegarde originale a été proposée au téléchargement. Publier le brouillon uniquement sur « '+name+' » ? Les dossiers exclus seront retirés de ce profil ; les autres profils restent intacts.')){notice='Publication annulée. Brouillon et sauvegarde conservés.';return;}
     busy=true;draw();
     const result=await window.MaCollectionCloudPush.writeProfile(profileId,rows,snapshot.head);
-    notice='Profil publié et relu intégralement. Ouvre ce même profil dans Kovelyx pour synchroniser.';
+    notice='Collections du profil publiées et relues. '+(result.layoutStatus||'Ordre non confirmé.')+' Ouvre ce même profil dans Kovelyx pour synchroniser.';
     replace(result.collections,result);return;
   }
   if(action==='copy-profile'){
@@ -168,7 +168,7 @@ async function handle(button){
     download('Ma-Collection-Sauvegarde-Avant-Copie-'+chosen.id+'.json',target.collections);
     if(!window.confirm('Une sauvegarde des collections du profil '+(chosen.displayName||chosen.name||'cible')+' vient d’être téléchargée. Remplacer SES collections par le brouillon actuel ? Le profil source ne changera pas.')){notice='Copie annulée : sauvegarde du profil cible téléchargée.';return;}
     const result=await window.MaCollectionCloudPush.writeProfile(chosen.id,data,target.head);
-    notice='Copie confirmée et relue sur le profil '+(chosen.displayName||chosen.name||'cible')+'. Le profil source est conservé.';
+    notice='Copie confirmée et relue sur le profil '+(chosen.displayName||chosen.name||'cible')+'. '+(result.layoutStatus||'Ordre non confirmé.')+' Le profil source est conservé.';
     return;
   }
   if(action==='export'){download('Ma-Collection-Profil-Kovelyx.json',editor.export());notice='JSON exporté, sans identifiants privés.';return;}

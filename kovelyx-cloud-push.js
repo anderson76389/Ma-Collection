@@ -31,11 +31,11 @@
     '<label for="mc-kovelyx-cloud-mode">Comment publier ?</label>',
     '<select id="mc-kovelyx-cloud-mode" style="width:100%;padding:12px;margin:7px 0 14px;background:#191628;color:white;border-radius:9px;border:1px solid #8b5cf6">',
     '<option value="merge">Fusionner : conserver les catégories/dossiers existants</option>',
-    '<option value="replace">Remplacer les collections du profil (après confirmation)</option>',
+    '<option value="replace">Appliquer exactement ma configuration (remplacement confirmé)</option>',
     '</select>',
     '<label for="mc-kovelyx-cloud-language">Langue des métadonnées TMDB</label>',
     '<select id="mc-kovelyx-cloud-language"><option value="fr">Français</option><option value="en">Anglais</option><option value="keep">Conserver le réglage du profil</option></select>',
-    '<p class="mc-cloud-muted">Les titres de collections exportés restent en français.</p></section>',
+    '<p class="mc-cloud-muted">Les titres, l’ordre et la visibilité des collections choisies suivent ce profil sur PC, téléphone, tablette et TV. Les autres profils ne changent pas.</p></section>',
     '<section class="mc-cloud-card"><h3>3. Affiches personnalisées</h3>',
     '<label for="mc-kovelyx-cloud-poster-provider">Affiches sur ce profil</label>',
     '<select id="mc-kovelyx-cloud-poster-provider" style="width:100%;padding:12px;margin:7px 0 14px;background:#191628;color:white;border-radius:9px;border:1px solid #8b5cf6">',
@@ -68,7 +68,7 @@
     '<p id="mc-kovelyx-cloud-status" role="status" aria-live="polite"></p>',
     '<div id="mc-kovelyx-cloud-launch" hidden><a class="quick-push-btn-primary" href="kovelyx://">Ouvrir Kovelyx sur cet appareil</a><p>Si le navigateur ne lance pas Kovelyx, ouvrez l’application et sélectionnez le profil publié.</p></div>',
     '<div class="quick-push-actions"><button type="button" id="mc-kovelyx-cloud-cancel" class="quick-push-btn-secondary">Fermer</button>',
-    '<button type="button" id="mc-kovelyx-cloud-send" class="quick-push-btn-primary">Publier sur ce profil</button></div></footer>',
+    '<button type="button" id="mc-kovelyx-cloud-send" class="quick-push-btn-primary">Synchroniser ce profil sur mes appareils</button></div></footer>',
     '</div>'
   ].join("");
   document.body.appendChild(view);
@@ -272,8 +272,13 @@
     if (confirmed?.deleted || confirmed?.payload?.language!==language) throw Error("Langue des métadonnées non confirmée.");
     return "Langue des métadonnées synchronisée.";
   }
-  async function finishPosterPreference(profileId, successMessage, languageSupported=false) {
+  async function finishPosterPreference(profileId, successMessage, languageSupported=false, layoutSupported=false, collections=[], selectedIds=[], expectedHash="") {
     let details=[], failures=[];
+    try {
+      details.push(await synchronizeLayout(profileId, collections, selectedIds, expectedHash, layoutSupported));
+    } catch (error) {
+      failures.push("Ordre et visibilité non synchronisés ("+(error.message||"erreur inconnue")+"). Les collections publiées restent conservées.");
+    }
     try {
       const changed = await applyPosterPreference(profileId);
       if ($("mc-kovelyx-cloud-poster-provider")?.value === "bttr") details.push(changed
@@ -403,7 +408,18 @@
     const verified=await readProfile(profileId);
     if (verified.head?.sha256!==hash || JSON.stringify(verified.collections)!==text)
       throw new Error("Publication acceptée, mais relecture non confirmée. Vérifiez la synchronisation avant de réessayer.");
-    return verified;
+    // Le Studio de profil utilise le même contrat que l’assistant de publication.
+    // Ne jamais annoncer une synchronisation complète en cas de publication partielle.
+    let layoutStatus;
+    try {
+      const server=window.MaCollectionBackendConfig.current().url;
+      const response=await fetch(server+"/ready",{mode:"cors",cache:"no-store",credentials:"omit"});
+      const ready=await response.json();
+      layoutStatus=await synchronizeLayout(profileId,verified.collections,verified.collections.map(c=>c.id),hash,response.ok&&ready.collectionLayoutSchema===1);
+    } catch(error) {
+      layoutStatus="Ordre et visibilité non synchronisés : "+(error.message||"erreur inconnue")+".";
+    }
+    return {...verified,layoutStatus};
   }
   async function compareProfile() {
     if (busy) return;
@@ -496,9 +512,10 @@
     throw new Error("Trop de données à synchroniser.");
   }
 
-  async function existingHead(profileId) {
+  async function existingHead(profileId, kind = "collections") {
+    if (!["collections","layout"].includes(kind)) throw new Error("Type de catalogue invalide.");
     const rows = await pagedSync(profileId);
-    const row = rows.find(x => x.category === "preferences" && x.itemKey === "catalogue_collections" && !x.deleted);
+    const row = rows.find(x => x.category === "preferences" && x.itemKey === "catalogue_" + kind && !x.deleted);
     if (!row) return null;
     const head = row.payload || {};
     if (head.schema !== 1 || !/^[a-f0-9]{64}$/.test(head.sha256 || "") ||
@@ -509,8 +526,8 @@
     return { ...head, revision: row.revision };
   }
 
-  async function readCurrent(profileId, head) {
-    const rows = await pagedSync(profileId, "collections", head.sha256);
+  async function readCurrent(profileId, head, kind = "collections") {
+    const rows = await pagedSync(profileId, kind, head.sha256);
     const chunks = rows.map(row => row.payload).sort((a,b) => a.index - b.index);
     if (chunks.length !== head.parts || chunks.some((chunk,i) => chunk.index !== i || typeof chunk.text !== "string"))
       throw new Error("Catalogue distant incomplet : publication annulée.");
@@ -519,8 +536,66 @@
     if (bytes.length !== head.utf8Bytes || await sha256(bytes) !== head.sha256)
       throw new Error("Empreinte du catalogue distant invalide : publication annulée.");
     const data = JSON.parse(raw);
-    if (!Array.isArray(data)) throw new Error("Catalogue distant illisible : publication annulée.");
+    if (kind === "collections" ? !Array.isArray(data) : (!data || typeof data !== "object" || Array.isArray(data) || !Array.isArray(data.items)))
+      throw new Error("Catalogue distant illisible : publication annulée.");
     return data;
+  }
+
+  // Les collections suivent exactement l’ordre du document publié. Les rangées
+  // propres aux extensions et les autres réglages du profil ne sont pas modifiés.
+  function layoutForCollections(previous, collections, selectedIds) {
+    if (!previous || !Array.isArray(previous.items) || !Array.isArray(collections)) throw new Error("Disposition du profil invalide.");
+    const chosen = new Set(selectedIds);
+    const isCollection = row => row.is_collection === true || (typeof row.key === "string" && row.key.startsWith("collection_"));
+    const collectionId = row => row.collection_id || String(row.key || "").replace(/^collection_/, "");
+    const old = [...previous.items].sort((a,b) => (a.order ?? 0)-(b.order ?? 0));
+    const byId = new Map(old.filter(isCollection).map(row => [collectionId(row), row]));
+    const items = collections.map(c => {
+      const row = byId.get(c.id) || {};
+      return {...row, addon_id:"", type:"", catalog_id:"", is_collection:true,
+        collection_id:c.id, key:"collection_"+c.id,
+        enabled:chosen.has(c.id) ? true : row.enabled !== false,
+        custom_title:chosen.has(c.id) ? "" : (row.custom_title || "")};
+    });
+    const output = [];
+    let inserted = false;
+    for (const row of old) {
+      if (isCollection(row)) {
+        if (!inserted) { output.push(...items); inserted = true; }
+      } else output.push({...row});
+    }
+    if (!inserted) output.push(...items);
+    return {...previous, items:output.map((row,order)=>({...row,order}))};
+  }
+
+  async function synchronizeLayout(profileId, collections, selectedIds, expectedHash, supported) {
+    if (!supported) return "L’ordre et la visibilité de l’accueil ne sont pas encore confirmés : le Worker doit prendre en charge la disposition Cloud.";
+    // CAS sur les deux manifestes : si la collection a changé entre-temps,
+    // ne pas imposer une ancienne disposition. Aucun historique n'est consulté.
+    const head = await existingHead(profileId,"layout");
+    const previous = head ? await readCurrent(profileId,head,"layout") :
+      {show_catalog_type:true,hide_unreleased_content:false,items:[]};
+    const next = layoutForCollections(previous,collections,selectedIds);
+    if ((await existingHead(profileId))?.sha256 !== expectedHash)
+      throw new Error("Le profil a changé sur un autre appareil. Rechargez sa configuration.");
+    if (!head || canonical(next)!==canonical(previous)) {
+      validateContent(next);
+      const text=JSON.stringify(next),bytes=new TextEncoder().encode(text),hash=await sha256(bytes),parts=split(text);
+      if (bytes.length>MAX_BYTES) throw new Error("Disposition trop volumineuse.");
+      for (let i=0;i<parts.length;i++) await cloud("/v1/catalogue-chunk",{method:"POST",body:{
+        profileId,category:"catalogues",itemKey:"snapshot:layout:"+hash+":"+String(i).padStart(6,"0"),
+        revision:0,deleted:false,payload:{index:i,text:parts[i]}
+      }});
+      await cloud("/v1/catalogue-manifest",{method:"POST",body:{
+        profileId,kind:"layout",sha256:hash,parts:parts.length,utf8Bytes:bytes.length,revision:head?.revision||0
+      }});
+      const saved=await existingHead(profileId,"layout");
+      if (saved?.sha256!==hash || canonical(await readCurrent(profileId,saved,"layout"))!==canonical(next))
+        throw new Error("Relecture de la disposition non confirmée.");
+    }
+    if ((await existingHead(profileId))?.sha256!==expectedHash)
+      throw new Error("Une autre modification du profil est intervenue pendant la publication.");
+    return "Ordre et visibilité des collections enregistrés et relus dans le Cloud.";
   }
 
   async function loadProfiles() {
@@ -570,10 +645,10 @@
         const count = sourceSummary(rows);
         info.textContent = count.folders + " dossiers sélectionnés · " + count.tmdb +
           " sources TMDB · " + count.trakt + " Trakt · " + count.addons + " sources d’extensions" +
-          (count.addonIds.length ? " · Extensions à installer sur chaque appareil : " +
+          (count.addonIds.length ? " · Extensions requises dans le profil Kovelyx : " +
             count.addonIds.slice(0, 6).join(", ") + (count.addonIds.length > 6 ? "…" : "") : "") +
           (count.missing ? " · Attention : " + count.missing + " dossiers sans source" : "") +
-          ". Seules les définitions sont synchronisées ; les films et séries doivent être chargés par ces fournisseurs sur chaque appareil.";
+          ". Les extensions installées sur ce profil sont synchronisées par Kovelyx ; les films et séries restent chargés par leurs fournisseurs.";
       } catch (_) { info.textContent = "Le contrôle des sources sera effectué à la publication."; }
     }
     if (!view.hidden) $(signed && profiles.length ? "mc-kovelyx-cloud-profile" : "mc-kovelyx-cloud-login").focus();
@@ -622,7 +697,7 @@
         const confirmed = await existingHead(profileId);
         if (confirmed?.sha256 !== hash || confirmed.revision !== old.revision)
           throw new Error("La collection du profil a changé. Actualisez avant de réessayer.");
-        await finishPosterPreference(profileId, "Catalogues déjà présents et relus intégralement sur ce profil. Aucun remplacement nécessaire.", ready.metadataLanguageSchema === 1);
+        await finishPosterPreference(profileId, "Catalogues déjà présents et relus intégralement sur ce profil. Aucun remplacement nécessaire.", ready.metadataLanguageSchema === 1, ready.collectionLayoutSchema === 1, merged, incoming.map(c=>c.id), hash);
         return;
       }
       for (let i = 0; i < parts.length; i++) {
@@ -661,7 +736,7 @@
         status("Envoi accepté par Kovelyx, mais la relecture complète n'est pas encore vérifiée. Vérifiez la synchronisation du profil avant de réessayer.", true);
         return;
       }
-      await finishPosterPreference(profileId, "Catalogues publiés et relus intégralement sur ce profil Kovelyx. Ouvrez ce même profil dans l’application pour synchroniser vos catalogues.", ready.metadataLanguageSchema === 1);
+      await finishPosterPreference(profileId, "Catalogues publiés et relus intégralement sur ce profil Kovelyx. Les appareils connectés au même compte et profil récupèrent cette configuration à leur prochaine synchronisation.", ready.metadataLanguageSchema === 1, ready.collectionLayoutSchema === 1, merged, incoming.map(c=>c.id), hash);
     } catch (error) {
       status(error.message || "Publication impossible ; les catalogues existants sont conservés.",true);
     } finally { setBusy(false); }
@@ -694,5 +769,5 @@
   $("mc-kovelyx-cloud-send").addEventListener("click", publish);
   view.addEventListener("click", event => { if (event.target === view) close(); });
   document.addEventListener("keydown", event => { if (event.key === "Escape" && !view.hidden) close(); });
-  window.MaCollectionCloudPush = Object.freeze({ open, publish, configurePoster, split, mergeCollections, validateContent, bttrPattern, showBttrPreview, bindBttrPreview, sourceSummary, compareCollections, compareProfile, readProfile, writeProfile, backupProfile });
+  window.MaCollectionCloudPush = Object.freeze({ open, publish, configurePoster, split, mergeCollections, validateContent, bttrPattern, showBttrPreview, bindBttrPreview, sourceSummary, compareCollections, compareProfile, readProfile, writeProfile, backupProfile, layoutForCollections });
 })();
