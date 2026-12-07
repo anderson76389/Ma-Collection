@@ -170,9 +170,7 @@
     if ($('account-cloud-url')) $('account-cloud-url').value = cfg.url;
     const ready = !!status.cloudConfigured;
     const signed = !!status.cloudSignedIn;
-    const signup = $('account-cloud-signup');
     const login = $('account-cloud-login');
-    if (signup) { signup.disabled = !ready || signed; signup.hidden = signed; }
     if (login) { login.disabled = !ready || signed; login.hidden = signed; }
     if ($('account-cloud-logout')) $('account-cloud-logout').hidden = !signed;
     if ($('account-cloud-email')) {
@@ -186,12 +184,12 @@
     cloudStatus(signed
       ? "Connecté à votre serveur Kovelyx : " + (status.cloudEmail || "compte actif") +
         ". Le compte est utilisable dans Kovelyx si l'application utilise le même serveur."
-      : ready ? "Serveur configuré : inscription et connexion disponibles."
-      : "Aucun serveur configuré : l'inscription en ligne n'est pas encore disponible. Vous pouvez toujours utiliser Ma-Collection sans compte.");
+      : ready ? "Serveur configuré : connectez-vous avec votre compte Kovelyx existant."
+      : "Aucun serveur configuré : la connexion Cloud est indisponible. Vos sauvegardes locales restent accessibles.");
     refreshChrome();
   }
   function setAuthButtonsBusy(busy) {
-    for (const id of ['account-cloud-signup','account-cloud-login','account-cloud-server-save']) {
+    for (const id of ['account-cloud-login','account-cloud-server-save']) {
       const el = $(id);
       if (el) el.disabled = busy || (id !== 'account-cloud-server-save' && (!st().cloudConfigured || st().cloudSignedIn));
     }
@@ -219,20 +217,17 @@
     const pass = passwordField?.value || "";
     if (!account?.cloudConfigured()) return cloudStatus("Configurez d'abord le serveur Kovelyx.",true);
     if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return cloudStatus("Renseignez une adresse e-mail valide.",true);
-    if (!pass || (action === "signup" && pass.length < 12)) return cloudStatus("Pour l'inscription, choisissez au moins douze caractères.",true);
+    if (!pass) return cloudStatus("Renseignez le mot de passe de votre compte Kovelyx.",true);
+    if (action !== "login") return cloudStatus("Les inscriptions sont fermées. Utilisez votre compte existant.",true);
     authBusy = true;
     setAuthButtonsBusy(true);
-    cloudStatus(action === "signup" ? "Inscription en cours…" : "Connexion en cours…");
+    cloudStatus("Connexion en cours…");
     try {
-      const result = action === "signup"
-        ? await account.cloudSignup(email,pass)
-        : await account.cloudLogin(email,pass);
+      await account.cloudLogin(email,pass);
       if (passwordField) passwordField.value = "";
       refreshCloudForm();
-      cloudStatus(action === "signup"
-        ? result.message
-        : "Connecté ! Retrouvez ce compte dans Kovelyx PC en utilisant le même serveur et les mêmes identifiants.");
-      toast(action === "signup" ? "Inscription envoyée." : "Compte Kovelyx connecté.");
+      cloudStatus("Connecté ! Retrouvez ce compte dans Kovelyx sur tous vos appareils en utilisant le même serveur et les mêmes identifiants.");
+      toast("Compte Kovelyx connecté.");
       resumeAfterAuth = action === 'login' && !!continuation && continuation === modalReturn && !!st().cloudSignedIn;
     } catch (e) {
       if (passwordField) passwordField.value = "";
@@ -488,7 +483,6 @@
       refreshCloudForm();
       cloudStatus("Serveur dissocié de ce navigateur. Vos sauvegardes locales n'ont pas été effacées.");
     });
-    $('account-cloud-signup')?.addEventListener('click', () => runCloudAuth('signup'));
     $('account-cloud-login')?.addEventListener('click', () => runCloudAuth('login'));
     for (const id of ['account-cloud-email','account-cloud-password']) {
       $(id)?.addEventListener('keydown', e => {

@@ -60,9 +60,10 @@ for (const url of [
   assert(app.includes(url), "Lien API avancé manquant : " + url);
 }
 assert(withoutComments.includes('id="account-view-cloud"'),"Page de compte web manquante");
-assert(withoutComments.includes('id="account-cloud-signup"'),"Bouton d'inscription manquant");
+assert(!withoutComments.includes('id="account-cloud-signup"'),"Le serveur privé ne doit plus proposer de bouton d’inscription");
+assert(!accountUi.includes("account.cloudSignup("),"L’interface ne doit pas proposer d’inscription");
 assert(withoutComments.includes('id="account-cloud-login"'),"Bouton de connexion manquant");
-assert(accountUi.includes("cloudConfigured()"),"Inscription non conditionnée par un serveur réel");
+assert(accountUi.includes("cloudConfigured()"),"Connexion non conditionnée par un serveur réel");
 assert(!/supabaseUrl|supabaseAnonKey|sb_secret_/.test(accountConfig),
   "Ancienne configuration Supabase réintroduite");
 assert(accountVault.includes("/api/auth/sign-up/email") && accountVault.includes("/api/auth/sign-in/email"),

@@ -176,7 +176,7 @@
     <div id="account-menu" class="account-menu" role="menu" hidden>
       <p id="account-menu-status" class="account-menu-status"></p>
       <button type="button" class="account-menu-item" data-account-action="cloud" role="menuitem">
-        <span>Compte Kovelyx · Inscription / connexion</span>
+        <span>Compte Kovelyx · Connexion</span>
       </button>
       <button type="button" class="account-menu-item" data-account-action="setup" role="menuitem" hidden>
         Configurer l'enregistrement automatique
@@ -704,7 +704,7 @@
         <p id="account-cloud-status" class="account-note" role="status" aria-live="polite"></p>
         <div class="account-callout">
           <strong>Serveur de comptes Kovelyx</strong>
-          <p>Adresse de votre Worker Cloudflare Kovelyx. Aucune clé publique Supabase n'est nécessaire. Les inscriptions peuvent être fermées par votre Worker ; un compte existant peut se connecter.</p>
+          <p>Adresse de votre Worker Cloudflare Kovelyx. Aucune clé publique Supabase n'est nécessaire. Connectez-vous avec votre compte Kovelyx existant. Les inscriptions sont fermées sur votre serveur privé.</p>
           <label class="account-label">Adresse HTTPS du serveur
             <input id="account-cloud-url" class="account-input" inputmode="url" type="url" autocomplete="off" spellcheck="false" placeholder="https://kovelyx-cloud.votre-compte.workers.dev">
           </label>
@@ -721,8 +721,7 @@
             <input id="account-cloud-password" class="account-input" type="password" autocomplete="current-password" minlength="8">
           </label>
           <div class="account-actions">
-            <button type="button" id="account-cloud-signup" class="account-btn account-btn-primary">Créer mon compte</button>
-            <button type="button" id="account-cloud-login" class="account-btn account-btn-ghost">Se connecter</button>
+            <button type="button" id="account-cloud-login" class="account-btn account-btn-primary">Se connecter</button>
             <button type="button" id="account-cloud-logout" class="account-btn account-btn-ghost" hidden>Se déconnecter</button>
           </div>
         </div>
@@ -827,7 +826,7 @@
   <script src="kovelyx-export.js?v=12"></script>
   <script>window.MA_COLLECTION_ASSET_VERSION = 92.5;</script>
   <script src="wizard.js?v=101.4"></script>
-  <script src="account-ui.js?v=100.0"></script>
+  <script src="account-ui.js?v=101.0"></script>
   <script src="kovelyx-cloud-push.js?v=9"></script>
   <script src="site-fr.js?v=33.2"></script>
   <script src="import-studio.js?v=19"></script>
