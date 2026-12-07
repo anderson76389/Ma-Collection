@@ -71,6 +71,15 @@
       "releaseInfo": "2018"
     },
     {
+      "id": "tmdb:8514",
+      "type": "series",
+      "name": "RuPaul's Drag Race",
+      "poster": "https://image.tmdb.org/t/p/w500/5uJqA1IwhY1z9MEyGWBOiMiKODp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rmZGy5l6v9SLov4Dhd4B9VP49jZ.jpg",
+      "description": "Ces reines rivalisent pour décrocher la couronne et remporter les 100 000 $ mis en jeu dans cette série primée aux Emmys et animée par RuPaul.",
+      "releaseInfo": "2009"
+    },
+    {
       "id": "tmdb:46707",
       "type": "series",
       "name": "WWE Main Event",
@@ -79,37 +88,13 @@
       "releaseInfo": "2012"
     },
     {
-      "id": "tmdb:2051",
+      "id": "tmdb:2370",
       "type": "series",
-      "name": "The Price Is Right",
-      "poster": "https://image.tmdb.org/t/p/w500/7MSqORrf1RZsmLUTQ2XoEJEtzt5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
-      "releaseInfo": "1972"
-    },
-    {
-      "id": "tmdb:21502",
-      "type": "series",
-      "name": "The Chase",
-      "poster": "https://image.tmdb.org/t/p/w500/rPg5T51DAHn7tANKgOVtMG5JQdN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gzqOVv4s5IZEK61y2bckbgisJP3.jpg",
-      "releaseInfo": "2009"
-    },
-    {
-      "id": "tmdb:30957",
-      "type": "series",
-      "name": "The Amazing Race",
-      "poster": "https://image.tmdb.org/t/p/w500/x1jq0atcQg6UkaZpco0kFL6QHuM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mSkisNewxu55Ivar5EubhcIuoqn.jpg",
-      "description": "Cette compétition de réalité voit les équipes se lancer dans une randonnée autour du monde vers des destinations incroyables où elles doivent s'affronter dans une série de défis, certains mentaux et d'autres physiques. Ce n'est que lorsque les tâches sont terminées qu'ils apprendront leur prochain emplacement. Les équipes les plus en retard seront progressivement éliminées au fur et à mesure que le concours progresse, la première équipe à arriver à la destination finale remportant la course et le prix de 1 million de dollars.",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "tmdb:1711",
-      "type": "series",
-      "name": "Strictly Come Dancing",
-      "poster": "https://image.tmdb.org/t/p/w500/b9Ki18BAlZqtU28THIgUkSfnq8T.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/d1MtRbMampXOZ7il2dDF6fDTTNU.jpg",
-      "releaseInfo": "2004"
+      "name": "Hell's Kitchen",
+      "poster": "https://image.tmdb.org/t/p/w500/shOVFku8daIGRpgjTdMZBxUAvsV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kitfuCa2TqX6oY5HvdFRjMMaLwc.jpg",
+      "description": "Hell's Kitchen (en français la cuisine de l'enfer ou cuisine infernale) est une compétition américaine  de cuisine télévisée réelle basée sur la série britannique du même nom diffusée sur Fox. Elle est présentée par Gordon Ramsay. Deux équipes de chefs concourent pour un poste de chef dans un restaurant…",
+      "releaseInfo": "2005"
     },
     {
       "id": "tmdb:6390",
@@ -118,15 +103,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/cIJsjd0HdyKIODAgPuXeEpOAJ9j.jpg",
       "background": "https://image.tmdb.org/t/p/w780/vzw3tHpCWkGUsVwLV0SvqMHZJqt.jpg",
       "releaseInfo": "2002"
-    },
-    {
-      "id": "tmdb:62481",
-      "type": "series",
-      "name": "Tous contre Bobby Flay",
-      "poster": "https://image.tmdb.org/t/p/w500/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kSFEIZS3HplqY1uN9U1GR0aEKlP.jpg",
-      "description": "Deux cuisiniers s'affrontent dans l'espoir de se mesurer au célèbre chef Bobby Flay.",
-      "releaseInfo": "2013"
     },
     {
       "id": "tmdb:2778",
@@ -138,37 +114,65 @@
       "releaseInfo": "1983"
     },
     {
-      "id": "tmdb:34634",
+      "id": "tmdb:4086",
       "type": "series",
-      "name": "Alaska : La ruée vers l'or",
-      "poster": "https://image.tmdb.org/t/p/w500/wzsQetFAT5pIMF98MWwE7sq9Hf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7phPrvswZeLQDc0n381q6xmgJGw.jpg",
-      "description": "Des passionnés sont prêts à tout, et surtout à mener une sérieuse compétition, afin d'arriver à extraire et amasser la plus grande quantité d'or possible, au coeur de sites miniers parmi les plus riches en Amérique.",
-      "releaseInfo": "2010"
+      "name": "Burgers and Co avec Guy FIERI",
+      "poster": "https://image.tmdb.org/t/p/w500/fPpDR6kw8bA0iZ8a0dUbexVVzn3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tKtxE1KzqKDg3HIXNnlr7VpuWzd.jpg",
+      "description": "Les « diners » et les « drive-ins » vintage étant de plus en plus tendance chez les gourmets, Guy Fieri sillonne les États-Unis à la recherche des meilleurs burgers, barbecues et fritures du pays, souvent plébiscités par les locaux. Dans chaque resto, Fieri discute avec le personnel et les clients et leur demande leur avis sur la nourriture. Guy Fieri sillonne les États-Unis à la recherche des meilleurs burgers, barbecues et fritures, souvent plébiscités par les locaux.",
+      "releaseInfo": "2007"
     },
     {
-      "id": "tmdb:1790",
+      "id": "tmdb:21502",
       "type": "series",
-      "name": "Family Feud",
-      "poster": "https://image.tmdb.org/t/p/w500/r95u35TP2QeQ41IG6DlCT7QxCRk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zhLrML5jLVIlln5QFZdYHgtmFXr.jpg",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "tmdb:114439",
-      "type": "series",
-      "name": "Let's Make a Deal",
-      "poster": "https://image.tmdb.org/t/p/w500/9e2zBDDJNzwKymAWDuLhgViPc06.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ojZdqcOI3PjVfeNAAtLoruT4Fpl.jpg",
+      "name": "The Chase",
+      "poster": "https://image.tmdb.org/t/p/w500/rPg5T51DAHn7tANKgOVtMG5JQdN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gzqOVv4s5IZEK61y2bckbgisJP3.jpg",
       "releaseInfo": "2009"
     },
     {
-      "id": "tmdb:990",
+      "id": "tmdb:1711",
       "type": "series",
-      "name": "Big Brother",
-      "poster": "https://image.tmdb.org/t/p/w500/6d0AYyU52Zqlr26NPk8j589dRsP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/B26caJsd8TCZTE3KWv0Yg17VPl.jpg",
+      "name": "Strictly Come Dancing",
+      "poster": "https://image.tmdb.org/t/p/w500/b9Ki18BAlZqtU28THIgUkSfnq8T.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/d1MtRbMampXOZ7il2dDF6fDTTNU.jpg",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "tmdb:21755",
+      "type": "series",
+      "name": "Pawn Stars, les rois des enchères",
+      "poster": "https://image.tmdb.org/t/p/w500/3YxmQmoSbv9bXHYWIEDztstZguC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zzZzApaNDa2IxQUWo8x3Rbgs7iW.jpg",
+      "description": "L'émission met en scène la vie de la boutique de prêt sur gage Gold & Silver Pawn Shop à Las Vegas. Trois générations travaillent ensemble dans le magasin : Rick Harrison est propriétaire de la boutique avec son père Richard Benjamin Harrison dit « Le Vieux », et exploite le magasin avec son fils Corey Harrison dit « Big Hoss ». L'émission met aussi à l'honneur Austin Russell dit « Chumlee (en) », ami d'enfance de Corey et employé du magasin2. Des particuliers apportent des objets plus ou moins anciens qu'ils souhaitent le plus souvent vendre. Ces objets font l'objet d'une expertise (historique, état etc.) et une négociation s'engage pour en fixer le prix. Si la transaction aboutit, le paiement s'effectue en espèces. Entre ces scènes, l'émission montre les chamailleries au sein de l'équipe.",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tmdb:62481",
+      "type": "series",
+      "name": "Tous contre Bobby Flay",
+      "poster": "https://image.tmdb.org/t/p/w500/vY8Bep9K9oFSz0C9gnTVipfBciU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kSFEIZS3HplqY1uN9U1GR0aEKlP.jpg",
+      "description": "Deux cuisiniers s'affrontent dans l'espoir de se mesurer au célèbre chef Bobby Flay.",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "tmdb:30957",
+      "type": "series",
+      "name": "The Amazing Race",
+      "poster": "https://image.tmdb.org/t/p/w500/x1jq0atcQg6UkaZpco0kFL6QHuM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mSkisNewxu55Ivar5EubhcIuoqn.jpg",
+      "description": "Cette compétition de réalité voit les équipes se lancer dans une randonnée autour du monde vers des destinations incroyables où elles doivent s'affronter dans une série de défis, certains mentaux et d'autres physiques. Ce n'est que lorsque les tâches sont terminées qu'ils apprendront leur prochain emplacement. Les équipes les plus en retard seront progressivement éliminées au fur et à mesure que le concours progresse, la première équipe à arriver à la destination finale remportant la course et le prix de 1 million de dollars.",
       "releaseInfo": "2001"
+    },
+    {
+      "id": "tmdb:4448",
+      "type": "series",
+      "name": "À mourir de rire",
+      "poster": "https://image.tmdb.org/t/p/w500/3CER8AdYtynbFBLIGLXv3wscDzl.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/edH0CCAwswUNj8h6CyHJpX5JdIE.jpg",
+      "description": "Chaque semaine, AFV braque les projecteurs sur des vidéos hilarantes. Les fans se tournent pour assister aux échecs et aux fiascos et pour soumettre leurs propres incidents pour avoir la chance de devenir des vedettes.",
+      "releaseInfo": "1989"
     }
   ]
 }

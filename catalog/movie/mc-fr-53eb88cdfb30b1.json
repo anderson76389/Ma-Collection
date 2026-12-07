@@ -1,6 +1,42 @@
 {
   "metas": [
     {
+      "id": "tmdb:1379537",
+      "type": "movie",
+      "name": "The Gallerist",
+      "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+      "description": "Une galeriste désespérée est prête à tout pour relancer sa carrière, allant jusqu’à faire passer un cadavre pour une œuvre d’art contemporaine lors d’Art Basel à Miami...",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1588626",
+      "type": "movie",
+      "name": "Un Noël sans fin",
+      "poster": "https://image.tmdb.org/t/p/w500/5lRUZrPVTwKEfoNmRg5eltL6NQ3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "description": "Après avoir commis une énorme bourde sentimentale, une vingtenaire paumée se retrouve prisonnière d'un Noël éternel. Forcée de revivre en boucle le même réveillon dans le chalet familial, elle devra découvrir ce qui la rend vraiment heureuse.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1137888",
+      "type": "movie",
+      "name": "L'Homme à la hotte",
+      "poster": "https://image.tmdb.org/t/p/w500/uUiuSLdVS6gLohVdQbdJaUGsmuT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "description": "Lorsqu'une elfe rancunière vole la hotte magique du Père Noël à l'approche du réveillon, Noël est menacé. Pour la récupérer sans enfreindre ses propres règles, le Père Noël fait appel à Vance, un voleur figurant sur sa « liste des vilains ». Vance réunit une équipe de marginaux et sa fille pour monter un braquage afin de sauver les fêtes.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1078446",
+      "type": "movie",
+      "name": "Violent Night 2",
+      "poster": "https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "description": "Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un père Noël toujours aussi blasé et bagarreur (David Harbour) doit défendre les commerçants terrorisés par un chef de gang (Jared Harris) et ses hommes. Privé de sa magie après avoir perdu l'esprit de Noël, il devra retrouver foi en la bonté humaine et appeler en renfort ultime la redoutable Mère Noël (Kristen Bell).",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1538497",
       "type": "movie",
       "name": "Billie, à la croisée des mondes",
@@ -10,20 +46,11 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1611767",
-      "type": "movie",
-      "name": "Noël à la page",
-      "poster": "https://image.tmdb.org/t/p/w500/8KKRRkvbIFrvwFzvg8026PquZWv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
-      "description": "Coincés par une tempête de neige durant les fêtes de fin d'année, Ryan Mitchell et Hannah Hendricks, deux éditeurs que tout oppose, doivent se rendre en voiture à New York, où chacun espère sauver sa carrière. Après un parcours semé d'embuches et de détours dans des petites villes, l'esprit des fêtes transforme leur rivalité farouche en une chose inattendue.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1400336",
       "type": "movie",
       "name": "Mon beau-père, ma belle-fille et moi",
       "poster": "https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
       "description": "Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui.",
       "releaseInfo": "2026"
     },
@@ -64,6 +91,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1611767",
+      "type": "movie",
+      "name": "Noël à la page",
+      "poster": "https://image.tmdb.org/t/p/w500/8KKRRkvbIFrvwFzvg8026PquZWv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+      "description": "Coincés par une tempête de neige durant les fêtes de fin d'année, Ryan Mitchell et Hannah Hendricks, deux éditeurs que tout oppose, doivent se rendre en voiture à New York, où chacun espère sauver sa carrière. Après un parcours semé d'embuches et de détours dans des petites villes, l'esprit des fêtes transforme leur rivalité farouche en une chose inattendue.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1567605",
       "type": "movie",
       "name": "Scrooge",
@@ -77,7 +113,7 @@
       "type": "movie",
       "name": "Club Kid",
       "poster": "https://image.tmdb.org/t/p/w500/lfznSwfaXWLxW5TR09IoNV9OwhM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
       "description": "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête.",
       "releaseInfo": "2026"
     },
@@ -139,45 +175,9 @@
       "id": "tmdb:1248832",
       "type": "movie",
       "name": "Digger",
-      "poster": "https://image.tmdb.org/t/p/w500/gPCCGMQCrrMNM3mR3vqIdbdJxJ5.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/hw3MKgKWk9ZtpsyI3yX8qALXvF.jpg",
       "background": "https://image.tmdb.org/t/p/w780/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
       "description": "L’homme le plus puissant du monde se lance dans une mission frénétique pour prouver qu’il est le sauveur de l’humanité avant que le désastre qu’il a déclenché ne détruise tout.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1032863",
-      "type": "movie",
-      "name": "The Love Hypothesis",
-      "poster": "https://image.tmdb.org/t/p/w500/6hfjkMZIsAOVdNC4NAAmCYthC7r.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg",
-      "description": "Tiré du best-seller cité par le New York Times, The Love Hypothesis suit Olive (Lili Reinhart), une doctorante qui embrasse sur un coup de tête Adam Carlsen (Tom Bateman), le professeur le plus intimidant de son département à la fac. Leur besoin mutuel d'une fausse relation se transforme en une expérience de chimie capable, contre toute attente, de résoudre l'équation de l'amour.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1514863",
-      "type": "movie",
-      "name": "Best of the Best",
-      "poster": "https://image.tmdb.org/t/p/w500/9soOjsZ91vtMzypK2F3MC378JI5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5m1j7Wibh3HnZq5QHm97v8dI3GH.jpg",
-      "description": "Deux meilleures amies inséparables depuis l'enfance se lancent un défi de taille : intégrer et faire triompher la troupe universitaire de danse Bollywood. Mais la compétition s'avère bien plus féroce et impitoyable qu'elles ne l'imaginaient, mettant leur amitié fusionnelle à rude épreuve.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1477104",
-      "type": "movie",
-      "name": "Shaun le Mouton : La Bêêête d'Halloween",
-      "poster": "https://image.tmdb.org/t/p/w500/xErbSB79RgyH8xCkChItWx2UKdr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
-      "description": "À Halloween, les habitants de la ferme de Mossy Bottom se réjouissent des festivités, jusqu’à ce que le Fermier maladroit saccage les citrouilles bien-aimées du troupeau. Lorsque Shaun se transforme en scientifique fou pour résoudre le problème, les choses dérapent : le Fermier disparaît et une bête sauvage rôde dans les bois.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1198654",
-      "type": "movie",
-      "name": "Bad Apples",
-      "poster": "https://image.tmdb.org/t/p/w500/ajTzOrqqHl65ZBQfrW1ytzrn9Gl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dNCK3daKbOi6IHSsM9O2Nwyd91Y.jpg",
-      "description": "Une enseignante enferme par inadvertance son élève le plus indiscipliné chez elle. Tentant d'arranger les choses, elle hésite lorsque sa classe commence à s'épanouir en l'absence de l'enfant, lui posant un dilemme impossible.",
       "releaseInfo": "2026"
     }
   ]

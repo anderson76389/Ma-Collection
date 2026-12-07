@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:340067",
+      "type": "series",
+      "name": "History's Mystery Files",
+      "poster": "https://image.tmdb.org/t/p/w500/ed9LrilwRKtxLrvtwmL1dle951Y.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ENeKQmWa1qrVlsLfrAM8s9kRnA.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:312587",
       "type": "series",
       "name": "Engineering from Above",
@@ -156,14 +164,6 @@
       "name": "The Proof Is Out There: Alien Edition",
       "poster": "https://image.tmdb.org/t/p/w500/7oC1ojnIPdqwJ75NTkI6sTx82Q7.jpg",
       "background": "https://image.tmdb.org/t/p/w780/v3y8mkr8181jFu8LoSDNRMZPmrA.jpg",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:248931",
-      "type": "series",
-      "name": "The Icons That Built America",
-      "poster": "https://image.tmdb.org/t/p/w500/bwQ5B8EKdC5Rml7K1Qy5vYP0Bsg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rCfGp4gsjtDXsVa6IBZq30qxFom.jpg",
       "releaseInfo": "2024"
     }
   ]

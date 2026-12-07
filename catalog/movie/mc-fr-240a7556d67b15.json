@@ -4,8 +4,8 @@
       "id": "tmdb:1457866",
       "type": "movie",
       "name": "Les Nouvelles Mésaventures de Cliff Booth",
-      "poster": "https://image.tmdb.org/t/p/w500/4OX13uEfFm3x8q7995QBOquM7wI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bnDQDRV4kRzg3NOkzOUg6qVKS6N.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
       "description": "Huit ans après le film de 2019, Cliff navigue sur Hollywood dans son nouveau rôle de fixateur de studio.",
       "releaseInfo": "2026"
     },
@@ -14,8 +14,16 @@
       "type": "movie",
       "name": "Paper Tiger",
       "poster": "https://image.tmdb.org/t/p/w500/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
       "description": "New York, Queens, 1986. Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1615596",
+      "type": "movie",
+      "name": "Best Pancakes in the County",
+      "poster": "https://image.tmdb.org/t/p/w500/qHBwf1eAY5CJVywGHKQbE5Lpmit.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/J07IuhpnFtT4Ag7b2BXNauym3E.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -77,7 +85,7 @@
       "type": "movie",
       "name": "UNABOMBER",
       "poster": "https://image.tmdb.org/t/p/w500/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/58D9nalUYW5L5K0guw7hcpsEJBH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fADahnU1BPuErlIcALx65eJdtQo.jpg",
       "description": "Ted Kaczynski, un jeune prodige qui intègre Harvard à 16 ans avant de basculer dans le terrorisme. Soumis à des expériences psychologiques discutables menées par le docteur Henry Murray, le passé tourmenté de Kaczynski refait surface des décennies plus tard, lorsque la traque d'Unabomber menée par l'agente du FBI Joanne Miller met en lumière les conséquences terrifiantes de l'ambition et de l'isolement.",
       "releaseInfo": "2026"
     },
@@ -95,7 +103,7 @@
       "type": "movie",
       "name": "Primetime",
       "poster": "https://image.tmdb.org/t/p/w500/8W69bkus937B2OzJapRmw2uY42s.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
       "description": "Chris Hansen présente l'émission policière « To Catch a Predator ». Diffusée sur NBC Dateline, cette émission tente de filmer des pédophiles présumés avec l'aide des forces de l'ordre et d'une équipe d'appâts se faisant passer pour des mineurs sur Internet. En 2006, Hansen est sur le point de révolutionner le monde de la télévision.",
       "releaseInfo": "2026"
     },
@@ -167,17 +175,8 @@
       "type": "movie",
       "name": "Oklahoma Honey",
       "poster": "https://image.tmdb.org/t/p/w500/6YCH9yUVO9Fh23WIOORl6JmCpOo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sUPFV7bilTqMRILfbUgpbV4Aj9n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
       "description": "Au cœur des terres reculées de l’Oklahoma rural, Amziah King, personnage charismatique au talent musical hors du commun, veille sur une bande de marginaux passionnés de bluegrass tout en supervisant la plus importante exploitation apicole de la région. Lorsque sa fille adoptive, dont il était éloigné depuis des années, réapparaît soudainement, Amziah y voit l’occasion de renouer les liens et de bâtir avec elle une entreprise familiale. Mais le monde du miel est sans pitié, et les rivaux d’Amziah menacent de détruire tout ce qu’il a construit.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:675871",
-      "type": "movie",
-      "name": "Super Troopers 3",
-      "poster": "https://image.tmdb.org/t/p/w500/VVU42nqsEmUtFpH1d9MHj5BIpF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/riezFXKrSq1XNnRLJi3AKIwEV8d.jpg",
-      "description": "Dans le Vermont, près de la frontière canadienne, cinq officiers de police, Thorny, Farva, Mac, Foster et Rabbit, tentent tant bien que mal de faire respecter l'ordre.",
       "releaseInfo": "2026"
     }
   ]

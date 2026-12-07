@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1802703",
+      "type": "movie",
+      "name": "Rob Lowe: The Outsider",
+      "poster": "https://image.tmdb.org/t/p/w500/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2sT2NlSqz7J0vyyOYkuB2ejZpRT.jpg",
+      "description": "Ce documentaire retrace le parcours de Lowe, depuis ses rôles révélateurs dans « Outsiders » et « St. Elmo’s Fire » jusqu’à sa prestation dans « À la Maison-Blanche » (The West Wing) — qui lui a valu une nomination aux Emmy Awards — et explique comment il a su faire perdurer sa carrière à Hollywood.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1791730",
       "type": "movie",
       "name": "Primetime Preacher$",
@@ -21,9 +30,19 @@
     {
       "id": "tmdb:1798383",
       "type": "movie",
-      "name": "Wolves Up Close with Bertie Gregory",
+      "name": "Au plus près des loups avec Bertie Gregory",
       "poster": "https://image.tmdb.org/t/p/w500/fopmDU345HPkMC9iUaNQEY0uRkk.jpg",
       "background": "https://image.tmdb.org/t/p/w780/8uRYkZe2pbQ3m0l7pwb52I2dJyB.jpg",
+      "description": "Bertie Gregory retourne autour de la baie d'Hudson, après plusieurs années de suivi auprès de la meute de Kona, pour documenter la survie des loups dans le froid extrême. L'équipe cherche à filmer la meute s'attaquant à une proie imposante et dangereuse : l'élan. Le film aborde aussi la dynamique de la meute, l'impact des chasses sur d'autres animaux charognards et la coexistence entre humains et loups.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1666787",
+      "type": "movie",
+      "name": "Avedon",
+      "poster": "https://image.tmdb.org/t/p/w500/ziyEHM0P1TgvhVXIqqguoMAD0TJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8mdZuwDtyhidCrb7ffsfl0FLeoN.jpg",
+      "description": "Les photographies de Richard Avedon ne se contentaient pas de refléter la culture, elles l'ont façonnée et continuent de le faire. Le documentaire « AVEDON » retrace la vie et l’héritage d’un artiste qui s’est servi de la mode, du portrait et de la photographie commerciale pour explorer l’identité, le pouvoir, la peur et la beauté. Bénéficiant d’un accès sans précédent aux archives d’Avedon, comprenant des photos inédites, des enregistrements des coulisses et des entretiens avec ceux qui le connaissaient le mieux, « AVEDON » est une exploration visuellement époustouflante de l’esprit d’un artiste qui a façonné notre image collective du XXe siècle.",
       "releaseInfo": "2026"
     },
     {
@@ -120,7 +139,7 @@
       "type": "movie",
       "name": "NAZA",
       "poster": "https://image.tmdb.org/t/p/w500/yJ0FMDiMfdVHWCRqxt9WzAJ0C5S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
       "description": "Filmé la nuit depuis les toits de Tel Aviv, ce documentaire se centre sur les victimes civiles des opérations militaires israéliennes à Gaza.",
       "releaseInfo": "2026"
     },
@@ -158,24 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/xHLK9OqYHkVyvLqsz6HsKKEnoZU.jpg",
       "background": "https://image.tmdb.org/t/p/w780/laiVx3X4J7GNUyWWNvwGpSgT7MX.jpg",
       "description": "Icône des années 80, Mr. T a marqué toute une époque. Dans ce documentaire, il révèle lui-même l'histoire derrière la crête, les chaînes et sa réplique culte.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1752159",
-      "type": "movie",
-      "name": "Turning Point : Génération 11 septembre",
-      "poster": "https://image.tmdb.org/t/p/w500/4LbwNKDDRysSYvMlqTsy0uph8zq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/z2Uf0yntMjY0XG87YfoqeHjIUGD.jpg",
-      "description": "Bâti autour de témoignages sur les attentats et leurs retombées, ce documentaire percutant explore, 25 ans plus tard, comment le 11 septembre a façonné toute une génération.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1739202",
-      "type": "movie",
-      "name": "L'Envers du sport : Raygun, Breaking Badly",
-      "poster": "https://image.tmdb.org/t/p/w500/pgZoTGXmkQXoO7F8wgBmlyy6zxy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iBik58vWTbO3s9GgUW86v7fYqfZ.jpg",
-      "description": "Lorsque la performance de Raygun aux Jeux olympiques de Paris 2024 est devenue virale du jour au lendemain, une avalanche de mèmes, de fausses informations et de théories du complot a suivi, tous remettant en question la manière dont elle avait réussi à atteindre la scène olympique.",
       "releaseInfo": "2026"
     }
   ]

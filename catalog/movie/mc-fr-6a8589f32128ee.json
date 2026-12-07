@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1616675",
+      "type": "movie",
+      "name": "Secrets",
+      "poster": "https://image.tmdb.org/t/p/w500/GUku1L12A2adz2f3wzznYAEi3s.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
+      "description": "Seize ans après avoir fui son mari violent, Parni, une ancienne travailleuse du sexe, a réussi à reconstruire une existence paisible auprès de sa fille. Mais lorsque son ancien époux Jamal refait soudainement surface, déterminé à se venger et à dévoiler les secrets de son passé, son fragile équilibre vole en éclats. Confrontée à ses anciens traumatismes, Parni doit lutter pour protéger sa fille et préserver la vie qu'elle s'est si difficilement construite.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1616687",
       "type": "movie",
       "name": "Never Surrender",
@@ -19,6 +28,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1590613",
+      "type": "movie",
+      "name": "Cerita Lila",
+      "poster": "https://image.tmdb.org/t/p/w500/80CcJdrV3ewqPawFMAFGIrldgR5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9rZVlvA5Nk3SA4GJk1ySUbZLtTg.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1469930",
       "type": "movie",
       "name": "Projet Sacrifice",
@@ -33,6 +50,14 @@
       "name": "Ikatan Darah",
       "poster": "https://image.tmdb.org/t/p/w500/lF9amilOGIudUIq6NgDnz2YrPPa.jpg",
       "background": "https://image.tmdb.org/t/p/w780/j5L5e211nYRd8DiLNDXbeGUsx7D.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1247038",
+      "type": "movie",
+      "name": "Levitating",
+      "poster": "https://image.tmdb.org/t/p/w500/ipyK7A2rXwcnHXGVWGK9iJDDT8h.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4DUFiYoX7DBTFGrDSyW7lc8Wgm9.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -140,31 +165,7 @@
       "type": "movie",
       "name": "Sore: Istri Dari Masa Depan",
       "poster": "https://image.tmdb.org/t/p/w500/u4pNXPmBuYeTtksakUCZgJ1zpSB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sTNzZZdIm7csFdgnvP20XmSJRTx.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1367947",
-      "type": "movie",
-      "name": "Gowok: Kamasutra Jawa",
-      "poster": "https://image.tmdb.org/t/p/w500/k5nijiJPCn7cFF4KMEkHXnUIgEg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mOXU0BMEQGyxuje25CtlyCHbQ4U.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1463298",
-      "type": "movie",
-      "name": "Dendam Malam Kelam",
-      "poster": "https://image.tmdb.org/t/p/w500/eichIZLd7e9AgYltckEwWgrFQcq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/p1V67T5vf7HD91BVe4K9TUZHtl4.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1391149",
-      "type": "movie",
-      "name": "Waktu Maghrib 2",
-      "poster": "https://image.tmdb.org/t/p/w500/iD0iWNrqlfffm81BKP5IGzrMofq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mmvRoSRZ0D6g4gvmJPQUgP9fd9G.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qSn03vfLRhsaje74b6B2d3vZEcU.jpg",
       "releaseInfo": "2025"
     }
   ]

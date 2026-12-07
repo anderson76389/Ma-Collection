@@ -22,7 +22,7 @@
       "id": "tmdb:1496696",
       "type": "movie",
       "name": "Breeder",
-      "poster": "https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1ru0fNB2dy6cjVXwGnzd8jgMQEn.jpg",
       "background": "https://image.tmdb.org/t/p/w780/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
       "description": "Une éleveuse de caniches excentrique attire un étudiant fauché dans son ranch isolé en lui promettant de financer ses recherches. Mais, comme il s'en rend vite compte, il y a un hic.",
       "releaseInfo": "2026"
@@ -34,6 +34,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg",
       "background": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
       "description": "L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant plus rien à perdre, Matt se tourne vers un traitement expérimental qui lui rend miraculeusement son apparence... mais altère profondément sa perception de la réalité. Il sombre alors dans une spirale destructrice, consumé par un irrépressible désir de vengeance.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1796809",
+      "type": "movie",
+      "name": "Remain Calm",
+      "poster": "https://image.tmdb.org/t/p/w500/mwS8LsBd7FWp0XomfzVpynrGhHR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mJ7zo8mMjXtvgf70EMiiT9aiola.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -89,12 +97,20 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1229906",
+      "type": "movie",
+      "name": "Family",
+      "poster": "https://image.tmdb.org/t/p/w500/cTXGUz1Mle56A6vAK2GAf1j8Wtn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zC6PVkXlTKDhThohbLl2qycCcjI.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1376400",
       "type": "movie",
       "name": "Crawlers",
-      "poster": "https://image.tmdb.org/t/p/w500/lNXeEpg4yLSRwXwOeR5lbPgwbqL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ayJsUQ4bEG6yY0UB6lMboiaDfYE.jpg",
-      "description": "Un homme revient d'un voyage en hébergeant involontairement une nouvelle race d'arachnide. Bientôt, les habitants des son immeuble sont mis en quarantaine et doivent se débrouiller seuls face à une invasion d'araignées venimeuses.",
+      "poster": "https://image.tmdb.org/t/p/w500/ofOqySErgPdLNXu5mJJMFXh9XIe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
+      "description": "Une invasion catastrophique d’araignées mortelles entraîne le confinement d’un immeuble d’appartements. Piégés à l’intérieur par une quarantaine imposée par la police, la gérante de l’endroit, Serena, et ses résidents luttent pour survivre alors que les créatures se multiplient à la vitesse de l’éclair. Grâce à sa connaissance approfondie des lieux, Serena est peut-être la seule à pouvoir les garder en vie, à condition qu’elle affronte sa plus grande phobie.",
       "releaseInfo": "2026"
     },
     {
@@ -111,7 +127,7 @@
       "type": "movie",
       "name": "Resident Evil",
       "poster": "https://image.tmdb.org/t/p/w500/pICoWjcKSet6sA3yzxOkP8ChwYI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
       "description": "Bryan, un coursier médical, est en train d'effectuer une livraison lorsqu'une épidémie soudaine se déclare, le forçant à lutter pour sa survie.",
       "releaseInfo": "2026"
     },
@@ -156,24 +172,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/lfdInOrdyTGXOuFBOLefamy6AgI.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg",
       "description": "Des enfants piégés dans une émission de télévision en apparence joyeuse doivent trouver un moyen d'échapper à l'emprise sinistre de Buddy, la peluche adorée mais malveillante qui anime l'émission.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1462861",
-      "type": "movie",
-      "name": "Spider Island",
-      "poster": "https://image.tmdb.org/t/p/w500/eKw6aF7oNEaTnVvN396Q1is9R1n.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gZt1KXQRawEg3CTqzTamXYkniT4.jpg",
-      "description": "Des influenceurs très en vogue se rendent sur une île tropicale isolée pour faire la fête dans un nouvel hôtel de luxe, mais se retrouvent bientôt à lutter pour leur survie contre une horde d'araignées mortelles qui tentent de prendre le contrôle de ce complexe hôtelier exotique",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1422011",
-      "type": "movie",
-      "name": "It Ends",
-      "poster": "https://image.tmdb.org/t/p/w500/6dfAGvZWbJnzWfSZ8gxFj63BNAH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9Wf1xwPOycnxvdVnpr6Di381Zf.jpg",
-      "description": "Un groupe de jeunes diplômés partent en virée nocturne pour dîner, espérant passer un dernier moment ensemble avant de se séparer. Au lieu de cela, ils s'engagent par hasard sur une route infernale à deux voies, cernée par des horreurs indicibles et des forces cosmiques qui les dépassent. Entassés dans une Jeep Cherokee, face à des kilomètres qui s'étendent à perte de vue, ils sont confrontés à un choix : accepter leur nouvelle existence ou lutter pour y échapper.",
       "releaseInfo": "2026"
     }
   ]

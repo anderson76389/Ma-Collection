@@ -13,8 +13,8 @@
       "id": "tmdb:1723884",
       "type": "movie",
       "name": "Joyeux Noël, Plankton",
-      "poster": "https://image.tmdb.org/t/p/w500/eChQaIEzlGBOfOtbsrFTeZmWqp1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/at3ipqB0F1ES2viO6sdH97RO9Kq.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/x0aKCcBg68QE7iPIarMT6916zel.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qsMSEZu00dtDPSylOPh2Bs7kZE9.jpg",
       "description": "Quand Plankton prend le contrôle du pôle Nord, Bob l'éponge, Monsieur Krabs et d'autres compagnons s'unissent pour sauver Noël.",
       "releaseInfo": "2026"
     },
@@ -42,6 +42,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/gBZIjh69mhy0hcmYk4TJ8UcPH3v.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
       "description": "Avatar Aang, le dernier Maître de l'Air, apprend l'existence d'un pouvoir ancestral qui pourrait sauver sa culture. Avec ses amis, il se lance dans une quête mondiale pour le trouver avant qu'il ne tombe entre de mauvaises mains.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1575438",
+      "type": "movie",
+      "name": "Finnegan's Foursome",
+      "poster": "https://image.tmdb.org/t/p/w500/n2YNE5lyehO1IJbO0mo6PKiPniX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iSAWSBZYJS6th4E6W1AbcYtCL1W.jpg",
+      "description": "Deux frères rivaux et leurs enfants adultes, vont en Irlande pour honorer le dernier souhait de leur défunt père : disperser ses cendres sur le parcours de golf qu’il adorait. Ce qui débute comme un affrontement d’egos, de vieilles rancunes et de mésaventures comiques devient une semaine inattendue de connexion et de chaleur méritées. Chemin faisant, les Finnegan apprennent que la famille, tout comme le golf, requiert de la patience, du pardon et la volonté de traverser les passes difficiles.",
       "releaseInfo": "2026"
     },
     {
@@ -78,6 +87,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/eM1jtFPsCjGkmqZSnhuZQXrr0hN.jpg",
       "background": "https://image.tmdb.org/t/p/w780/8zyQbsmMlXfLkcctjNz5YZZwpkw.jpg",
       "description": "Un groupe d'explorateurs urbains pénètre dans un hôtel abandonné pour y chercher sensations fortes et trésor caché, mais se retrouve confronté à des rivaux dangereux et à une présence surnaturelle menaçante.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1627824",
+      "type": "movie",
+      "name": "Les Chat-ventures de Rocky",
+      "poster": "https://image.tmdb.org/t/p/w500/pb2TN31Bxh1ZdfAdGWdIJD5RJBi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/slgx2ur9DnHRVLBJYfONL4T7wyx.jpg",
+      "description": "Lorsqu'un des plans de Humdinger tourne mal, la maison d'un chaton de la casse est détruite et Rocky se retrouve dépassé par les événements lorsqu'il invite le chaton à passer la nuit au Lookout. Alors que le chaton cause plus d'ennuis que prévu, Rocky apprend que même les héros ont besoin d'aide.",
       "releaseInfo": "2026"
     },
     {
@@ -157,24 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/rKfNT2iIQIWUE9FhBmtwEqwb9qE.jpg",
       "background": "https://image.tmdb.org/t/p/w780/skmFqH67nh8zJacf7WcR204Kgvl.jpg",
       "description": "Manfred parie avec son ami Jérôme qu'il peut séduire sa femme, Cherry, en 100 nuits. S'il gagne, il obtiendra le château de Jérôme et toutes ses richesses, tandis que Cherry sera exécutée.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1127628",
-      "type": "movie",
-      "name": "The Thing with Feathers",
-      "poster": "https://image.tmdb.org/t/p/w500/eWiPWb94pWbIUsKxuSjCQz3zpdG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yzgTMSFkhMdCG1VtMnChGI6rKxF.jpg",
-      "description": "Un père, dont la réalité s’effondre à la mort de sa femme, se voit traqué par une présence étrange, sortie toute droite de ses dessins. Cette mystérieuse créature s’invite dans sa vie et y sème le chaos. C’est peut-être exactement ce dont il avait besoin.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1330421",
-      "type": "movie",
-      "name": "Bone Lake",
-      "poster": "https://image.tmdb.org/t/p/w500/sGo5ti82LlydAZrvcsaj31iPuEI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/168dp7vy3kwOehcMpFaLOfB52NV.jpg",
-      "description": "Les vacances romantiques d'un couple dans une propriété isolée au bord d'un lac sont bouleversées lorsqu'ils sont contraints de partager le manoir avec un couple mystérieux et séduisant. Dans cette histoire d'horreur sombre, hilarante et séduisante, une escapade de rêve se transforme en un labyrinthe cauchemardesque de sexe, de mensonges et de manipulation, révélant des secrets terrifiants et déclenchant une bataille sanglante pour la survie.",
       "releaseInfo": "2025"
     }
   ]

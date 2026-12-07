@@ -28,14 +28,6 @@
       "releaseInfo": "2001"
     },
     {
-      "id": "tmdb:87012",
-      "type": "series",
-      "name": "The Great British Bake Off",
-      "poster": "https://image.tmdb.org/t/p/w500/zZBzkM3XXZHOauKlHSv3Vg6e4iZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jRuc6rFAEY6tEV5wc9kopEGJfuo.jpg",
-      "releaseInfo": "2017"
-    },
-    {
       "id": "tmdb:94038",
       "type": "series",
       "name": "Canada's Drag Race : que la meilleure gagne",
@@ -45,30 +37,20 @@
       "releaseInfo": "2020"
     },
     {
-      "id": "tmdb:234613",
-      "type": "series",
-      "name": "Les Traîtres (Canada)",
-      "poster": "https://image.tmdb.org/t/p/w500/6mrgzGZIZuAN6tx1lPxL0iWtx56.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sexNBB5fScor0mpzJaiHfe0olSD.jpg",
-      "description": "Vingt inconnus arrivent dans un manoir pour participer à un jeu de rôle policier.",
-      "releaseInfo": "2023"
-    },
-    {
-      "id": "tmdb:75817",
-      "type": "series",
-      "name": "The Great Canadian Baking Show",
-      "poster": "https://image.tmdb.org/t/p/w500/x6A8MzTrd7x2LVv90zFHUZTOHrv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2YPyaKoBFrxqR8g6f4J5TOvHJaE.jpg",
-      "description": "Version canadienne de la compétition de pâtisserie britannique à succès. 10 boulangers amateurs de partout au Canada s'affrontent dans une série de défis culinaires thématiques.",
-      "releaseInfo": "2017"
-    },
-    {
       "id": "tmdb:92301",
       "type": "series",
       "name": "The Last Cowboy",
       "poster": "https://image.tmdb.org/t/p/w500/cfuLF7Kg4jiJHlejnQsNsWWE33S.jpg",
       "background": "https://image.tmdb.org/t/p/w780/tLLKdlawWsTeWoQNYLxETrJigVA.jpg",
       "releaseInfo": "2019"
+    },
+    {
+      "id": "tmdb:334759",
+      "type": "series",
+      "name": "Sweet Deceit",
+      "poster": "https://image.tmdb.org/t/p/w500/vMiMuswOQS3ufdzfjKH8Df7tvc8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/160WLvcboP94lwnnOd2fN5T9Nrq.jpg",
+      "releaseInfo": "2026"
     }
   ]
 }

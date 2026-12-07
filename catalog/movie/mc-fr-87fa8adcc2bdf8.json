@@ -10,6 +10,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1418428",
+      "type": "movie",
+      "name": "암살자(들)",
+      "poster": "https://image.tmdb.org/t/p/w500/c55ijsOdntj6P25vDwHLdgsBpmV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mCUZLymzVjfYJXEON4wg8ilx2H8.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:607833",
       "type": "movie",
       "name": "인턴",
@@ -163,14 +171,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/8h6XsLGgfGhY0R9PEj9TVvpq9QL.jpg",
       "background": "https://image.tmdb.org/t/p/w780/fZ6cXVESqUp2mq9NkYykrjz3EEG.jpg",
       "description": "La rencontre inattendue d’un jeune homme avec la famille de sa petite amie. Au cours d’une journée et d’une nuit dans leur belle maison au jardin arboré, la vraie nature de chacun se dévoile.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:607845",
-      "type": "movie",
-      "name": "바이러스",
-      "poster": "https://image.tmdb.org/t/p/w500/rbWdnNmnSr46Z5Wk2zYG0AWICO7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zwFD32lmTDFLfwjCH4RvotH6LaP.jpg",
       "releaseInfo": "2025"
     }
   ]

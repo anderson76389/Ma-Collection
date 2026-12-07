@@ -50,13 +50,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1686726",
-      "type": "movie",
-      "name": "FJ Aventures : Costa Rica",
-      "poster": "https://image.tmdb.org/t/p/w500/g6TEiAKBK1eJxEcNYwg9a1XLMXz.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1655751",
       "type": "movie",
       "name": "Tchernobyl : Les 48 Heures qui ont changé le Monde",
@@ -170,6 +163,15 @@
       "name": "Santé mentale, nos ados en danger !",
       "poster": "https://image.tmdb.org/t/p/w500/p54RQq0ejbftzhODuamR31n00uJ.jpg",
       "description": "Que se passe-t-il dans la tête de nos ados ? Un jeune Français sur deux souffre d’anxiété ou de symptômes dépressifs. Pendant plus d’un an, nous avons enquêté sur le mal-être de cette génération, en recueillant des témoignages rares. À l’âge où l’on rompt souvent le dialogue avec les adultes, des adolescents ont accepté de se livrer. Invités dans leur chambre d’ados, nous nous sommes plongés dans leur quotidien : une vie hyperconnectée où les écrans et les réseaux sociaux sont devenus incontournables.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1455920",
+      "type": "movie",
+      "name": "Ma version de l'histoire",
+      "poster": "https://image.tmdb.org/t/p/w500/hwRKesvhy25UuovjYlz4EAVjbyB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qK0kXbm3iUhcW9lBUnZwPbH5h3g.jpg",
+      "description": "Ils ont vécu ensemble pendant 20 ans mais ils n’ont pas vécu la même histoire. Valentine et Sam font une thérapie de couple. Sam n’a pas du tout envie d’être là. Valentine pense que c’est essentiel. Elle raconte leur vie. Mais Sam s’insurge : ça ne s’est pas passé comme ça ! Et il se met à raconter sa version de l’histoire. Alors qui a tort ? Qui a raison? À vous de juger...",
       "releaseInfo": "2025"
     }
   ]

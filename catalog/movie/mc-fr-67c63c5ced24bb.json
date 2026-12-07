@@ -1,6 +1,87 @@
 {
   "metas": [
     {
+      "id": "tmdb:1379537",
+      "type": "movie",
+      "name": "The Gallerist",
+      "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+      "description": "Une galeriste désespérée est prête à tout pour relancer sa carrière, allant jusqu’à faire passer un cadavre pour une œuvre d’art contemporaine lors d’Art Basel à Miami...",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1588626",
+      "type": "movie",
+      "name": "Un Noël sans fin",
+      "poster": "https://image.tmdb.org/t/p/w500/5lRUZrPVTwKEfoNmRg5eltL6NQ3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "description": "Après avoir commis une énorme bourde sentimentale, une vingtenaire paumée se retrouve prisonnière d'un Noël éternel. Forcée de revivre en boucle le même réveillon dans le chalet familial, elle devra découvrir ce qui la rend vraiment heureuse.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1452168",
+      "type": "movie",
+      "name": "Behemoth!",
+      "poster": "https://image.tmdb.org/t/p/w500/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "description": "Violoncelliste de talent, Alex Serian rentre chez lui à Los Angeles après vingt ans de tournée. La musique, fil conducteur et passion dévorante de son existence, entraîne alors Alex dans une aventure qui le transformera à jamais.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1137888",
+      "type": "movie",
+      "name": "L'Homme à la hotte",
+      "poster": "https://image.tmdb.org/t/p/w500/uUiuSLdVS6gLohVdQbdJaUGsmuT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "description": "Lorsqu'une elfe rancunière vole la hotte magique du Père Noël à l'approche du réveillon, Noël est menacé. Pour la récupérer sans enfreindre ses propres règles, le Père Noël fait appel à Vance, un voleur figurant sur sa « liste des vilains ». Vance réunit une équipe de marginaux et sa fille pour monter un braquage afin de sauver les fêtes.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1078446",
+      "type": "movie",
+      "name": "Violent Night 2",
+      "poster": "https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "description": "Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un père Noël toujours aussi blasé et bagarreur (David Harbour) doit défendre les commerçants terrorisés par un chef de gang (Jared Harris) et ses hommes. Privé de sa magie après avoir perdu l'esprit de Noël, il devra retrouver foi en la bonté humaine et appeler en renfort ultime la redoutable Mère Noël (Kristen Bell).",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1741419",
+      "type": "movie",
+      "name": "WWE Survivor Series: WarGames 2026",
+      "poster": "https://image.tmdb.org/t/p/w500/bd0RIvxejjzn3aaromB6MXNDmVP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gr4teF7IqC2HWuoEzo8OtdDIaW5.jpg",
+      "description": "Survivor Series: WarGames 2026 était un événement de catch professionnel diffusé en direct, produit par la WWE. Il s'agissait de la 40e édition annuelle des Survivor Series — la cinquième sous l'appellation « WarGames » — qui s'est tenue durant le week-end de Thanksgiving, le samedi 28 novembre 2026, au Daikin Park de Houston, au Texas. C'était la deuxième fois que les Survivor Series avaient lieu à Houston, après l'édition de 2017. L'événement marquait également le 30e anniversaire des débuts de Dwayne « The Rock » Johnson, survenus lors des Survivor Series 1996.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1594516",
+      "type": "movie",
+      "name": "Il était une fois Disney World : Le vœu magique de Noël",
+      "poster": "https://image.tmdb.org/t/p/w500/bPBuJHRoQVEB3u7gbmQTNEO1HDI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+      "description": "Lindsey et sa famille se rendent à Walt Disney World pour passer un Noël magique. Mais leurs espoirs de vacances sont vite anéantis lorsque Lindsey découvre que sa chambre est juste à côté de celle de Philip, un garçon avec qui elle a eu récemment un premier rendez-vous catastrophique, et qui est lui aussi en voyage en famille. Au fil de leur séjour, leurs chemins se croisent et la glace se dissipe lorsqu'ils réalisent qu'ils ne sont finalement pas si différents. Grâce à la magie de Walt Disney World, le vœu que Lindsey a fait au Puits aux Souhaits de Cendrillon pourrait bien transformer leur rivalité en romance.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1715686",
+      "type": "movie",
+      "name": "Mickey, Noël seul à la maison",
+      "poster": "https://image.tmdb.org/t/p/w500/yHuELTZ89w4zeBK56KHCazb9xuz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
+      "description": "Mickey se réjouissait de passer Noël à la maison, mais ses plans changent lorsque Minnie lui fait, à lui et à sa bande, la surprise de billets pour passer les fêtes dans un célèbre palais de glace. Dans la cohue du matin pour sortir à temps, Mickey et Pluto sont laissés derrière et se retrouvent seuls à la maison. Ils doivent alors protéger leur domicile de deux vilains coriaces, un raton laveur et une belette, qui en veulent à leur souper de Noël, pendant que Minnie et la bande tentent désespérément de rentrer chez eux.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1720486",
+      "type": "movie",
+      "name": "Lilo & Scratch",
+      "poster": "https://image.tmdb.org/t/p/w500/gjTRzHriasFFUI9ZPP7oaRTIswS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iYivIgRjEbxsS3Jgt64k4zpCTyv.jpg",
+      "description": "Lilo & Scratch est une friandise d’environ six minutes qui tourne autour de la confrontation entre Stitch et Scratch, un chaton au comportement très étrange (et inquiétant) adopté par Lilo. Forcément, ça dérape et les deux ne tardent pas à retourner Hawaï.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1538497",
       "type": "movie",
       "name": "Billie, à la croisée des mondes",
@@ -13,9 +94,27 @@
       "id": "tmdb:1457866",
       "type": "movie",
       "name": "Les Nouvelles Mésaventures de Cliff Booth",
-      "poster": "https://image.tmdb.org/t/p/w500/4OX13uEfFm3x8q7995QBOquM7wI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bnDQDRV4kRzg3NOkzOUg6qVKS6N.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
       "description": "Huit ans après le film de 2019, Cliff navigue sur Hollywood dans son nouveau rôle de fixateur de studio.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1802703",
+      "type": "movie",
+      "name": "Rob Lowe: The Outsider",
+      "poster": "https://image.tmdb.org/t/p/w500/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2sT2NlSqz7J0vyyOYkuB2ejZpRT.jpg",
+      "description": "Ce documentaire retrace le parcours de Lowe, depuis ses rôles révélateurs dans « Outsiders » et « St. Elmo’s Fire » jusqu’à sa prestation dans « À la Maison-Blanche » (The West Wing) — qui lui a valu une nomination aux Emmy Awards — et explique comment il a su faire perdurer sa carrière à Hollywood.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1599329",
+      "type": "movie",
+      "name": "100 % Noël",
+      "poster": "https://image.tmdb.org/t/p/w500/h0IsIi6QxeFfsobZHABfyP3krHV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/umIrgCdfDgZXXlzMCkLk38CURs.jpg",
+      "description": "Associée à contrecœur à une appli de rencontres, la podcasteuse Winona est jumelée sans le savoir à l'entrepreneur qui rénove la salle du réveillon de Noël de sa grand-mère.",
       "releaseInfo": "2026"
     },
     {
@@ -28,20 +127,11 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1611767",
-      "type": "movie",
-      "name": "Noël à la page",
-      "poster": "https://image.tmdb.org/t/p/w500/8KKRRkvbIFrvwFzvg8026PquZWv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
-      "description": "Coincés par une tempête de neige durant les fêtes de fin d'année, Ryan Mitchell et Hannah Hendricks, deux éditeurs que tout oppose, doivent se rendre en voiture à New York, où chacun espère sauver sa carrière. Après un parcours semé d'embuches et de détours dans des petites villes, l'esprit des fêtes transforme leur rivalité farouche en une chose inattendue.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1400336",
       "type": "movie",
       "name": "Mon beau-père, ma belle-fille et moi",
       "poster": "https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
       "description": "Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui.",
       "releaseInfo": "2026"
     },
@@ -52,6 +142,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/s8xI6eNVf1xImxccXzRCuy3DN7d.jpg",
       "background": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
       "description": "Dans cette comédie d'action décalée, Lilith, la \"méchante\" demi-sœur de Cendrillon, vole la baguette de Marraine la bonne fée et bouleverse le conte tel que nous le connaissons.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1299329",
+      "type": "movie",
+      "name": "Josephine",
+      "poster": "https://image.tmdb.org/t/p/w500/eqMWdviWwaRahQ7QkHLpXCpqIfu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
+      "description": "Après avoir été accidentellement témoin d'un viol dans un parc, Joséphine, huit ans, est traumatisée et devient de plus en plus violente.",
       "releaseInfo": "2026"
     },
     {
@@ -68,7 +167,7 @@
       "type": "movie",
       "name": "Hunger Games : Lever de soleil sur la moisson",
       "poster": "https://image.tmdb.org/t/p/w500/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "description": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais.",
       "releaseInfo": "2026"
     },
@@ -79,104 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/1D1U38gOkfOhahH3yfmfHUXqD76.jpg",
       "background": "https://image.tmdb.org/t/p/w780/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
       "description": "Inspiré de la vie d'une icône américaine, MADDEN retrace le parcours de John Madden : de son duo victorieux avec Al Davis chez les Raiders à son rôle de voix emblématique du football, jusqu'à la création du jeu vidéo mythique Madden NFL. Ce film rend hommage à un esprit brillant dont la passion débordante et la complicité avec son épouse Virginia ont dépassé le simple cadre du sport.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1791730",
-      "type": "movie",
-      "name": "Primetime Preacher$",
-      "poster": "https://image.tmdb.org/t/p/w500/pnMVyfJevpBCpElzKglYb8pD3hf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kWuGqljCzwqRm36qDXU85Yh6VhM.jpg",
-      "description": "Ce livre relate l'âge d'or des années 1980 pour la radiodiffusion chrétienne, en détaillant comment trois des télévangélistes les plus en vue d'Amérique ont transformé le christianisme évangélique en une force politique massive.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1716604",
-      "type": "movie",
-      "name": "Cool Attitude: Magic Noël",
-      "poster": "https://image.tmdb.org/t/p/w500/yXYuDTwYTI5UdsIQjORTAhTdURG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/a8syGZWwgV4ofi70OtvoIGsNjFz.jpg",
-      "description": "Lorsque la révolte de Penny Proud contre le « Magic Noël » et la marchandisation de cet évènement pousse le Père Noël à démissionner la veille de la fête, notre héroïne se laisse convaincre — non sans culpabilité — d'enfiler la célèbre tenue rouge pour le remplacer. En apportant la joie des fêtes avec l'aide des lutins irrévérencieux, elle découvre que l'esprit de Noël est toujours bel et bien vivant.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1823907",
-      "type": "movie",
-      "name": "Russell Brand: Open Secret",
-      "poster": "https://image.tmdb.org/t/p/w500/rYhOUFkNRwD4ETV7BFcsID53yyi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sdYU5S9SMWk9Wr3IMP0538k341l.jpg",
-      "description": "De la gloire comique au procès pénal, des témoignages et des images d'archives retracent l'ascension fulgurante et la chute brutale du comédien britannique Russell Brand suite à des allégations d'agressions sexuelles.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1543469",
-      "type": "movie",
-      "name": "Heartland",
-      "poster": "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
-      "description": "Misty Jones, ancienne légende de la musique country, sort de sa retraite après la disparition de sa nièce, une chanteuse en pleine ascension. Son enquête va la conduire à affronter son propre passé et découvrir les bas-fonds de Nashville, où les apparences sont trompeuses, et où Misty elle-même n'est pas celle qu'elle semble être.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1381273",
-      "type": "movie",
-      "name": "Paper Tiger",
-      "poster": "https://image.tmdb.org/t/p/w500/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-      "description": "New York, Queens, 1986. Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1780407",
-      "type": "movie",
-      "name": "Snoopy présente : les 12 jours de Noël",
-      "poster": "https://image.tmdb.org/t/p/w500/uJ3Eb4zUtF1KFD5zd8CiYaFXWuu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
-      "description": "Afin de ne plus figurer sur la liste noire du père Noël, Snoopy fait de son mieux pour avoir une conduite irréprochable.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1615596",
-      "type": "movie",
-      "name": "Best Pancakes in the County",
-      "poster": "https://image.tmdb.org/t/p/w500/wXVYDQl2ENk3NhT1ETS4C8cAEOC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/34eWzsWpZa17DqT8KeL5InlvRK7.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1518204",
-      "type": "movie",
-      "name": "Allen",
-      "poster": "https://image.tmdb.org/t/p/w500/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/51fGmBW7WjyJouP9TjIcxRpCUNk.jpg",
-      "description": "Vingt ans après sa rencontre avec un alien, Petey n'a jamais pu tourner la page. Maintenant, son vieil ami est de retour, mais pour une raison compliquée... et inattendue.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1567605",
-      "type": "movie",
-      "name": "Scrooge",
-      "poster": "https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "description": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que par les esprits de Noëls du passé, du présent et du futur.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1559980",
-      "type": "movie",
-      "name": "Le Gospel de Noël",
-      "poster": "https://image.tmdb.org/t/p/w500/xNF1YWXFIqIx5XriMSFLq6X7MSt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg",
-      "description": "Un pasteur en proie au doute emménage avec sa famille dans un quartier difficile de New York, où ils doivent sauver une église délabrée de la fermeture avant Noël.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1437511",
-      "type": "movie",
-      "name": "Comment braquer une banque",
-      "poster": "https://image.tmdb.org/t/p/w500/uvTMQzEU3b4GJLVv2HD318rb1sB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
-      "description": "Une équipe de braqueurs filme ses hold-up en direct et devient viral. Mais leur célébrité grandissante attire l'attention d'un agent du FBI et d'une ingénieure informatique déterminés à les arrêter. Alors que cet improbable duo se rapproche dangereusement d’eux, le gang décide de tout miser sur le braquage le plus ambitieux de leur carrière.",
       "releaseInfo": "2026"
     }
   ]

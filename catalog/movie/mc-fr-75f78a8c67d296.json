@@ -10,12 +10,30 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1381273",
+      "type": "movie",
+      "name": "Paper Tiger",
+      "poster": "https://image.tmdb.org/t/p/w500/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
+      "description": "New York, Queens, 1986. Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1437511",
       "type": "movie",
       "name": "Comment braquer une banque",
       "poster": "https://image.tmdb.org/t/p/w500/uvTMQzEU3b4GJLVv2HD318rb1sB.jpg",
       "background": "https://image.tmdb.org/t/p/w780/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
       "description": "Une équipe de braqueurs filme ses hold-up en direct et devient viral. Mais leur célébrité grandissante attire l'attention d'un agent du FBI et d'une ingénieure informatique déterminés à les arrêter. Alors que cet improbable duo se rapproche dangereusement d’eux, le gang décide de tout miser sur le braquage le plus ambitieux de leur carrière.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1562642",
+      "type": "movie",
+      "name": "Ghost Soldier",
+      "poster": "https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
+      "description": "Fitzgerald, un homme solitaire au passé mystérieux qui mène une vie tranquille dans sa ville natale. Lorsqu'une puissante multinationale étrangère tente de s'emparer des terres de sa communauté pour toucher le gros lot, Fitz révèle qu'il est un ex-soldat des forces spéciales et concepteur d'armes, devenant une armée à lui seul que ses ennemis ne peuvent vaincre.",
       "releaseInfo": "2026"
     },
     {
@@ -40,9 +58,18 @@
       "id": "tmdb:1496696",
       "type": "movie",
       "name": "Breeder",
-      "poster": "https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1ru0fNB2dy6cjVXwGnzd8jgMQEn.jpg",
       "background": "https://image.tmdb.org/t/p/w780/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
       "description": "Une éleveuse de caniches excentrique attire un étudiant fauché dans son ranch isolé en lui promettant de financer ses recherches. Mais, comme il s'en rend vite compte, il y a un hic.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1084409",
+      "type": "movie",
+      "name": "A Talent for Murder",
+      "poster": "https://image.tmdb.org/t/p/w500/6bvxjh0G4q5GrTOGWagYBJ1s7DY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
+      "description": "La solitude de Patricia Highsmith dans les Alpes suisses est interrompue par Edward, un jeune agent littéraire envoyé par sa maison d'édition pour la convaincre d'écrire un dernier roman de Tom Ripley. Highsmith utilise son imagination macabre pour effrayer Edward, mais avant qu'ils ne s'en rendent compte, une collaboration s'instaure entre eux.",
       "releaseInfo": "2026"
     },
     {
@@ -67,8 +94,8 @@
       "id": "tmdb:1255833",
       "type": "movie",
       "name": "Englouti",
-      "poster": "https://image.tmdb.org/t/p/w500/oSFxgoaYN1NBb58uzKwrLIHxCe6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/shW2jHkQLZVv4Fko2rJDqTGU0gx.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/oHTsnadFChkOPfp86qneV4ZpcEM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
       "description": "Au large de la côte californienne, Jay Gardiner part à la recherche de la dépouille de son père récemment disparu. Alors qu'il sonde les fonds marins, le jeune plongeur se retrouve soudainement avalé par un énorme cachalot. Piégé dans l'estomac de l'animal, il ne lui reste plus qu'une heure d'oxygène. Tandis que le compte à rebours est lancé, Jay prend conscience que les leçons de vie durement transmises par son père pourraient bien être la clé de sa survie.",
       "releaseInfo": "2026"
     },
@@ -85,7 +112,7 @@
       "id": "tmdb:1185344",
       "type": "movie",
       "name": "The Beast",
-      "poster": "https://image.tmdb.org/t/p/w500/ocg5JfJP19fodcv5uQUApkmZMdI.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/kpp9eauMipD9vFqiMFD97uejRdb.jpg",
       "background": "https://image.tmdb.org/t/p/w780/r5RYEmZzm1Z6imS7XfiKPnMlyc7.jpg",
       "description": "Lorsqu'une attaque mondiale coordonnée plonge la planète dans le chaos, le président américain et son dernier agent des services secrets montent à bord de \"The Beast\", une limousine high-tech militarisée et dotée d'un arsenal défensif impressionnant, pour se lancer dans une course effrénée qui décidera du sort du monde libre.",
       "releaseInfo": "2026"
@@ -95,7 +122,7 @@
       "type": "movie",
       "name": "The Social Reckoning",
       "poster": "https://image.tmdb.org/t/p/w500/tT7zUMxr0guYP3GnKsFjINjLkiE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wXTaGcqX3jvdXSKCJAkl5jZyrKp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
       "description": "Frances Haugen, une jeune ingénieure chez Facebook, qui sollicite l'aide de Jeff Horwitz, journaliste au Wall Street Journal. Ensemble, ils se lancent dans une enquête pleine de dangers qui les mènera à révéler au grand jour les secrets les mieux gardés du puissant réseau social.",
       "releaseInfo": "2026"
     },
@@ -122,7 +149,7 @@
       "type": "movie",
       "name": "UNABOMBER",
       "poster": "https://image.tmdb.org/t/p/w500/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/58D9nalUYW5L5K0guw7hcpsEJBH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fADahnU1BPuErlIcALx65eJdtQo.jpg",
       "description": "Ted Kaczynski, un jeune prodige qui intègre Harvard à 16 ans avant de basculer dans le terrorisme. Soumis à des expériences psychologiques discutables menées par le docteur Henry Murray, le passé tourmenté de Kaczynski refait surface des décennies plus tard, lorsque la traque d'Unabomber menée par l'agente du FBI Joanne Miller met en lumière les conséquences terrifiantes de l'ambition et de l'isolement.",
       "releaseInfo": "2026"
     },
@@ -139,9 +166,9 @@
       "id": "tmdb:1376400",
       "type": "movie",
       "name": "Crawlers",
-      "poster": "https://image.tmdb.org/t/p/w500/lNXeEpg4yLSRwXwOeR5lbPgwbqL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ayJsUQ4bEG6yY0UB6lMboiaDfYE.jpg",
-      "description": "Un homme revient d'un voyage en hébergeant involontairement une nouvelle race d'arachnide. Bientôt, les habitants des son immeuble sont mis en quarantaine et doivent se débrouiller seuls face à une invasion d'araignées venimeuses.",
+      "poster": "https://image.tmdb.org/t/p/w500/ofOqySErgPdLNXu5mJJMFXh9XIe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
+      "description": "Une invasion catastrophique d’araignées mortelles entraîne le confinement d’un immeuble d’appartements. Piégés à l’intérieur par une quarantaine imposée par la police, la gérante de l’endroit, Serena, et ses résidents luttent pour survivre alors que les créatures se multiplient à la vitesse de l’éclair. Grâce à sa connaissance approfondie des lieux, Serena est peut-être la seule à pouvoir les garder en vie, à condition qu’elle affronte sa plus grande phobie.",
       "releaseInfo": "2026"
     },
     {
@@ -151,33 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
       "background": "https://image.tmdb.org/t/p/w780/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
       "description": "Une fille découvre le sombre passé de son père après la découverte de son corps, disparu depuis 36 ans, sur une scène de crime horrible.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1375441",
-      "type": "movie",
-      "name": "Primetime",
-      "poster": "https://image.tmdb.org/t/p/w500/8W69bkus937B2OzJapRmw2uY42s.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg",
-      "description": "Chris Hansen présente l'émission policière « To Catch a Predator ». Diffusée sur NBC Dateline, cette émission tente de filmer des pédophiles présumés avec l'aide des forces de l'ordre et d'une équipe d'appâts se faisant passer pour des mineurs sur Internet. En 2006, Hansen est sur le point de révolutionner le monde de la télévision.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1263337",
-      "type": "movie",
-      "name": "Heart of the Beast",
-      "poster": "https://image.tmdb.org/t/p/w500/4t1ASmI2IQEAoO8hirEGQ6nMEib.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
-      "description": "Après un terrible crash d'avion, James Belmont, ancien des forces spéciales, se retrouve perdu au cœur de l'Alaska avec son chien Odin, depuis toujours à ses côtés. Livrés à eux-mêmes dans une nature aussi magnifique qu'impitoyable, ils devront puiser dans leurs dernières forces pour survivre ensemble.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1607127",
-      "type": "movie",
-      "name": "One Last Shot",
-      "poster": "https://image.tmdb.org/t/p/w500/3DpDxNTAOKdZsSxOMXCm1U8W9kk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7AArZYRp6zGtbvSbbqoHn9xFp0L.jpg",
-      "description": "Jake Harris, un Navy SEAL chevronné, reprend du service lorsque le monde est menacé par Elliot Carter, l'un de ses anciens compagnons d'armes devenu terroriste. Alors que les chefs d'état-major interarmées sont retenus en otage dans un bunker nucléaire, il reste peu de temps avant que Carter ne s'empare de codes nucléaires et plonge le monde dans le chaos. Pour l'arrêter, Harris n'a d'autre choix que de conduire son équipe en territoire ennemi. Face à une armée de mercenaires impitoyables et à des pièges mortels, il va également devoir affronter les démons de son passé.",
       "releaseInfo": "2026"
     }
   ]

@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tmdb:283437",
+      "type": "series",
+      "name": "Westend Girl",
+      "poster": "https://image.tmdb.org/t/p/w500/hIcXmSejGRDJa4542kVSi0YWXOX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mvjLfuC7Jb1QQ93OlRxoJOX5OME.jpg",
+      "description": "Le monde de Ronja s’effondre lorsque ses parents sont arrêtés pour trafic de drogue. Jusqu’où ira-t-elle pour les faire libérer ? Inspirée d’une histoire vraie, la série “Westend Girl”  est un mélange décoiffant de thriller et de récit d’apprentissage.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:305935",
+      "type": "series",
+      "name": "Les Disparus des Argonnes",
+      "poster": "https://image.tmdb.org/t/p/w500/7FfddTLaRDNI91W6uhrdlUURis2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4xXazUotfm3Hotm4pi3ELC8fOfS.jpg",
+      "description": "Le combat de Jocelyne Veyrades, une mère de famille modeste dont le fils, Gilles, disparaît en 1981 lors d’une permission pendant son service militaire. Les autorités évoquent une désertion, mais Jocelyne refuse de croire à cette explication. Elle pense que quelque chose de beaucoup plus grave s’est produit. Au fil des années, d’autres jeunes appelés disparaissent dans des circonstances similaires. Face au silence de l’institution militaire et à l’inaction de la justice, Jocelyne rejoint d'autres familles frappées par le même drame. Ensemble, elles brisent le mur de l’indifférence et mènent une lutte acharnée pour faire entendre leur voix.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:304977",
       "type": "series",
       "name": "Les Évaporés",
@@ -156,24 +174,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/jIkEeXlW95uHQQogNiyLFfr2fwY.jpg",
       "background": "https://image.tmdb.org/t/p/w780/q2HbbI6GSck5K326gI1h1E4QKVE.jpg",
       "description": "Paris, octobre 2005. Johanna, Amandine et Vivian, trois amis vingtenaires, gravitent dans le milieu de la restauration. Ils veulent être chefs ou critiques, vivre de leur passion pour la gastronomie. Mais ils étouffent dans cet environnement feutré, où règne la violence patriarcale et l’esprit élitiste de la course aux étoiles. Ils rêvent d’une nouvelle gastronomie démocratique, plus accessible, libérée de l’académisme. Ensemble, ils vont jeter les premières bases d’une révolution des fourneaux.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:289257",
-      "type": "series",
-      "name": "Nouveau Jour",
-      "poster": "https://image.tmdb.org/t/p/w500/cCaa0KBcWIeyBIFdQRByQpLsSsH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5k4wZ477wvrAksr3qq8YPHKDckZ.jpg",
-      "description": "Après la disparition en mer de Lucien Bartoli, propriétaire d’un 4 étoiles, sa fille aînée Louise a repris l’hôtel aidée par son fils Gabriel, en lésant son frère Tarek et sa sœur Audrey. Cette dernière a mis de la distance alors qu’un lourd secret gangrène depuis des années les relations de la fratrie. Alors que Théa, la fille d’Audrey, revient à l’hôtel, un étrange corbeau cible le domaine...",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:272422",
-      "type": "series",
-      "name": "Zonz",
-      "poster": "https://image.tmdb.org/t/p/w500/h8Mdtle9XFf3IBVsLr4HlHaPKJz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4zKU0qQ9X0lbIqnFhs5hqhWkhcg.jpg",
-      "description": "Pour Alice, élève modèle de 17 ans, l’arrivée dans le quartier pour mineurs de la prison de Dante est un choc. Afin de retrouver au plus vite sa mère malade, elle accepte un pacte dangereux : infiltrer un groupe de jeunes détenus planifiant une évasion. Son objectif ? Les trahir pour obtenir sa liberté. Mais plus elle apprend à les connaître, plus elle s’attache à eux. Alice va devoir faire un choix : trahir ses nouveaux amis ou s’enfuir avec eux.",
       "releaseInfo": "2025"
     }
   ]

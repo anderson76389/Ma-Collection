@@ -1,21 +1,12 @@
 {
   "metas": [
     {
-      "id": "tmdb:1131943",
-      "type": "movie",
-      "name": "Madden",
-      "poster": "https://image.tmdb.org/t/p/w500/1D1U38gOkfOhahH3yfmfHUXqD76.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
-      "description": "Inspiré de la vie d'une icône américaine, MADDEN retrace le parcours de John Madden : de son duo victorieux avec Al Davis chez les Raiders à son rôle de voix emblématique du football, jusqu'à la création du jeu vidéo mythique Madden NFL. Ce film rend hommage à un esprit brillant dont la passion débordante et la complicité avec son épouse Virginia ont dépassé le simple cadre du sport.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1286656",
       "type": "movie",
       "name": "I Play Rocky",
-      "poster": "https://image.tmdb.org/t/p/w500/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/kFR4ItqqxZM39agxutDU8GJjBLe.jpg",
       "background": "https://image.tmdb.org/t/p/w780/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-      "description": "Un acteur en difficulté avec un visage partiellement paralysé et un trouble de l’élocution écrit un scénario qu’un grand studio de cinéma veut acheter. Mais l’acteur refuse de le vendre à moins de pouvoir jouer le rôle principal. Refusant une offre d’argent qui pourrait changer sa vie, il travaille pour des centimes afin que le film soit réalisé avec lui dans le rôle principal.",
+      "description": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps.",
       "releaseInfo": "2026"
     },
     {
@@ -177,6 +168,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/e3x0tJ1EfSBsBFGEv2WCKfII4cv.jpg",
       "background": "https://image.tmdb.org/t/p/w780/lD8AzRc21Y19IstxSuNEpifoLKo.jpg",
       "description": "Inspiré d'une histoire vraie, Christy retrace l'ascension tumultueuse de la boxeuse Christy Martin, qui est passée de l'anonymat à la célébrité. La légendaire ténacité de Christy sur le ring masque des combats plus intimes avec sa famille, son identité et une relation instable qui pourrait bien devenir une question de vie ou de mort.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1299655",
+      "type": "movie",
+      "name": "Blue Moon",
+      "poster": "https://image.tmdb.org/t/p/w500/a0Inm46kc3sMZBTCQgW1P7kjuk5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/28PLbMHktbX8TnuEWSiTrRbI4p8.jpg",
+      "description": "Lors de la soirée du 31 mars 1943, le célèbre parolier Lorenz Hart broie du noir au bar Sardi, pendant que son ex-collaborateur Richard Rodgers célèbre la première de sa comédie musicale à succès Oklahoma !",
       "releaseInfo": "2025"
     }
   ]

@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Scene",
       "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -27,10 +27,19 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1606527",
+      "type": "movie",
+      "name": "418",
+      "poster": "https://image.tmdb.org/t/p/w500/oaZFZQtqQFQOdSoaZanDeNQZc25.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7frUB3WI7VgaYvHIRnJTfhB2FzX.jpg",
+      "description": "Situé dans une faculté de médecine d'un village terrorisé, le film explore la science qui sous-tend les superstitions, les superstitions au sein même de la science, et une anomalie que ni l'une ni l'autre ne parvient à expliquer.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1234139",
       "type": "movie",
       "name": "ஜெயிலர் 2",
-      "poster": "https://image.tmdb.org/t/p/w500/1f0FXDSqINFNIxJFSQd6HNvrd5d.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
       "background": "https://image.tmdb.org/t/p/w780/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
       "releaseInfo": "2026"
     },
@@ -54,7 +63,7 @@
       "id": "tmdb:1269325",
       "type": "movie",
       "name": "दृश्यम: आखिरी हिस्सा",
-      "poster": "https://image.tmdb.org/t/p/w500/jJIFYMOA9oL9feydcl17AJXEt7a.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
       "background": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
       "releaseInfo": "2026"
     },
@@ -92,11 +101,27 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1544847",
+      "type": "movie",
+      "name": "初视罪犯",
+      "poster": "https://image.tmdb.org/t/p/w500/zrvnu0M5NkO7aniAhfLYi3xGK7E.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zmfUqsFcQs6BjLJStofM5MD2l7L.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1465943",
       "type": "movie",
       "name": "மண்டாடி",
       "poster": "https://image.tmdb.org/t/p/w500/jLVMvJAmnVRo2lzbqtGiecLzPLy.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xO0YZ1zKFSSpM7dIsvssWKabp6J.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1317872",
+      "type": "movie",
+      "name": "சர்தார் 2",
+      "poster": "https://image.tmdb.org/t/p/w500/muGsRtsNrG1gnlF2fPYrBa4TGlr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/i39M5xz57fEkPLtuiAXqWwMNMyN.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -117,6 +142,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1250502",
+      "type": "movie",
+      "name": "ഐ ആം ഗെയിം",
+      "poster": "https://image.tmdb.org/t/p/w500/pHek88ShMFFkueZ6GsrfsN0sc2L.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qBq5WnciKVDc9gaVyP7pKKNeveY.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1213243",
       "type": "movie",
       "name": "Toxic",
@@ -131,40 +164,6 @@
       "name": "மொத ராத்திரி",
       "poster": "https://image.tmdb.org/t/p/w500/3VuNFeniljhEe9MDW12MnDbETgH.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aT8Uk5uQKBJ3Syt63SNdlPUwqI9.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1538273",
-      "type": "movie",
-      "name": "Pyaar Prema Kalyanam",
-      "poster": "https://image.tmdb.org/t/p/w500/AjaNAeMXOrK9n0YqGqX0Lz5qxYu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jgsptBYJbuO7omWLOj1HNsqvgLM.jpg",
-      "description": "Quand une jeune femme refuse de quitter le cocon familial une fois mariée, son mari n'a d'autre choix que d'essayer de s'adapter à la vie chez ses beaux-parents.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1508168",
-      "type": "movie",
-      "name": "ബെത്‌ലഹേം കുടുംബ യൂണിറ്റ്",
-      "poster": "https://image.tmdb.org/t/p/w500/uaSZiH6yoGaVJcqzKtrfSkqDuHX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zms3m4kVz7RXmobU1B0nhrvUEmP.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1441228",
-      "type": "movie",
-      "name": "ఇరుముడి",
-      "poster": "https://image.tmdb.org/t/p/w500/dVFtTKMWW1aq7aWq30wjwOP6W3J.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/baKI5pKd7TdjRAg216JOxnMMxiJ.jpg",
-      "description": "Un père alcoolique au passé violent mène une vie paisible avec sa fille près d’une cascade. À la demande de celle-ci, il entreprend l’Ayyappa Deeksha, un voyage spirituel qui le confrontera à ses démons et mettra à l’épreuve sa volonté de changer.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1036081",
-      "type": "movie",
-      "name": "ഖലീഫ: The Ruler",
-      "poster": "https://image.tmdb.org/t/p/w500/3HOC3omTbl7lB9gxKu7uCEpOtuC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6Jz7rnnZrSkgs9ySWUxewpcxr7Q.jpg",
       "releaseInfo": "2026"
     }
   ]

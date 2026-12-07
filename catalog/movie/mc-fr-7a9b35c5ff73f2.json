@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:1658555",
+      "type": "movie",
+      "name": "حدوتة",
+      "poster": "https://image.tmdb.org/t/p/w500/i54jDaO9aFr7eAVMv02lnaPXvN4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/x4wQePzvBw1eJjWHOk6PUZBch7N.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1763619",
       "type": "movie",
       "name": "Super Riches Mega Fauchés",
@@ -98,7 +106,7 @@
       "type": "movie",
       "name": "برشامة",
       "poster": "https://image.tmdb.org/t/p/w500/nCUKBuJjA4Zv1rP8Hh19MTG2A3g.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6EZe4gJvnp3gqJkHK23n1fQaUyH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/k4O0I1w4Tj4LrfVU8DMwa8sjgkW.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -108,6 +116,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/f8YvGEaBf18dNV0TPL6puqH8JuP.jpg",
       "background": "https://image.tmdb.org/t/p/w780/lt7BVTAl7XL1uYYg8x6JI0LZWbb.jpg",
       "description": "Nino et Yasmina tombent amoureux dans la cour de leur école à Beyrouth, et rêvent à leur vie d’adulte, à un monde merveilleux. 20 ans plus tard, ils se retrouvent par accident et c’est à nouveau l’amour fou, magnétique, incandescent. Peut-on construire un avenir, dans un pays fracturé, qu’on tente de quitter mais qui vous retient de façon irrésistible ?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1608982",
+      "type": "movie",
+      "name": "L'Alarme : Sous les décombres",
+      "poster": "https://image.tmdb.org/t/p/w500/3OBRXbnlhZxMPpfLMLzQwF29IMC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uiSaYXR0jLLWma0EPA1tcBhX6wT.jpg",
+      "description": "Coincées sous terre pendant une tempête, trois élèves d'une école pour filles doivent surmonter leurs conflits personnels pour survivre.",
       "releaseInfo": "2026"
     },
     {
@@ -151,23 +168,6 @@
       "name": "طلقني",
       "poster": "https://image.tmdb.org/t/p/w500/uDPVi84WZrtj0MHjWjleEuyYSJu.jpg",
       "background": "https://image.tmdb.org/t/p/w780/61s6rhbbB1Jn8D7tHpW99dl8qBX.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1246595",
-      "type": "movie",
-      "name": "الست",
-      "poster": "https://image.tmdb.org/t/p/w500/rRBB5LOq7RBeIocv7HMh1kPCSBL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/132H5ZPmuIbULbZCESvqmPw29eB.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1580353",
-      "type": "movie",
-      "name": "Kidnapping maison",
-      "poster": "https://image.tmdb.org/t/p/w500/eU1iuYCeba88kNYv9KxOFqBE3io.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/Ae00E0rpUIihDrJ1C0HvhufYa5d.jpg",
-      "description": "Entrepreneur raté et père fauché, Sattam se lance dans un plan complètement fou : rembourser ses dettes en enlevant son propre père.",
       "releaseInfo": "2025"
     }
   ]

@@ -18,6 +18,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1484085",
+      "type": "movie",
+      "name": "L'Apaisement",
+      "poster": "https://image.tmdb.org/t/p/w500/jyA0upiu2odWwMndtygMWUYlgCu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1H3Jfx6JstIY1P3ePh04zp5HOTc.jpg",
+      "description": "Au début de la guerre en Irak, la décision, prise en une fraction de seconde par un marine américain, entraîne une fusillade qui dévaste une famille irakienne. Des années plus tard, avec l’aide d’un journaliste du New Yorker, il cherche à retrouver la femme qui a survécu, et sa famille.  L'Apaisement est inspiré de faits réels.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1705729",
       "type": "movie",
       "name": "Man of War",
@@ -163,15 +172,6 @@
       "name": "The World Will Tremble",
       "poster": "https://image.tmdb.org/t/p/w500/31CKSlZdsvdY8bysV5WeR2YvTim.jpg",
       "background": "https://image.tmdb.org/t/p/w780/a3bAi97mvFrX6iCCBeXiqRzwGHa.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1009640",
-      "type": "movie",
-      "name": "Valiant One",
-      "poster": "https://image.tmdb.org/t/p/w500/sT8Z14RDCAd6szzxzWFAU4xcMwg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wPSZXVqe84X8SINvJGiKYZhkSG1.jpg",
-      "description": "En raison des tensions entre la Corée du Nord et la Corée du Sud, un hélicoptère américain s'écrase du côté nord-coréen. Les survivants doivent maintenant lutter ensemble pour protéger un spécialiste civil de la technologie et trouver le moyen de s'en sortir sans l'aide du soutien militaire américain.",
       "releaseInfo": "2025"
     }
   ]

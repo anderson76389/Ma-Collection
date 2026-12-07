@@ -3,9 +3,10 @@
     {
       "id": "tmdb:1798383",
       "type": "movie",
-      "name": "Wolves Up Close with Bertie Gregory",
+      "name": "Au plus près des loups avec Bertie Gregory",
       "poster": "https://image.tmdb.org/t/p/w500/fopmDU345HPkMC9iUaNQEY0uRkk.jpg",
       "background": "https://image.tmdb.org/t/p/w780/8uRYkZe2pbQ3m0l7pwb52I2dJyB.jpg",
+      "description": "Bertie Gregory retourne autour de la baie d'Hudson, après plusieurs années de suivi auprès de la meute de Kona, pour documenter la survie des loups dans le froid extrême. L'équipe cherche à filmer la meute s'attaquant à une proie imposante et dangereuse : l'élan. Le film aborde aussi la dynamique de la meute, l'impact des chasses sur d'autres animaux charognards et la coexistence entre humains et loups.",
       "releaseInfo": "2026"
     },
     {
@@ -18,12 +19,30 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1096228",
+      "type": "movie",
+      "name": "Musk",
+      "poster": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg",
+      "description": "Un regard incisif sur la légende d'Elon Musk, l'« inventeur-entrepreneur » le plus célèbre au monde, qui exerce une influence énorme sur le monde dans lequel nous vivons tous.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1755291",
       "type": "movie",
       "name": "NAZA",
       "poster": "https://image.tmdb.org/t/p/w500/yJ0FMDiMfdVHWCRqxt9WzAJ0C5S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
       "description": "Filmé la nuit depuis les toits de Tel Aviv, ce documentaire se centre sur les victimes civiles des opérations militaires israéliennes à Gaza.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1447853",
+      "type": "movie",
+      "name": "Oasis: Don't Look Back in Anger",
+      "poster": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7Ud7QIJo21odjCaev6V4md9sK16.jpg",
+      "description": "DON’T LOOK BACK IN ANGER retrace les retrouvailles des frères Liam et Noel Gallagher et la tournée triomphale à guichets fermés qui s’en est suivie. Oasis Live '25 a marqué l'un des retours rock les plus attendus de notre époque. Le film documentaire offre un regard intimiste sur le plus grand événement musical de 2025, capturant tout autant l'expérience et les émotions du groupe que celles de ses fans partout à travers le monde.",
       "releaseInfo": "2026"
     },
     {
@@ -158,24 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/2K2NH5dforjT9kLcUC0eeBpdZkC.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ttOBvac1oW0OCCfFzZlXh3NeKyl.jpg",
       "description": "Des images, longtemps égarées, de la résidence légendaire d'Elvis Presley à Las Vegas dans les années 1970, associées à des images rares en 16mm d'Elvis en tournée et en 8mm provenant des archives de Graceland, ainsi qu'à des enregistrements d'Elvis racontant « sa version de l'histoire », redécouverts lors des recherches menées par Baz Luhrmann pour son film « Elvis », commercialisé en 2022.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1620991",
-      "type": "movie",
-      "name": "Lucy Letby, au cœur de l'enquête",
-      "poster": "https://image.tmdb.org/t/p/w500/qhNThwc72GqihJhXaP29Af5hJ2A.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qhSfXdkrIzwYsyQ3Z9ehFmO3zjy.jpg",
-      "description": "Images inédites et témoignages d'initiés révèlent l'affaire poignante et controversée de Lucy Letby, infirmière en néonatologie condamnée pour avoir causé la mort de nourrissons.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1413097",
-      "type": "movie",
-      "name": "Melania",
-      "poster": "https://image.tmdb.org/t/p/w500/ba6Silct0Y4pyvrSv0Tj0Urmx9f.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/85BqDpCZSA5lzsRbANkchg0RFIf.jpg",
-      "description": "MELANIA offre un accès inédit aux 20 jours menant à l'investiture présidentielle de 2025 à travers les yeux de la Première dame. Grâce à des images exclusives de réunions, de conversations privées et autres évènements, découvrez l'univers de Melania Trump alors qu'elle orchestre les préparatifs de l'investiture, les défis de la transition présidentielle et le retour des Trump dans la capitale.",
       "releaseInfo": "2026"
     }
   ]

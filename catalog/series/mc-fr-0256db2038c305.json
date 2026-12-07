@@ -10,6 +10,15 @@
       "releaseInfo": "2021"
     },
     {
+      "id": "tmdb:283630",
+      "type": "series",
+      "name": "Murder: Suspect No.1",
+      "poster": "https://image.tmdb.org/t/p/w500/rnIRHKKeNaQA2ndqR2CXhvNQhlf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zSBrEi7HN9VjrE0Ef4M51u5KQgP.jpg",
+      "description": "À la suite d'une équipe d'homicide britannique de haut niveau qui n'a que 24 heures pour prouver leur suspect coupable. Les détectives doivent affronter le suspect numéro 1, présenter leurs preuves et obtenir les accusations pour coller avant que le suspect ne frappe à nouveau.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:110709",
       "type": "series",
       "name": "Police: Suspect No.1",
@@ -26,22 +35,6 @@
       "releaseInfo": "2025"
     },
     {
-      "id": "tmdb:261393",
-      "type": "series",
-      "name": "Forensics: Murder Scene",
-      "poster": "https://image.tmdb.org/t/p/w500/uEyGqM2aq1xaZWo1f5z5IIdOTCx.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/f2r2zXMPUOHFSrWRjgwnbVJ4hEW.jpg",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:342461",
-      "type": "series",
-      "name": "Inside the Bomb Squad: Zero Hour",
-      "poster": "https://image.tmdb.org/t/p/w500/taUcyaCXwzJzIBx6dqKhWrnrGBM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xYrlhXFEi5qcLTRzWn562kp5Mx5.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:231082",
       "type": "series",
       "name": "Surgeons: A Matter of Life or Death",
@@ -50,11 +43,11 @@
       "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:329027",
+      "id": "tmdb:342461",
       "type": "series",
-      "name": "The Royals Uncensored",
-      "poster": "https://image.tmdb.org/t/p/w500/fga9vwcQxpcRTtOELdDF1DbsKQw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/u88O3SFoQfMex8dkKN1Em8AEC4j.jpg",
+      "name": "Inside the Bomb Squad: Zero Hour",
+      "poster": "https://image.tmdb.org/t/p/w500/taUcyaCXwzJzIBx6dqKhWrnrGBM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xYrlhXFEi5qcLTRzWn562kp5Mx5.jpg",
       "releaseInfo": "2026"
     },
     {

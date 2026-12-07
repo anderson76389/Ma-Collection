@@ -1,146 +1,103 @@
 {
   "metas": [
     {
-      "id": "tmdb:801688",
+      "id": "tmdb:1379537",
       "type": "movie",
-      "name": "Kalki 2898 AD",
-      "poster": "https://image.tmdb.org/t/p/w500/rstcAnBeCkxNQjNp3YXrF6IP1tW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/seAIZLEq2Il2psjMUREDbSdRmbu.jpg",
-      "description": "En l'an 2898 de notre ère, environ 6000 ans après la guerre de Kurukshetra, Ashwatthama se prépare à son ultime bataille de rédemption, signe d'espoir dans un monde dystopique, et Bhairava, un chasseur de primes malicieux et intéressé, fatigué d'une vie périlleuse, devient l'obstacle de ce processus.",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:1458300",
-      "type": "movie",
-      "name": "The Mosquito Bowl",
-      "poster": "https://image.tmdb.org/t/p/w500/9vqBni5nflDX9CmvftTB08Q9kca.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-      "description": "Après Pearl Harbor, quatre stars de football américain universitaire s'engagent dans les Marines, découvrant la force de la fraternité et le prix de la guerre.",
+      "name": "The Gallerist",
+      "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+      "description": "Une galeriste désespérée est prête à tout pour relancer sa carrière, allant jusqu’à faire passer un cadavre pour une œuvre d’art contemporaine lors d’Art Basel à Miami...",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1480665",
+      "id": "tmdb:1588626",
       "type": "movie",
-      "name": "Quasimodo, l'âme de Paris",
-      "poster": "https://image.tmdb.org/t/p/w500/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-      "description": "Alors que le choléra menace de ravager Paris en 1830, un tailleur de pierres bossu que l’on prend pour un monstre pourrait être la clé du remède et devient la cible de la police. Prêt à tout pour protéger Agnès, une danseuse libre dont il est épris, il se retrouve au cœur du chaos révolutionnaire.",
+      "name": "Un Noël sans fin",
+      "poster": "https://image.tmdb.org/t/p/w500/5lRUZrPVTwKEfoNmRg5eltL6NQ3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "description": "Après avoir commis une énorme bourde sentimentale, une vingtenaire paumée se retrouve prisonnière d'un Noël éternel. Forcée de revivre en boucle le même réveillon dans le chalet familial, elle devra découvrir ce qui la rend vraiment heureuse.",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:131631",
+      "id": "tmdb:872585",
       "type": "movie",
-      "name": "Hunger Games : La Révolte, partie 1",
-      "poster": "https://image.tmdb.org/t/p/w500/xWQfZgnjaH2fmjGSCWFYicTPwwv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lV1P1Q5gLDXVG1ZYCxZHStkcQC3.jpg",
-      "description": "Katniss Everdeen s’est réfugiée dans le District 13 après avoir détruit à jamais l’arène et les Jeux. Sous le commandement de la Présidente Coin, chef du district, et suivant les conseils de ses amis en qui elle a toute confiance, Katniss déploie ses ailes pour devenir le symbole de la rébellion. Elle va se battre pour sauver Peeta et libérer le pays tout entier, à qui son courage a redonné espoir.",
-      "releaseInfo": "2014"
-    },
-    {
-      "id": "tmdb:695721",
-      "type": "movie",
-      "name": "Hunger Games - La ballade du serpent et de l'oiseau chanteur",
-      "poster": "https://image.tmdb.org/t/p/w500/q4EDvPcf956FgakWwcXiWdQEgxU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bk1TitfD4YIGrM6AvljonMCtfnl.jpg",
-      "description": "Le jeune Coriolanus est le dernier espoir de sa lignée, la famille Snow autrefois riche et fière est aujourd’hui tombée en disgrâce dans un Capitole d'après-guerre. À l’approche des 10e Hunger Games, il est assigné à contrecœur à être le mentor de Lucy Gray Baird, un tribut originaire du District 12, le plus pauvre et le plus méprisé de Panem. Le charme de Lucy Gray ayant captivé le public, Snow y voit l’opportunité de changer son destin, et va s’allier à elle pour faire pencher le sort en sa faveur. Luttant contre ses instincts, déchiré entre le bien et le mal, Snow se lance dans une course contre la montre pour survivre et découvrir s’il deviendra finalement un oiseau chanteur ou un serpent.",
+      "name": "Oppenheimer",
+      "poster": "https://image.tmdb.org/t/p/w500/boAUuJBeID7VNp4L7LNMQs8mfQS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+      "description": "En 1942, convaincus que l'Allemagne hitlérienne est en train de développer une arme nucléaire, les États-Unis initient, dans le plus grand secret, le  « Projet Manhattan » destiné à mettre au point la première bombe atomique de l’histoire. Pour piloter ce dispositif, le gouvernement engage J. Robert Oppenheimer, brillant physicien, qui sera bientôt surnommé « le père de la bombe atomique ». C'est dans le laboratoire ultra-secret de Los Alamos, au cœur du désert du Nouveau-Mexique, que le scientifique et son équipe mettent au point une arme révolutionnaire dont les conséquences, vertigineuses, continuent de peser sur le monde actuel…",
       "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:807",
+      "id": "tmdb:1581",
       "type": "movie",
-      "name": "Seven",
-      "poster": "https://image.tmdb.org/t/p/w500/to6jUaLJonMuKW2YovtWfQKtLYP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
-      "description": "À New York, un criminel anonyme a décidé de commettre 7 meurtres basés sur les 7 pêchés capitaux énoncés dans la Bible : gourmandise, avarice, paresse, orgueil, luxure, envie et colère. Vieux flic blasé à 7 jours de la retraite, l'inspecteur Somerset mène l'enquête tout en formant son remplaçant, l'ambitieux inspecteur David Mills…",
-      "releaseInfo": "1995"
+      "name": "The Holiday",
+      "poster": "https://image.tmdb.org/t/p/w500/wpjqSv3I364qjEOhzktSaUQEyKS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+      "description": "Une Américaine, Amanda, et une Anglaise, Iris, toutes deux déçues des hommes, décident, sans se connaître, d'échanger leurs appartements. Iris, va débarquer dans une demeure de rêve tandis que la distinguée Amanda découvre une petite maison de campagne sans prétentions. Les deux femmes pensent passer de paisibles vacances loin de la gente masculine, mais c'était sans compter l'arrivée du frère d'Iris dans la vie d'Amanda, et la rencontre de Miles pour Iris.",
+      "releaseInfo": "2006"
     },
     {
-      "id": "tmdb:1269325",
+      "id": "tmdb:131634",
       "type": "movie",
-      "name": "दृश्यम: आखिरी हिस्सा",
-      "poster": "https://image.tmdb.org/t/p/w500/jJIFYMOA9oL9feydcl17AJXEt7a.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1318642",
-      "type": "movie",
-      "name": "ดีว่า..ราวี",
-      "poster": "https://image.tmdb.org/t/p/w500/lw9hl7SKlrfsCc7XkiMD659yTAT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jijKnQUI8CbK2J05zelxrSoYE7d.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:49051",
-      "type": "movie",
-      "name": "Le Hobbit : Un voyage inattendu",
-      "poster": "https://image.tmdb.org/t/p/w500/mdy9mG31U7jSB8edfRELv53Yfjp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xyXmtuvsoM5J3yNad0nvcetpBdY.jpg",
-      "description": "Dans un voyage inattendu, Bilbon Sacquet cherche à reprendre le Royaume perdu des Nains d'Erebor, conquis par le redoutable dragon Smaug. Alors qu'il croise par hasard la route du magicien Gandalf le Gris, Bilbon rejoint une bande de 13 nains dont le chef n'est autre que le légendaire guerrier Thorin Écu-de-Chêne. Leur périple les conduit au cœur du Pays Sauvage, où ils devront affronter des Gobelins, des Orques, des Ouargues meurtriers, des Araignées géantes, des Métamorphes et des Sorciers… Bien qu'ils se destinent à mettre le cap sur l'Est et les terres désertiques du Mont Solitaire, ils doivent d'abord échapper aux tunnels des Gobelins, où Bilbon rencontre la créature qui changera à jamais le cours de sa vie : Gollum.",
-      "releaseInfo": "2012"
-    },
-    {
-      "id": "tmdb:1506401",
-      "type": "movie",
-      "name": "Le Petit",
-      "poster": "https://image.tmdb.org/t/p/w500/8Gcdl3XhM1CvEafZ9NBLdYaUk7t.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-      "description": "L'histoire de Mariaje et Nicasio, la mère et le grand-père de l'un des enfants décédés dans une explosion de gaz en octobre 1980, dans une ville du Pays basque. La tragédie a secoué la communauté locale ainsi que toute la nation espagnole, marquant la vie des habitants à jamais. Au fil d'un périple émotionnel imprévisible, Mariaje et Nicasio découvrent peu à peu, chacun à sa manière, comment surmonter cette perte.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:138843",
-      "type": "movie",
-      "name": "Conjuring : Les Dossiers Warren",
-      "poster": "https://image.tmdb.org/t/p/w500/vOnTvcSsxdJWL9xgauljHHmFSN4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ecKQlAEG95k62SMGhvX83oEqANK.jpg",
-      "description": "Avant Amityville, il y avait Harrisville… Conjuring : Les dossiers Warren, raconte l'histoire horrible, mais vraie, d'Ed et Lorraine Warren, enquêteurs paranormaux réputés dans le monde entier, venus en aide à une famille terrorisée par une présence inquiétante dans leur ferme isolée… Contraints d'affronter une créature démoniaque d'une force redoutable, les Warren se retrouvent face à l'affaire la plus terrifiante de leur carrière.",
-      "releaseInfo": "2013"
-    },
-    {
-      "id": "tmdb:286217",
-      "type": "movie",
-      "name": "Seul sur Mars",
-      "poster": "https://image.tmdb.org/t/p/w500/51CqiKVStZ2YPx64iPs3LDDiQnt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lzMS0CI3FLQYC5EgJoWeIaEt0lm.jpg",
-      "description": "Au cours d’une mission spatiale habitée sur Mars, et à la suite d’un violent orage, l’astronaute Mark Watney est laissé pour mort et abandonné sur place par son équipage. Mais Watney a survécu et se retrouve seul sur cette planète hostile. Avec de maigres provisions, il ne doit compter que sur son ingéniosité, son bon sens et son intelligence pour survivre et trouver un moyen d’alerter la Terre qu’il est encore vivant. À des millions de kilomètres de là, la NASA et une équipe de scientifiques internationaux travaillent sans relâche pour ramener « le Martien » sur terre, pendant que, en parallèle, ses coéquipiers tentent secrètement d’organiser une audacieuse voire impossible mission de sauvetage.",
+      "name": "Hunger Games : La Révolte, partie 2",
+      "poster": "https://image.tmdb.org/t/p/w500/hsHLkjIs3RKcUAOuJbvb19Q4ZiZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qVgLMRVNB5bHU0inmRa0ueShacN.jpg",
+      "description": "Alors que Panem est ravagé par une guerre désormais totale, Katniss et le Président Snow vont s’affronter pour la dernière fois. Katniss et ses plus proches amis – Gale, Finnick, et Peeta – sont envoyés en mission pour le District 13 : ils vont risquer leur vie pour tenter d’assassiner le Président Snow, qui s’est juré de détruire Katniss. Les pièges mortels, les ennemis et les choix déchirants qui attendent Katniss seront des épreuves bien pires que tout ce qu’elle a déjà pu affronter dans l’arène…",
       "releaseInfo": "2015"
     },
     {
-      "id": "tmdb:77338",
+      "id": "tmdb:1616675",
       "type": "movie",
-      "name": "Intouchables",
-      "poster": "https://image.tmdb.org/t/p/w500/usYMMeRiLZ2I5363w1XG25nXqvU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/q6OGlZ1KMEb14AC8KbPCxyNOal6.jpg",
-      "description": "À la suite d’un accident de parapente, Philippe, riche aristocrate, engage comme aide à domicile Driss, un jeune de banlieue tout juste sorti de prison. Bref la personne la moins adaptée pour le job. Ensemble ils vont faire cohabiter Vivaldi et Earth Wind and Fire, le verbe et la vanne, les costumes et les bas de survêtement… Deux univers vont se télescoper, s’apprivoiser, pour donner naissance à une amitié aussi dingue, drôle et forte qu’inattendue, une relation unique qui fera des étincelles et qui les rendra… Intouchables.",
-      "releaseInfo": "2011"
-    },
-    {
-      "id": "tmdb:1007757",
-      "type": "movie",
-      "name": "Aventures croisées",
-      "poster": "https://image.tmdb.org/t/p/w500/gz64ZUKg4C4g1yfGD0o5opcBOKy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zMwhWailP1WY7sb6AoE6b8ugoy.jpg",
-      "description": "Un petit animal des bois et un oiseau majestueux, ennemis jurés de la Vallée, qui échangent soudainement leurs corps et doivent faire équipe, en se mettant dans la peau  de l'autre, pour survivre à la plus folle aventure de leur vie.",
+      "name": "Secrets",
+      "poster": "https://image.tmdb.org/t/p/w500/GUku1L12A2adz2f3wzznYAEi3s.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
+      "description": "Seize ans après avoir fui son mari violent, Parni, une ancienne travailleuse du sexe, a réussi à reconstruire une existence paisible auprès de sa fille. Mais lorsque son ancien époux Jamal refait soudainement surface, déterminé à se venger et à dévoiler les secrets de son passé, son fragile équilibre vole en éclats. Confrontée à ses anciens traumatismes, Parni doit lutter pour protéger sa fille et préserver la vie qu'elle s'est si difficilement construite.",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:745",
+      "id": "tmdb:10191",
       "type": "movie",
-      "name": "Sixième Sens",
-      "poster": "https://image.tmdb.org/t/p/w500/7s3ekiDpic8NxDjwdLdOYDIX8Pe.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6TjllWT3cGrPFyqDXurVZ3L8bBi.jpg",
-      "description": "Cole Sear, garçonnet de huit ans est hanté par un terrible secret. Son imaginaire est visité par des esprits menaçants. Trop jeune pour comprendre le pourquoi de ces apparitions et traumatisé par ces pouvoirs paranormaux, Cole s'enferme dans une peur maladive et ne veut révéler à personne la cause de son enfermement, à l'exception d'un psychologue pour enfants. La recherche d'une explication rationnelle guidera l'enfant et le thérapeute vers une vérité foudroyante et inexplicable.",
-      "releaseInfo": "1999"
+      "name": "Dragons",
+      "poster": "https://image.tmdb.org/t/p/w500/a2xXAG8QuFZYt4ElbDrUd0IC3Ge.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/59vDC1BuEQvti24OMr0ZvtAK6R1.jpg",
+      "description": "L’histoire d’Harold, jeune Viking peu à son aise dans sa tribu où combattre les dragons est le sport national. Sa vie va être bouleversée par sa rencontre avec un dragon qui va peu à peu amener Harold et les siens à voir le monde d’un point de vue totalement différent.",
+      "releaseInfo": "2010"
     },
     {
-      "id": "tmdb:447332",
+      "id": "tmdb:10719",
       "type": "movie",
-      "name": "Sans un bruit",
-      "poster": "https://image.tmdb.org/t/p/w500/xlJCSHnR7sbaibX3OY97vEmsjxt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nHRUtBwFNnNN70vcQ7lAsjc2T6S.jpg",
-      "description": "Une famille tente de survivre sous la menace de mystérieuses créatures qui attaquent au moindre bruit. S’ils vous entendent, il est déjà trop tard.",
-      "releaseInfo": "2018"
+      "name": "Elfe",
+      "poster": "https://image.tmdb.org/t/p/w500/lFJd4NiKVYbdAKb2TfqKA18p1yA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+      "description": "Buddy, un être humain, est élevé par les lutins du Père Noël depuis sa plus tendre enfance. Lorsqu'il atteint l'âge et la taille adulte, ces derniers s'aperçoivent que cette différence physique commence à poser quelques problèmes : anormalement grand pour ce lieu légendaire, l'homme provoque en effet un joli scandale au Pôle Nord ! Renvoyé dans son pays d'origine, il se lance à la recherche de son père biologique, un sinistre éditeur, à New York.",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "tmdb:335797",
+      "type": "movie",
+      "name": "Tous en scène",
+      "poster": "https://image.tmdb.org/t/p/w500/6igG1J3T6uavROpQAhKfptm4KA4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z9ft5HYHzWcasR6SGcgeluxTznB.jpg",
+      "description": "Buster Moon est un élégant koala qui dirige un grand théâtre, jadis illustre, mais aujourd’hui tombé en désuétude. C’est un éternel optimiste, un peu bougon, qui aime son précieux théâtre au‐delà de tout et serait prêt à tout pour le sauver. C’est alors qu’il trouve une chance en or pour redorer son blason tout en évitant la destruction de ses rêves et de toutes ses ambitions : une compétition de chant. Cinq candidats sont retenus pour ce défi : une souris aussi séduisante que malhonnête, une jeune éléphante timide dévorée par le trac, une truie mère de famille débordée par ses 25 marcassins, un jeune gorille délinquant qui ne cherche qu’à échapper à sa famille, et une porc‐épic punk qui peine à se débarrasser de son petit ami à l’ego surdimensionné pour faire une carrière solo. Tout ce petit monde va venir chercher sur la scène de Buster l’opportunité qui pourra changer leur vie à jamais.",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tmdb:122917",
+      "type": "movie",
+      "name": "Le Hobbit : La Bataille des cinq armées",
+      "poster": "https://image.tmdb.org/t/p/w500/h4wjbuC61iMaCqrO3bmGQ3ibuJE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3UbaCMmqOd7mca4Y5DOzY2ZVTyX.jpg",
+      "description": "Atteignant enfin la Montagne Solitaire, Thorin et les Nains, aidés par Bilbon le Hobbit, ont réussi à récupérer leur royaume et leur trésor. Ils ont également réveillé le dragon Smaug qui déchaîne désormais sa colère sur les habitants de Lac-ville. À présent, les Nains, les Elfes, les Humains mais aussi les Wrags et les Orques menés par le Nécromancien, convoitent les richesses de la Montagne Solitaire.",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tmdb:577922",
+      "type": "movie",
+      "name": "Tenet",
+      "poster": "https://image.tmdb.org/t/p/w500/72SOtZnFhCumLRZhoXlX8g2IkgF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mQOUyqDybTqxl73hO5LujCZsM1o.jpg",
+      "description": "Muni d'un seul mot : \"Tenet\", et décidé à se battre pour sauver le monde, notre protagoniste sillonne l'univers crépusculaire de l'espionnage international. Sa mission le projettera dans une dimension qui dépasse le temps. Pourtant, il ne s'agit pas d'un voyage dans le temps, mais d'un renversement temporel…",
+      "releaseInfo": "2020"
     }
   ]
 }

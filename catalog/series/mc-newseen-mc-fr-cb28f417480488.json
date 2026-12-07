@@ -1,40 +1,31 @@
 {
   "metas": [
     {
-      "id": "tmdb:117303",
+      "id": "tmdb:110948",
       "type": "series",
-      "name": "Lessons in Chemistry",
-      "poster": "https://image.tmdb.org/t/p/w500/2WlMsIe7e42S9PbnlWCRfVyb66P.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sPE6RlcIdK7i5Z991cQQkoO2R6t.jpg",
-      "description": "Dans les années 1950, Elizabeth Zott rêve de devenir scientifique. Elle est remise en question par une société qui considère que les femmes n'appartiennent qu'à la sphère domestique. Elle accepte un emploi dans une émission de cuisine télévisée et entreprend d'enseigner bien plus que des recettes à une nation de femmes au foyer négligées.",
-      "releaseInfo": "2023"
+      "name": "Le Snoopy Show",
+      "poster": "https://image.tmdb.org/t/p/w500/4jlmgpiiNyyG8drumnuUwuyopqB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/o04090TAInK18zXAkp71Duq8Qbx.jpg",
+      "description": "Le plus acrobate, le plus intelligent et le plus rêveur de tous les chiens est de retour pour de nouvelles aventures, entouré de son meilleur ami Woodstock et du reste de ses fidèles compagnons.",
+      "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:201289",
+      "id": "tmdb:245318",
       "type": "series",
-      "name": "La Dernière Chose qu'il m'a dite",
-      "poster": "https://image.tmdb.org/t/p/w500/hqCWg3mE5bPsHc1QDsYSUg3mAlv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hUdsZNxl8zIekBVZOSNFoiVIpiR.jpg",
-      "description": "Une femme doit forger une relation avec sa belle-fille pour retrouver son mari, mystérieusement disparu.",
-      "releaseInfo": "2023"
+      "name": "Margo a des problèmes d'argent",
+      "poster": "https://image.tmdb.org/t/p/w500/vnxkopX2BRNlUbE5xtb6S62eSN6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/r1lGjwTRF0RGYFHzvt3SupArmRy.jpg",
+      "description": "Fille d'une ancienne serveuse chez Hooters et d'un ex-catcheur pro, Margo, écrivaine en herbe, vient d'arrêter ses études. Face à l'arrivée d'un bébé et d'une pile de factures grandissante qu'elle ne peut payer, Margo doit trouver une solution pour s'en sortir.",
+      "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:157367",
+      "id": "tmdb:103913",
       "type": "series",
-      "name": "Palm Royale",
-      "poster": "https://image.tmdb.org/t/p/w500/z0hR9C6IhojVf46rSYWi9lLvDP9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4dUTs2xkExkG3yKPNzxgGwRX6NF.jpg",
-      "description": "En 1969, une femme ambitieuse aspire à franchir la frontière entre les modestes et les nantis pour se faire une place à la table la plus huppée, la plus sélect, et la plus impitoyable des Etats-Unis : la haute société de Palm Beach.",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:112211",
-      "type": "series",
-      "name": "Platonic",
-      "poster": "https://image.tmdb.org/t/p/w500/kdE8GU9Gc5CEcWn3zqzCFxmp0Kd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aZerXLRyZMuGjQXI61f2CmSig7o.jpg",
-      "description": "Deux anciens meilleurs amis se retrouvent après de nombreuses années. L'amitié dévorante des deux quadragénaires chamboule leurs vies de façon hilarante.",
-      "releaseInfo": "2023"
+      "name": "Téhéran",
+      "poster": "https://image.tmdb.org/t/p/w500/lkOD0iXtwwUJSIT6UgVfpgRJOho.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2hpvEPS5ckA00g0H55gsxLWynNt.jpg",
+      "description": "Tamar, hackeuse du Mossad infiltrée à Téhéran sous une fausse identité, a pour mission de neutraliser un réacteur nucléaire. Mise en échec et bloquée en Iran, elle va monter une opération qui pourrait mettre ses proches en danger.",
+      "releaseInfo": "2020"
     }
   ]
 }

@@ -19,6 +19,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1439171",
+      "type": "movie",
+      "name": "神探之痕迹",
+      "poster": "https://image.tmdb.org/t/p/w500/jfDFyAb9DW6QczgNeieSzPOz1cT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/p5pbhsjpMMm2DwhRxRMYBJygScb.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1563627",
       "type": "movie",
       "name": "A Better Jianghu",
@@ -40,7 +48,7 @@
       "type": "movie",
       "name": "空枪",
       "poster": "https://image.tmdb.org/t/p/w500/rNqQQ3hFknhKpy8OTyGfzk7FY20.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dKtAOxVC79Y5SkYaMJFe6qRINFI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mm8VecTY7YxWevgS8F2ygqLMAiv.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -64,7 +72,15 @@
       "type": "movie",
       "name": "欢迎来龙餐馆",
       "poster": "https://image.tmdb.org/t/p/w500/2OJX7udqqpk5c82pXXdL2hnny0D.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hgKtkrPT1mQEWRem7YO6kh3Jf7Q.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/x4sR1INMC2cy66mrP2HHF10eju1.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1724637",
+      "type": "movie",
+      "name": "去你的岛",
+      "poster": "https://image.tmdb.org/t/p/w500/goewchMbcsmo8xtM4tvTHpKA4oB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sUtCmlkUcup2aI10p5XxVELaFbg.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -146,22 +162,6 @@
       "name": "四渡",
       "poster": "https://image.tmdb.org/t/p/w500/wiENneAwj5c4X86dHpLNx9Z746d.jpg",
       "background": "https://image.tmdb.org/t/p/w780/lNJNIXfOILPwa6azUzkx3Y7JaeY.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1305672",
-      "type": "movie",
-      "name": "抓特务",
-      "poster": "https://image.tmdb.org/t/p/w500/ozQe6oNmGHvwk2zdCQilMikUTBZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8Jjl0CUOt2T6Wf2hYcii4pd0SDR.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1257942",
-      "type": "movie",
-      "name": "魔方小姐",
-      "poster": "https://image.tmdb.org/t/p/w500/hDDrI8wKnEA348uBMhsO3fw9DFw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bLxfaYqA9YlVuXbU9eK1E2u3MLI.jpg",
       "releaseInfo": "2026"
     }
   ]

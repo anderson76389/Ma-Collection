@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tmdb:343798",
+      "type": "series",
+      "name": "39-45 : Derrière les lignes ennemies",
+      "poster": "https://image.tmdb.org/t/p/w500/rjRI450mKrIaRrIJzv41591qrzP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg",
+      "description": "Ce documentaire retrace les missions audacieuses de la 101e division aéroportée en Europe occupée par les nazis, du Jour J au Jour de la Victoire en Europe, à l'aide d'images d'archives colorisées et inédites.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:294607",
+      "type": "series",
+      "name": "Trinity",
+      "poster": "https://image.tmdb.org/t/p/w500/zP5PIW6Ko6VzJQGDhWKIK4Oaxyt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+      "description": "Une officière de marine héroïque entame une relation avec le charismatique ministre de la Défense, avant de découvrir qu'il pourrait être au cœur d’une dangereuse conspiration.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:252107",
       "type": "series",
       "name": "Star City",
@@ -124,15 +142,6 @@
       "background": "https://image.tmdb.org/t/p/w780/9zh63vQFLaCmWpSU575q5lTu2yu.jpg",
       "description": "Soldats américains et combattants somaliens racontent en détail la bataille de Mogadiscio de 1993 et la désormais célèbre chute de trois hélicoptères Black Hawk.",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:275571",
-      "type": "series",
-      "name": "La Guerre selon Churchill",
-      "poster": "https://image.tmdb.org/t/p/w500/39eJXjFnk0oCyVYnJk7m6TiS5RO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/p7yp9P2K2XHqJO1ZglXJUU1mSWb.jpg",
-      "description": "Cette série documentaire captivante explore le rôle crucial de Winston Churchill lors de la Seconde Guerre mondiale et les évènements qui ont fait de lui un dirigeant emblématique.",
-      "releaseInfo": "2024"
     }
   ]
 }

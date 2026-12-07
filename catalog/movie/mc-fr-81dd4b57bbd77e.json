@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Scene",
       "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -27,10 +27,19 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1606527",
+      "type": "movie",
+      "name": "418",
+      "poster": "https://image.tmdb.org/t/p/w500/oaZFZQtqQFQOdSoaZanDeNQZc25.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7frUB3WI7VgaYvHIRnJTfhB2FzX.jpg",
+      "description": "Situé dans une faculté de médecine d'un village terrorisé, le film explore la science qui sous-tend les superstitions, les superstitions au sein même de la science, et une anomalie que ni l'une ni l'autre ne parvient à expliquer.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1234139",
       "type": "movie",
       "name": "ஜெயிலர் 2",
-      "poster": "https://image.tmdb.org/t/p/w500/1f0FXDSqINFNIxJFSQd6HNvrd5d.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
       "background": "https://image.tmdb.org/t/p/w780/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
       "releaseInfo": "2026"
     },
@@ -54,7 +63,7 @@
       "id": "tmdb:1269325",
       "type": "movie",
       "name": "दृश्यम: आखिरी हिस्सा",
-      "poster": "https://image.tmdb.org/t/p/w500/jJIFYMOA9oL9feydcl17AJXEt7a.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
       "background": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
       "releaseInfo": "2026"
     },
@@ -97,6 +106,14 @@
       "name": "மண்டாடி",
       "poster": "https://image.tmdb.org/t/p/w500/jLVMvJAmnVRo2lzbqtGiecLzPLy.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xO0YZ1zKFSSpM7dIsvssWKabp6J.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1317872",
+      "type": "movie",
+      "name": "சர்தார் 2",
+      "poster": "https://image.tmdb.org/t/p/w500/muGsRtsNrG1gnlF2fPYrBa4TGlr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/i39M5xz57fEkPLtuiAXqWwMNMyN.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -149,22 +166,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/dVFtTKMWW1aq7aWq30wjwOP6W3J.jpg",
       "background": "https://image.tmdb.org/t/p/w780/baKI5pKd7TdjRAg216JOxnMMxiJ.jpg",
       "description": "Un père alcoolique au passé violent mène une vie paisible avec sa fille près d’une cascade. À la demande de celle-ci, il entreprend l’Ayyappa Deeksha, un voyage spirituel qui le confrontera à ses démons et mettra à l’épreuve sa volonté de changer.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1408162",
-      "type": "movie",
-      "name": "விஸ்வநாத் & சன்ஸ்",
-      "poster": "https://image.tmdb.org/t/p/w500/f5yXF2vBOxZcPxvw1P7kXXqOVFV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nfNaAiiILjYRc2CKkId1ZfPTtlh.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1709391",
-      "type": "movie",
-      "name": "हनुमान अंश",
-      "poster": "https://image.tmdb.org/t/p/w500/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tKYOK8iMxkhJhug3LJ2yvC5QY8M.jpg",
       "releaseInfo": "2026"
     }
   ]

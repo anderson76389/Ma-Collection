@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:1780060",
+      "type": "movie",
+      "name": "Snowbody Like You",
+      "poster": "https://image.tmdb.org/t/p/w500/nmO4mODklY2h2xyNuMiRKEYXuM5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mAQ441U59P2QaMnIWwFMXzmmXdl.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1753205",
       "type": "movie",
       "name": "Rammstein: Live in Mexico City",
@@ -57,7 +65,7 @@
       "id": "tmdb:1473148",
       "type": "movie",
       "name": "Gentle Monster",
-      "poster": "https://image.tmdb.org/t/p/w500/dF4ksezer1vOR3nsnyR4ZCIZakK.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/v7sbP2qv8ezCfo9FOI6DVUXDSaw.jpg",
       "background": "https://image.tmdb.org/t/p/w780/A8ZP4aE0gq9FrHydF9HU4LCmrtF.jpg",
       "description": "Lucy et Philip sont heureux, ils viennent d’emménager avec leur fils dans une maison de campagne près de Munich. Un matin, leur vie bascule lorsque la police se présente à leur domicile pour arrêter Philip et saisir ses ordinateurs. Bouleversée, Lucy cherche la vérité sur son mari. Qui est-il réellement ? Doit-elle l’éloigner de son fils ?",
       "releaseInfo": "2026"
@@ -166,14 +174,6 @@
       "name": "Horst Schlämmer sucht das Glück",
       "poster": "https://image.tmdb.org/t/p/w500/lEg0bWvMTZ7s86ZoUp31ppXX3tG.jpg",
       "background": "https://image.tmdb.org/t/p/w780/a7WRBpORY9BIMMWwxwluIfIdyFz.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1647028",
-      "type": "movie",
-      "name": "Foxys Plan",
-      "poster": "https://image.tmdb.org/t/p/w500/moGQV4a7ft4l2lcDHrtghmRR2b.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kam4YeP7bs9CmHhTu4prgDg3oJp.jpg",
       "releaseInfo": "2026"
     }
   ]

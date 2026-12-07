@@ -1,13 +1,31 @@
 {
   "metas": [
     {
-      "id": "tmdb:84773",
+      "id": "tmdb:549",
       "type": "series",
-      "name": "Le Seigneur des anneaux : Les Anneaux de pouvoir",
-      "poster": "https://image.tmdb.org/t/p/w500/8aiJ6pr5ibhHMWe3yOEZQsdkFox.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-      "description": "Divers personnages, connus et inconnus, doivent faire face à la résurgence du mal en Terre du Milieu. Des profondeurs des Montagnes de Brume aux forêts majestueuses du Lindon, de l'île des Rois de Númenor aux contrées les plus éloignées du monde, ces royaumes et personnages vont forger un héritage qui demeurera bien après leur disparition.",
-      "releaseInfo": "2022"
+      "name": "New York Police Judiciaire",
+      "poster": "https://image.tmdb.org/t/p/w500/7ZFSCSIuW8wzXJL1JezrKcLzV4x.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
+      "description": "À New York, détectives et assistants du procureur tentent de résoudre les affaires les plus délicates. Les uns sur le terrain, les autres devant les tribunaux.",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "tmdb:2734",
+      "type": "series",
+      "name": "New York Unité Spéciale",
+      "poster": "https://image.tmdb.org/t/p/w500/q2DwtUCzfMc6yKcvxwzJJBp3U1O.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+      "description": "Les inspecteurs qui font partie de la division des Crimes sexuels (SVU) du service de police de la ville de New York (NYPD) enquêtent sur des crimes de nature sexuelle. Alors que les autres émissions de la franchise de \"La loi et l'ordre\" se sont largement concentrées sur les cas de meurtres, les inspecteurs de la division des Crimes sexuels (SVU) ont souvent affaire à des crimes, tel le viol, auquel la victime survit et elle aide les autorités lors de l'enquête.",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "tmdb:4614",
+      "type": "series",
+      "name": "NCIS : Enquêtes Spéciales",
+      "poster": "https://image.tmdb.org/t/p/w500/salC1Yhi3QW8DW5iIJGFQOzPWVQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+      "description": "L'agent spécial Leroy Jethro Gibbs, de la Section criminelle de la Gendarmerie maritime, dirige un groupe de personnes aux personnalités colorées qui enquête sur les crimes. Ceux-ci vont du meurtre et de l'espionnage au terrorisme, et sont reliés de manière assurée au personnel du corps de la Marine. L'équipe est composée d'Anthony DiNozzo, un ex-inspecteur plein d'esprit spécialisé en homicides, d'Abby Sciuto, l'excentrique spécialiste d'enquête en technique de laboratoire, de Timothy McGee, brillant lorsqu'inquiet, et de Ziva David, ex-officier de liaison du Mossad. Le Dr Donald \"Ducky\" Mallard contribue à la résolution de cas grâce à sa grande expérience dans le domaine de la médecine légale.",
+      "releaseInfo": "2003"
     },
     {
       "id": "tmdb:81329",
@@ -19,31 +37,40 @@
       "releaseInfo": "2018"
     },
     {
-      "id": "tmdb:171802",
-      "type": "series",
-      "name": "Blade Runner 2099",
-      "poster": "https://image.tmdb.org/t/p/w500/w5ORXfoCNFVI2wbkgObzLjpq9kY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-      "description": "Cora, une fugitive devenue Blade Runner, fait équipe avec Olwen, une Réplicante mourante, pour traquer un fugitif dans un Los Angeles qui a retrouvé un nouveau souffle. Ensemble, elles découvrent une vérité qui menace de détruire leur fragile cité.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:85077",
       "type": "series",
       "name": "The Chosen",
-      "poster": "https://image.tmdb.org/t/p/w500/9VkMSEuGQd5dofUS1SLPzk1ykb1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/gtC9ufiOLQ2Q856Eh2clHpDb1nf.jpg",
       "background": "https://image.tmdb.org/t/p/w780/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
       "description": "Un pêcheur charismatique aux prises avec des dettes. Une femme troublée aux prises avec ses démons. Un comptable doué, mis au ban de sa famille et de son peuple. Voyez comment Jésus atteint chacun d'entre eux et bien plus encore, alors qu'il accomplit ses premiers miracles et se lance dans son ministère pour changer le monde. Découvrez-le à travers les yeux de ceux qui l'ont connu.",
       "releaseInfo": "2019"
     },
     {
-      "id": "tmdb:303745",
+      "id": "tmdb:258862",
       "type": "series",
-      "name": "L'amour sous couverture",
-      "poster": "https://image.tmdb.org/t/p/w500/xima3BlIJxlrONQgZ9mYuSLAq0f.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg",
-      "description": "Yoon Yi-jun, successeur du groupe Taekang, est le principal suspect d'un terrible meurtre. Pour découvrir la vérité, l'inspectrice Kang Jae-hee s'infiltre auprès de lui en se faisant passer pour son secrétaire. Mais plus elle se rapproche de la vérité, plus ils se rapprochent l'un de l'autre. Entre Jae-hee sous couverture et Yi-jun qui cache un secret, pourront-ils s'avouer leurs sentiments ?",
+      "name": "Le Joyau sacré",
+      "poster": "https://image.tmdb.org/t/p/w500/wCWuMmKvCZVn5x18ax1e5ovXlvV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg",
+      "description": "En 1258, alors que la défaite semble inévitable après trois décennies de guerre contre les Mongols, l'empereur de Goryeo ordonne que soit récupéré le joyau sacré d'Avalokiteshvara. Des guerriers d'élite Yabyeolcho quittent Gangdo en quête de ce dernier espoir. Ils devront traverser un royaume dévasté, franchir la chaîne de montagnes Baekdu-daegan et échapper aux redoutables forces mongoles.",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:157061",
+      "type": "series",
+      "name": "The Devil's Hour",
+      "poster": "https://image.tmdb.org/t/p/w500/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
+      "description": "Lucy Chambers se réveille chaque nuit à 3 h 33 du matin. Son fils, âgé de huit ans, est renfermé sur lui-même. Sa mère, elle, parle à des chaises vides. Bientôt son nom est inexplicablement lié à une série de meurtres brutaux dans la région...",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tmdb:87017",
+      "type": "series",
+      "name": "P-Valley",
+      "poster": "https://image.tmdb.org/t/p/w500/hzPPQDIQ0enPkJj9ufCGJtgi570.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/avxfLMaYaJkCHhTz6nRA3Ugp3Qj.jpg",
+      "description": "Au fin fond du delta du Mississippi se trouve une oasis de paillettes au milieu de trajectoires humaines violentes où la beauté peut-être difficile à trouver. Chaque épisode retrace l’histoire kaléidoscopique d’un petit club de strip-tease où des personnages haut en couleurs franchissent ses portes, qu’ils soient brisés par la vie, plein d’espoir ou complètement perdus.",
+      "releaseInfo": "2020"
     },
     {
       "id": "tmdb:253811",
@@ -53,15 +80,6 @@
       "background": "https://image.tmdb.org/t/p/w780/k7h9p81H6X6TGV70TgOp4TmjXco.jpg",
       "description": "Les lignées « Oni » et « Momotaro » ont été transmises de génération en génération chez certains humains. Il y a longtemps, les ogres étaient conscients de leur nature féroce et vivaient reclus. Cependant, leur paix a été brisée par des envahisseurs menés par Momotaro. Pendant des milliers d'années, ces deux factions ont formé respectivement l'« Organisation Momotaro » et l'« Organisation Oni », et sont en guerre depuis lors. La protagoniste, Shiki Ichinose, apprend soudain qu'elle est de la lignée des Oni à la suite d'une attaque inattendue de Momotaro. Cette révélation met Shiki sur la voie de la découverte du destin dans son sang - la rencontre avec le démon qui réside en lui. - L'histoire d'une nouvelle génération de héros et de démons sombres commence ici !",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:316702",
-      "type": "series",
-      "name": "La Table finale",
-      "poster": "https://image.tmdb.org/t/p/w500/vJkXnYfInP14oW2VEoh7Qzi5DgP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg",
-      "description": "L'émission \"La Table : K-Chef 2026\" voit les meilleurs chefs coréens s'affronter. Le mystérieux Kang Han, surnommé \"chef Chris K\", Choi Song-yi, qui se bat pour sauver son restaurant, Cha Woo-jin, un perfectionniste étoilé, et bien d'autres chefs aux parcours variés s'engagent dans une bataille culinaire acharnée. Au-delà de la compétition, ils trouvent du réconfort à cuisiner et à se soutenir.",
-      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:310209",
@@ -77,7 +95,7 @@
       "type": "series",
       "name": "Moi quand je me réincarne en épée",
       "poster": "https://image.tmdb.org/t/p/w500/Avn1pnxeDznpJStZFq4jOxPM4Ek.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fo5qwDAVqY7j2jmL350WKjk6kmi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg",
       "description": "Bien qu’elle soit une jeune fille-chat fougueuse, Fran, orpheline, mène une vie de labeur depuis qu’elle a été réduite en esclavage. Pensant que ses derniers jours sont arrivés à la suite d’une attaque d’un monstre, son chemin croise alors celui d’une mystérieuse épée qui lui permet d’abattre son adversaire. Il s’avère que celle-ci était auparavant un jeune homme qui, à la suite d’un tragique accident de voiture, s’est réincarné dans un nouveau monde. Liés désormais par un pacte, nos deux héros sont fin prêts à se frayer un chemin vers la liberté et à vivre une vie d’aventure !",
       "releaseInfo": "2022"
     },
@@ -86,7 +104,7 @@
       "type": "series",
       "name": "Devils' Crest",
       "poster": "https://image.tmdb.org/t/p/w500/kimx6VeIKhNQH0sqyT2OXfWUO07.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fA6eLsm6xEBK90IK3UNWoVPZBn7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg",
       "description": "Une nouvelle série par Reki Kawahara, auteur de \"Accel World\" and \"Sword Art Online\". \"Sword Art Online\" abordait la réalité virtuelle, \"Sword Art Online the Movie: Ordinal Scale\" explorait la réalité augmentée, et \"Devils' Crest\" s'attaque à la réalité mélangée. Quand Actual Magic, le 1er VRMMORPG fusionne avec le monde réel, un nouveau jeu mortel commence. Un jeu aussi ancré dans la réalité.",
       "releaseInfo": "2026"
     },
@@ -116,12 +134,21 @@
       "releaseInfo": "2019"
     },
     {
-      "id": "tmdb:341492",
+      "id": "tmdb:337600",
       "type": "series",
-      "name": "Alan Carr's Great Big Bucket List",
-      "poster": "https://image.tmdb.org/t/p/w500/nb2igvS4qWtWHqsiJeEBeHizIfc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9GxDqW5YV23UnUeB9MYz3rueVW.jpg",
+      "name": "Le garçon qui a volé des milliards ?",
+      "poster": "https://image.tmdb.org/t/p/w500/pLk3D4F2YfThOYnJv05YAil64h2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8GqWyegGMrMfno6uX4puAJGfzBO.jpg",
+      "description": "À 30 ans, Sam Bankman-Fried dirigeait un empire des cryptomonnaies d'une valeur de 32 milliards de dollars, jusqu'à sa condamnation pour le détournement de 8 milliards de dollars appartenant à des clients, l'une des plus grandes fraudes de l'histoire des États-Unis. Pour la première fois, il raconte son histoire depuis sa prison.",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:254549",
+      "type": "series",
+      "name": "Mind the Game",
+      "poster": "https://image.tmdb.org/t/p/w500/mBtv6GdGHAlDEzbPY0TkeeWj76i.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qLOhSYG5aCxJGlGd8lzMgPuGlUf.jpg",
+      "releaseInfo": "2024"
     },
     {
       "id": "tmdb:300397",
@@ -130,6 +157,22 @@
       "poster": "https://image.tmdb.org/t/p/w500/h0P4kxwqG084tLiTTQrnrdeIfho.jpg",
       "background": "https://image.tmdb.org/t/p/w780/edJgC9m27oXcKiLJonmPJCAkRBW.jpg",
       "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:273408",
+      "type": "series",
+      "name": "Eli Manning Presents: The Undercovers",
+      "poster": "https://image.tmdb.org/t/p/w500/7kBeG8gnFZvS4HdlroL1qjdYUIY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/67j55sFl8ZNXOQ7wVkLEFaJsBXl.jpg",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:344635",
+      "type": "series",
+      "name": "Hurdadan Altina-Gizli Garajlar",
+      "poster": "https://image.tmdb.org/t/p/w500/iTZRI9BBFPVCXYI2KmhnK79HCDi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nqMabgHOofJv9Ev801Is7c06Hl0.jpg",
+      "releaseInfo": "2026"
     }
   ]
 }

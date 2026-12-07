@@ -1,11 +1,170 @@
 {
   "metas": [
     {
+      "id": "tmdb:1213643",
+      "type": "movie",
+      "name": "Killing Castro",
+      "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ilTcnOBtYq5M7gMrVKvQHNitkOq.jpg",
+      "description": "Basé sur des faits réels. En 1960. Peu après avoir remporté la révolution cubaine, Fidel Castro se rend à New York pour prononcer son premier discours devant les Nations unies. Castro rencontre Malcolm X qui l'invite à séjourner au célèbre Hotel Theresa à Harlem. Sous les yeux du monde entier, un agent du FBI, chargé à l'origine d'enquêter sur Malcolm X, devient soudain l'atout le plus précieux du FBI. Il est chargé d'empêcher Castro d'être éliminé par la CIA et la mafia italienne, par tous les moyens.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1519780",
+      "type": "movie",
+      "name": "Journal d’un dégonflé Noël : Sauve qui peut !",
+      "poster": "https://image.tmdb.org/t/p/w500/dyDgYGS6phGuJvqeJbSnaWu3iDc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+      "description": "Alors que le stress des fêtes approche à grands pas, la famille Heffley – au grand dam de Greg – prend une décision de dernière minute : s'envoler vers un complexe hôtelier « tout compris » sur une île, en quête d'un repos et d'une détente bien mérités. Mais, au fil de péripéties hilarantes, les Heffley découvrent bien vite que le paradis n'est peut-être pas tout à fait ce qu'on leur avait promis.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1379537",
+      "type": "movie",
+      "name": "The Gallerist",
+      "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+      "description": "Une galeriste désespérée est prête à tout pour relancer sa carrière, allant jusqu’à faire passer un cadavre pour une œuvre d’art contemporaine lors d’Art Basel à Miami...",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1337187",
+      "type": "movie",
+      "name": "The Designer",
+      "poster": "https://image.tmdb.org/t/p/w500/xNuvgL8775Gz58ejL8I7sSkU6vG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jWL6Rf3t8DaXbgwZ7W0NLct8F6B.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1629109",
+      "type": "movie",
+      "name": "Unholy Night",
+      "poster": "https://image.tmdb.org/t/p/w500/81ihdQpZDOfsKCQQrsGYLnGMkhu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/n32q6TVuhIBacyCOGwfGULOKG95.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1588626",
+      "type": "movie",
+      "name": "Un Noël sans fin",
+      "poster": "https://image.tmdb.org/t/p/w500/5lRUZrPVTwKEfoNmRg5eltL6NQ3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "description": "Après avoir commis une énorme bourde sentimentale, une vingtenaire paumée se retrouve prisonnière d'un Noël éternel. Forcée de revivre en boucle le même réveillon dans le chalet familial, elle devra découvrir ce qui la rend vraiment heureuse.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1452168",
+      "type": "movie",
+      "name": "Behemoth!",
+      "poster": "https://image.tmdb.org/t/p/w500/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "description": "Violoncelliste de talent, Alex Serian rentre chez lui à Los Angeles après vingt ans de tournée. La musique, fil conducteur et passion dévorante de son existence, entraîne alors Alex dans une aventure qui le transformera à jamais.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1137888",
+      "type": "movie",
+      "name": "L'Homme à la hotte",
+      "poster": "https://image.tmdb.org/t/p/w500/uUiuSLdVS6gLohVdQbdJaUGsmuT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "description": "Lorsqu'une elfe rancunière vole la hotte magique du Père Noël à l'approche du réveillon, Noël est menacé. Pour la récupérer sans enfreindre ses propres règles, le Père Noël fait appel à Vance, un voleur figurant sur sa « liste des vilains ». Vance réunit une équipe de marginaux et sa fille pour monter un braquage afin de sauver les fêtes.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1078446",
+      "type": "movie",
+      "name": "Violent Night 2",
+      "poster": "https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "description": "Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un père Noël toujours aussi blasé et bagarreur (David Harbour) doit défendre les commerçants terrorisés par un chef de gang (Jared Harris) et ses hommes. Privé de sa magie après avoir perdu l'esprit de Noël, il devra retrouver foi en la bonté humaine et appeler en renfort ultime la redoutable Mère Noël (Kristen Bell).",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:940009",
+      "type": "movie",
+      "name": "Ray Gunn",
+      "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+      "description": "Dans le futur, les humains cohabitent avec les extraterrestres. Le dernier détective privé humain est engagé pour enquêter sur la fidélité d'une célèbre pop star.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1827764",
+      "type": "movie",
+      "name": "Family Guy Le Peter Noël",
+      "poster": "https://image.tmdb.org/t/p/w500/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m3x3TS4Oe2Q6lw9Fgyg4fY7ueex.jpg",
+      "description": "Peter et ses amis s'affrontent pour devenir le Père Noël officiel de Quahog. Lorsque Peter perd la compétition, il décide de créer un spectacle mémorable au lieu de l'accepter avec maturité.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1741419",
       "type": "movie",
       "name": "WWE Survivor Series: WarGames 2026",
       "poster": "https://image.tmdb.org/t/p/w500/bd0RIvxejjzn3aaromB6MXNDmVP.jpg",
       "background": "https://image.tmdb.org/t/p/w780/gr4teF7IqC2HWuoEzo8OtdDIaW5.jpg",
+      "description": "Survivor Series: WarGames 2026 était un événement de catch professionnel diffusé en direct, produit par la WWE. Il s'agissait de la 40e édition annuelle des Survivor Series — la cinquième sous l'appellation « WarGames » — qui s'est tenue durant le week-end de Thanksgiving, le samedi 28 novembre 2026, au Daikin Park de Houston, au Texas. C'était la deuxième fois que les Survivor Series avaient lieu à Houston, après l'édition de 2017. L'événement marquait également le 30e anniversaire des débuts de Dwayne « The Rock » Johnson, survenus lors des Survivor Series 1996.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1594516",
+      "type": "movie",
+      "name": "Il était une fois Disney World : Le vœu magique de Noël",
+      "poster": "https://image.tmdb.org/t/p/w500/bPBuJHRoQVEB3u7gbmQTNEO1HDI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+      "description": "Lindsey et sa famille se rendent à Walt Disney World pour passer un Noël magique. Mais leurs espoirs de vacances sont vite anéantis lorsque Lindsey découvre que sa chambre est juste à côté de celle de Philip, un garçon avec qui elle a eu récemment un premier rendez-vous catastrophique, et qui est lui aussi en voyage en famille. Au fil de leur séjour, leurs chemins se croisent et la glace se dissipe lorsqu'ils réalisent qu'ils ne sont finalement pas si différents. Grâce à la magie de Walt Disney World, le vœu que Lindsey a fait au Puits aux Souhaits de Cendrillon pourrait bien transformer leur rivalité en romance.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1824693",
+      "type": "movie",
+      "name": "Bobby Lee: Finally",
+      "poster": "https://image.tmdb.org/t/p/w500/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z9xWewzdJmH2ewuFcBkLywzAGyL.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1817736",
+      "type": "movie",
+      "name": "Tornade et l'étoile polaire",
+      "poster": "https://image.tmdb.org/t/p/w500/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
+      "description": "Tornade et l'étoile polaire est un programme spécial des fêtes de Disney Junior qui raconte l'origine des rennes du père Noël. On y suit Tornade, une courageuse petite biche qui s'échappe d'un cirque ambulant, vient en aide au traîneau du père Noël et finit par rejoindre son attelage de rennes.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1732479",
+      "type": "movie",
+      "name": "Le 14e",
+      "poster": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg",
+      "description": "Ce documentaire d'Ava DuVernay, nommée aux Oscars, retrace la bataille autour du 14e amendement de la Constitution américaine et s'interroge sur l'appartenance et la citoyenneté.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1814949",
+      "type": "movie",
+      "name": "The Pond",
+      "poster": "https://image.tmdb.org/t/p/w500/dC0QxWSFS03iCXPHe42Kqom7MlC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tEYYUC45t7nWITVt2PUZjh9foPE.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1773727",
+      "type": "movie",
+      "name": "The JLO Show",
+      "poster": "https://image.tmdb.org/t/p/w500/6uc4X6ytnytrZ9cWP9NI6mihqdb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qBSWU70e99BH6t06DsNjzQovyyK.jpg",
+      "description": "Retraçant son parcours, du Bronx au statut d’icône mondiale, Jennifer Lopez propose un spectacle à la fois intime et spectaculaire, accompagnée d’un orchestre complet, d’un ensemble vocal et de 16 danseurs. Le spectacle mêle ses plus grands succès à des récits personnels, mettant à l’honneur les artistes et les chansons qui l’ont influencée. Le résultat est un spectacle à la fois moderne, nostalgique et intemporel.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1723884",
+      "type": "movie",
+      "name": "Joyeux Noël, Plankton",
+      "poster": "https://image.tmdb.org/t/p/w500/x0aKCcBg68QE7iPIarMT6916zel.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qsMSEZu00dtDPSylOPh2Bs7kZE9.jpg",
+      "description": "Quand Plankton prend le contrôle du pôle Nord, Bob l'éponge, Monsieur Krabs et d'autres compagnons s'unissent pour sauver Noël.",
       "releaseInfo": "2026"
     },
     {
@@ -15,164 +174,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/yHuELTZ89w4zeBK56KHCazb9xuz.jpg",
       "background": "https://image.tmdb.org/t/p/w780/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
       "description": "Mickey se réjouissait de passer Noël à la maison, mais ses plans changent lorsque Minnie lui fait, à lui et à sa bande, la surprise de billets pour passer les fêtes dans un célèbre palais de glace. Dans la cohue du matin pour sortir à temps, Mickey et Pluto sont laissés derrière et se retrouvent seuls à la maison. Ils doivent alors protéger leur domicile de deux vilains coriaces, un raton laveur et une belette, qui en veulent à leur souper de Noël, pendant que Minnie et la bande tentent désespérément de rentrer chez eux.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1720486",
-      "type": "movie",
-      "name": "Lilo & Scratch",
-      "poster": "https://image.tmdb.org/t/p/w500/gjTRzHriasFFUI9ZPP7oaRTIswS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iYivIgRjEbxsS3Jgt64k4zpCTyv.jpg",
-      "description": "Lilo & Scratch est une friandise d’environ six minutes qui tourne autour de la confrontation entre Stitch et Scratch, un chaton au comportement très étrange (et inquiétant) adopté par Lilo. Forcément, ça dérape et les deux ne tardent pas à retourner Hawaï.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1538497",
-      "type": "movie",
-      "name": "Billie, à la croisée des mondes",
-      "poster": "https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "description": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèges…",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1461490",
-      "type": "movie",
-      "name": "Hershey",
-      "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1802703",
-      "type": "movie",
-      "name": "Rob Lowe: The Outsider",
-      "poster": "https://image.tmdb.org/t/p/w500/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2sT2NlSqz7J0vyyOYkuB2ejZpRT.jpg",
-      "description": "Ce documentaire retrace le parcours de Lowe, depuis ses rôles révélateurs dans « Outsiders » et « St. Elmo’s Fire » jusqu’à sa prestation dans « À la Maison-Blanche » (The West Wing) — qui lui a valu une nomination aux Emmy Awards — et explique comment il a su faire perdurer sa carrière à Hollywood.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1764131",
-      "type": "movie",
-      "name": "The Buffalo Miracle",
-      "poster": "https://image.tmdb.org/t/p/w500/lBc1li9qDpMetPGfYcVcWIHeywD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/65P2rjBi89U4qsFLdzUxeYecgS1.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1599329",
-      "type": "movie",
-      "name": "100 % Noël",
-      "poster": "https://image.tmdb.org/t/p/w500/h0IsIi6QxeFfsobZHABfyP3krHV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uIq62I9VTGeOlZeCHZuLviyMScA.jpg",
-      "description": "Associée à contrecœur à une appli de rencontres, la podcasteuse Winona est jumelée sans le savoir à l'entrepreneur qui rénove la salle du réveillon de Noël de sa grand-mère.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1457866",
-      "type": "movie",
-      "name": "Les Nouvelles Mésaventures de Cliff Booth",
-      "poster": "https://image.tmdb.org/t/p/w500/4OX13uEfFm3x8q7995QBOquM7wI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
-      "description": "Huit ans après le film de 2019, Cliff navigue sur Hollywood dans son nouveau rôle de fixateur de studio.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1280115",
-      "type": "movie",
-      "name": "Warrior Kid",
-      "poster": "https://image.tmdb.org/t/p/w500/1HG5zdKArZMrfk782vMs39JAnEQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
-      "description": "Jake, un commando de la Marine blessé en mission, aide son neveu Marc, un ado timide et tourmenté, à devenir un jeune guerrier grâce à des principes militaires.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1611767",
-      "type": "movie",
-      "name": "Noël à la page",
-      "poster": "https://image.tmdb.org/t/p/w500/8KKRRkvbIFrvwFzvg8026PquZWv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
-      "description": "Coincés par une tempête de neige durant les fêtes de fin d'année, Ryan Mitchell et Hannah Hendricks, deux éditeurs que tout oppose, doivent se rendre en voiture à New York, où chacun espère sauver sa carrière. Après un parcours semé d'embuches et de détours dans des petites villes, l'esprit des fêtes transforme leur rivalité farouche en une chose inattendue.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1810498",
-      "type": "movie",
-      "name": "The Closure",
-      "poster": "https://image.tmdb.org/t/p/w500/oCkT4SXnjI28hKmUowxrQkYqCQn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1qrpflxyoe4nbD2NpEmL69ez2eD.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1773330",
-      "type": "movie",
-      "name": "Christmas in Blue Dog Valley",
-      "poster": "https://image.tmdb.org/t/p/w500/zlS8mSS7oXDBdfICfOI3bTavvjw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rMY8eSDKrZhm4MyU6BiC2fzoowV.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1400336",
-      "type": "movie",
-      "name": "Mon beau-père, ma belle-fille et moi",
-      "poster": "https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-      "description": "Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1595124",
-      "type": "movie",
-      "name": "Sœurs de sort",
-      "poster": "https://image.tmdb.org/t/p/w500/s8xI6eNVf1xImxccXzRCuy3DN7d.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-      "description": "Dans cette comédie d'action décalée, Lilith, la \"méchante\" demi-sœur de Cendrillon, vole la baguette de Marraine la bonne fée et bouleverse le conte tel que nous le connaissons.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1299329",
-      "type": "movie",
-      "name": "Josephine",
-      "poster": "https://image.tmdb.org/t/p/w500/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
-      "description": "Après avoir été accidentellement témoin d'un viol dans un parc, Joséphine, huit ans, est traumatisée et devient de plus en plus violente.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1551025",
-      "type": "movie",
-      "name": "Protection (très) rapprochée",
-      "poster": "https://image.tmdb.org/t/p/w500/2RtUijWe9PxnckIFugctHLj2xe5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-      "description": "Quand une garde du corps intraitable est chargée de protéger une star de cinéma, les étincelles fusent, des secrets éclatent au grand jour et Noël devient soudain très compliqué.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1300968",
-      "type": "movie",
-      "name": "Hunger Games : Lever de soleil sur la moisson",
-      "poster": "https://image.tmdb.org/t/p/w500/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
-      "description": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1131943",
-      "type": "movie",
-      "name": "Madden",
-      "poster": "https://image.tmdb.org/t/p/w500/1D1U38gOkfOhahH3yfmfHUXqD76.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
-      "description": "Inspiré de la vie d'une icône américaine, MADDEN retrace le parcours de John Madden : de son duo victorieux avec Al Davis chez les Raiders à son rôle de voix emblématique du football, jusqu'à la création du jeu vidéo mythique Madden NFL. Ce film rend hommage à un esprit brillant dont la passion débordante et la complicité avec son épouse Virginia ont dépassé le simple cadre du sport.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1791730",
-      "type": "movie",
-      "name": "Primetime Preacher$",
-      "poster": "https://image.tmdb.org/t/p/w500/pnMVyfJevpBCpElzKglYb8pD3hf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kWuGqljCzwqRm36qDXU85Yh6VhM.jpg",
-      "description": "Ce livre relate l'âge d'or des années 1980 pour la radiodiffusion chrétienne, en détaillant comment trois des télévangélistes les plus en vue d'Amérique ont transformé le christianisme évangélique en une force politique massive.",
       "releaseInfo": "2026"
     }
   ]

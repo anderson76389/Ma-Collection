@@ -1,10 +1,44 @@
 {
   "metas": [
     {
+      "id": "tmdb:328128",
+      "type": "series",
+      "name": "Seveso: il disastro della diossina",
+      "poster": "https://image.tmdb.org/t/p/w500/t6CYs25xbCJrBjzaSUhB6bnltDJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jsxGF4pamTv3OeNtzB2TCZrlphz.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:300398",
+      "type": "series",
+      "name": "Alice",
+      "poster": "https://image.tmdb.org/t/p/w500/oytDugo3QJg35XRmmJlABmeNotU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bgZXJ9wUkl3rnZyfsWfmWgjdCgP.jpg",
+      "description": "De Paris à New York, ALICE retrace le destin d’une femme aux multiples vies : artiste, féministe, épouse, mère, entrepreneuse audacieuse. Ses amours contrariées, ses combats professionnels et sa quête de reconnaissance traversent son histoire où s’invente le langage du cinéma.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:342644",
+      "type": "series",
+      "name": "Mon meurtre préféré",
+      "poster": "https://image.tmdb.org/t/p/w500/og6owqe2vPaVptvyEiIJgzDar8F.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2Alt0VpP5H1yIVfeUemrQQmI1T6.jpg",
+      "description": "Karen Kilgariff et Georgia Hardstark emmènent leur podcast, qui connaît un immense succès, en tournée à travers les États-Unis ; elles y mêlent récits de faits divers, humour et témoignages profondément personnels issus de leur communauté passionnée, les « Murderinos ».",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:343835",
+      "type": "series",
+      "name": "Expediente Linares",
+      "poster": "https://image.tmdb.org/t/p/w500/6DbOH4vYYeVHs810TAuAcT92Duv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fK0n4zYn5PDFSuQjJX41hfmF0Dx.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:335251",
       "type": "series",
       "name": "L'art de l'arnaque",
-      "poster": "https://image.tmdb.org/t/p/w500/sJZ4s8Bgum6c4aI8O5rcP4SoV8q.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/pN3psNubXRm1IuwcSkddFcLmmWt.jpg",
       "background": "https://image.tmdb.org/t/p/w780/veDby1jiMvHKml9kdjCtgvjrM80.jpg",
       "description": "Une série documentaire consacrée aux crimes de Joanna et Mikael Segelstrom qui dirigeaient un système de vente pyramidale rapportant des millions.",
       "releaseInfo": "2026"
@@ -12,9 +46,10 @@
     {
       "id": "tmdb:341164",
       "type": "series",
-      "name": "OOBAH: Scams for a Better Tomorrow",
-      "poster": "https://image.tmdb.org/t/p/w500/nvGXjSSyrYEdJqIwt7Kn7bjKCUz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cS2L6mz6PcebS9deAJ1LrCMjZch.jpg",
+      "name": "Oobah : arnaques pour un monde meilleur",
+      "poster": "https://image.tmdb.org/t/p/w500/xVkq4ziRcMNgpOiGLmAn21aO5gH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z2e43le4BfA1l2g16nN9M9DEGyl.jpg",
+      "description": "Oobah Butler s’attaque aux plus grandes industries et aux institutions les plus puissantes au monde. Pour s’infiltrer dans les univers du vin, du bien-être, de la royauté et bien d’autres, il élabore des stratagèmes complexes et toujours plus audacieux : il manipule les avis en ligne, se glisse dans la peau de personnages fictifs et lance de fausses entreprises assorties d’histoires totalement inventées.",
       "releaseInfo": "2026"
     },
     {
@@ -141,42 +176,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/h914qBPBiP7LIklrCdll2a4IXRE.jpg",
       "background": "https://image.tmdb.org/t/p/w780/6GYk6Fw9Biyfk39D70Y4oz2LgHL.jpg",
       "description": "La série enquête sur le tueur en série Richard « Marc » Evonitz, qui a kidnappé, agressé et assassiné plusieurs jeunes filles (dont Sofia Marlene Silva, Kristin Michelle Lisk et Kathryn Nicole Lisk).",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:298852",
-      "type": "series",
-      "name": "WAR",
-      "poster": "https://image.tmdb.org/t/p/w500/pTHgCWSuv8m5bBFsL1EXu0zftg7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/muPKymUvvBqjLCyGSacxKgjrhxN.jpg",
-      "description": "Cathcarts & Sons et Taylor & Byrne s’affrontent dans ce qui s’annonce comme le divorce du siècle : celui du magnat de la tech Morgan Henderson et de la superstar du cinéma Carla Duval. Une affaire retentissante qui pousse les deux cabinets à franchir toutes les limites pour remporter la victoire",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:284558",
-      "type": "series",
-      "name": "Kill Jackie",
-      "poster": "https://image.tmdb.org/t/p/w500/r9ErGCz4UZqamF5u4kiEX4THsDd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/twc2YYBXTjdv52TShVumB1voT3Q.jpg",
-      "description": "Jackie Price, ancienne trafiquante de cocaïne, mène depuis vingt ans une vie luxueuse mais ennuyeuse. Lorsqu'une décision anodine déclenche une série d'événements inattendus, elle apprend que les Sept Démons, une équipe d'assassins d'élite, a été engagée pour la tuer. Jackie se lance alors dans une course-poursuite effrénée à travers l'Europe pour les traquer avant qu'ils ne la trouvent.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:279185",
-      "type": "series",
-      "name": "Tourments",
-      "poster": "https://image.tmdb.org/t/p/w500/eUSh6sJmv7k30kBELK0mNIEEvFa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uqlqU7IOOrJBLSdxe3VQlO6OXy0.jpg",
-      "description": "Une journaliste en disgrâce retourne dans sa ville natale et entreprend d'enquêter sur la disparition non résolue d'un ami d'enfance.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:329524",
-      "type": "series",
-      "name": "Face au monstre : Aileen Wuornos",
-      "poster": "https://image.tmdb.org/t/p/w500/dHCzn2K5AczIYBqbNXd6rCXHdMz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jizs2LLqX8zkVT34I1VCmtrEPAK.jpg",
-      "description": "Découvrez comment l'enquêteur David Taylor a mené une rude mission en 1991 : traquer et comprendre Aileen Wuornos, une tueuse en série.",
       "releaseInfo": "2026"
     }
   ]

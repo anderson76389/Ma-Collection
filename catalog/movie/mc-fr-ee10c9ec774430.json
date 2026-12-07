@@ -1,12 +1,66 @@
 {
   "metas": [
     {
-      "id": "tmdb:1611767",
+      "id": "tmdb:1379537",
       "type": "movie",
-      "name": "Noël à la page",
-      "poster": "https://image.tmdb.org/t/p/w500/8KKRRkvbIFrvwFzvg8026PquZWv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
-      "description": "Coincés par une tempête de neige durant les fêtes de fin d'année, Ryan Mitchell et Hannah Hendricks, deux éditeurs que tout oppose, doivent se rendre en voiture à New York, où chacun espère sauver sa carrière. Après un parcours semé d'embuches et de détours dans des petites villes, l'esprit des fêtes transforme leur rivalité farouche en une chose inattendue.",
+      "name": "The Gallerist",
+      "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+      "description": "Une galeriste désespérée est prête à tout pour relancer sa carrière, allant jusqu’à faire passer un cadavre pour une œuvre d’art contemporaine lors d’Art Basel à Miami...",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1588626",
+      "type": "movie",
+      "name": "Un Noël sans fin",
+      "poster": "https://image.tmdb.org/t/p/w500/5lRUZrPVTwKEfoNmRg5eltL6NQ3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "description": "Après avoir commis une énorme bourde sentimentale, une vingtenaire paumée se retrouve prisonnière d'un Noël éternel. Forcée de revivre en boucle le même réveillon dans le chalet familial, elle devra découvrir ce qui la rend vraiment heureuse.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1137888",
+      "type": "movie",
+      "name": "L'Homme à la hotte",
+      "poster": "https://image.tmdb.org/t/p/w500/uUiuSLdVS6gLohVdQbdJaUGsmuT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "description": "Lorsqu'une elfe rancunière vole la hotte magique du Père Noël à l'approche du réveillon, Noël est menacé. Pour la récupérer sans enfreindre ses propres règles, le Père Noël fait appel à Vance, un voleur figurant sur sa « liste des vilains ». Vance réunit une équipe de marginaux et sa fille pour monter un braquage afin de sauver les fêtes.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1078446",
+      "type": "movie",
+      "name": "Violent Night 2",
+      "poster": "https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "description": "Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un père Noël toujours aussi blasé et bagarreur (David Harbour) doit défendre les commerçants terrorisés par un chef de gang (Jared Harris) et ses hommes. Privé de sa magie après avoir perdu l'esprit de Noël, il devra retrouver foi en la bonté humaine et appeler en renfort ultime la redoutable Mère Noël (Kristen Bell).",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1594516",
+      "type": "movie",
+      "name": "Il était une fois Disney World : Le vœu magique de Noël",
+      "poster": "https://image.tmdb.org/t/p/w500/bPBuJHRoQVEB3u7gbmQTNEO1HDI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+      "description": "Lindsey et sa famille se rendent à Walt Disney World pour passer un Noël magique. Mais leurs espoirs de vacances sont vite anéantis lorsque Lindsey découvre que sa chambre est juste à côté de celle de Philip, un garçon avec qui elle a eu récemment un premier rendez-vous catastrophique, et qui est lui aussi en voyage en famille. Au fil de leur séjour, leurs chemins se croisent et la glace se dissipe lorsqu'ils réalisent qu'ils ne sont finalement pas si différents. Grâce à la magie de Walt Disney World, le vœu que Lindsey a fait au Puits aux Souhaits de Cendrillon pourrait bien transformer leur rivalité en romance.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1457866",
+      "type": "movie",
+      "name": "Les Nouvelles Mésaventures de Cliff Booth",
+      "poster": "https://image.tmdb.org/t/p/w500/bnDQDRV4kRzg3NOkzOUg6qVKS6N.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+      "description": "Huit ans après le film de 2019, Cliff navigue sur Hollywood dans son nouveau rôle de fixateur de studio.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1599329",
+      "type": "movie",
+      "name": "100 % Noël",
+      "poster": "https://image.tmdb.org/t/p/w500/h0IsIi6QxeFfsobZHABfyP3krHV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/umIrgCdfDgZXXlzMCkLk38CURs.jpg",
+      "description": "Associée à contrecœur à une appli de rencontres, la podcasteuse Winona est jumelée sans le savoir à l'entrepreneur qui rénove la salle du réveillon de Noël de sa grand-mère.",
       "releaseInfo": "2026"
     },
     {
@@ -14,7 +68,7 @@
       "type": "movie",
       "name": "Mon beau-père, ma belle-fille et moi",
       "poster": "https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
       "description": "Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui.",
       "releaseInfo": "2026"
     },
@@ -46,6 +100,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1611767",
+      "type": "movie",
+      "name": "Noël à la page",
+      "poster": "https://image.tmdb.org/t/p/w500/8KKRRkvbIFrvwFzvg8026PquZWv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+      "description": "Coincés par une tempête de neige durant les fêtes de fin d'année, Ryan Mitchell et Hannah Hendricks, deux éditeurs que tout oppose, doivent se rendre en voiture à New York, où chacun espère sauver sa carrière. Après un parcours semé d'embuches et de détours dans des petites villes, l'esprit des fêtes transforme leur rivalité farouche en une chose inattendue.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1567605",
       "type": "movie",
       "name": "Scrooge",
@@ -59,7 +122,7 @@
       "type": "movie",
       "name": "Club Kid",
       "poster": "https://image.tmdb.org/t/p/w500/lfznSwfaXWLxW5TR09IoNV9OwhM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
       "description": "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête.",
       "releaseInfo": "2026"
     },
@@ -79,6 +142,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/hnBtud9vLr9arsUW8nxrzIz2uA4.jpg",
       "background": "https://image.tmdb.org/t/p/w780/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
       "description": "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:939541",
+      "type": "movie",
+      "name": "Christmas at the Kringles",
+      "poster": "https://image.tmdb.org/t/p/w500/oVxkhheRVWSacimUZBuMemQX85E.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/k3S20laYwvbJfC7bGRnb5lAejBG.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -106,75 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/fjoHeK9kmoN46dUPGVpZA5rD27g.jpg",
       "background": "https://image.tmdb.org/t/p/w780/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "description": "Mise au ban de son village, une pêcheuse solitaire commande au vannier local un mari en osier. Cet époux improbable se révèle doté d’une sensibilité et de talents qui dépassent toutes ses attentes. À son contact, elle découvre un désir insoupçonné et, peu à peu, s’éprend véritablement de lui. Mais bientôt, son étrange mari attise les convoitises, la jalousie et les fantasmes des villageois, faisant vaciller les certitudes d’une communauté jusque-là bien ordonnée.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1783629",
-      "type": "movie",
-      "name": "Michael Che: Shot in Minnesota",
-      "poster": "https://image.tmdb.org/t/p/w500/1DbNbV9zWT29yAUr45qSbCGCtFz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jfAvD40XLlFvDrvJx1yY2Bfkuyb.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1282159",
-      "type": "movie",
-      "name": "Let's Have Kids!",
-      "poster": "https://image.tmdb.org/t/p/w500/cY78RP8wjO7Kct4dFiYOYLg2Rxw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dtOHrO67PmcU8foXQIt3vHhNpX7.jpg",
-      "description": "Les amies d'enfance Emma et Phoebe ont le pacte de tomber enceintes en même temps, persuadées de pouvoir affronter la maternité ensemble. Mais quand leur plan plonge dans le chaos, ce qui devait les rapprocher menace de les séparer. Alors que leurs vies s'éloignent, elles doivent lutter pour protéger l'amitié qui les a fait traverser toutes les épreuves.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1381221",
-      "type": "movie",
-      "name": "Misty Green",
-      "poster": "https://image.tmdb.org/t/p/w500/dUFtfnSfUK5IUfC5XMlMEY36EAp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vb8ynrTs7xp7gaEIplf0zcjJZeh.jpg",
-      "description": "Misty, une actrice talentueuse, lutte contre ses démons qui entravent le renouveau de sa carrière. Jordan, un réalisateur détenant le rôle parfait, lui offre une occasion en or, compliquée par leur passé tumultueux.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1148365",
-      "type": "movie",
-      "name": "Matchbox – Le film",
-      "poster": "https://image.tmdb.org/t/p/w500/qcgDXdfMH8JrTJv1wwJ2Z8cggzk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg",
-      "description": "Des amis d'enfance reprennent contact et les retrouvailles prennent une tournure inattendue quand ils découvrent un dangereux complot international et doivent sauver le monde.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1320039",
-      "type": "movie",
-      "name": "Stranglehold",
-      "poster": "https://image.tmdb.org/t/p/w500/eTWcOmwSqC8Xr5o5VKFj7BFHKSI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bDZYPBjWQWSGFKL64FvNLxnojTV.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1437195",
-      "type": "movie",
-      "name": "Diffusion en direct de l'enfer",
-      "poster": "https://image.tmdb.org/t/p/w500/mY3iQP4LH71TMmtXEg65nAxvYZI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eJ4vMJJlnxnKqdJCBDXvNmE0LVp.jpg",
-      "description": "Kevin Hart collabore avec les créateurs de contenu numérique Kai Cenat et Druski pour une diffusion en direct historique dans sa maison « intelligente », mais les choses dégénèrent dans l'humour et un meurtre se produit devant les caméras, piégeant le trio et leurs invités célèbres dans une comédie d'horreur attirant des millions d'internautes.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1248832",
-      "type": "movie",
-      "name": "Digger",
-      "poster": "https://image.tmdb.org/t/p/w500/gPCCGMQCrrMNM3mR3vqIdbdJxJ5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
-      "description": "L’homme le plus puissant du monde se lance dans une mission frénétique pour prouver qu’il est le sauveur de l’humanité avant que le désastre qu’il a déclenché ne détruise tout.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1613037",
-      "type": "movie",
-      "name": "Buzzkill",
-      "poster": "https://image.tmdb.org/t/p/w500/uLftvCgy9WFGRnrGbMer7i61Zkn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ul0nXmrjwg73ZfL9l6F7ABsRp1z.jpg",
       "releaseInfo": "2026"
     }
   ]

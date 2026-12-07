@@ -1,58 +1,76 @@
 {
   "metas": [
     {
-      "id": "tmdb:771",
+      "id": "tmdb:562",
       "type": "movie",
-      "name": "Maman, j'ai raté l'avion !",
-      "poster": "https://image.tmdb.org/t/p/w500/7hvfmQ5zgwoxZZOHQ9uGMdIk43t.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-      "description": "La famille McCallister a décidé de passer les fêtes de Noël à Paris. Seulement Kate et Peter McCallister s'aperçoivent dans l'avion qu'il leur manque le plus jeune de leurs enfants, Kevin, âgé de 9 ans. D'abord désespéré, Kevin reprend vite les choses en main et s'organise pour vivre le mieux possible. Quand deux cambrioleurs choisissent sa maison pour commettre leurs méfaits.",
-      "releaseInfo": "1990"
+      "name": "Piège de cristal",
+      "poster": "https://image.tmdb.org/t/p/w500/1nOVVjbf8ucbeLmIlK5D2kCQQST.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+      "description": "John McClane, un policier de New York, tente de sauver sa femme Holly Gennaro et un groupe d'autres personnes prises en otage par le terroriste allemand Hans Gruber lors d'une fête de Noël au Nakatomi Plaza de Los Angeles.",
+      "releaseInfo": "1988"
     },
     {
-      "id": "tmdb:23398",
+      "id": "tmdb:1022789",
       "type": "movie",
-      "name": "Alvin et les Chipmunks 2",
-      "poster": "https://image.tmdb.org/t/p/w500/yFKxdtBxLvJf0VQPqPT0AhWgcJi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3lf6YCItKcF3Wrrs7tp1PL0eyOT.jpg",
-      "description": "Alvin, Simon et Théodore sont de retour ! Cependant, cette fois, les Chipmunks doivent mettre de côté leur célébrité pour retourner à l'école. Ils devront sauver le programme musique de leur établissement en participant à un concours. Dès lors, le trio de chanteurs devra faire face à des rivales très séduisantes pour remporter les 25 000 dollars qui sont à la clé.",
-      "releaseInfo": "2009"
+      "name": "Vice-versa 2",
+      "poster": "https://image.tmdb.org/t/p/w500/9Jic8z9NEeCEmSJFgFHZF1lWMFo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
+      "description": "Riley, adolescente depuis peu, au moment où le Quartier Cérébral doit être démoli pour faire place à un événement totalement inattendu : de nouvelles Émotions ! Joie, Tristesse, Colère, Peur et Dégoût, qui ont longtemps su contrôler les choses avec succès, ne savent pas comment réagir à l'arrivée d'Anxiété. Et il semblerait qu'elle ne soit pas seule. Elle est venue accompagnée d'Embarras, Envie et Ennui.",
+      "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:419430",
+      "id": "tmdb:348",
       "type": "movie",
-      "name": "Get Out",
-      "poster": "https://image.tmdb.org/t/p/w500/8WzjAhgc4HvpN3Y6LLCc6AbpIhF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bBQHALHRAaaORlPNXv7fNcRXYdx.jpg",
-      "description": "Couple mixte, Chris et sa petite amie Rose filent le parfait amour. Le moment est donc venu de rencontrer la belle famille, Missy et Dean lors d'un week‑end sur leur domaine dans le nord de l'État. Chris commence par penser que l'atmosphère tendue est liée à leur différence de couleur de peau, mais très vite une série d'incidents de plus en plus inquiétants lui permet de découvrir l'inimaginable.",
-      "releaseInfo": "2017"
+      "name": "Alien, le huitième passager",
+      "poster": "https://image.tmdb.org/t/p/w500/l8CES84JndFlNfBNMxdLRYaLvI6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+      "description": "En 2122, le Nostromo, vaisseau de commerce, fait route vers la Terre avec à son bord un équipage de sept personnes en hibernation et une cargaison de minerais. Il interrompt soudain sa course suite à la réception d’un mystérieux message provenant d’une planète inexplorée. Réveillé par l’ordinateur de bord, l’équipage se rend sur place et découvre les restes d’un gigantesque vaisseau extraterrestre dont le seul passager semble être mort dans d’étranges circonstances…",
+      "releaseInfo": "1979"
     },
     {
-      "id": "tmdb:263115",
+      "id": "tmdb:150540",
       "type": "movie",
-      "name": "Logan",
-      "poster": "https://image.tmdb.org/t/p/w500/sUYRG0ZGck9SYvMkTNcNibdE8M6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4DZxWNSAyksN6N3JkvpJ53Yq6zU.jpg",
-      "description": "Dans un futur proche, un certain Logan, épuisé de fatigue, s’occupe d’un Professeur X souffrant, dans un lieu gardé secret à la frontière Mexicaine. Mais les tentatives de Logan pour se retrancher du monde et rompre avec son passé vont s’épuiser lorsqu’une jeune mutante traquée par de sombres individus va se retrouver soudainement face à lui.",
-      "releaseInfo": "2017"
+      "name": "Vice-versa",
+      "poster": "https://image.tmdb.org/t/p/w500/KUhrtJN02RNt3Sxc4IMTa1d9Lt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
+      "description": "Riley est déracinée du Mid-Ouest quand son père est muté à San Francisco. Comme tous, Riley est guidée par ses Émotions : Joie, Peur, Colère, Dégoût et Tristesse. Les Émotions vivent au Quartier Cérébral, où elles la conseillent au quotidien. Alors que Riley et ses Émotions se bagarrent, c’est la crise au Quartier Cérébral. Joie, l'Émotion principale de Riley, essaie de rester positive alors que les autres Émotions essaient de s'adapter à la nouvelle vie de Riley.",
+      "releaseInfo": "2015"
     },
     {
-      "id": "tmdb:429617",
+      "id": "tmdb:269149",
       "type": "movie",
-      "name": "Spider-Man : Far From Home",
-      "poster": "https://image.tmdb.org/t/p/w500/xVYGzjMaHVwNQ9STT5ZXcz7knsB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vamhMTvh9m9zFHDoR0v1nRtf6T4.jpg",
-      "description": "Peter et ses amis passent leurs vacances d’été en Europe. Mais ils n’auront pas vraiment l’occasion de se reposer puisque Peter accepte d’aider Nick Fury pour débusquer les mystérieuses créatures qui sont la cause des catastrophes naturelles qui frappent le continent.",
-      "releaseInfo": "2019"
+      "name": "Zootopie",
+      "poster": "https://image.tmdb.org/t/p/w500/5Fy3e9nRhPYweqnrzFUCHmJ4Grc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+      "description": "Avec ses quartiers comme la très chic Place du Sahara ou le glacial Toundraville, la métropole Zootopie, où ne vivent que des mammifères, est un melting pot où toutes les espèces cohabitent. Qu’on soit un énorme éléphant ou une minuscule musaraigne, tout le monde y a sa place. Mais quand l’optimiste agent Judy Hopps arrive en ville, elle découvre qu’être le premier lapin dans la police, au milieu d'animaux costauds, n’est pas si simple. Pour faire ses preuves, elle décide de résoudre une enquête, même si pour cela, elle doit faire équipe avec Nick Wilde, un renard beau parleur et roi de l’arnaque. Certaines séquences ou certains motifs lumineux clignotants sont susceptibles d'affecter les téléspectateurs photosensibles.",
+      "releaseInfo": "2016"
     },
     {
-      "id": "tmdb:12",
+      "id": "tmdb:1327819",
       "type": "movie",
-      "name": "Le Monde de Nemo",
-      "poster": "https://image.tmdb.org/t/p/w500/8zR2vXoXfdlknEYjfHvCbb1rJbI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
-      "description": "Nemo, un jeune poisson-clown intrépide est capturé puis plongé dans l'aquarium d'un cabinet dentaire. Marin, son père, et Dory, un poisson-chirurgien bleu sympathique mais tête-en-l'air, entament un long périple pour le retrouver. Ils croiseront en chemin une éclectique faune tropicale plus ou moins bien intentionnée. Sauront-ils retrouver la piste de Nemo ?",
-      "releaseInfo": "2003"
+      "name": "Jumpers",
+      "poster": "https://image.tmdb.org/t/p/w500/gme8X6Y0b1wutuW6kB039i9NwCr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
+      "description": "Mabel, une amoureuse des animaux, utilise une nouvelle technologie pour \"transférer\" sa conscience dans un robot-castor réaliste et communiquer directement avec les animaux. Alors qu'elle découvre des mystères du monde animal dépassant tout ce qu'elle aurait pu imaginer, Mabel se lie d'amitié avec Roi Georges, un charismatique castor, et doit rallier tout le règne animal pour faire face à une menace humaine majeure et imminente : le maire Jerry Generazzo, un beau parleur.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:93456",
+      "type": "movie",
+      "name": "Moi, moche et méchant 2",
+      "poster": "https://image.tmdb.org/t/p/w500/PCd21fTyaJN9ge1MpYUfF5Zcmb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uD267eSiACfWLxp47t3gYymOQRj.jpg",
+      "description": "Ayant abandonné la super‐criminalité et mis de côté ses activités funestes pour se consacrer à la paternité et élever Margo, Édith et Agnès, Gru, et avec lui, le Professeur Néfario et les Minions, doivent se trouver de nouvelles occupations. Alors qu’il commence à peine à s’adapter à sa nouvelle vie tranquille de père de famille, une organisation ultrasecrète, menant une lutte acharnée contre le Mal à l’échelle planétaire, vient frapper à sa porte. Soudain, c’est à Gru, et à sa nouvelle coéquipière Lucy, que revient la responsabilité de résoudre une série de méfaits spectaculaires. Après tout, qui mieux que l’ex plus méchant de tous les temps, pourrait attraper celui qui rivalise pour lui voler la place qu’il occupait encore récemment…",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "tmdb:1519780",
+      "type": "movie",
+      "name": "Journal d’un dégonflé Noël : Sauve qui peut !",
+      "poster": "https://image.tmdb.org/t/p/w500/dyDgYGS6phGuJvqeJbSnaWu3iDc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+      "description": "Alors que le stress des fêtes approche à grands pas, la famille Heffley – au grand dam de Greg – prend une décision de dernière minute : s'envoler vers un complexe hôtelier « tout compris » sur une île, en quête d'un repos et d'une détente bien mérités. Mais, au fil de péripéties hilarantes, les Heffley découvrent bien vite que le paradis n'est peut-être pas tout à fait ce qu'on leur avait promis.",
+      "releaseInfo": "2026"
     }
   ]
 }

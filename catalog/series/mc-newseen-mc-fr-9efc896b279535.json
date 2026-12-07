@@ -1,40 +1,31 @@
 {
   "metas": [
     {
-      "id": "tmdb:136315",
+      "id": "tmdb:19885",
       "type": "series",
-      "name": "The Bear",
-      "poster": "https://image.tmdb.org/t/p/w500/iaJfffjCqXATU5msr4PAgOWLMl4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aJtG4txtmiRHwAAqENQHZvBs6kY.jpg",
-      "description": "Un jeune cuisinier qui a travaillé dans les meilleurs restaurants gastronomiques du pays retourne au bercail et retrouve la grisaille de Chicago pour reprendre la sandwicherie de son frère.",
-      "releaseInfo": "2022"
+      "name": "Sherlock",
+      "poster": "https://image.tmdb.org/t/p/w500/nBRtABdAHf4SWSAWHelXz0H6tY9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8rvLEmdI4gLrMO1rLqbNdnNcPFE.jpg",
+      "description": "Les aventures de Sherlock Holmes et de son acolyte de toujours, le docteur Watson, sont transposées au XXIème siècle...",
+      "releaseInfo": "2010"
     },
     {
-      "id": "tmdb:2710",
+      "id": "tmdb:1981",
       "type": "series",
-      "name": "Philadelphia",
-      "poster": "https://image.tmdb.org/t/p/w500/oBBffT1yfQ2zvflMIANI7ra7DNb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/u2K2hyUSds4KzOegsC8Eon9oNf2.jpg",
-      "description": "Un groupe de cinq égoïstes bons à rien sont copropriétaires d'un bar irlandais délabré. Souvent impliqués dans les problèmes, ils ne font rien d'autre à part comploter et se délecter de la misère des autres.",
-      "releaseInfo": "2005"
+      "name": "Charmed",
+      "poster": "https://image.tmdb.org/t/p/w500/z4bPJ1BWU2EtV69NII2GVvsugQ2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ueZFcwAUvkjyAB9beaiqJyg0M8H.jpg",
+      "description": "Les trois sœurs Halliwell découvrent qu'elles descendent d'une famille de sorcières et doivent apprendre à se servir de leurs pouvoirs magiques afin de lutter contre le mal et les démons qui veulent les détruire afin de s'approprier leurs pouvoirs.",
+      "releaseInfo": "1998"
     },
     {
-      "id": "tmdb:4194",
+      "id": "tmdb:67136",
       "type": "series",
-      "name": "Star Wars: The Clone Wars",
-      "poster": "https://image.tmdb.org/t/p/w500/cQlhImExKeGvmzsGqBkdHUdnMiG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/m6eRgkR1KC6Mr6gKx6gKCzSn6vD.jpg",
-      "description": "La galaxie est en proie à la Guerre des Clones, un conflit à grande échelle qui oppose les maléfiques Séparatistes et leurs immenses armées d'androïdes à la République. Les chevaliers Jedi, protecteurs de la République, luttent pour maintenir l'ordre et restaurer la paix tandis que de nouvelles planètes succombent chaque jour aux puissances du mal. Pour prendre l'avantage, le chevalier Jedi Anakin Skywalker et sa jeune padawan, Ahsoka Tano, sont chargés d'une mission capitale qui va les confronter au redoutable « parrain » de Tatooine, Jabba le Hutt. D'autres épreuves et de nouveaux dangers attendent nos héros sur Tatooine, car le comte Dooku ne tarde pas à se lancer à leur poursuite avec ses sinistres agents - dont la cruelle Asajj Ventress, prête à tout pour faire échouer Anakin et Ahsoka. Pendant ce temps, sur le front, Obi-Wan Kenobi et Maître Yoda s'efforcent vaillamment de préparer l'armée des clones à résister aux forces des Ténèbres…",
-      "releaseInfo": "2008"
-    },
-    {
-      "id": "tmdb:39272",
-      "type": "series",
-      "name": "Once Upon a Time",
-      "poster": "https://image.tmdb.org/t/p/w500/xo2rvKpbKTC8sQ6ELYssjWy2IMP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nSJvwZziYaGMbftSDQqQ5GIb47a.jpg",
-      "description": "De nos jours, dans une bourgade du Maine appelée Storybrooke, les contes de fées existent encore. C'est ce que va découvrir Emma, une jeune femme au passé trouble, embarquée dans un merveilleux et tragique voyage par le fils qu'elle a abandonné 10 ans plus tôt. Elle croisera sur son chemin la méchante Reine, qui n'est autre que l'impitoyable Maire de la ville, Blanche Neige, devenue la douce Soeur Mary Margaret Blanchard, Rumplestiltskin, l'effrayant expert en magie noire ou encore Archie, le sympathique Jiminy Cricket local. Avec son arrivée, c'est l'espoir de toute une communauté amnésique qui renaît...",
-      "releaseInfo": "2011"
+      "name": "This is Us",
+      "poster": "https://image.tmdb.org/t/p/w500/huxmY6Dmzwpv5Q2hnNft0UMK7vf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/frNEERYvgDAThEcCR5FKzggktsR.jpg",
+      "description": "Jack vit à Pittsburgh avec sa femme Rebecca, sur le point de donner naissance à des triplés. Arrivé à l'hôpital, le couple est pris en charge par le docteur Katowski. Kevin, jeune acteur lassé par la futilité du rôle qu'il tient dans une série, s'interroge sur sa carrière tandis que sa sœur jumelle, Kate, toujours au régime, est désespérée par ses kilos en trop. Abandonné à la naissance devant une caserne de pompiers, Randall, brillant juriste, a fait mener des recherches pour retrouver son père biologique mais hésite à le rencontrer. Ils ont en commun d'être nés le même jour et s'apprêtent à fêter leur trente-sixième anniversaire...",
+      "releaseInfo": "2016"
     }
   ]
 }

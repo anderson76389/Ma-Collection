@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:344348",
+      "type": "series",
+      "name": "Face à l'histoire : Le fantôme de Philippe Pétain",
+      "poster": "https://image.tmdb.org/t/p/w500/teIUOfXfP6velI2OEvfpXyyWQJu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fp0G47YbDBM0Au05lEEoycm2DfP.jpg",
+      "description": "En juin 1940, la France s’effondre et Pétain accède au pouvoir. Le Maréchal va alors emprunter le chemin tragique et honteux de la collaboration avec les nazis et mettre en place la Révolution nationale qui vise à exclure du corps social les « mauvais Français ». Que s’est-il passé dans l’esprit de cet homme entre 1940 et 1944 ? Comment un peuple s’est-il livré à un seul homme en juin 1940 ? Devant ce père protecteur de la nation, héros de Verdun, recours providentiel appelé à la rescousse du peuple français face à l’invasion éclair de la Wehrmacht en mai-juin 1940, aurions-nous été maréchalistes comme tous les autres dans la débâcle ? Comment la figure du maréchal a-t-elle ressurgi dans le débat politique ces dernières décennies ? De quelle manière les défenseurs et nostalgiques de Pétain tentent-ils de le réhabiliter, encore aujourd'hui, usant d'une dangereuse révision des vérités historiques ?",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:342714",
       "type": "series",
       "name": "La tragédie du sang contaminé",
@@ -98,6 +107,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:343660",
+      "type": "series",
+      "name": "Ta pire journée ?!",
+      "poster": "https://image.tmdb.org/t/p/w500/ydeydzmRaDe2b29jW9f7S24JwBK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wH3WisA9GkQf33T4pz8r5W0pBLy.jpg",
+      "description": "Théo Curin fait traverser à chaque invité une succession de challenges, gages, séquences en van et moments de vérité, avec une règle simple : accepter de perdre le contrôle pour mieux se révéler.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:334548",
       "type": "series",
       "name": "La Bande de Coccoloba",
@@ -155,24 +173,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/9ljn295hg1CZqlOygMkm5b0uQyq.jpg",
       "background": "https://image.tmdb.org/t/p/w780/txpoKEkHJY6m5OnamizJ8ljQ7Tw.jpg",
       "description": "À travers le destin d'un militant clandestin de la lutte armée, la mini-série raconte par la voix des protagonistes de cette histoire 60 ans de malentendus entre la Corse et Paris.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:288383",
-      "type": "series",
-      "name": "L'Or bleu",
-      "poster": "https://image.tmdb.org/t/p/w500/T94knKGtJCnQTdYz3EjflPsA16.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vFWoubYjuaeBLTfF92RrAIgLONj.jpg",
-      "description": "Trois femmes et trois générations d’une même famille : Flore, Alice et Marie ne savent pas encore à quel point leurs trajectoires sont liées. Pourtant, la chaleur brutale d'un été de grande sécheresse va faire ressurgir un secret enfoui depuis près d'un siècle, transmis en silence de mère en fille. L’absence d’eau, cette ressource si précieuse, va faire éclater des vérités longtemps tues et entrainer des déchirements au sein de cette famille.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:320684",
-      "type": "series",
-      "name": "Tchernobyl, une tragédie sans fin",
-      "poster": "https://image.tmdb.org/t/p/w500/4mLrwXYxM5FKFvx3ngOvoQS5eJh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1rDawQyxubof5DB1ZdSLptH1xkn.jpg",
-      "description": "Quelques secondes de chaos, des semaines d'improvisation, des mois de mensonges, et une catastrophe dont l’ombre continuera de hanter le monde pour des siècles. 40 ans après l'explosion qui a changé le monde, Tchernobyl reste une menace. Cette série documentaire plonge au cœur de la plus grande catastrophe nucléaire de l'Histoire, une tragédie qui resurgit dramatiquement aujourd'hui en pleine guerre russo-ukrainienne, alors que la centrale est devenue un territoire stratégique et un lieu d'affrontement. Un thriller du réel en quatre épisodes qui mêle archives spectaculaires, témoignages de survivants, documents déclassifiés du KGB, images tournées dans la zone interdite et reconstitutions en 3D. Entre passé radioactif et présent sous tension, Tchernobyl raconte une histoire inachevée. Une menace qui concerne toute l'Europe.",
       "releaseInfo": "2026"
     }
   ]

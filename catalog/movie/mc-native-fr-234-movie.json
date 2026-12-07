@@ -27,6 +27,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1419939",
+      "type": "movie",
+      "name": "Aurore va au bal",
+      "poster": "https://image.tmdb.org/t/p/w500/AlbyFi87kKys1l15khp52GiQZiZ.jpg",
+      "description": "C'est enfin l'heure du bal de fin d'année ! Aurore rêvait d'y aller avec Nathan, le capitaine de l'équipe de basket, mais c'était foutu d'avance. Heureusement qu'il y a Mélanie, sa meilleure amie, que personne n'a invitée non plus. Le problème, c'est qu'au bal il y a aussi des monstres. Cet été, qui devait clore le chapitre du lycée, sera plus sombre que prévu.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1762164",
       "type": "movie",
       "name": "Mon sucre d'amour",
@@ -84,6 +92,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/gyAXBoDDVoSt91EoSvB4RkcGNYU.jpg",
       "background": "https://image.tmdb.org/t/p/w780/rEklq1VKJcO1J9lr0pcb8cfmJf9.jpg",
       "description": "On pourrait penser que le baiser romantique est consubstantiel à l’humanité. Or il est pratiqué par moins de la moitié de la population mondiale. Enquête sur un phénomène culturel.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1412182",
+      "type": "movie",
+      "name": "Impatience du coeur",
+      "poster": "https://image.tmdb.org/t/p/w500/eYSvP9FGoSb18pmdp9VVYkzCCuU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cUnkCjnYzWKc3mK71hwa5t5ZLaS.jpg",
+      "description": "Lors d'une soirée, Isaac, un jeune militaire, tombe sous le charme d'Ilona. Pour attirer son attention, il flirte avec sa sœur Edith, avant de découvrir que celle-ci est paraplégique. C'est le début d'une relation inattendue, faite de honte, d'amour et de faux espoirs... Une adaptation contemporaine du roman de Stefan Zweig La pitié dangereuse.",
       "releaseInfo": "2026"
     },
     {
@@ -152,24 +169,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/6G1AnqPoqFfYkY7FBFpd2VmxJ5R.jpg",
       "background": "https://image.tmdb.org/t/p/w780/2fKtqx5AGFiFPkJ0kz7Rd3hwtRj.jpg",
       "description": "Alejandra, une jeune femme vivant avec sa famille dans un camping d'une ville balnéaire, partage son quotidien entre routine et amours éphémères. Une nuit, sa rencontre avec Amara, une jeune citadine à l'aura mystérieuse, bouleverse son monde.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1603177",
-      "type": "movie",
-      "name": "Je mordrai la poussière des étoiles",
-      "poster": "https://image.tmdb.org/t/p/w500/56K4TnJCRnTkoE1TtA4aqiqvCE6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/d5suZYbhs1HIGXTUCOkd4UGAqSF.jpg",
-      "description": "Une jeune femme, Shari, doit faire face à la mort. Elle est atteinte d’un cancer en phase terminale. Alors qu’elle tente d’échapper à la confrontation avec sa famille, elle se retrouve projetée dans l’espace où elle fait la rencontre de Laïka, la chienne-cosmonaute. Dans un voyage spirituel, Laïka guide Shari, qui comprend peu à peu que le cancer est plus fort qu’elle, mais qu’elle n’est pas encore morte.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1174023",
-      "type": "movie",
-      "name": "Étoiles rouges à l'horizon",
-      "poster": "https://image.tmdb.org/t/p/w500/bIW6A0BfBbKWr79bpi1zTnIJFsC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uYtvHArB0oRDVtdatCRMxg1xEzE.jpg",
-      "description": "Une jeune activiste quitte Berlin pour se réfugier dans son village natal, où elle se retrouve mêlée à une enquête après la découverte d'un corps momifié. Un thriller fantastique qui explore l'histoire de l'Allemagne au XXe siècle.",
       "releaseInfo": "2025"
     }
   ]

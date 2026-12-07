@@ -66,6 +66,22 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tmdb:1391703",
+      "type": "movie",
+      "name": "Bộ Tứ Báo Thủ",
+      "poster": "https://image.tmdb.org/t/p/w500/xfCtJdLp6lZiBZhrr9OCGhFWXyu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1c675BVbmNm1OoshmUWlL3wsgNt.jpg",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1234782",
+      "type": "movie",
+      "name": "Mưa trên cánh bướm",
+      "poster": "https://image.tmdb.org/t/p/w500/m6eXzAXYYcdjmKdRWSL6YZDnlh2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zPk3XdI5KhkqUSQEiKfGR1nMb2D.jpg",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:846586",
       "type": "movie",
       "name": "Viêt and Nam",

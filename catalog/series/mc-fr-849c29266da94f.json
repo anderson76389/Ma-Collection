@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:288672",
+      "type": "series",
+      "name": "Orgueil et Préjugés",
+      "poster": "https://image.tmdb.org/t/p/w500/b9oJEGoWzaDQ0imhJJhwSfQYYHY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "description": "Les premières impressions hâtives laissent place à des sentiments plus profonds entre Elizabeth Bennet et M. Darcy dans cette nouvelle adaptation fidèle du roman classique.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:171802",
       "type": "series",
       "name": "Blade Runner 2099",
@@ -32,7 +41,7 @@
       "type": "series",
       "name": "Nocturne",
       "poster": "https://image.tmdb.org/t/p/w500/gwoPlr2g3moHYZH05DyRZVgUf6m.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/614k6C9doThoMe6GyH0nTnGgLXt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
       "description": "Lorsqu’une victime du célèbre tueur en série Jurek Walter refait surface en vie, l’enquêteur Jonah Lynn entame une course contre la montre pour retrouver sa dernière proie encore portée disparue. Sa protégée Saga Bauer travaille sous couverture pour faire parler le tueur.",
       "releaseInfo": "2026"
     },
@@ -48,7 +57,7 @@
       "id": "tmdb:307176",
       "type": "series",
       "name": "Dustfall",
-      "poster": "https://image.tmdb.org/t/p/w500/a7LdXshL4vuCA3LWB2gNNckBIpO.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/dZNBYsSOoXmXI36Cz9Ram6Qy2AJ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/q7VXA2jZ88Dvp7TPbqNVWwR94ik.jpg",
       "description": "Tout juste de retour dans sa ville de North Gap après avoir passé plusieurs années dans la capitale, l’enquêtrice Tig Pollard est chargée de l’affaire d’Edie, une jeune fille de 18 ans retrouvée nue dans un champ de canne à sucre, sans aucun souvenir de la façon dont elle est arrivée là. Ce qui commence comme une affaire d’agression sexuelle prend une tournure de plus en plus sombre, et la quête de vérité de Tig devient personnelle lorsqu’une personne de son passé refait surface, la forçant à affronter des secrets longtemps enfouis de sa propre adolescence.",
       "releaseInfo": "2026"
@@ -164,15 +173,6 @@
       "name": "The Dark",
       "poster": "https://image.tmdb.org/t/p/w500/mcrx2gcVd5mVVOQrdEWXayFbvVB.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ym3eW2NwcOqa1tBdSmckk8Oy3kG.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:283304",
-      "type": "series",
-      "name": "La Petite Maison dans la prairie",
-      "poster": "https://image.tmdb.org/t/p/w500/y8sgnrz9xXIIAfOcXasjtPTXNw8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fBieUo3SdItUrXZE16YxbpjwXIe.jpg",
-      "description": "La famille Ingalls se construit une nouvelle vie dans l'Ouest américain, où les joies de la nature se mêlent à la lutte pour survivre.",
       "releaseInfo": "2026"
     }
   ]

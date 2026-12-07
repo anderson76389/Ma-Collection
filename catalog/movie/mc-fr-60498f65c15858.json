@@ -1,12 +1,45 @@
 {
   "metas": [
     {
+      "id": "tmdb:1499546",
+      "type": "movie",
+      "name": "Les Cœurs affamés",
+      "poster": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
+      "description": "À Oslo, Thea et Matteo attendent la naissance de leur bébé. Pendant ce temps, à Mumbai, Carlo demande Greta en mariage en public. Sept ans plus tard, à Rome, Matteo joue au tennis lorsque Greta arrive pour un match, vêtue en mariée. Pour lui, c'est le coup de foudre, mais elle vient de se marier. La vie continue et Matteo ne peut pas oublier Greta. Sept ans plus tard, ils se rencontrent à nouveau par hasard. Ils sont tous deux mariés et ont des enfants d'unions précédentes. L'amour les réunit toujours au pire moment. Librement inspiré du recueil de nouvelles \"Legami\" d'Eshkol Nevo.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1708090",
+      "type": "movie",
+      "name": "La notte delle fragole",
+      "poster": "https://image.tmdb.org/t/p/w500/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yVBsmVBD5DKJRX1U5PVXlVL6L35.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1829270",
       "type": "movie",
       "name": "Chiara Ferragni : Face caméra",
       "poster": "https://image.tmdb.org/t/p/w500/5IXa5EEvPgwwbkw3E84ZdkuGUWs.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ynyXGFFQsUjDSIPHzba1g0zGgcM.jpg",
       "description": "L’influenceuse Chiara Ferragni se confie pour la première fois sur le scandale caritatif qui a ébranlé sa carrière et provoqué la fin de son mariage très médiatisé.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1632188",
+      "type": "movie",
+      "name": "Il fuoco che ti porti dentro",
+      "poster": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ArRgIhvBRwHjVNYUh7acGpAaf1z.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1723882",
+      "type": "movie",
+      "name": "Un weekend artificiale",
+      "poster": "https://image.tmdb.org/t/p/w500/x8fbJstLDEYYlJSCDj3v0MD9Lqd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vWKIYfH8IOomWVRNp5gg0D3STdf.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -100,6 +133,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1594043",
+      "type": "movie",
+      "name": "Nessun dolore",
+      "poster": "https://image.tmdb.org/t/p/w500/kPDyWzS020AvrvrTFDAJfhTgUbU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/w3YeU3KFyRgqbL55XIbbhTGnfsd.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1597199",
       "type": "movie",
       "name": "Ritorno a Buenos Aires",
@@ -116,52 +157,11 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1511549",
+      "id": "tmdb:1708043",
       "type": "movie",
-      "name": "Encore Plus Sexy",
-      "poster": "https://image.tmdb.org/t/p/w500/cQYHYSnHf1A853xoNn6Qq6lm2JO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jUpuMPCQiNSYi4QxeCIGFUlPizn.jpg",
-      "description": "Maddalena a tout pour elle : un travail qu'elle adore, un fiancé parfait et un mariage de rêve à venir. Mais au lit, quelque chose manque. Poussée par sa voix intérieure incarnée par la star du porno Valentina Nappi, elle remet sa vie en question. Sa rencontre avec Bruno, un jardinier au passé compliqué, l'amène à comprendre que la seule voie qui vaille la peine d'être suivie est la sienne.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1224440",
-      "type": "movie",
-      "name": "Smart Working",
-      "poster": "https://image.tmdb.org/t/p/w500/qim9z1ZZWoGh5iDGicKgmrnfiXg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oJPOVGHKzC0lBFjIE7Z4uvKuARl.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1511358",
-      "type": "movie",
-      "name": "Innamorarsi e altre pessime idee",
-      "poster": "https://image.tmdb.org/t/p/w500/zZX5pathBOxIb3wo4MuW1gsIM5J.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/AdHGnraPb21ubQL8fgQx78PJPra.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1679085",
-      "type": "movie",
-      "name": "KING MARRACASH",
-      "poster": "https://image.tmdb.org/t/p/w500/fu4qJ18VpxvFjY1abZ13xlVS2id.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/k00UQmxsI0HHTXl4ptwguXq4Ghb.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1549128",
-      "type": "movie",
-      "name": "Stella gemella",
-      "poster": "https://image.tmdb.org/t/p/w500/bplj5wOuhfXrilWV8VCKstVubNG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ojD3wayQzUkzzjAadfuIOzo8Dwo.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1438958",
-      "type": "movie",
-      "name": "Antartica - Quasi una fiaba",
-      "poster": "https://image.tmdb.org/t/p/w500/ntD8j5DhNaQKJ4ogAsAtUfADRP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xNYsQysQg8sQyXQhe4HyCJ4hFF0.jpg",
+      "name": "Election Day",
+      "poster": "https://image.tmdb.org/t/p/w500/lYndI3wlV6QD1HGuEVUihAUkBsi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fLCqYQi6n0gtJHED6pUmGv1pJs4.jpg",
       "releaseInfo": "2026"
     }
   ]

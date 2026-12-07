@@ -45,6 +45,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:335711",
+      "type": "series",
+      "name": "Signe avec moi",
+      "poster": "https://image.tmdb.org/t/p/w500/eVy8sCRE42rc8rQbJSCuEYB8YAn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qTKhXGeu0fEI1Ahb91cMPIPglF9.jpg",
+      "description": "« Signe avec moi » est une invitation ludique à découvrir la Langue des Signes Française (LSF) à travers des modules courts, dynamiques et accessibles dès le plus jeune âge. Son objectif est simple : changer le regard sur la surdité et initier le plaisir d’apprendre ensemble. Chaque module enseigne trois signes du quotidien, mêlant scènes de vie courante et références culturelles populaires.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:331443",
       "type": "series",
       "name": "Quel est l'âge de votre cerveau ?",
@@ -83,7 +92,7 @@
       "id": "tmdb:205002",
       "type": "series",
       "name": "Il était une fois la planète Terre",
-      "poster": "https://image.tmdb.org/t/p/w500/5WwCpb4Rl5WfludKsGA1IocuEk4.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/8AT3cdGkqAyDOf0fDUp4k3CxTtF.jpg",
       "background": "https://image.tmdb.org/t/p/w780/3ZXBYjKCc7OyG1d4BY0Qubzrf62.jpg",
       "description": "Découvrez les créatures et les paysages étranges, étonnants et époustouflants d’un monde perdu et plein de vie ; et découvrez comment la vie a non seulement survécu aux événements cataclysmiques de cette époque préhistorique, mais aussi prospéré.",
       "releaseInfo": "2026"
@@ -152,30 +161,19 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:309136",
+      "type": "series",
+      "name": "海底小纵队趣味汉字",
+      "poster": "https://image.tmdb.org/t/p/w500/hGVO8tgjnIP3FDrtco8juWOFNsu.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:307467",
       "type": "series",
       "name": "Pandore",
       "poster": "https://image.tmdb.org/t/p/w500/fUifPxou4lOetdi882sW9Rmwscy.jpg",
       "background": "https://image.tmdb.org/t/p/w780/rMPJ0zeSBlF5dEk0YKDYrvhidMU.jpg",
       "description": "Dans l'Antiquité, les Grecs savaient que la boîte de Pandore représentait un immense danger pour l'humanité alors ils l'ont cachée aux confins du monde connu. Mais aujourd'hui la boîte a été retrouvée en Andalousie, et les dieux ont décidé de mettre douze mortels à l’épreuve ! Douze hommes et femmes, choisis pour leur force, leur ténacité et leur culture, vont devoir affronter des défis inspirés des légendes grecques les plus célèbres pour remporter une offrande d'une valeur de 100 000 euros. Chaque jeu va mettre à l'épreuve leurs capacités physiques, psychologiques et intellectuelles.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:307867",
-      "type": "series",
-      "name": "Donovan Magicien : Bluffe les stars",
-      "poster": "https://image.tmdb.org/t/p/w500/jcKp4KbZ8WgOH02OvJkZxApihp0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/boL0Ce4WzIbiuMr4XCxzC3v2YSQ.jpg",
-      "description": "Donovan, jeune prodige de la magie, s’est rapidement imposé comme l’un des illusionnistes les plus talentueux de sa génération. Sa notoriété grandissante en Belgique l’a propulsé sur la scène internationale, lui permettant de côtoyer et d’éblouir les plus grandes célébrités.\n\nDans son émission « Donovan magicien bluffe les stars », l’illusionniste de 22 ans repousse les limites de son art en surprenant des personnalités de renom. Ce show exceptionnel, divisé en plusieurs épisodes, nous emmène entre Bruxelles et Paris, où Donovan déploie tout son talent pour émerveiller artistes et sportifs.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:305235",
-      "type": "series",
-      "name": "Made in France : Ils inventent l’industrie de demain",
-      "poster": "https://image.tmdb.org/t/p/w500/nwKTabKMfOPJ2zMdz8Lo8PhZklz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8AtUFNsaB5BxaGU7UOwi96fW9Uh.jpg",
-      "description": "Ills ont entre 20 et 24 ans et sont alternants dans l’industrie française. Ils s'apprêtent à relever un défi inédit : participer au prix du meilleur apprenti de l'industrie française. Pour cette épreuve unique en son genre, les candidats vont devoir concevoir et construire une pièce, une machine ou un objet innovant, fabriqué en France et qui répond aux défis écologiques de notre époque qu’ils présenteront à un jury d’exception.\n\nDeux mentors les accompagnent : Julia Cattin, PDG de FIMM, spécialiste des solutions de manutention ergonomiques, et Guillaume Gibault, fondateur du Slip Français.",
       "releaseInfo": "2025"
     }
   ]

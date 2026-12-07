@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1452168",
+      "type": "movie",
+      "name": "Behemoth!",
+      "poster": "https://image.tmdb.org/t/p/w500/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "description": "Violoncelliste de talent, Alex Serian rentre chez lui à Los Angeles après vingt ans de tournée. La musique, fil conducteur et passion dévorante de son existence, entraîne alors Alex dans une aventure qui le transformera à jamais.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1716604",
       "type": "movie",
       "name": "Cool Attitude: Magic Noël",
@@ -167,15 +176,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/6wHOJ6pAkj0RWCZx8U4dqsrlQpa.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mA03GgESjKMCUAiCywyx6I7kSZx.jpg",
       "description": "« Paul McCartney déploie ses ailes » dresse le portrait intime du parcours de Paul McCartney après les Beatles, au moment où il fonde Wings avec son épouse, Linda. Sous la direction du réalisateur oscarisé Morgan Neville, le film explore la renaissance artistique de McCartney à travers des images d'archives rares, révélant ses défis et ses réussites dans sa quête d'une nouvelle identité musicale.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1445363",
-      "type": "movie",
-      "name": "EPiC: Elvis Presley in Concert",
-      "poster": "https://image.tmdb.org/t/p/w500/2K2NH5dforjT9kLcUC0eeBpdZkC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ttOBvac1oW0OCCfFzZlXh3NeKyl.jpg",
-      "description": "Des images, longtemps égarées, de la résidence légendaire d'Elvis Presley à Las Vegas dans les années 1970, associées à des images rares en 16mm d'Elvis en tournée et en 8mm provenant des archives de Graceland, ainsi qu'à des enregistrements d'Elvis racontant « sa version de l'histoire », redécouverts lors des recherches menées par Baz Luhrmann pour son film « Elvis », commercialisé en 2022.",
       "releaseInfo": "2026"
     }
   ]

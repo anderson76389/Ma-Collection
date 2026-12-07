@@ -10,6 +10,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1528830",
+      "type": "movie",
+      "name": "Extra Geography",
+      "poster": "https://image.tmdb.org/t/p/w500/yhHRpLhtaFXGYMsE5LuaRvZYs77.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ptLT3O7XmXOLplR8T0e9ykGcw8l.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1458857",
       "type": "movie",
       "name": "À vie",
@@ -74,7 +82,7 @@
       "id": "tmdb:1468683",
       "type": "movie",
       "name": "Heartstopper Forever",
-      "poster": "https://image.tmdb.org/t/p/w500/msN87xAXVdHjIcL2aijzY08rOqO.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/r4lVJVO1BeBb11cBcXBdbHc9e9k.jpg",
       "background": "https://image.tmdb.org/t/p/w780/wG6yUcgv4xaj64KX7SSPEwBGXW0.jpg",
       "description": "C'est la rentrée pour la bande de Truham-Higgs. Alors que la relation entre Nick et Charlie évolue, l'heure est venue de penser à ce qui les attend après le lycée.",
       "releaseInfo": "2026"
@@ -166,15 +174,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/6UdKNWOlZFTiGxOyaOoNZcqMj7t.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ztDdhv8O92O2pSyoTbdwLwsNYz0.jpg",
       "description": "Dans l'Athènes contemporaine, deux jeunes femmes issues de cultures opposées se lancent dans une liaison brève mais passionnée qui met en danger la vie de l'une, tout en propulsant l'autre vers une célébrité instantanée sur Internet.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1367642",
-      "type": "movie",
-      "name": "Reminders of Him",
-      "poster": "https://image.tmdb.org/t/p/w500/yd8o6IMVCh03BmOXsQUssfskgP1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1aZRLKVhDFQJvlCi9SPa1yGF9OJ.jpg",
-      "description": "Après une sortie parfaite avec son petit ami, Kenna commet une erreur irréparable qui la conduit en prison pour sept ans. Espérant reconstruire sa vie après sa libération, elle tente de retrouver sa fille, mais ses grands-parents, qui en ont la garde, refusent de la laisser la voir. Elle trouve bientôt une compassion inattendue auprès du propriétaire d'un bar local, et leur romance secrète donne à Kenna l'espoir d'une seconde chance.",
       "releaseInfo": "2026"
     }
   ]

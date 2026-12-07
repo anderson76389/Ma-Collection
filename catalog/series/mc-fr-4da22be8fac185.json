@@ -27,22 +27,6 @@
       "releaseInfo": "1982"
     },
     {
-      "id": "tmdb:14976",
-      "type": "series",
-      "name": "Independent Lens",
-      "poster": "https://image.tmdb.org/t/p/w500/3yIu0tVO1ybCUU1ySwbW8DVyxLL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qbqXeZ8M7ZjZn0OMdlfopOLTBhV.jpg",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "tmdb:15069",
-      "type": "series",
-      "name": "American Masters",
-      "poster": "https://image.tmdb.org/t/p/w500/orhckEZ9DR4uqsMwHDwKFtQ2jNw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jZGxKCxDbepPaARnSu74Df9UE5Y.jpg",
-      "releaseInfo": "1986"
-    },
-    {
       "id": "tmdb:10478",
       "type": "series",
       "name": "Washington Week with The Atlantic",
@@ -51,12 +35,12 @@
       "releaseInfo": "1967"
     },
     {
-      "id": "tmdb:4591",
+      "id": "tmdb:93645",
       "type": "series",
-      "name": "America's Test Kitchen From Cook's Illustrated",
-      "poster": "https://image.tmdb.org/t/p/w500/g7SsdjJ2RJUu9WpRcg7iNedCqVh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dXSZzDVE6bQ6Y8fwDRijYYaOrob.jpg",
-      "releaseInfo": "2001"
+      "name": "Christopher Kimball's Milk Street Television",
+      "poster": "https://image.tmdb.org/t/p/w500/qfMSLBEk1YGWXLbI3kky8DoJCLB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/um9TdBKpzZ2Ficcev22ZUuRKfrq.jpg",
+      "releaseInfo": "2017"
     },
     {
       "id": "tmdb:18940",
@@ -65,14 +49,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/vSe1ojqtDBiEvnUiU1c5GFxVuia.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mBV27trF7gkA9RBFwVwnFAepCN6.jpg",
       "releaseInfo": "2008"
-    },
-    {
-      "id": "tmdb:93645",
-      "type": "series",
-      "name": "Christopher Kimball's Milk Street Television",
-      "poster": "https://image.tmdb.org/t/p/w500/qfMSLBEk1YGWXLbI3kky8DoJCLB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/um9TdBKpzZ2Ficcev22ZUuRKfrq.jpg",
-      "releaseInfo": "2017"
     },
     {
       "id": "tmdb:5467",
@@ -102,6 +78,12 @@
       "poster": "https://image.tmdb.org/t/p/w500/5MLIYz1kd02UNmNWMuGp7sbCUNE.jpg",
       "background": "https://image.tmdb.org/t/p/w780/2xfAMeDssPfSUW1aXT54LHbyVU3.jpg",
       "releaseInfo": "2008"
+    },
+    {
+      "id": "tmdb:344848",
+      "type": "series",
+      "name": "Papa Ray’s Vintage Vinyl Roadshow",
+      "releaseInfo": "2025"
     }
   ]
 }

@@ -31,18 +31,9 @@
       "type": "series",
       "name": "Moi quand je me réincarne en épée",
       "poster": "https://image.tmdb.org/t/p/w500/Avn1pnxeDznpJStZFq4jOxPM4Ek.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fo5qwDAVqY7j2jmL350WKjk6kmi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg",
       "description": "Bien qu’elle soit une jeune fille-chat fougueuse, Fran, orpheline, mène une vie de labeur depuis qu’elle a été réduite en esclavage. Pensant que ses derniers jours sont arrivés à la suite d’une attaque d’un monstre, son chemin croise alors celui d’une mystérieuse épée qui lui permet d’abattre son adversaire. Il s’avère que celle-ci était auparavant un jeune homme qui, à la suite d’un tragique accident de voiture, s’est réincarné dans un nouveau monde. Liés désormais par un pacte, nos deux héros sont fin prêts à se frayer un chemin vers la liberté et à vivre une vie d’aventure !",
       "releaseInfo": "2022"
-    },
-    {
-      "id": "tmdb:336654",
-      "type": "series",
-      "name": "My Girlfriend's Friend",
-      "poster": "https://image.tmdb.org/t/p/w500/saOqlHkybF06dYdFycUTROZI75o.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
-      "description": "Un jeune homme vit sa première relation amoureuse, mais son bonheur est perturbé par l'amie de sa petite amie. Cette dernière tente de le séduire de manière insistante par des approches provocantes. Il se retrouve tiraillé entre sa loyauté et un désir interdit.",
-      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:335790",
@@ -54,22 +45,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:334779",
+      "id": "tmdb:283938",
       "type": "series",
-      "name": "Now That I Can Control Reality With A Mouse Cursor, I’m Gonna Click Away On The Girls!",
-      "poster": "https://image.tmdb.org/t/p/w500/2jq1jDGlv0k7icIfDrt17uZerEx.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uvSNKam9amQ20clsZZf55ziGC5J.jpg",
-      "description": "Otaku solitaire et introverti, Takumi n’a d’yeux que pour Mone, son amie d’enfance qui le traite pourtant avec mépris. Mais un jour, pendant un cours d’informatique, il découvre avec stupeur que son curseur est capable de sortir de l’écran et d’altérer la réalité en se pliant à ses désirs. Voyant dans ce mystérieux pouvoir l’occasion rêvée de prendre sa revanche sur Mone, Takumi s’amuse à provoquer la jeune fille en jouant avec cet outil pas comme les autres…",
+      "name": "Even the Student Council Has Its Holes !",
+      "poster": "https://image.tmdb.org/t/p/w500/n7C1Y1GnZ23IKVblNwiYVrymA4N.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
+      "description": "Bienvenue à l’Académie Fujinari, un prestigieux établissement privé situé aux abords de la capitale ! Excellant en littérature, Ume Mizunoe peine pourtant à obtenir la moyenne dans les matières scientifiques. Alors que ses notes menacent de le faire redoubler, il rejoint le conseil des élèves, dans l’espoir d’améliorer son dossier scolaire. Cependant, l’adolescent déchante rapidement lorsqu’il prend conscience que l’institution rassemble des membres aux personnalités pour le moins excentriques. Entre une présidente aussi charismatique que maladroite, une trésorière intimidante mais attentionnée, et des camarades hauts en couleur, Ume s’apprête à vivre une année bien plus mouvementée que prévu.",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:280042",
-      "type": "series",
-      "name": "A Wild Last Boss Appeared!",
-      "poster": "https://image.tmdb.org/t/p/w500/uLkimDmIWb4VdgFUuiMlS8wGi5S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gNYmU3RUlCb6dVqkiPCT7vglMfg.jpg",
-      "description": "Une joueuse de MMO se réveille sous les traits du tyran aux ailes noires, Lufas Maphaahl, échappant ainsi à son destin scellé, pour découvrir que tout cela est bien réel. Sa défaite il y a 200 ans a libéré des monstres mortels, et la légende est terrifiante. Piégé dans le corps du conquérant le plus redouté de l'histoire, il doit désormais survivre dans un monde qui veut sa mort... et découvrir pourquoi il est là.",
-      "releaseInfo": "2025"
     },
     {
       "id": "tmdb:230050",
@@ -81,12 +63,30 @@
       "releaseInfo": "2023"
     },
     {
+      "id": "tmdb:280042",
+      "type": "series",
+      "name": "A Wild Last Boss Appeared!",
+      "poster": "https://image.tmdb.org/t/p/w500/uLkimDmIWb4VdgFUuiMlS8wGi5S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gNYmU3RUlCb6dVqkiPCT7vglMfg.jpg",
+      "description": "Une joueuse de MMO se réveille sous les traits du tyran aux ailes noires, Lufas Maphaahl, échappant ainsi à son destin scellé, pour découvrir que tout cela est bien réel. Sa défaite il y a 200 ans a libéré des monstres mortels, et la légende est terrifiante. Piégé dans le corps du conquérant le plus redouté de l'histoire, il doit désormais survivre dans un monde qui veut sa mort... et découvrir pourquoi il est là.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:286361",
       "type": "series",
       "name": "Magical Sisters Lulu & Lilly",
       "poster": "https://image.tmdb.org/t/p/w500/1lziKy50ykj6T5blCMnrQweB7HW.jpg",
       "background": "https://image.tmdb.org/t/p/w780/8z6AOYD2nofxafAZDhuzkQQFdnC.jpg",
       "description": "Deux sœurs devenues distantes obtiennent des pouvoirs magiques temporaires et deviennent des idols secrètes, sans savoir que l’autre vit la même vie.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:334779",
+      "type": "series",
+      "name": "Now That I Can Control Reality With A Mouse Cursor, I’m Gonna Click Away On The Girls!",
+      "poster": "https://image.tmdb.org/t/p/w500/2jq1jDGlv0k7icIfDrt17uZerEx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uvSNKam9amQ20clsZZf55ziGC5J.jpg",
+      "description": "Otaku solitaire et introverti, Takumi n’a d’yeux que pour Mone, son amie d’enfance qui le traite pourtant avec mépris. Mais un jour, pendant un cours d’informatique, il découvre avec stupeur que son curseur est capable de sortir de l’écran et d’altérer la réalité en se pliant à ses désirs. Voyant dans ce mystérieux pouvoir l’occasion rêvée de prendre sa revanche sur Mone, Takumi s’amuse à provoquer la jeune fille en jouant avec cet outil pas comme les autres…",
       "releaseInfo": "2026"
     },
     {
@@ -108,12 +108,21 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:283692",
+      "id": "tmdb:305313",
       "type": "series",
-      "name": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "poster": "https://image.tmdb.org/t/p/w500/l2bXeBO6f2ZXgKh0ipYKyeMT98v.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/k5G4ALskmO8GcSOO3fN8fePa9Ny.jpg",
-      "description": "Takahiro Satô est arraché à son quotidien lorsqu’il se réincarne dans l'univers de son jeu vidéo préféré : un monde galactique où se jouent des batailles spatiales, peuplé de colonies interstellaires mais aussi jonché de dangers. Très vite, il devient « Hiro », un mercenaire équipé d'un vaisseau spatial ultrasophistiqué et accompagné de deux beautés !",
+      "name": "Romelia War Chronicle",
+      "poster": "https://image.tmdb.org/t/p/w500/2wqyITVWs1wZMih2VraylRjqzCo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6LeBjYSPULKwSv5R6sX6Iovwoad.jpg",
+      "description": "Sa victoire sur le Roi-Démon aurait dû être le triomphe de Romélia. Au lieu de cela, son fiancé, le prince Henri, rompt leurs fiançailles et la renvoie dans une province en ruines. Mais Romélia ne se laisse pas abattre. Elle jure de lever une armée, de reconstruire le royaume et ce, malgré des conflits qui continuent. Son histoire ne fait que commencer…",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:336654",
+      "type": "series",
+      "name": "My Girlfriend's Friend",
+      "poster": "https://image.tmdb.org/t/p/w500/saOqlHkybF06dYdFycUTROZI75o.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
+      "description": "Un jeune homme vit sa première relation amoureuse, mais son bonheur est perturbé par l'amie de sa petite amie. Cette dernière tente de le séduire de manière insistante par des approches provocantes. Il se retrouve tiraillé entre sa loyauté et un désir interdit.",
       "releaseInfo": "2026"
     },
     {
@@ -126,39 +135,12 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:305313",
+      "id": "tmdb:302020",
       "type": "series",
-      "name": "Romelia War Chronicle",
-      "poster": "https://image.tmdb.org/t/p/w500/2wqyITVWs1wZMih2VraylRjqzCo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6LeBjYSPULKwSv5R6sX6Iovwoad.jpg",
-      "description": "Sa victoire sur le Roi-Démon aurait dû être le triomphe de Romélia. Au lieu de cela, son fiancé, le prince Henri, rompt leurs fiançailles et la renvoie dans une province en ruines. Mais Romélia ne se laisse pas abattre. Elle jure de lever une armée, de reconstruire le royaume et ce, malgré des conflits qui continuent. Son histoire ne fait que commencer…",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:285899",
-      "type": "series",
-      "name": "A Tale of the Secret Saint",
-      "poster": "https://image.tmdb.org/t/p/w500/4WfTtcDLBycYQzryGYwZRpyxBvZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wpNi39uaat5A1VhaVpdcQlKuMB5.jpg",
-      "description": "Fia a toujours rêvé de devenir une grande chevalière, même si elle ne manie pas très bien l'épée. Mais tandis qu'elle est à l'article de la mort, un combat réveille en elle des souvenirs de sa vie antérieure : celle de la sainte légendaire qui avait vaincu le roi des démons. Ses pouvoirs lui reviennent, mais ses anciens ennemis refont également surface.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:316551",
-      "type": "series",
-      "name": "Battle Spirits [Re] ZEKKAI NO KU",
-      "poster": "https://image.tmdb.org/t/p/w500/1lATIjNfnDshZQAElqRJeViqsi3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9V4zVVKqy7g2n6Vxts2DmXxuPiU.jpg",
-      "description": "Keio 3, Hinomoto, Eito. Alors que l'ère Bakumatsu plonge le Japon dans la tourmente, le jeune Kû Bashin rêve de devenir plus fort grâce aux « Battle Spirits ». Son monde bascule lorsqu’il rencontre Ajara Zetsu, un redoutable samouraï errant pourchassé par les forces opposées au shogunat. Ils se retrouvent entraînés dans le périple qui va changer l'histoire.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:329096",
-      "type": "series",
-      "name": "From far away",
-      "poster": "https://image.tmdb.org/t/p/w500/rHI61poyqC6GF0HRurV6Hq12K81.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/inwM4LXqXYYauU1eJkfJ6uDkV11.jpg",
-      "description": "Noriko est une lycéenne comme les autres, jusqu’à ce qu’une explosion l’entraîne dans un monde de magie où personne ne parle sa langue. Complètement perdue, Noriko est secourue par Izark, un épéiste mis au ban de la société, déterminé à tuer « l’Éveil » : un personnage prophétisé qui contrôlerait le Démon du Ciel. Alors qu’Izark et Noriko se rapprochent, il se rend compte qu’elle pourrait bien être celle qu’il traque.",
+      "name": "Tetsuryō! Meet With Railroad Girls",
+      "poster": "https://image.tmdb.org/t/p/w500/vHXCic8xST3Htbb7O98RKQR1pSv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3jnuPu5CMCDWX7h9JM7SAuF2Ick.jpg",
+      "description": "Misaki, jeune étudiante en quête de repères, traverse des journées incertaines sans savoir ce que l’avenir lui réserve. Mais son quotidien bascule lorsqu’elle découvre le club universitaire de voyages ferroviaires, le club « Tetsuryo » ! Aux côtés de nouvelles camarades, elle s’embarque dans des expéditions à travers le Japon, portée par la magie des rails et l’envie de trouver ce qui la fait vraiment vibrer au fond d’elle. Chaque trajet devient l’occasion d’explorer de nouveaux horizons, de tisser des liens et de transformer l’ordinaire en souvenirs inoubliables…",
       "releaseInfo": "2026"
     },
     {
@@ -171,12 +153,30 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:302020",
+      "id": "tmdb:285899",
       "type": "series",
-      "name": "Tetsuryō! Meet With Railroad Girls",
-      "poster": "https://image.tmdb.org/t/p/w500/vHXCic8xST3Htbb7O98RKQR1pSv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3jnuPu5CMCDWX7h9JM7SAuF2Ick.jpg",
-      "description": "Misaki, jeune étudiante en quête de repères, traverse des journées incertaines sans savoir ce que l’avenir lui réserve. Mais son quotidien bascule lorsqu’elle découvre le club universitaire de voyages ferroviaires, le club « Tetsuryo » ! Aux côtés de nouvelles camarades, elle s’embarque dans des expéditions à travers le Japon, portée par la magie des rails et l’envie de trouver ce qui la fait vraiment vibrer au fond d’elle. Chaque trajet devient l’occasion d’explorer de nouveaux horizons, de tisser des liens et de transformer l’ordinaire en souvenirs inoubliables…",
+      "name": "A Tale of the Secret Saint",
+      "poster": "https://image.tmdb.org/t/p/w500/4WfTtcDLBycYQzryGYwZRpyxBvZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wpNi39uaat5A1VhaVpdcQlKuMB5.jpg",
+      "description": "Fia a toujours rêvé de devenir une grande chevalière, même si elle ne manie pas très bien l'épée. Mais tandis qu'elle est à l'article de la mort, un combat réveille en elle des souvenirs de sa vie antérieure : celle de la sainte légendaire qui avait vaincu le roi des démons. Ses pouvoirs lui reviennent, mais ses anciens ennemis refont également surface.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:335788",
+      "type": "series",
+      "name": "Welsh and Shedar",
+      "poster": "https://image.tmdb.org/t/p/w500/dmOW3kfhfm4BOqINfsifY6QL64o.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8iJ4IPl8BPVOL7C6lFKq2zeLdDs.jpg",
+      "description": "Zabelle Sheran Sharm, reine de Bonta et gardienne du Dofus Ébène, rêve d'unifier les nations du Monde des Douze. Mais son règne tyrannique et sa soif de pouvoir plongent les terres dans la misère. Une prophétie, énoncée par son fils Shedar, annonce sa chute, prédisant qu'un garçon aux yeux bleu azur mettra fin à son pouvoir.\n\nCe garçon, c'est Welsh, un jeune cuisinier de Brassica. Sa vie bascule le jour où un dragon noir, Asalar, attaque son village. Pour sauver son monde, Welsh n'a plus le choix, il doit trouver le Dofus Ivoire, seul artefact capable de vaincre Zabelle.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:329096",
+      "type": "series",
+      "name": "From far away",
+      "poster": "https://image.tmdb.org/t/p/w500/rHI61poyqC6GF0HRurV6Hq12K81.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/inwM4LXqXYYauU1eJkfJ6uDkV11.jpg",
+      "description": "Noriko est une lycéenne comme les autres, jusqu’à ce qu’une explosion l’entraîne dans un monde de magie où personne ne parle sa langue. Complètement perdue, Noriko est secourue par Izark, un épéiste mis au ban de la société, déterminé à tuer « l’Éveil » : un personnage prophétisé qui contrôlerait le Démon du Ciel. Alors qu’Izark et Noriko se rapprochent, il se rend compte qu’elle pourrait bien être celle qu’il traque.",
       "releaseInfo": "2026"
     }
   ]

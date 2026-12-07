@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1601243",
+      "type": "movie",
+      "name": "Oscar Shaw",
+      "poster": "https://image.tmdb.org/t/p/w500/tsE3nySukwrfUjouz8vzvKTcXNC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/diKBJ2kJHHfm4nmHTHhprBgfHIF.jpg",
+      "description": "Après avoir pris sa retraite de la police, un détective implacable hanté par la perte tragique de son ami le plus proche se lance dans une périlleuse quête de vengeance, cherchant la rédemption et luttant pour rendre justice aux rues qu'il avait autrefois juré de protéger.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1293162",
       "type": "movie",
       "name": "Thieves Highway",

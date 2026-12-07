@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:2370",
+      "type": "series",
+      "name": "Hell's Kitchen",
+      "poster": "https://image.tmdb.org/t/p/w500/shOVFku8daIGRpgjTdMZBxUAvsV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kitfuCa2TqX6oY5HvdFRjMMaLwc.jpg",
+      "description": "Hell's Kitchen (en français la cuisine de l'enfer ou cuisine infernale) est une compétition américaine  de cuisine télévisée réelle basée sur la série britannique du même nom diffusée sur Fox. Elle est présentée par Gordon Ramsay. Deux équipes de chefs concourent pour un poste de chef dans un restaurant…",
+      "releaseInfo": "2005"
+    },
+    {
       "id": "tmdb:62481",
       "type": "series",
       "name": "Tous contre Bobby Flay",
@@ -42,14 +51,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/xhTPDV60pshcTXjcanIsReFl0eW.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7CsYXQGSvFcz26M9A2ingLHk2Oa.jpg",
       "releaseInfo": "2022"
-    },
-    {
-      "id": "tmdb:305340",
-      "type": "series",
-      "name": "Holiday Bakeshop",
-      "poster": "https://image.tmdb.org/t/p/w500/pkgwPY5ZBDt71LLqAZh4PeV4fbH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bhhNfvutDbw8xIJfLioOy5Zvhus.jpg",
-      "releaseInfo": "2025"
     }
   ]
 }

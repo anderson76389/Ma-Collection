@@ -19,24 +19,6 @@
       "releaseInfo": "2020"
     },
     {
-      "id": "tmdb:252500",
-      "type": "series",
-      "name": "Le Cercle",
-      "poster": "https://image.tmdb.org/t/p/w500/lPz9qDxB4j6GcCFaXK94lyc3JNP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5hMNHnDysQtvdhZE6GGV3MIaNhV.jpg",
-      "description": "Tant qu'il y aura du cinéma, LE CERCLE sera là. C'est la seule émission télévisée de débats critiques 100% consacrée au cinéma. Chaque semaine, elle offre des joutes enflammées, joyeuses et sans condescendance, sur les films à l'affiche ; et invite avec \"Le questionnaire du CERCLE\" les réalisatrices et réalisateurs à venir partager leur passion cinéphile.",
-      "releaseInfo": "2005"
-    },
-    {
-      "id": "tmdb:197800",
-      "type": "series",
-      "name": "Hot Ones",
-      "poster": "https://image.tmdb.org/t/p/w500/hCcYnJCCScDHr6FfjVbvUOb3Su6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7BgHad7Ni0jnFJ3k931HDDl4ijr.jpg",
-      "description": "Kyan Khojandi prend les commandes de l’adaptation française de HOT ONES ! Il reçoit dans chaque épisode une personnalité pour un face-à-face inédit sur sa carrière, son parcours et ses engagements. Le principe est simple. Arriver au bout de l’interview l’est beaucoup moins… Dix grandes questions. Dix nuggets de poulet. Dix sauces allant de 1 700 à plus de 1 million sur l’échelle de Scoville (échelle de mesure du piment. Oui, oui ça existe.). A chaque question, sa sauce ! Plus l’interview progresse, plus l’intensité du piment augmente, agissant comme un désinhibant de plus en plus fort sur les personnalités interviewées.",
-      "releaseInfo": "2022"
-    },
-    {
       "id": "tmdb:235904",
       "type": "series",
       "name": "Spinners",
@@ -46,13 +28,13 @@
       "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:64981",
+      "id": "tmdb:270963",
       "type": "series",
-      "name": "J'irai dormir chez vous",
-      "poster": "https://image.tmdb.org/t/p/w500/eVLXGinI1TYsfCy0bk8r65E7EVz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/t4L3Vr9efpTD66Lcsuca8I6Iexr.jpg",
-      "description": "J'irai dormir chez vous… est une série de documentaires de découverte française diffusée sur les chaînes Voyage, Canal+, puis France 5 depuis 2004 et animée par Antoine de Maximy. Celui-ci part seul dans un lieu ou il devra s'inviter pour manger et dormir chez l'habitant.",
-      "releaseInfo": "2005"
+      "name": "Loups garous",
+      "poster": "https://image.tmdb.org/t/p/w500/1YbGpoXRL7xcdz8GWQ2V6cr3QUa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/70loME9Irj16JudlK1Jo5Izhp90.jpg",
+      "description": "\"Les Loups-Garous de Thiercelieux\", le jeu de société français le plus vendu au monde, est réinventé comme jamais auparavant : CANAL+ transforme ce jeu culte en une expérience sociale grandeur nature. Treize joueurs, spécialistes en stratégie et en dissimulation, s’affrontent en temps réel pour une partie de Loups Garous grandeur nature.",
+      "releaseInfo": "2024"
     },
     {
       "id": "tmdb:300589",

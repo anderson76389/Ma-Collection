@@ -10,6 +10,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1506401",
+      "type": "movie",
+      "name": "Le Petit",
+      "poster": "https://image.tmdb.org/t/p/w500/8Gcdl3XhM1CvEafZ9NBLdYaUk7t.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kkierrbus8z4QpsexmSg8QSKqak.jpg",
+      "description": "L'histoire de Mariaje et Nicasio, la mère et le grand-père de l'un des enfants décédés dans une explosion de gaz en octobre 1980, dans une ville du Pays basque. La tragédie a secoué la communauté locale ainsi que toute la nation espagnole, marquant la vie des habitants à jamais. Au fil d'un périple émotionnel imprévisible, Mariaje et Nicasio découvrent peu à peu, chacun à sa manière, comment surmonter cette perte.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1314786",
       "type": "movie",
       "name": "Agent Zeta",
@@ -163,15 +172,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/jCZFj8b6y8QoeWzAsRVE4ldEiNn.jpg",
       "background": "https://image.tmdb.org/t/p/w780/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
       "description": "Deux agents mexicains doivent survivre aux dernières heures de leur service après avoir froissé un chef de cartel dans ce drame policier inspiré de faits réels.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1536433",
-      "type": "movie",
-      "name": "Chicas tristes",
-      "poster": "https://image.tmdb.org/t/p/w500/tBmuURPrzxck9wAe6sRbuGe7kPn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/57cJShfnln2CkL4tBNpYGtxFDn4.jpg",
-      "description": "La Maestra et Paula, deux amies inséparables, sont les meilleures nageuses de leur équipe. Jusqu’à ce qu’un évènement traumatique, survenu au cours d’une soirée, les oblige à choisir entre garder le silence et prendre la parole, quitte à mettre leur amitié à rude épreuve…",
       "releaseInfo": "2026"
     }
   ]

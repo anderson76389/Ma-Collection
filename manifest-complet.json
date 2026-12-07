@@ -1353,11 +1353,6 @@
     },
     {
       "type": "series",
-      "id": "mc-fr-52d58d3c41c236",
-      "name": "Chaînes · Showtime · Séries récentes"
-    },
-    {
-      "type": "series",
       "id": "mc-fr-a9b12384b9ba3e",
       "name": "Chaînes · Sky Atlantic · Séries récentes"
     },
@@ -1500,11 +1495,6 @@
       "type": "series",
       "id": "mc-fr-20af9dcbf75e09",
       "name": "Plateformes · Crunchyroll · Nouvelles séries"
-    },
-    {
-      "type": "movie",
-      "id": "mc-fr-ce7d6ce9554912",
-      "name": "Plateformes · Curiosity Stream · Nouveaux films"
     },
     {
       "type": "series",
@@ -1873,11 +1863,6 @@
     },
     {
       "type": "series",
-      "id": "mc-fr-50bcccede9fa9d",
-      "name": "Diffusion TV · Cartoon Network · Épisodes diffusés cette semaine"
-    },
-    {
-      "type": "series",
       "id": "mc-fr-33a578c56426e3",
       "name": "Diffusion TV · CBC · Épisodes diffusés cette semaine"
     },
@@ -1923,6 +1908,11 @@
     },
     {
       "type": "series",
+      "id": "mc-fr-8bbba4bee29ccf",
+      "name": "Diffusion TV · Disney XD · Épisodes diffusés cette semaine"
+    },
+    {
+      "type": "series",
       "id": "mc-fr-ab4c2d8d6f863d",
       "name": "Diffusion TV · E! · Épisodes diffusés cette semaine"
     },
@@ -1943,8 +1933,8 @@
     },
     {
       "type": "series",
-      "id": "mc-fr-4e02dc93ca61fd",
-      "name": "Diffusion TV · FX · Épisodes diffusés cette semaine"
+      "id": "mc-fr-1b75cadf309516",
+      "name": "Diffusion TV · Freeform · Épisodes diffusés cette semaine"
     },
     {
       "type": "series",
@@ -2000,11 +1990,6 @@
       "type": "series",
       "id": "mc-fr-5274125dca6d70",
       "name": "Diffusion TV · NBC · Épisodes diffusés cette semaine"
-    },
-    {
-      "type": "series",
-      "id": "mc-fr-2b622575d26ca1",
-      "name": "Diffusion TV · Nickelodeon · Épisodes diffusés cette semaine"
     },
     {
       "type": "series",
@@ -2364,6 +2349,11 @@
     {
       "type": "movie",
       "id": "mc-newseen-mc-fr-a85c2602bad5a6",
+      "name": "FR · Paramount+ · Nouveaux repérés dans l’échantillon"
+    },
+    {
+      "type": "series",
+      "id": "mc-newseen-mc-fr-299f9fc7f194f2",
       "name": "FR · Paramount+ · Nouveaux repérés dans l’échantillon"
     },
     {

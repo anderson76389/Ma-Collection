@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:340728",
+      "type": "series",
+      "name": "MEGASTORM",
+      "poster": "https://image.tmdb.org/t/p/w500/yp9acWngjqc90mevHPG97kb5T1o.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uzPfZrkwHvJ8g7Jxhxwg4hiKkql.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:334888",
       "type": "series",
       "name": "Afrique, terres de vie",
@@ -160,15 +168,6 @@
       "name": "Shark Quest: Hunt For The Apex Predator",
       "poster": "https://image.tmdb.org/t/p/w500/fzNrKNhNImWLU35iP1FS4TB2ls6.jpg",
       "background": "https://image.tmdb.org/t/p/w780/qecZMyJw51zHP5vMmEvOmJx7FoU.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:294678",
-      "type": "series",
-      "name": "Requins : L'instinct du prédateur",
-      "poster": "https://image.tmdb.org/t/p/w500/w3Kxj4i7FQ2tUcTdIJzolE3cqE6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vfqQ3KGcxfcVZBiQBAXYplAYoyw.jpg",
-      "description": "Cette série en six épisodes explore le comportement des requins du point de vue unique de ces grands prédateurs. Un groupe de scientifiques réalise une enquête médico-légale approfondie au centre de recherches innovant Shark HQ, analyse les principales théories et dissèque chaque incident afin de déterminer ce qui pousse les requins à attaquer.",
       "releaseInfo": "2025"
     }
   ]

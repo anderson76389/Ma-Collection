@@ -1,12 +1,48 @@
 {
   "metas": [
     {
+      "id": "tmdb:288672",
+      "type": "series",
+      "name": "Orgueil et Préjugés",
+      "poster": "https://image.tmdb.org/t/p/w500/b9oJEGoWzaDQ0imhJJhwSfQYYHY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "description": "Les premières impressions hâtives laissent place à des sentiments plus profonds entre Elizabeth Bennet et M. Darcy dans cette nouvelle adaptation fidèle du roman classique.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:343798",
+      "type": "series",
+      "name": "39-45 : Derrière les lignes ennemies",
+      "poster": "https://image.tmdb.org/t/p/w500/rjRI450mKrIaRrIJzv41591qrzP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg",
+      "description": "Ce documentaire retrace les missions audacieuses de la 101e division aéroportée en Europe occupée par les nazis, du Jour J au Jour de la Victoire en Europe, à l'aide d'images d'archives colorisées et inédites.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:294607",
+      "type": "series",
+      "name": "Trinity",
+      "poster": "https://image.tmdb.org/t/p/w500/zP5PIW6Ko6VzJQGDhWKIK4Oaxyt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+      "description": "Une officière de marine héroïque entame une relation avec le charismatique ministre de la Défense, avant de découvrir qu'il pourrait être au cœur d’une dangereuse conspiration.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:171802",
       "type": "series",
       "name": "Blade Runner 2099",
       "poster": "https://image.tmdb.org/t/p/w500/w5ORXfoCNFVI2wbkgObzLjpq9kY.jpg",
       "background": "https://image.tmdb.org/t/p/w780/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
       "description": "Cora, une fugitive devenue Blade Runner, fait équipe avec Olwen, une Réplicante mourante, pour traquer un fugitif dans un Los Angeles qui a retrouvé un nouveau souffle. Ensemble, elles découvrent une vérité qui menace de détruire leur fragile cité.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:340615",
+      "type": "series",
+      "name": "Les Procès de Karen Read",
+      "poster": "https://image.tmdb.org/t/p/w500/zK0FwkvFhDUXOIZiZ9vgwExjQLa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg",
+      "description": "Un accident, une bagarre mortelle ou une mise en scène minutieusement orchestrée ? Cette série documentaire sur des faits réels se penche sur les procès pour meurtre de Karen Read, qui ont suscité des théories du complot devenues virales.",
       "releaseInfo": "2026"
     },
     {
@@ -104,7 +140,7 @@
       "type": "series",
       "name": "Nocturne",
       "poster": "https://image.tmdb.org/t/p/w500/gwoPlr2g3moHYZH05DyRZVgUf6m.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/614k6C9doThoMe6GyH0nTnGgLXt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
       "description": "Lorsqu’une victime du célèbre tueur en série Jurek Walter refait surface en vie, l’enquêteur Jonah Lynn entame une course contre la montre pour retrouver sa dernière proie encore portée disparue. Sa protégée Saga Bauer travaille sous couverture pour faire parler le tueur.",
       "releaseInfo": "2026"
     },
@@ -142,42 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
       "background": "https://image.tmdb.org/t/p/w780/roUD5m2nj6k88azMFsiqBae29cr.jpg",
       "description": "À son réveil après un accident de voiture, le lycéen Sonny Cooke trouve sa mère, Ellen, légèrement changée. Le problème, c'est qu'il est le seul à le remarquer et que personne ne le croit. Coincé avec cette femme qu'il soupçonne d'être un dangereux imposteur, Sonny tente de prouver qu'il n'est pas fou.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:286183",
-      "type": "series",
-      "name": "Hollywood Arts",
-      "poster": "https://image.tmdb.org/t/p/w500/xsL1ig6Tyi0j9AZPt23yZprslGS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2wjP481Z3G6NlXoUFutN5vcnqzC.jpg",
-      "description": "Les cours ont repris à Hollywood Arts ! L'icône autoproclamée Trina Vega revient pour guider des adolescents talentueux vers la gloire, entre ambition et chaos hilarant.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:213562",
-      "type": "series",
-      "name": "Crystal Lake",
-      "poster": "https://image.tmdb.org/t/p/w500/v1XEjgqIlHvbjbEG6YSZVGTVUg0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wxiBsKFEOOFK8eQStWOykNORlXY.jpg",
-      "description": "Afin de pouvoir élever son jeune fils Jason, atteint d'une paralysie faciale périphérique depuis sa naissance, Pamela Voorhees abandonne sa carrière de chanteuse et emménage dans la petite ville de Crystal Lake où elle commence à travailler comme cuisinière dans le camp de vacances local.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:335536",
-      "type": "series",
-      "name": "TYSON",
-      "poster": "https://image.tmdb.org/t/p/w500/mdtpJEWW1j5Ns7bIcbw1UeIdvhp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qFNAWAHCXWtS4EMlLxTAetTpZAR.jpg",
-      "description": "Ce documentaire captivant en quatre volets explore la vie tumultueuse de Mike Tyson, l'une des personnalités les plus redoutées et les plus fascinantes de l'histoire du sport.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:213375",
-      "type": "series",
-      "name": "VisionQuest",
-      "poster": "https://image.tmdb.org/t/p/w500/bWPktguPGslrdM79SNQt4OWYyJS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
-      "description": "Une nouvelle version de Vision ayant échappé à ceux qui cherchaient à faire de lui une arme, vit dans la clandestinité. En quête d’un nouveau sens à sa vie, il consulte les IA intégrées à son programme, notamment Friday, Edith, Jarvis et le tristement célèbre Ultron. Son existence discrète prend fin lorsque sa tête est mise à prix, le contraignant à prendre la fuite avec Thomas Shepherd, un garçon mystérieux qui pourrait bien être la réincarnation du fils de Vision. Tout en échappant à ses poursuivants, Vision doit se confronter à sa propre nature, résister à l’influence d’Ultron et percer le mystère qui entoure son jeune compagnon s’il veut survivre.",
       "releaseInfo": "2026"
     }
   ]

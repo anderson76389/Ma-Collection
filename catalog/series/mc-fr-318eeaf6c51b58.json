@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:8514",
+      "type": "series",
+      "name": "RuPaul's Drag Race",
+      "poster": "https://image.tmdb.org/t/p/w500/5uJqA1IwhY1z9MEyGWBOiMiKODp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rmZGy5l6v9SLov4Dhd4B9VP49jZ.jpg",
+      "description": "Ces reines rivalisent pour décrocher la couronne et remporter les 100 000 $ mis en jeu dans cette série primée aux Emmys et animée par RuPaul.",
+      "releaseInfo": "2009"
+    },
+    {
       "id": "tmdb:245221",
       "type": "series",
       "name": "The Challenge: Home Turf",

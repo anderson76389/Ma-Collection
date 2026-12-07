@@ -66,12 +66,20 @@
       "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:321278",
+      "id": "tmdb:237758",
       "type": "series",
-      "name": "Clodagh: Cooking at Home",
-      "poster": "https://image.tmdb.org/t/p/w500/jRnO8Im6jo9EF1OuKENcGTVAeK3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cyVBKf4OCZZLZFNpt9IFoOSv1uq.jpg",
-      "releaseInfo": "2026"
+      "name": "Fletchers' Family Farm",
+      "poster": "https://image.tmdb.org/t/p/w500/6Ifc1eZqBtVlgZN16RZblkWggzj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/s3ej0w61PrKyvz3GtzHkMHHcrly.jpg",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:278355",
+      "type": "series",
+      "name": "Capital's Summertime & Jingle Bell Balls",
+      "poster": "https://image.tmdb.org/t/p/w500/jDOdH1rXoPMwaN63fk3fN0utWYK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uyZJfZINRzCPVDXib8aNaCpsz96.jpg",
+      "releaseInfo": "2023"
     }
   ]
 }

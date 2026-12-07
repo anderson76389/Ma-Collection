@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:334629",
+      "type": "series",
+      "name": "Love Is Blind: South Africa",
+      "poster": "https://image.tmdb.org/t/p/w500/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:341600",
       "type": "series",
       "name": "Salish's 12 Games of Christmas",
@@ -31,6 +39,14 @@
       "name": "Small Town Trouble: Texas",
       "poster": "https://image.tmdb.org/t/p/w500/vZ7UAWBmSxSaBtk8weABX0oqC01.jpg",
       "background": "https://image.tmdb.org/t/p/w780/54OIzxOag4gmFdhXz4GIerPfcuq.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:339503",
+      "type": "series",
+      "name": "The Circle",
+      "poster": "https://image.tmdb.org/t/p/w500/2y0LB12EE1QMu6nuFVgGjj6dVAb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dwh5ZBvqyI4gK7ewSH2Zp5nuGPz.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -146,23 +162,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/yIu8AuGmtUKQRdKGGCq6SgLYvl2.jpg",
       "background": "https://image.tmdb.org/t/p/w780/uUMK43Cj0ZvwwD67TiIn8JIiBmp.jpg",
       "description": "Un aperçu du monde des Rooney alors que la légende du football Wayne jongle entre ses devoirs de père et Coleen, l'épouse de l'ancien capitaine de l'Angleterre, équilibre sa maternité avec ses ambitions commerciales.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:332118",
-      "type": "series",
-      "name": "Team Moms: Baseball",
-      "poster": "https://image.tmdb.org/t/p/w500/4uVnnhJ6z0bNN6c1UzcCp1zGIe7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xXAYs3cDMFHUOgB7eVT5LhwV3Z1.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:286940",
-      "type": "series",
-      "name": "Le Ticket d'or de Willy Wonka",
-      "poster": "https://image.tmdb.org/t/p/w500/5padVOGD7QxyFLlTAWdCFY2FQf1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3BXEJ0qtVPHj1PL0M78xhYOiBkq.jpg",
-      "description": "L'usine de chocolat de Willy Wonka ouvre ses portes à 12 duos afin de passer plusieurs épreuves dans l'espoir de remporter une forte somme d'argent.",
       "releaseInfo": "2026"
     }
   ]

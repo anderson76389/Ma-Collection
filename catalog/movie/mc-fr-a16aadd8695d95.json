@@ -19,6 +19,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1084728",
+      "type": "movie",
+      "name": "Astérix : Le Royaume de Nubie",
+      "poster": "https://image.tmdb.org/t/p/w500/azWI4Py1Lgo99nKgrRRQK3g4rFZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+      "description": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1613021",
       "type": "movie",
       "name": "Camembert",
@@ -122,7 +131,7 @@
       "type": "movie",
       "name": "Les Braves (Coward)",
       "poster": "https://image.tmdb.org/t/p/w500/qy5ytiCeyR9uW5HsLDOFaOQ8yEr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zrgjYP1YEZUJshVzsIhT63GAoMJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg",
       "description": "Le jeune soldat Pierre veut faire ses preuves sur le front pendant la Première Guerre mondiale. Derrière les lignes, il rencontre Francis, chargé de remonter le moral des troupes.",
       "releaseInfo": "2026"
     },
@@ -145,6 +154,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1176778",
+      "type": "movie",
+      "name": "Juste après l'aube",
+      "poster": "https://image.tmdb.org/t/p/w500/4T8oaMVk9UPQteeBWhrOUjt7Y0c.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/g2VSUA3aCJ20xL3bE8ZICxeqq2j.jpg",
+      "description": "De retour de la mission lunaire Atlas, les astronautes découvrent une Terre où l'humanité s'est volatilisée. Coupés de tout, ils se retrouvent face à un mystère insondable qui défie la raison et menace leur propre existence...",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1536343",
       "type": "movie",
       "name": "Impossible",
@@ -160,24 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/tY3CoBNTCpvJayVRLqIIGDa4Ep8.jpg",
       "background": "https://image.tmdb.org/t/p/w780/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
       "description": "Jean Valjean, un ancien forçat évadé du bagne où il a passé 16 ans pour avoir volé du pain, seconsacre désormais à faire le bien autour de lui. Il se crée une nouvelle identité, celle d'un notable respecté, et vient en aide à Fantine, une ouvrière mourante en lui promettant de sauver sa fille, la petite Cosette, des griffes des Thénardier, des aubergistes qui l'exploitent et la maltraitent. Alors que Valjean prend soin de l'enfant et l'élève comme sa propre fille, son passé finit par le rattraper en la personne de l’inspecteur Javert qui n'a eu de cesse de le pourchasser durant toutes ces années. En dépit de l'agitation sociale qui secoue la France, les destins de Valjean, de Cosette, de son amant Marius et de Javert s'entremêlent dans un Paris bouillonnant et révolutionnaire. À travers des luttes, des sacrifices et un profond désir de justice, Valjean s'efforce d'achever son parcours de rédemption et d'offrir à Cosette un avenir d'amour et de liberté.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:947493",
-      "type": "movie",
-      "name": "Le Corset",
-      "poster": "https://image.tmdb.org/t/p/w500/h4YDklaLjbgdu9yUr6vNybnrnzX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
-      "description": "Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche… et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara, avec qui tout semble devenir possible.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:848700",
-      "type": "movie",
-      "name": "Minotaure",
-      "poster": "https://image.tmdb.org/t/p/w500/7XH2vaVsishBS0GuCgO3bOXfCaB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/m992n3hkPkncKK2n2UDi5FJabRv.jpg",
-      "description": "Russie, 2022. Gleb, chef d’entreprise prospère, vit avec sa femme Galina et leur fils dans une ville de province. Il se retrouve confronté à des problèmes professionnels croissants, dans un monde de plus en plus instable. L’effondrement d’une vie soigneusement construite bascule rapidement dans la violence.",
       "releaseInfo": "2026"
     }
   ]

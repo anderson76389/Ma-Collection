@@ -100,6 +100,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:320472",
+      "type": "series",
+      "name": "Kylie",
+      "poster": "https://image.tmdb.org/t/p/w500/89qQzMmXD5r0UOOxH6ob8U6T8ei.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wTehSVPfmzggbLIAH9UBvrHxjzC.jpg",
+      "description": "De vedette de la télé à superstar, la carrière de Kylie est jalonnée de rebondissements et de revirements, comme elle le révèle ouvertement dans ce documentaire sans filtre.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:318262",
       "type": "series",
       "name": "Et pour le pire ?",
@@ -169,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/A2Zii9gvKje6WHKpH2fsStjp1ue.jpg",
       "background": "https://image.tmdb.org/t/p/w780/37Fn6Qf0JTLfbE719FvilHCyZK4.jpg",
       "description": "De sa genèse, en 1754, à sa conclusion, en 1783, la nouvelle et magistrale fresque historique de Ken Burns explore en profondeur le moment fondateur des États-Unis. Ce récit choral et multidimensionnel éclaire aussi le présent divisé d'une jeune nation de 250 ans.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:292130",
-      "type": "series",
-      "name": "Mr. Scorsese",
-      "poster": "https://image.tmdb.org/t/p/w500/PYcT6mf3cYHI35uNG8ztVdyh9p.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yvToMgv3CHs7T4yQe9EPsMgEXG3.jpg",
-      "description": "Découvrez les nombreuses vies de Martin Scorsese grâce à un accès exclusif et libre à ses archives privées et à de longs entretiens avec sa famille, ses amis, ses collaborateurs légendaires et le réalisateur visionnaire en personne.",
       "releaseInfo": "2025"
     }
   ]

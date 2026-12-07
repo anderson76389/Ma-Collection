@@ -1,13 +1,21 @@
 {
   "metas": [
     {
-      "id": "tmdb:56400",
+      "id": "tmdb:3413",
       "type": "series",
-      "name": "Underemployed",
-      "poster": "https://image.tmdb.org/t/p/w500/oCthGyMGDgw1oUExihsPC9Fy0I7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2S2i6ywF1qrMYb5Iwz8P4MHZ0Fo.jpg",
-      "description": "Leurs diplômes en poche, Sophia, Daphne, Lou, Raviva et Miles s'attaquaient au monde du travail, avec des rêves plein la tête et des idées de grandeur. Un an plus tard, rattrapés par la froide réalité, les cinq amis doivent jongler entre des boulots peu gratifiants et des patrons épouvantables...",
-      "releaseInfo": "2012"
+      "name": "Forensic Investigators",
+      "poster": "https://image.tmdb.org/t/p/w500/94ZMzcNt7KwffZitYCj4Rpj3z0D.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hfrYhcizd3k6riaJv7sspqK8GEs.jpg",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "tmdb:88593",
+      "type": "series",
+      "name": "Chacun son île",
+      "poster": "https://image.tmdb.org/t/p/w500/vtsdP8ciAFpAvSDpLXoet9FpzeP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2cFCvWLxa1gJdjtB8ilOIhsPPtp.jpg",
+      "description": "La série met le cap vers des îles situées aux quatre coins du globe. À travers des rencontres avec ceux qui contribuent à construire l'âme de chacune de ces îles, nous décortiquons les éléments qui en constituent le quotidien local.",
+      "releaseInfo": "2016"
     }
   ]
 }

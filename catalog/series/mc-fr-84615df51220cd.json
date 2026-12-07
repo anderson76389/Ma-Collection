@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:302987",
+      "type": "series",
+      "name": "Gift",
+      "poster": "https://image.tmdb.org/t/p/w500/w3NxDgY72aQ8AphxUPGGH5rd2RV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:299764",
       "type": "series",
       "name": "뜨거운 안녕",
@@ -159,15 +167,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/o3E92RqEkinlYlQffTxoe26fasQ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/uyXmG9UoUrCaDwAK3HtXtPSImeU.jpg",
       "description": "Un propriétaire immobilier criblé de dettes accepte de mettre en scène un faux enlèvement pour sauver sa famille et ses biens, mais le plan dégénère en un véritable enlèvement et la situation s'envenime dangereusement.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:310800",
-      "type": "series",
-      "name": "Le baiser de la sirène",
-      "poster": "https://image.tmdb.org/t/p/w500/1pLexZdnLLFIgvJNCu00kRN6VLB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dWSR0GpWsgnLZCEe6bGZZIzw8YP.jpg",
-      "description": "« L'aimer, c'est mourir. » Cha Woo-seok, un enquêteur d'assurances, s'intéresse à des morts liées à Han Seol-ah, une commissaire-priseuse. Après la mort d'une collègue et de plusieurs anciens amants de Han Seol-ah, il la soupçonne d'être une victime. Se faisant passer pour un couple afin de découvrir la vérité, ils basculent dans un monde de contrefaçons, de fraudes et de meurtres cupides.",
       "releaseInfo": "2026"
     }
   ]

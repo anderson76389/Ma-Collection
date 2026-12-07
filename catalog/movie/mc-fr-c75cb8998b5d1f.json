@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1801852",
+      "type": "movie",
+      "name": "Fraggle Rock : un cadeau pour les Fêtes",
+      "poster": "https://image.tmdb.org/t/p/w500/dSHsdPFpJHjRc4VBETjvNqtDRNp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/72GEYmf40psyPIQIRkjQKkv3900.jpg",
+      "description": "C’est la période des fêtes à Fraggle Rock, et Wembley n’a qu’une hâte : répandre la bonne humeur en tant que Capitaine de l'âme de la fête. Quand l’esprit des fêtes s’évanouit, il se met en tête de découvrir ce qui rend cette période si magique.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1280115",
       "type": "movie",
       "name": "Warrior Kid",
@@ -169,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/fXzxZeXFZglAjNR8lkx6k6ZFCDJ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ak7IHiAEJIuiEsklXNd05cCbAr3.jpg",
       "description": "Souhaitant répandre la gentillesse, la pétillante Lulu se lance dans l'aventure de sa vie et trouvera en chemin de nouveaux amis, du courage et des chansons pleines d'entrain !",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1098006",
-      "type": "movie",
-      "name": "Fountain of Youth",
-      "poster": "https://image.tmdb.org/t/p/w500/lU8UHihpQVVzyynfNaVsNjCxDXM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/arGs8D4RfUfsk7vMiMjDi6Mtabv.jpg",
-      "description": "Un chasseur de trésors chevronné rassemble une équipe pour une aventure qui bouleversera sa vie. Mais pour déjouer les pièges qui se dresseront sur sa route, il aura besoin de quelqu'un d'encore plus intelligent que lui : sa sœur dont il s'est éloigné.",
       "releaseInfo": "2025"
     }
   ]

@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1591961",
+      "type": "movie",
+      "name": "My Crazy Feminist Girlfriend",
+      "poster": "https://image.tmdb.org/t/p/w500/xGtAGm3P8VK1g2COOkhVStpvHqP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+      "description": "Quand son premier amour revient dans sa vie au bout de sept ans, un jeune homme découvre une féministe engagée, inébranlable dans ses convictions. Entre romance et principes, aucun compromis n'est possible : ni sur l'amour, ni sur les droits.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1654940",
       "type": "movie",
       "name": "Un an à vivre, un homme à acheter",
@@ -46,6 +55,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1418428",
+      "type": "movie",
+      "name": "암살자(들)",
+      "poster": "https://image.tmdb.org/t/p/w500/c55ijsOdntj6P25vDwHLdgsBpmV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mCUZLymzVjfYJXEON4wg8ilx2H8.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:607833",
       "type": "movie",
       "name": "인턴",
@@ -75,7 +92,15 @@
       "type": "movie",
       "name": "空枪",
       "poster": "https://image.tmdb.org/t/p/w500/rNqQQ3hFknhKpy8OTyGfzk7FY20.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dKtAOxVC79Y5SkYaMJFe6qRINFI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mm8VecTY7YxWevgS8F2ygqLMAiv.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1307247",
+      "type": "movie",
+      "name": "오케이 마담 2",
+      "poster": "https://image.tmdb.org/t/p/w500/xDbrWXB9yb5aEdt4peVy8OWNP2Y.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ddrLCUT8hqSlEICTTbdlFYB5q4a.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -83,7 +108,7 @@
       "type": "movie",
       "name": "欢迎来龙餐馆",
       "poster": "https://image.tmdb.org/t/p/w500/2OJX7udqqpk5c82pXXdL2hnny0D.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hgKtkrPT1mQEWRem7YO6kh3Jf7Q.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/x4sR1INMC2cy66mrP2HHF10eju1.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -143,31 +168,6 @@
       "name": "Kung Fu Soccer",
       "poster": "https://image.tmdb.org/t/p/w500/jc1SybJxwSqZMATFghslCk011Wp.jpg",
       "background": "https://image.tmdb.org/t/p/w780/J1UgJwRxDQS92kw75KgeVFZMHf.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1633056",
-      "type": "movie",
-      "name": "八仙！",
-      "poster": "https://image.tmdb.org/t/p/w500/a5jFcSRxnZoibVbHsO8okpTtcvK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aazqIVNIqgRp3YwUNv5nEhdJE0T.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1659389",
-      "type": "movie",
-      "name": "One Piece : Heroines",
-      "poster": "https://image.tmdb.org/t/p/w500/hbRXvcckbdKMhCea1JalPnSQQge.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hUkFUI5wKYAihLOks7RVU0TfzUS.jpg",
-      "description": "Des chaussures défectueuses empêchent Nami d'arrêter un vol. Furieuse, elle se rend à la boutique de son achat pour se les faire rembourser. Cependant, le directeur artistique de la griffe offre de lui fabriquer une paire flambant neuve à une condition : qu'elle accepte de les porter à son prochain défilé de mode.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1424435",
-      "type": "movie",
-      "name": "万米危机",
-      "poster": "https://image.tmdb.org/t/p/w500/5qBa6YATIfl5fCiiThHExbrQdeD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5UyBYHMCZg7kSll8YzUDIRI44SO.jpg",
       "releaseInfo": "2026"
     }
   ]

@@ -19,20 +19,31 @@
       "releaseInfo": "1999"
     },
     {
-      "id": "tmdb:214162",
+      "id": "tmdb:2370",
       "type": "series",
-      "name": "Animal Control",
-      "poster": "https://image.tmdb.org/t/p/w500/h2dXm0CXMkycA9LrZbXMUD8SuTL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xpUndYidC1kECwQ2JJZR3bdL2Et.jpg",
-      "description": "Le quotidien d'un groupe d'employés de la SPA dont la vie est compliquée par le fait que les relations avec les animaux sont simples, mais pas celles avec les humains !",
-      "releaseInfo": "2023"
+      "name": "Hell's Kitchen",
+      "poster": "https://image.tmdb.org/t/p/w500/shOVFku8daIGRpgjTdMZBxUAvsV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kitfuCa2TqX6oY5HvdFRjMMaLwc.jpg",
+      "description": "Hell's Kitchen (en français la cuisine de l'enfer ou cuisine infernale) est une compétition américaine  de cuisine télévisée réelle basée sur la série britannique du même nom diffusée sur Fox. Elle est présentée par Gordon Ramsay. Deux équipes de chefs concourent pour un poste de chef dans un restaurant…",
+      "releaseInfo": "2005"
     },
     {
-      "id": "tmdb:42402",
+      "id": "tmdb:255055",
       "type": "series",
-      "name": "Miss Universe",
-      "poster": "https://image.tmdb.org/t/p/w500/vzEfMwbEfdW6nMo0DmhIUh1lLS4.jpg",
-      "releaseInfo": "1955"
+      "name": "Dr Amy",
+      "poster": "https://image.tmdb.org/t/p/w500/dBan7DetLa2qAbNYDRP0YdA35O2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iTt37Rl8AidvU5aQf5M4odroCuF.jpg",
+      "description": "Après une lésion cérébrale qui efface les huit dernières années de sa vie, la Dre Amy Larsen doit apprendre à évoluer dans un monde devenu étranger. Elle n’a aucun souvenir des patients qu’elle a soignés, des collègues qu’elle a côtoyés, de l’âme sœur dont elle a divorcé, de l’homme qu’elle aime aujourd’hui ni de la tragédie qui l’a poussée à s’éloigner de tous ceux qui l’entouraient. Pour s’en sortir, elle ne peut compter que sur sa fille de 17 ans, avec qui elle est en froid et dont elle se souvient encore comme d’une enfant de 9 ans, ainsi que sur quelques amis dévoués. Tout en faisant face à cette nouvelle réalité, Amy tente de poursuivre sa carrière de médecin malgré la perte de près d’une décennie de connaissances et d’expérience.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:291084",
+      "type": "series",
+      "name": "Médecin malgré tout",
+      "poster": "https://image.tmdb.org/t/p/w500/gRf2g2iR8j2uMlClrNTaiHbrZ6c.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fRi1Qf51rtFzrYM3gvl9ihGjT5Q.jpg",
+      "description": "Martin Best est un chirurgien brillant qui quitte abruptement sa carrière prestigieuse à Boston pour devenir médecin généraliste dans un charmant village de pêcheurs de la côte Est où il passait ses étés étant enfant. Malheureusement, les manières brusques et limite impolies de Martin au chevet des patients déplaisent aux habitants excentriques et exigeants du village, et il s'aliène rapidement la population, même s'il est leur seul recours.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:114603",
@@ -41,6 +52,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/eB0p59u9M7ESzmh6gtVHuVFziPQ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7uly9uOevv0Lbm91J13Z7jK9lXw.jpg",
       "releaseInfo": "2021"
+    },
+    {
+      "id": "tmdb:202224",
+      "type": "series",
+      "name": "Grimsburg",
+      "poster": "https://image.tmdb.org/t/p/w500/j5UcgY1u00HTizz0Rf2WpVojK7N.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vuHpCqV8f08NNw6yu4Nyb0sDQOm.jpg",
+      "description": "Marvin Flute, qui pourrait être le plus grand détective de tous les temps, a un mystère qu'il ne peut toujours pas percer : sa famille, il suivra toutes les pistes qu'il a pour se racheter avec l'ex-femme qu'il n'a jamais cessé d'aimer.",
+      "releaseInfo": "2024"
     },
     {
       "id": "tmdb:214087",
@@ -68,12 +88,13 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:10464",
+      "id": "tmdb:298469",
       "type": "series",
-      "name": "Fox NFL Sunday",
-      "poster": "https://image.tmdb.org/t/p/w500/y7whXyhk9QEjZeRgvPjDp9PI86z.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/snhMg81pdO1wmi27OkIj27bkBJ6.jpg",
-      "releaseInfo": "1994"
+      "name": "99 à Battre (États-Unis)",
+      "poster": "https://image.tmdb.org/t/p/w500/32wgp1TirfeV0wjQ7Fn0JuZzGKm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3zpScPAgn0Z9ddfxKwvkRasKyf0.jpg",
+      "description": "100 candidats s'affrontent dans une série d'épreuves aussi originales qu'amusantes. À chaque manche, le dernier est éliminé. Une seule règle : ne jamais terminer dernier. Le dernier candidat encore en lice remporte le grand prix de 1 000 000 $.",
+      "releaseInfo": "2025"
     },
     {
       "id": "tmdb:297025",
@@ -82,6 +103,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/AeR0JF0FGNKAs7UorVLl4Msel2T.jpg",
       "background": "https://image.tmdb.org/t/p/w780/zssSmaV1VF0l7GHiVCsRctMK50v.jpg",
       "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:10464",
+      "type": "series",
+      "name": "Fox NFL Sunday",
+      "poster": "https://image.tmdb.org/t/p/w500/y7whXyhk9QEjZeRgvPjDp9PI86z.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/snhMg81pdO1wmi27OkIj27bkBJ6.jpg",
+      "releaseInfo": "1994"
     }
   ]
 }

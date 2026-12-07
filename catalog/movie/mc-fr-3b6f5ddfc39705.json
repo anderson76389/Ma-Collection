@@ -42,6 +42,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1389450",
+      "type": "movie",
+      "name": "Левша",
+      "poster": "https://image.tmdb.org/t/p/w500/1nyr1tstpv9E7XVCVWbrG36lk7c.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/AsowkYHJUUqTa8Gt9OjyaSMvY2q.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1248723",
       "type": "movie",
       "name": "Буратино",
@@ -153,15 +161,6 @@
       "name": "Роднина",
       "poster": "https://image.tmdb.org/t/p/w500/dBsXuFQdS2n2asxRDLTjwDk6EMc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/j3JgvFcB4kyF7FfAFzQeHE16FpC.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1168197",
-      "type": "movie",
-      "name": "L'été va se terminer",
-      "poster": "https://image.tmdb.org/t/p/w500/9aym3b81zPB51xMPQJ5hoMsKsUD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aT9UmSgCic0Dmj7NQlx9uYR6xMJ.jpg",
-      "description": "En chemin, les saisons passent, les relations entre les deux acteurs principaux - le débutant Makar Khlebnikov et la déjà star Youri Borissov - évoluent sur le tournage autant que dans l'histoire des deux frères en cavale, la caméra s'adapte discrètement aux nombreux personnages croisés (et non l'inverse, beaucoup sont des non-professionnels et les auteurs tiennent à cette authenticité documentaire), la nature yakoute dicte sa loi et ce qui aurait pu devenir un plaisant \"eastern\" à la \"Butch Cassidy et le Kid\" tourne au cruel thriller.",
       "releaseInfo": "2025"
     }
   ]

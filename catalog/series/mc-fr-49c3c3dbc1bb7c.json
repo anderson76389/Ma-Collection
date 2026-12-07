@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tmdb:343798",
+      "type": "series",
+      "name": "39-45 : Derrière les lignes ennemies",
+      "poster": "https://image.tmdb.org/t/p/w500/rjRI450mKrIaRrIJzv41591qrzP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg",
+      "description": "Ce documentaire retrace les missions audacieuses de la 101e division aéroportée en Europe occupée par les nazis, du Jour J au Jour de la Victoire en Europe, à l'aide d'images d'archives colorisées et inédites.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:340615",
+      "type": "series",
+      "name": "Les Procès de Karen Read",
+      "poster": "https://image.tmdb.org/t/p/w500/zK0FwkvFhDUXOIZiZ9vgwExjQLa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg",
+      "description": "Un accident, une bagarre mortelle ou une mise en scène minutieusement orchestrée ? Cette série documentaire sur des faits réels se penche sur les procès pour meurtre de Karen Read, qui ont suscité des théories du complot devenues virales.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:335981",
       "type": "series",
       "name": "Le Cinéma selon Cunk",
@@ -160,23 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/g4VANxbljdPWad4PfFpq4VbdaYa.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xVN8rq2VM9cvFmM0grv1AFnhO6d.jpg",
       "description": "Vingt épisodes, 200 territoires, 40 langues. La série réexamine le conflit à travers le prisme d’un nouveau siècle. RMC Découverte en a acquis l’exclusivité française. Tom Hanks, producteur de “Band of Brothers” et de “The Pacific”, en assure la narration et la production exécutive. Elle couvre tout, de 1939 à l’ère atomique : les grandes batailles, mais aussi la Shoah et le quotidien des civils. Sept historiens la racontent, dont Antony Beevor, l’auteur de “Stalingrad”, et Simon Sebag Montefiore, celui de “Staline”. Les archives, pour beaucoup rarement vues, ont été rassemblées avec le musée officiel de la Seconde Guerre mondiale des États-Unis.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:320472",
-      "type": "series",
-      "name": "Kylie",
-      "poster": "https://image.tmdb.org/t/p/w500/89qQzMmXD5r0UOOxH6ob8U6T8ei.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wTehSVPfmzggbLIAH9UBvrHxjzC.jpg",
-      "description": "De vedette de la télé à superstar, la carrière de Kylie est jalonnée de rebondissements et de revirements, comme elle le révèle ouvertement dans ce documentaire sans filtre.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:321564",
-      "type": "series",
-      "name": "Star Wars: The Mandalorian and Grogu | A Special Look",
-      "poster": "https://image.tmdb.org/t/p/w500/2YI9C4Ynr952BQj0e9qe6V5P6p8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bxhodfyAivcHoM4JPB6310aRgp5.jpg",
       "releaseInfo": "2026"
     }
   ]

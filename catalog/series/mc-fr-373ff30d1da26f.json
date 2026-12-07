@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:288672",
+      "type": "series",
+      "name": "Orgueil et Préjugés",
+      "poster": "https://image.tmdb.org/t/p/w500/b9oJEGoWzaDQ0imhJJhwSfQYYHY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "description": "Les premières impressions hâtives laissent place à des sentiments plus profonds entre Elizabeth Bennet et M. Darcy dans cette nouvelle adaptation fidèle du roman classique.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:258165",
       "type": "series",
       "name": "À l'est d'Éden",

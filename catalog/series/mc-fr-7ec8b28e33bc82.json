@@ -1,13 +1,22 @@
 {
   "metas": [
     {
-      "id": "tmdb:80587",
+      "id": "tmdb:1877",
       "type": "series",
-      "name": "Les Green à Big City",
-      "poster": "https://image.tmdb.org/t/p/w500/dIxh34eA97uaHTxvYptBdETAyHu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vVGmv5mle6lCrgnx8lNv5Q1vZPw.jpg",
-      "description": "Cricket Green, un garçon de dix ans malicieux et optimiste, quitte sa campagne natale pour s'installer dans une grande ville avec sa famille, qui rapidement ne se sent pas vraiment à sa place dans ce nouvel environnement..",
-      "releaseInfo": "2018"
+      "name": "Phinéas et Ferb",
+      "poster": "https://image.tmdb.org/t/p/w500/wgEDwsPxEeYk3hLWKsTgs1KJhS6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
+      "description": "Phineas et Ferb sont des demi-frères passant leurs vacances d'été à martyriser leur soeur, à s'imaginer des aventures extraordinaires dans leur jardin... sans se douter que leur ornithorynque de compagnie est un agent secret !",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "tmdb:127635",
+      "type": "series",
+      "name": "Spidey et ses amis extraordinaires",
+      "poster": "https://image.tmdb.org/t/p/w500/3GAktESDOCOWUgxBdaWGUcyNgtf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7CvmnHAVxhDbYE7jPp0PbKunqqs.jpg",
+      "description": "Spidey, notre voltigeur préféré, s'associe à Ghost-Spider (Gwen Stacey) et Miles Morales pour former l'équipe Spidey. Ils seront tous les trois assistés par Trace-E, l'amusant et fidèle Spider-robot de Spidey. Et Si Spidey se retrouve dans une situation délicate qui nécessite encore plus de super-pouvoirs, nul doute qu'un ami Avenger se précipitera pour l'aider. Que l' équipe Spidey agisse seule ou assistée par un Avenger, ces super-héros vont unir leurs forces pour sauver la situation !",
+      "releaseInfo": "2021"
     }
   ]
 }

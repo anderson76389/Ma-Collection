@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tmdb:127635",
+      "type": "series",
+      "name": "Spidey et ses amis extraordinaires",
+      "poster": "https://image.tmdb.org/t/p/w500/3GAktESDOCOWUgxBdaWGUcyNgtf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7CvmnHAVxhDbYE7jPp0PbKunqqs.jpg",
+      "description": "Spidey, notre voltigeur préféré, s'associe à Ghost-Spider (Gwen Stacey) et Miles Morales pour former l'équipe Spidey. Ils seront tous les trois assistés par Trace-E, l'amusant et fidèle Spider-robot de Spidey. Et Si Spidey se retrouve dans une situation délicate qui nécessite encore plus de super-pouvoirs, nul doute qu'un ami Avenger se précipitera pour l'aider. Que l' équipe Spidey agisse seule ou assistée par un Avenger, ces super-héros vont unir leurs forces pour sauver la situation !",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tmdb:156616",
+      "type": "series",
+      "name": "Pupstruction",
+      "poster": "https://image.tmdb.org/t/p/w500/fNuZDcualc4Ts65kOp5snGRCcO0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/f9iKdNLMbL2VFKtMlIz3pkzjKcT.jpg",
+      "description": "Les aventures d’une adorable entreprise de construction entièrement canine! Phinny the Corgi et son équipe de chiots (Rottweiler Roxy coriace, luna de berger idiot et doux Mastiff Tank) versent de la boue, de la sueur et un peu de bave pour aider leur ville bien-aimée de Petsburg.",
+      "releaseInfo": "2023"
+    },
+    {
       "id": "tmdb:274388",
       "type": "series",
       "name": "Iron Man et ses amis incroyables",
@@ -8,15 +26,6 @@
       "background": "https://image.tmdb.org/t/p/w780/tHWW3xDD49UZuoirqzUQT046dWi.jpg",
       "description": "Suivez les aventures (et mésaventures) de Tony Stark, Riri Williams et Amadeus Cho, trois meilleurs amis et super génies, qui travaillent ensemble pour résoudre des problèmes, petits et grands, et protéger leur ville.",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:261647",
-      "type": "series",
-      "name": "Princesse Sofia : Apprentie magicienne",
-      "poster": "https://image.tmdb.org/t/p/w500/3DcMKYKcJxO3q3AS38Fw75CTPcj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wGeYd7lVxOzZsbJV7iipK8298hT.jpg",
-      "description": "La princesse Sofia d'Enchancia fait sa rentrée à l'Ecole Royale de Magie de Charmswell. Entourée de ses amis, les princesses Layla et Camila, le prince Zane et Pepper la mini-licorne, Sofia s'apprête à devenir la princesse la plus magique de Tous les Royaumes. Un monde enchanté l'attend, ainsi que de nouvelles aventures passionnantes avec ses amis, sa famille royale et ses fidèles animaux.",
-      "releaseInfo": "2026"
     }
   ]
 }

@@ -10,15 +10,6 @@
       "releaseInfo": "2022"
     },
     {
-      "id": "tmdb:45140",
-      "type": "series",
-      "name": "Teen Titans Go!",
-      "poster": "https://image.tmdb.org/t/p/w500/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bIHCUqaapZdRjd2kzSDiwzYyrpC.jpg",
-      "description": "Découvrez les toutes nouvelles aventures de Robin, Cyborg, Starfire, Raven et Changelin dans Teen Titans Go! Que font ces super héros quand ils ne combattent pas le crime ? Rejoins les Teen Titans et découvre leur quotidien dans une comédie hilarante !",
-      "releaseInfo": "2013"
-    },
-    {
       "id": "tmdb:34634",
       "type": "series",
       "name": "Alaska : La ruée vers l'or",
@@ -28,13 +19,22 @@
       "releaseInfo": "2010"
     },
     {
-      "id": "tmdb:155780",
+      "id": "tmdb:243875",
       "type": "series",
-      "name": "Batwheels",
-      "poster": "https://image.tmdb.org/t/p/w500/nDNUuNNoFaZFNjSwWCG5XwaOf9f.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tRo9pMhE2OOrePz4Pw3eirPBnxr.jpg",
-      "description": "Les Batwheels sont une équipe de véhicules de lutte contre le crime super puissants qui aident Batman, Robin et Batgirl, ainsi qu'une foule de super-héros DC supplémentaires, à protéger Gotham City. Créés récemment par le Batcomputer, nos héros mécanisés doivent gérer les difficultés de croissance d'une super-équipe nouvellement formée ainsi que les difficultés de croissance qui accompagnent le simple fait d'être un enfant.",
-      "releaseInfo": "2022"
+      "name": "Georgie & Mandy's First Marriage",
+      "poster": "https://image.tmdb.org/t/p/w500/vonR5GlaCJpSqIQMUcBm6VQYYuu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg",
+      "description": "Cette suite de Young Sheldon suit Georgie et Mandy alors qu'ils élèvent leur jeune famille au Texas.",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:72748",
+      "type": "series",
+      "name": "C.B. Strike",
+      "poster": "https://image.tmdb.org/t/p/w500/kbtHCuVeE89Fzk4RHTz2jwP59Nm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
+      "description": "Vétéran de la guerre devenu détective privé, C.B. Strike s'est établi dans un minuscule bureau de Denmark Street, à Londres. Affecté physiquement et psychologiquement, Strike est doté d'une perspicacité incomparable et d'une expérience unique en tant qu’enquêteur au sein de la police militaire. Des atouts qui se révèlent cruciaux pour la résolution d'affaires complexes.",
+      "releaseInfo": "2017"
     },
     {
       "id": "tmdb:253372",
@@ -46,75 +46,12 @@
       "releaseInfo": "2025"
     },
     {
-      "id": "tmdb:207484",
+      "id": "tmdb:273801",
       "type": "series",
-      "name": "Outlander: Blood of My Blood",
-      "poster": "https://image.tmdb.org/t/p/w500/ktE9cVsaB7GjggashRcd5aBlXd5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lCnOoI8eYo6sTbnoSI2qwt2ZzVb.jpg",
-      "description": "Ses champs de bataille déchirés par la guerre de 14-18 aux Highlands de l'Écosse du XVIIIe siècle, ce préquel revient sur l’histoire d’amour des parents de Jamie Fraser, Ellen MacKenzie et Brian Fraser, et ceux de Claire, Julia Moriston et Henry Beauchamp, explorant jusqu'où une personne peut aller par amour à une époque où les mariages ont un rôle stratégique, souvent à des fins politiques ou financières.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:314360",
-      "type": "series",
-      "name": "YAGA",
-      "poster": "https://image.tmdb.org/t/p/w500/wSbmXrDTm7g3USFAT6oKL8MGDfJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg",
-      "description": "Alors qu’un détective privé enquête sur la disparition du jeune héritier d’une puissante entreprise de pêche, il se retrouve en désaccord avec un détective local méfiant, un charismatique professeur d’université qui aime les hommes plus jeunes, et un labyrinthe de suspects énigmatiques, de vies secrètes et de magie ancienne.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:231801",
-      "type": "series",
-      "name": "GET JIRO",
-      "poster": "https://image.tmdb.org/t/p/w500/li3TH09EF6JyHPVoTvub4nPOfwU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg",
-      "description": "Sino : Le futur. Los Angeles est sous la coupe de chefs cuisiniers d'élite. Jiro, un maître sushi mêlé à un conflit culinaire sanglant dans l'impitoyable milieu de la restauration cherche à se venger grâce à ses talents de chef.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:305245",
-      "type": "series",
-      "name": "Douce Nuit",
-      "poster": "https://image.tmdb.org/t/p/w500/5KKmG94mjp1ds1r99n3i0IGWQXg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bbCCaAlzJkCv8C8AFr8l1rBWJyt.jpg",
-      "description": "Lors de la nuit de Noël 1976 en Pologne, trois jeunes gens meurent tragiquement, fauchés par un autobus alors qu'ils revenaient de la messe de minuit. Alors que les autorités locales s'empressent de classer l'affaire en un simple et malheureux accident de la route, la mère des victimes refuse de croire à cette version. Épaulée par un jeune enquêteur ambitieux et obstiné, elle va se confronter à une terrible loi du silence qui paralyse tout le village. Ensemble, ils vont tenter de briser l'omerta pour faire éclater une vérité bien plus sombre et obtenir justice.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:223397",
-      "type": "series",
-      "name": "La Cité de Dieu : La Lutte Continue",
-      "poster": "https://image.tmdb.org/t/p/w500/5Cz5vmuxlAK66Zr80D1R546LeDp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/KvlbwzWi5ldhfPFRzOZy67rsKz.jpg",
-      "description": "Vingt ans après La Cité de Dieu, Buscapé raconte comment les conflits entre la police, les trafiquants et les milices ont affecté la communauté.",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:339697",
-      "type": "series",
-      "name": "Melania Rea",
-      "poster": "https://image.tmdb.org/t/p/w500/ygSSmy0cyhscPppiFmZcZzDl19C.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/faXrlRw7jWiYGubfkFXzYW9S29A.jpg",
-      "description": "Melania, une jeune mère de vingt-neuf ans, est retrouvée morte poignardée dans une forêt après avoir mystérieusement disparu lors d'une sortie familiale en Italie. L'enquête policière se concentre rapidement sur son mari, Salvatore, un caporal-chef de l'armée dont la double vie sentimentale et les mensonges finissent par être exposés au grand jour.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:280880",
-      "type": "series",
-      "name": "Furia",
-      "poster": "https://image.tmdb.org/t/p/w500/36fswf4kFqCTgPtx2ZSFCBPpkbH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xWTgLbS1HLr2sqwZH9sD6zO16Jj.jpg",
-      "description": "Cinq femmes border-Line déchaînent leur rage dans une comédie audacieuse et sombre sur la colère, la sororité et la vengeance. Cité par le New-York Times comme « brillant et drôle », Rage est un parcours sauvage et nécessaire que vous n’oublierez pas.\n\nMarga est une artiste snob. Roberto son mari est en couple avec Tina, la femme de ménage, et l'a mise enceinte.  Vera, l'amie de Marga, est une cuisinière médiatique qui doit fermer son commerce à cause de la maladie d'un critique incisif.  Nat est vendeuse dans une boutique de haute couture. Marga et Vera sont ses clientes.  Adela, mère de Tina, est sans emploi et risque d'être mise à la rue avec sa vieille mère par son propriétaire impitoyable.  Victoria, la voisine d'Adela et Nat, est une actrice délaissée du cinéma érotique des années 70.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:254514",
-      "type": "series",
-      "name": "Harry Potter : Les Sorciers de la pâtisserie",
-      "poster": "https://image.tmdb.org/t/p/w500/wz5mPvGj9L93bA4Rvmau9fh1GNS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9mDlwBdCu501924dXnzz2Gtc8XI.jpg",
-      "description": "Des chefs pâtissiers s'affrontent sur le thème de Harry Potter pour remporter la toute première Coupe des Sorciers de la Pâtisserie.",
+      "name": "It's Florida, Man",
+      "poster": "https://image.tmdb.org/t/p/w500/yrGQwoY9XUglAlCDzsIlr3ws4pM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
+      "description": "Cette série comique met en lumière les histoires les plus étranges de l'État du soleil. Des reconstitutions avec les plus grands d'Hollywood.",
       "releaseInfo": "2024"
     },
     {
@@ -127,12 +64,57 @@
       "releaseInfo": "2015"
     },
     {
+      "id": "tmdb:223397",
+      "type": "series",
+      "name": "La Cité de Dieu : La Lutte Continue",
+      "poster": "https://image.tmdb.org/t/p/w500/5Cz5vmuxlAK66Zr80D1R546LeDp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/KvlbwzWi5ldhfPFRzOZy67rsKz.jpg",
+      "description": "Vingt ans après La Cité de Dieu, Buscapé raconte comment les conflits entre la police, les trafiquants et les milices ont affecté la communauté.",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:305245",
+      "type": "series",
+      "name": "Douce Nuit",
+      "poster": "https://image.tmdb.org/t/p/w500/5KKmG94mjp1ds1r99n3i0IGWQXg.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bbCCaAlzJkCv8C8AFr8l1rBWJyt.jpg",
+      "description": "Lors de la nuit de Noël 1976 en Pologne, trois jeunes gens meurent tragiquement, fauchés par un autobus alors qu'ils revenaient de la messe de minuit. Alors que les autorités locales s'empressent de classer l'affaire en un simple et malheureux accident de la route, la mère des victimes refuse de croire à cette version. Épaulée par un jeune enquêteur ambitieux et obstiné, elle va se confronter à une terrible loi du silence qui paralyse tout le village. Ensemble, ils vont tenter de briser l'omerta pour faire éclater une vérité bien plus sombre et obtenir justice.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:254514",
+      "type": "series",
+      "name": "Harry Potter : Les Sorciers de la pâtisserie",
+      "poster": "https://image.tmdb.org/t/p/w500/wz5mPvGj9L93bA4Rvmau9fh1GNS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9mDlwBdCu501924dXnzz2Gtc8XI.jpg",
+      "description": "Des chefs pâtissiers s'affrontent sur le thème de Harry Potter pour remporter la toute première Coupe des Sorciers de la Pâtisserie.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tmdb:90046",
       "type": "series",
       "name": "90 jours pour se marier : à l'étranger",
       "poster": "https://image.tmdb.org/t/p/w500/jw4KDjNmpBnMd7fEjbz9qTUmKJS.jpg",
       "background": "https://image.tmdb.org/t/p/w780/9jmxvWOt5xTjrJ03FNmViZCuZ5f.jpg",
       "releaseInfo": "2019"
+    },
+    {
+      "id": "tmdb:300398",
+      "type": "series",
+      "name": "Alice",
+      "poster": "https://image.tmdb.org/t/p/w500/oytDugo3QJg35XRmmJlABmeNotU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bgZXJ9wUkl3rnZyfsWfmWgjdCgP.jpg",
+      "description": "De Paris à New York, ALICE retrace le destin d’une femme aux multiples vies : artiste, féministe, épouse, mère, entrepreneuse audacieuse. Ses amours contrariées, ses combats professionnels et sa quête de reconnaissance traversent son histoire où s’invente le langage du cinéma.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:262899",
+      "type": "series",
+      "name": "Héritage",
+      "poster": "https://image.tmdb.org/t/p/w500/4dUjQdGVhbnOlxYS7yqffOpAdtg.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eDB1CCNcxnFANadgiWyFlzaqvK6.jpg",
+      "description": "Quand les dispositions du testament de Jack sont connues, sa troisième femme Sally et ses fils découvrent avec stupéfaction qu'ils ont été privés de son énorme fortune. Parallèlement, l'inspecteur Morgan et l'inspecteur Jones approfondissent l'affaire, ils réalisent que la cause du décès de Jack est en fait un meurtre.",
+      "releaseInfo": "2025"
     },
     {
       "id": "tmdb:330784",
@@ -143,20 +125,20 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:341164",
+      "id": "tmdb:328128",
       "type": "series",
-      "name": "OOBAH: Scams for a Better Tomorrow",
-      "poster": "https://image.tmdb.org/t/p/w500/nvGXjSSyrYEdJqIwt7Kn7bjKCUz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cS2L6mz6PcebS9deAJ1LrCMjZch.jpg",
+      "name": "Seveso: il disastro della diossina",
+      "poster": "https://image.tmdb.org/t/p/w500/t6CYs25xbCJrBjzaSUhB6bnltDJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jsxGF4pamTv3OeNtzB2TCZrlphz.jpg",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:335251",
+      "id": "tmdb:341164",
       "type": "series",
-      "name": "L'art de l'arnaque",
-      "poster": "https://image.tmdb.org/t/p/w500/sJZ4s8Bgum6c4aI8O5rcP4SoV8q.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/veDby1jiMvHKml9kdjCtgvjrM80.jpg",
-      "description": "Une série documentaire consacrée aux crimes de Joanna et Mikael Segelstrom qui dirigeaient un système de vente pyramidale rapportant des millions.",
+      "name": "Oobah : arnaques pour un monde meilleur",
+      "poster": "https://image.tmdb.org/t/p/w500/xVkq4ziRcMNgpOiGLmAn21aO5gH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z2e43le4BfA1l2g16nN9M9DEGyl.jpg",
+      "description": "Oobah Butler s’attaque aux plus grandes industries et aux institutions les plus puissantes au monde. Pour s’infiltrer dans les univers du vin, du bien-être, de la royauté et bien d’autres, il élabore des stratagèmes complexes et toujours plus audacieux : il manipule les avis en ligne, se glisse dans la peau de personnages fictifs et lance de fausses entreprises assorties d’histoires totalement inventées.",
       "releaseInfo": "2026"
     },
     {
@@ -167,6 +149,23 @@
       "background": "https://image.tmdb.org/t/p/w780/pPmETt0honNWgqtmNNUSq9t10fx.jpg",
       "description": "Chaque jour, des milliers de personnes franchissent les frontières de la Suède. Nous suivons les douaniers, les enquêteurs, les agents et les maîtres-chiens qui assurent quotidiennement la sécurité des frontières, des ports et des aéroports de la Suède.",
       "releaseInfo": "2022"
+    },
+    {
+      "id": "tmdb:342644",
+      "type": "series",
+      "name": "Mon meurtre préféré",
+      "poster": "https://image.tmdb.org/t/p/w500/og6owqe2vPaVptvyEiIJgzDar8F.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2Alt0VpP5H1yIVfeUemrQQmI1T6.jpg",
+      "description": "Karen Kilgariff et Georgia Hardstark emmènent leur podcast, qui connaît un immense succès, en tournée à travers les États-Unis ; elles y mêlent récits de faits divers, humour et témoignages profondément personnels issus de leur communauté passionnée, les « Murderinos ».",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:333400",
+      "type": "series",
+      "name": "The Howard Stern Show",
+      "poster": "https://image.tmdb.org/t/p/w500/2aTAQGOIjr2MmdQTIrAOHl8sYGS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gg06gfnRxgYiE6bfNdha4BXf0Qz.jpg",
+      "releaseInfo": "2026"
     }
   ]
 }

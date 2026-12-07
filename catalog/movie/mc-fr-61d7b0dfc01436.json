@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1591961",
+      "type": "movie",
+      "name": "My Crazy Feminist Girlfriend",
+      "poster": "https://image.tmdb.org/t/p/w500/xGtAGm3P8VK1g2COOkhVStpvHqP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+      "description": "Quand son premier amour revient dans sa vie au bout de sept ans, un jeune homme découvre une féministe engagée, inébranlable dans ses convictions. Entre romance et principes, aucun compromis n'est possible : ni sur l'amour, ni sur les droits.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1654940",
       "type": "movie",
       "name": "Un an à vivre, un homme à acheter",
@@ -122,6 +131,7 @@
       "name": "SAKAMOTO DAYS",
       "poster": "https://image.tmdb.org/t/p/w500/6IHypVNR2WBcfxU1E4WAZvCpN18.jpg",
       "background": "https://image.tmdb.org/t/p/w780/cD3S6FZfCgNVpSdri7V7qQi17I3.jpg",
+      "description": "Après s'être marié et avoir eu une fille, un légendaire tueur à gages à la retraite doit protéger sa famille lorsque son passé le rattrape.",
       "releaseInfo": "2026"
     },
     {
@@ -166,15 +176,6 @@
       "name": "木挽町のあだ討ち",
       "poster": "https://image.tmdb.org/t/p/w500/zarwRdOKi27bsY0CaOd7cxr57sL.jpg",
       "background": "https://image.tmdb.org/t/p/w780/apOAqQBb8gBLQW8UX2JWBgiG3tq.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1542261",
-      "type": "movie",
-      "name": "Doraemon et le château sous-marin",
-      "poster": "https://image.tmdb.org/t/p/w500/ncJWnLIT2Lb1Hb4WETX3l5TfuO8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pxd9rc03EMMln3tVFdfd427Fpsi.jpg",
-      "description": "Doraemon est un robot-chat bleu qui vient du futur. Il vit avec Nobita, un petit garçon maladroit, et ses parents. Grâce à ses gadgets secrets, Doraemon aide souvent Nobita à s'amuser ou à résoudre ses problèmes.  Un été d'ennui, Doraemon propose à Nobita et leurs amis d'aller faire du camping sous la mer. En explorant les fonds marins, la bande découvre une épave et fait la rencontre des Thalassiens.  C'est alors qu'une annonce très inquiétante survient : « Le Château sous-marin s'est réveillé ! ». Nobita et ses amis doivent se lancer dans une bataille qui décidera du sort de la Terre !",
       "releaseInfo": "2026"
     }
   ]

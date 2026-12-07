@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tmdb:1824685",
+      "type": "movie",
+      "name": "Qui a tué la veuve du banquier",
+      "poster": "https://image.tmdb.org/t/p/w500/cKF0d0XqnQZ5nRtEonuiBU1zwOm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
+      "description": "Ce documentaire montre comment une famille espagnole richissime et au-dessus de tout soupçon a volé en éclats lorsqu'un meurtre en son sein a exposé au grand jour ses rivalités.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1841173",
+      "type": "movie",
+      "name": "Marcos : Un autre monde est possible",
+      "poster": "https://image.tmdb.org/t/p/w500/bdTGMsNvvpgHhNBpVNAc6pOfFLQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3uQMXjqWI9ErEC60PIITHBlcKXF.jpg",
+      "description": "En 1994, un homme masqué, le sous-commandant Marcos, devient le visage du soulèvement zapatiste. Ce documentaire explore la résistance des zapatistes, toujours vivace aujourd'hui.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1568060",
       "type": "movie",
       "name": "Menteurs Parfaits",
@@ -130,6 +148,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:890216",
+      "type": "movie",
+      "name": "Pacífico",
+      "poster": "https://image.tmdb.org/t/p/w500/nB1Hq2Gz8Q5lUQAGDHNdXbyfoIF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/g8RivCxBNzYeouwqUe15gmKWt3T.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1778466",
       "type": "movie",
       "name": "Némesis",
@@ -143,32 +169,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/xA2MZbFzIf0AvEXKml2FwiRkgtu.jpg",
       "background": "https://image.tmdb.org/t/p/w780/24JmHBUaZVmZRoEMjzejLL3sJc5.jpg",
       "description": "L'Esprit d'équipe relate l'histoire de Tío Mochales, une entreprise qui, il y a quelques années, régnait en souveraine incontestée du fromage espagnol. Aujourd'hui, ce n'est plus qu'une société un peu poussiéreuse qui tente de sauver les apparences. La dernière grande idée des dirigeants ? L'organisation d'une retraite rurale dans le village qui a vu naître la marque, afin de stimuler l'esprit d'équipe. Mais ce qui devait être une escapade pour renouer avec les \"valeurs traditionnelles\" devient un piège lorsque les participants découvrent que des licenciements sont à venir – et en grand nombre. Cette soi-disant parenthèse motivante se transforme alors rapidement en un vaste champ de bataille sur fond de flatteries, de trahisons et de fuites. Une comédie noire sur des bureaux délabrés, des cadres sans scrupules et des employés qui n'ont plus la patience nécessaire pour l'absurdité moderne des séminaires de team building.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1743695",
-      "type": "movie",
-      "name": "El Club del Pie Izquierdo",
-      "poster": "https://image.tmdb.org/t/p/w500/dcUSa8KQJvLjpdncudIIvmy6Sx8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6dDCdPSp7ULB1zYimKDE9D48795.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1666700",
-      "type": "movie",
-      "name": "Les Survivants du Che",
-      "poster": "https://image.tmdb.org/t/p/w500/qTiIhMhbE9i9LN4R9E1fCquW9c1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pSzrfthqus4P0lKU7o0ZimPTR8L.jpg",
-      "description": "Depuis la victoire de la Révolution cubaine en 1959, trois guérilleros ont juré allégeance à Che Guevara et le suivent dans son combat pour exporter la révolution. En 1967, après leur ultime combat en Bolivie et l’exécution de leur leader, ces hommes de l’ombre vont réussir une incroyable échappée de 2.400 km en cinq mois. Pourchassés par plus de quatre mille soldats de l’armée bolivienne, ils parviendront finalement à rejoindre le Chili. À travers leurs témoignages inédits, Les Survivants du Che nous plonge au coeur de cette chasse à l’homme, où se croisent destins personnels et enjeux de la Guerre Froide.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1440098",
-      "type": "movie",
-      "name": "Attirés malgré nous",
-      "poster": "https://image.tmdb.org/t/p/w500/fWCEAgqwVgSqelrDS48F843ZHx7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/i65y7cMae36K0giN0GRaMjAHUru.jpg",
-      "description": "Marfil, fille d'un homme d'affaires espagnol, voit sa vie new-yorkaise basculer lorsqu'elle est enlevée puis mystérieusement relâchée. Son père engage un garde du corps, Sebastian Moore, et, contraints de passer tout leur temps ensemble, une attirance inévitable naît entre eux, dans un monde où les apparences sont trompeuses. Adapté du roman de Mercedes Ron, autrice de la saga À Contre-sens.",
       "releaseInfo": "2026"
     }
   ]

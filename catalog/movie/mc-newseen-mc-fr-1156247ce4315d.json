@@ -1,67 +1,40 @@
 {
   "metas": [
     {
-      "id": "tmdb:1280115",
+      "id": "tmdb:1801852",
       "type": "movie",
-      "name": "Warrior Kid",
-      "poster": "https://image.tmdb.org/t/p/w500/1HG5zdKArZMrfk782vMs39JAnEQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
-      "description": "Jake, un commando de la Marine blessé en mission, aide son neveu Marc, un ado timide et tourmenté, à devenir un jeune guerrier grâce à des principes militaires.",
+      "name": "Fraggle Rock : un cadeau pour les Fêtes",
+      "poster": "https://image.tmdb.org/t/p/w500/dSHsdPFpJHjRc4VBETjvNqtDRNp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/72GEYmf40psyPIQIRkjQKkv3900.jpg",
+      "description": "C’est la période des fêtes à Fraggle Rock, et Wembley n’a qu’une hâte : répandre la bonne humeur en tant que Capitaine de l'âme de la fête. Quand l’esprit des fêtes s’évanouit, il se met en tête de découvrir ce qui rend cette période si magique.",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:911430",
+      "id": "tmdb:1361774",
       "type": "movie",
-      "name": "F1® Le Film",
-      "poster": "https://image.tmdb.org/t/p/w500/up0kyZZlLX24dE9SzDuTjXe6HFl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
-      "description": "Sonny Hayes était le prodige de la F1 des années 90 jusqu’à son terrible accident. Trente ans plus tard, devenu un pilote indépendant, il est contacté par Ruben Cervantes, patron d’une écurie en faillite qui le convainc de revenir pour sauver l’équipe et prouver qu’il est toujours le meilleur. Aux côtés de Joshua Pearce, diamant brut prêt à devenir le numéro 1, Sonny réalise vite qu'en F1, son coéquipier est aussi son plus grand rival, que le danger est partout et qu'il risque de tout perdre.",
-      "releaseInfo": "2025"
+      "name": "Les Fous du pickleball",
+      "poster": "https://image.tmdb.org/t/p/w500/1tmQlYIvc8XGstEM45pyBqYRSnt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z1Z1vW3bu27UUXD70vyqAcCeXU1.jpg",
+      "description": "Dusty Boyd, alias \"Le Marteau\", un joueur de tennis pro en déroute, a besoin de gagner. Pour sauver un country club en difficulté et gagner le respect de son père, il rompt un serment sacré et commet l’impensable : il joue au pickleball.",
+      "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1022256",
+      "id": "tmdb:765245",
       "type": "movie",
-      "name": "Selena Gomez: My Mind & Me",
-      "poster": "https://image.tmdb.org/t/p/w500/7AJS8AXUvaVKjMtRQiMjQp2C8MI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/u3MWQCdHyCK7IADtat4sVmBXd9U.jpg",
-      "description": "Après des années sous les projecteurs, Selena Gomez atteint une célébrité inimaginable. Mais au moment où elle atteint un nouveau sommet, un tournant inattendu l'entraîne dans l'obscurité. Ce documentaire unique, brut et intime, retrace son voyage de six ans vers une nouvelle perspective.",
-      "releaseInfo": "2022"
-    },
-    {
-      "id": "tmdb:881211",
-      "type": "movie",
-      "name": "Snoopy présente : Le nouvel an de Lucy",
-      "poster": "https://image.tmdb.org/t/p/w500/csIciHEu480SBSo6S1tL75JgqiJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7tJSulnvERJn6R9Ih2C2Uvpm8zy.jpg",
-      "description": "Après avoir appris que sa grand-mère ne viendrait pas pour Noël, Lucy décide de se remonter le moral en organisant une fête d'anthologie pour le réveillon du Nouvel An. Pendant ce temps, Charlie Brown essaie de tenir l'une de ses résolutions avant que ne sonne minuit.",
+      "name": "Swan Song",
+      "poster": "https://image.tmdb.org/t/p/w500/niP6SB6hbIHqe479IDNgtEoSTji.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4iMURVQCxjyMH8Vr1Wd3GCsxE06.jpg",
+      "description": "Atteint d’une maladie incurable, Cameron Turner se voit proposer une solution expérimentale pour protéger sa famille du deuil. Mais sa décision pourrait à jamais changer leur destin. Une réflexion brillante sur l’amour, le deuil et le sacrifice.",
       "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:790459",
+      "id": "tmdb:1128604",
       "type": "movie",
-      "name": "Fingernails",
-      "poster": "https://image.tmdb.org/t/p/w500/eIK3vp2zLZxWQ4LFMBWL4U6cVVY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wsMuEaqX5Sks209lnjWEChCdv3C.jpg",
-      "description": "Comment avoir la certitude qu'on a trouvé l'amour, le vrai ? Imaginez un test qui pourrait répondre définitivement à cette question, il suffirait de comparer les ongles des deux personnes. Voudriez-vous vous y soumettre ? Et en accepteriez-vous l'issue ?",
+      "name": "Snoopy présente : La seule et unique Marcie",
+      "poster": "https://image.tmdb.org/t/p/w500/lqanpWksAgJAOB8Mav7VorX9fO4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xx3eOT6NNbQy1a7SdihBCVLxrpy.jpg",
+      "description": "Marcie, une introvertie au grand cœur, ne manque jamais de conseils pour aider ses amis à atteindre leurs objectifs et à résoudre leurs problèmes. Mais une fois tous les regards tournés sur elle, exprimer ses idées devient un vrai défi.",
       "releaseInfo": "2023"
-    },
-    {
-      "id": "tmdb:766319",
-      "type": "movie",
-      "name": "Mariah Carey's Magical Christmas Special",
-      "poster": "https://image.tmdb.org/t/p/w500/6gUE6C9bocIogFETzw2FElvGTcm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sruE8qXnqLz8feWb6HIVWwMZLsZ.jpg",
-      "description": "Face à une crise qui menace la magie de Noël, le pôle Nord fait appel à la seule personne capable de sauver les fêtes : Mariah Carey. Entourée d’invités prestigieux, la diva vient à la rescousse dans cette émission festive.",
-      "releaseInfo": "2020"
-    },
-    {
-      "id": "tmdb:1698575",
-      "type": "movie",
-      "name": "Snoopy présente : Rien ne vaut son chez-soi",
-      "poster": "https://image.tmdb.org/t/p/w500/1a24XPNCpOpGMvOlfUaqaF56m1n.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kpq5o3WbnTos5fQwtyfyOHwSMdm.jpg",
-      "description": "La niche adorée de Snoopy disparaît. En essayant de la retrouver, il découvre ce qui constitue vraiment un foyer.",
-      "releaseInfo": "2026"
     }
   ]
 }

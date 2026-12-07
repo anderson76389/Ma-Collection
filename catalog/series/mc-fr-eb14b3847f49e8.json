@@ -1,11 +1,20 @@
 {
   "metas": [
     {
+      "id": "tmdb:130853",
+      "type": "series",
+      "name": "Carl Hiaasen's Bad Monkey",
+      "poster": "https://image.tmdb.org/t/p/w500/JyN39opxpdlRPqZBDRoYEzd1fS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
+      "description": "Un policier devenu inspecteur de restaurants dans le sud de la Floride se retrouve entraîné dans un monde cupide et corrompu quand un touriste découvre un bras coupé en pêchant. Et oui, il y a un singe.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tmdb:292741",
       "type": "series",
       "name": "Nocturne",
       "poster": "https://image.tmdb.org/t/p/w500/gwoPlr2g3moHYZH05DyRZVgUf6m.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/614k6C9doThoMe6GyH0nTnGgLXt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
       "description": "Lorsqu’une victime du célèbre tueur en série Jurek Walter refait surface en vie, l’enquêteur Jonah Lynn entame une course contre la montre pour retrouver sa dernière proie encore portée disparue. Sa protégée Saga Bauer travaille sous couverture pour faire parler le tueur.",
       "releaseInfo": "2026"
     },
@@ -14,7 +23,7 @@
       "type": "series",
       "name": "Stick",
       "poster": "https://image.tmdb.org/t/p/w500/iM9XiebIgWX1qX53d4s0M3mmvlw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg",
       "description": "Pryce Cahill se destinait à une grande carrière dans le golf avant qu’un dérapage y mette fin. Au bord de la banqueroute, il mise tout sur un jeune prodige dans l’espoir de se reconstruire.",
       "releaseInfo": "2025"
     },

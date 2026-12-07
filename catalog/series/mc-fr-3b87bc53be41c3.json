@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:343048",
+      "type": "series",
+      "name": "Careless",
+      "poster": "https://image.tmdb.org/t/p/w500/eKFo16CfDXzCPbSJcJz5Cshb7Gx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ca29Xxl00UGrYPo9WON204kwIPD.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:339992",
       "type": "series",
       "name": "Hunting Alice Bell",
@@ -28,7 +36,7 @@
       "id": "tmdb:334151",
       "type": "series",
       "name": "Pierre",
-      "poster": "https://image.tmdb.org/t/p/w500/lj7oMz6fvrGPRuJ2pv5S4Io60kZ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xZv8eARCdSfWeHfkp5jqZFikLdz.jpg",
       "background": "https://image.tmdb.org/t/p/w780/dZUAdtSFcIC5g1V385nfl68H2Mz.jpg",
       "releaseInfo": "2026"
     },
@@ -151,14 +159,6 @@
       "name": "Make That Movie",
       "poster": "https://image.tmdb.org/t/p/w500/7guFs3oa3vgVl9BvgqtvdqIgZiz.jpg",
       "background": "https://image.tmdb.org/t/p/w780/a1mtLESCMDFiPRzXHSEGTIo9rgB.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:323512",
-      "type": "series",
-      "name": "Vengeance: Murder on the Heath",
-      "poster": "https://image.tmdb.org/t/p/w500/153hdFfoEYZrri6Ph1CKfxojUsS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/39NTM8sR9RLXdZjx7tX97IeMcWt.jpg",
       "releaseInfo": "2026"
     }
   ]

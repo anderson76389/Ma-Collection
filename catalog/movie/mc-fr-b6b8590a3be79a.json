@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1137888",
+      "type": "movie",
+      "name": "L'Homme à la hotte",
+      "poster": "https://image.tmdb.org/t/p/w500/uUiuSLdVS6gLohVdQbdJaUGsmuT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "description": "Lorsqu'une elfe rancunière vole la hotte magique du Père Noël à l'approche du réveillon, Noël est menacé. Pour la récupérer sans enfreindre ses propres règles, le Père Noël fait appel à Vance, un voleur figurant sur sa « liste des vilains ». Vance réunit une équipe de marginaux et sa fille pour monter un braquage afin de sauver les fêtes.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1108427",
       "type": "movie",
       "name": "Vaiana, la légende du bout du monde",
@@ -21,9 +30,10 @@
     {
       "id": "tmdb:1129104",
       "type": "movie",
-      "name": "Flavia",
+      "name": "Flavia : jeune détective",
       "poster": "https://image.tmdb.org/t/p/w500/xwm7TGTmQcM2PkVvMxTjpYYk600.jpg",
       "background": "https://image.tmdb.org/t/p/w780/6t9nSqZpD1mlT9DLugyZNmC3SsQ.jpg",
+      "description": "Quand Flavia, 11 ans, découvre un cadavre dans le manoir familial et que son père est accusé de meurtre, elle se lance dans sa propre enquête. Au cours de ses recherches, elle met au jour de vieux secrets de famille soigneusement enfouis et se retrouve confrontée au véritable meurtrier.",
       "releaseInfo": "2026"
     },
     {
@@ -168,15 +178,6 @@
       "background": "https://image.tmdb.org/t/p/w780/x8Kdi1OJbewkeGuijcSmUWrYyk2.jpg",
       "description": "Après avoir quitté Swellview, Henry devient le héros local de Dystopia. Alors que la célébrité commence à peser sur lui, il rencontre Missy Martin, une superfan enthousiaste désireuse de combattre le crime à ses côtés. Missy entre en possession d'un appareil capable d'ouvrir des réalités alternatives, entraînant Henry et son meilleur ami Jasper dans une aventure à travers différentes dimensions. Ils doivent trouver un moyen de revenir à Dystopia, sous peine de rester coincés dans une autre dimension pour toujours.",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:939243",
-      "type": "movie",
-      "name": "Sonic 3, le film",
-      "poster": "https://image.tmdb.org/t/p/w500/gERwLGTa6JGN4qXjkip13eDaxy1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
-      "description": "Sonic, Knuckles et Tails sont à nouveau réunis face à un puissant nouvel adversaire, Shadow, un mystérieux vilain doté de pouvoirs comme ils n'en ont encore jamais vu. Leurs habiletés étant toutes surclassées, l'Équipe Sonic doit tenter une alliance improbable dans l'espoir d'arrêter Shadow et de protéger la planète.",
-      "releaseInfo": "2024"
     }
   ]
 }

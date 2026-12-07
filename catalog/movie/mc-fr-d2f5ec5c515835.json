@@ -9,6 +9,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1620080",
+      "type": "movie",
+      "name": "Less of a Stranger",
+      "poster": "https://image.tmdb.org/t/p/w500/hQaLRcJhByvqQhGw4DaTZuJCzej.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kKoviQTDH6p9a37CfNoKscxMg4Z.jpg",
+      "description": "Un film inspiré de la vie de la légende du rock polonais Jan Borysewicz. Une histoire de musique, de rébellion et de liberté dans un monde où les rêves se heurtent souvent à une dure réalité.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1437696",
       "type": "movie",
       "name": "Fatherland",
@@ -66,6 +75,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/ezLtPFCzGYYvCp6NPxIBKI43tDs.jpg",
       "background": "https://image.tmdb.org/t/p/w780/qoUVkstQfGZlKlKdYC0T98kNrek.jpg",
       "description": "Une rencontre amoureuse en ligne amène Goska vers Grzesiek, qui semble idéal avec ses fleurs et sa demande en mariage à Venise. Mais leur histoire d'amour prend une tournure dramatique lorsque leur logement devient de plus en plus dangereux pour elle.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1422558",
+      "type": "movie",
+      "name": "Martwi przed świtem",
+      "poster": "https://image.tmdb.org/t/p/w500/73kX2YZjKzhH01NGUT1DeTETb7b.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/augQUoxQSSpnyoq1DDs8t7cPXfa.jpg",
       "releaseInfo": "2025"
     },
     {
@@ -149,23 +166,6 @@
       "name": "100 dni do matury",
       "poster": "https://image.tmdb.org/t/p/w500/vxS3Jx24pThJb3p9FbacVdBxtCy.jpg",
       "background": "https://image.tmdb.org/t/p/w780/sIUzCwQDgQQUvEobokAgMfsIn9D.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1325482",
-      "type": "movie",
-      "name": "La Mort avant le mariage",
-      "poster": "https://image.tmdb.org/t/p/w500/AwqmOW8xFQOByOvnAjkVotx0Eyl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vgLIWB6i15FOdhOCirPZ6Qw5Wvh.jpg",
-      "description": "Des parents tradis font face à leurs préjugés tout en gérant une crise à la laiterie du village quand leur fille Maja arrive avec son fiancé. Est-ce que l'amour vaincra ?",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1287544",
-      "type": "movie",
-      "name": "Piep*zyć Mickiewicza 2",
-      "poster": "https://image.tmdb.org/t/p/w500/sRw9uTdx9tz3z2sEh3Dp12kjV8d.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7KamSkv9XsFqVkL2LectqrKnoRA.jpg",
       "releaseInfo": "2025"
     }
   ]

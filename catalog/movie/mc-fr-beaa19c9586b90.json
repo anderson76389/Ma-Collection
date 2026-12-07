@@ -1,6 +1,50 @@
 {
   "metas": [
     {
+      "id": "tmdb:1519780",
+      "type": "movie",
+      "name": "Journal d’un dégonflé Noël : Sauve qui peut !",
+      "poster": "https://image.tmdb.org/t/p/w500/dyDgYGS6phGuJvqeJbSnaWu3iDc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+      "description": "Alors que le stress des fêtes approche à grands pas, la famille Heffley – au grand dam de Greg – prend une décision de dernière minute : s'envoler vers un complexe hôtelier « tout compris » sur une île, en quête d'un repos et d'une détente bien mérités. Mais, au fil de péripéties hilarantes, les Heffley découvrent bien vite que le paradis n'est peut-être pas tout à fait ce qu'on leur avait promis.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1827764",
+      "type": "movie",
+      "name": "Family Guy Le Peter Noël",
+      "poster": "https://image.tmdb.org/t/p/w500/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m3x3TS4Oe2Q6lw9Fgyg4fY7ueex.jpg",
+      "description": "Peter et ses amis s'affrontent pour devenir le Père Noël officiel de Quahog. Lorsque Peter perd la compétition, il décide de créer un spectacle mémorable au lieu de l'accepter avec maturité.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1594516",
+      "type": "movie",
+      "name": "Il était une fois Disney World : Le vœu magique de Noël",
+      "poster": "https://image.tmdb.org/t/p/w500/bPBuJHRoQVEB3u7gbmQTNEO1HDI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+      "description": "Lindsey et sa famille se rendent à Walt Disney World pour passer un Noël magique. Mais leurs espoirs de vacances sont vite anéantis lorsque Lindsey découvre que sa chambre est juste à côté de celle de Philip, un garçon avec qui elle a eu récemment un premier rendez-vous catastrophique, et qui est lui aussi en voyage en famille. Au fil de leur séjour, leurs chemins se croisent et la glace se dissipe lorsqu'ils réalisent qu'ils ne sont finalement pas si différents. Grâce à la magie de Walt Disney World, le vœu que Lindsey a fait au Puits aux Souhaits de Cendrillon pourrait bien transformer leur rivalité en romance.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1824693",
+      "type": "movie",
+      "name": "Bobby Lee: Finally",
+      "poster": "https://image.tmdb.org/t/p/w500/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z9xWewzdJmH2ewuFcBkLywzAGyL.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1817736",
+      "type": "movie",
+      "name": "Tornade et l'étoile polaire",
+      "poster": "https://image.tmdb.org/t/p/w500/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
+      "description": "Tornade et l'étoile polaire est un programme spécial des fêtes de Disney Junior qui raconte l'origine des rennes du père Noël. On y suit Tornade, une courageuse petite biche qui s'échappe d'un cirque ambulant, vient en aide au traîneau du père Noël et finit par rejoindre son attelage de rennes.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1715686",
       "type": "movie",
       "name": "Mickey, Noël seul à la maison",
@@ -130,48 +174,6 @@
       "name": "Mickey Mouse Clubhouse+: Mickey's Country Farm",
       "poster": "https://image.tmdb.org/t/p/w500/p5wANcxHKhSfLs4JkRenRpvaVic.jpg",
       "background": "https://image.tmdb.org/t/p/w780/dRjWfwmbtcJjwgDf6XGoKLfxBpk.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1711665",
-      "type": "movie",
-      "name": "מתחת למים",
-      "poster": "https://image.tmdb.org/t/p/w500/4x6Vzmqi5a9i6AdJj85S72QnvmU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rL4BQewjyJn847CEz42gs5U42JW.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1318621",
-      "type": "movie",
-      "name": "Descendants : La Malédiction du Pays des Merveilles",
-      "poster": "https://image.tmdb.org/t/p/w500/y29AadGlANHW1GXbeXV8c0QHa0c.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qlfqDJ9Piv5ufzYA8j2319mwKZU.jpg",
-      "description": "Maintenant que la Reine de cœur est devenue gentille et que Cendrillon est en sécurité, tout semble parfait pour Red et Chloe. Mais elles ignorent qu'en changeant le passé, elles ont créé un nouveau méchant : le Chapelier fou. Quand ce dernier capture la Reine de cœur, Red et Chloe doivent faire équipe avec Pink, la nouvelle sœur de Red, Luis, le fils de Luisa Madrigal, et Max, le fils du Chapelier fou, pour la sauver et secourir le Pays des Merveilles.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1692422",
-      "type": "movie",
-      "name": "Rain Catcher",
-      "poster": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1659389",
-      "type": "movie",
-      "name": "One Piece : Heroines",
-      "poster": "https://image.tmdb.org/t/p/w500/hbRXvcckbdKMhCea1JalPnSQQge.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hUkFUI5wKYAihLOks7RVU0TfzUS.jpg",
-      "description": "Des chaussures défectueuses empêchent Nami d'arrêter un vol. Furieuse, elle se rend à la boutique de son achat pour se les faire rembourser. Cependant, le directeur artistique de la griffe offre de lui fabriquer une paire flambant neuve à une condition : qu'elle accepte de les porter à son prochain défilé de mode.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1725116",
-      "type": "movie",
-      "name": "Simpsley",
-      "poster": "https://image.tmdb.org/t/p/w500/xzmJsuoYQzi3jhijL9zIoFvOmzL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xA2uHYgb5RCVPdFe1acQqOB3EhD.jpg",
-      "description": "Lorsque Marge Bouvier, une escroc sans le sou, est envoyée en Italie pour convaincre le riche et naïf Seymour Skinner de rentrer au pays, elle est tentée par les signes extérieurs de richesse. Mais un grain de sable vient enrayer la machine : Homer Simpsley, l'invité collant et idiot de Skinner. Mensonges, luxure et lires italiennes sont au rendez-vous.",
       "releaseInfo": "2026"
     }
   ]

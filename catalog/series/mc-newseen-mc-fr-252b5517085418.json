@@ -1,67 +1,76 @@
 {
   "metas": [
     {
-      "id": "tmdb:85991",
+      "id": "tmdb:30983",
       "type": "series",
-      "name": "Fruits Basket",
-      "poster": "https://image.tmdb.org/t/p/w500/wVe8vcSqpJjLib5TWer6kgkGjjM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2vIjTPITEoHeetz1jU4UxyHL9tg.jpg",
-      "description": "Tohru Honda pensait sa vie vouée au malheur après qu’une tragédie familiale lui impose de vivre seule dans une tente. Lorsque son modeste logis est découvert par le mystérieux clan Soma, elle se retrouve soudain à vivre avec Yuki, Kyo et Shigure Soma. Mais elle découvre rapidement que la famille cache un secret des plus étranges : lors d’une étreinte avec une personne du sexe opposé, ils se transforment en créatures du Zodiaque !",
-      "releaseInfo": "2019"
+      "name": "Détective Conan",
+      "poster": "https://image.tmdb.org/t/p/w500/gW14n6xxONXrya8CIDhRe5Ada7U.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
+      "description": "Shinichi Kudo est un jeune lycéen de renom au Japon. Grâce à sa perspicacité et son intelligence, il est souvent amené à résoudre des affaires criminelles pour la police. Un jour, dans un parc d’attraction, il est témoin d’une étrange affaire qu'il voudra élucider : malgré son expérience et sa vigilance habituelle, Shinichi est enlevé par les membres d’une mystérieuse organisation, \"les hommes en noir\". Ces derniers lui font alors avaler une étrange pilule. Shinichi s'évanoui pour se réveiller dans le corps d'un enfant de 7 ans...",
+      "releaseInfo": "1996"
     },
     {
-      "id": "tmdb:97525",
+      "id": "tmdb:254492",
       "type": "series",
-      "name": "To Your Eternity",
-      "poster": "https://image.tmdb.org/t/p/w500/bohMYRVSIG68md0zQobyWbV4S8e.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fBWZQOPl5CuYxdXRb0uNVX8mgcG.jpg",
-      "description": "Un garçon solitaire errant dans les régions arctiques de l'Amérique du Nord rencontre un loup. Tous deux deviennent rapidement amis, dépendant l'un de l'autre pour survivre dans cet environnement hostile. Mais ce garçon a une histoire et sa rencontre avec ce loup n'est pas fortuite...",
-      "releaseInfo": "2021"
+      "name": "Hana-Kimi",
+      "poster": "https://image.tmdb.org/t/p/w500/4BoA0q0oh1FJiRe9PlZCxlqX26T.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2RT3KHdE54JXchZJBQyQOFXUx5q.jpg",
+      "description": "Pour se rapprocher de son idole, Mizuki se déguise en garçon dans son école pour garçons. Problème : ils sont maintenant colocataires.",
+      "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:210879",
+      "id": "tmdb:72517",
       "type": "series",
-      "name": "Kenshin le vagabond",
-      "poster": "https://image.tmdb.org/t/p/w500/mCafSOuO3PqgoxaweNCo45KpctE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xV0Xro8G20SgxYfGrXun26k7eVp.jpg",
-      "description": "Nous sommes en 1878. Dans la ville basse de Tokyo, Kaoru confronte un vagabond qu’elle prend pour Battosai le tueur. Hélas, il y a méprise. Pourtant, un assassin sévit en ville depuis quelque temps.",
+      "name": "Classroom of the Elite",
+      "poster": "https://image.tmdb.org/t/p/w500/mmhx3dImdsfYpcFm3J1tlQt5IRN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/d3yNn379emGP8xztqeOsB9oLNG2.jpg",
+      "description": "Kiyotaka Ayanokôji intègre le prestigieux lycée de haut niveau de Tokyo où, une fois le diplôme en poche, quasiment 100 % des élèves trouvent un travail ou sont reçus à l’université. Pas de chance, il se retrouve dans la 2de D où finissent tous les élèves à problèmes ! Mais au bout d’un mois, Kiyotaka et ses camarades de classe découvrent l’envers du décor et le terrible système sur lequel repose le fonctionnement de cette école…",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tmdb:43168",
+      "type": "series",
+      "name": "Rock Lee : Les Péripéties d'un ninja en herbe",
+      "poster": "https://image.tmdb.org/t/p/w500/4kJRnSOAMYlaA07UzgNkko3wMMH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1836hXRxGLS53lImrl3IN002AbD.jpg",
+      "description": "Rock Lee, l’apprenti ninja aux sourcils broussailleux, n’a qu’un objectif : devenir un grand ninja… qui ignore le ninjutsu ! Mais il s’entraîne très dur au taijutsu sous la houlette de son maître Gaï, entouré de ses condisciples, TenTen et Neji ainsi que de ses camarades du village caché de Konoha. Suivez le quotidien délirant de celui qui se fait appeler « le resplendissant fauve de jade du village caché de Konoha » !",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "tmdb:13916",
+      "type": "series",
+      "name": "Death Note",
+      "poster": "https://image.tmdb.org/t/p/w500/iigTJJskR1PcjjXqxdyJwVB3BoU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z8IPicmEKXUO4I2UDdMEqw7RqOE.jpg",
+      "description": "Après avoir trouvé un mystérieux carnet, un lycéen japonais découvre qu'il a le pouvoir de tuer les personnes dont il y inscrit le nom.",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tmdb:30977",
+      "type": "series",
+      "name": "A Certain Scientific Railgun",
+      "poster": "https://image.tmdb.org/t/p/w500/clPfDVNKT8hkmH7ydBSxQ3dxup9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cGgqLzBGUY0dxsE5i3W7SXBGRbe.jpg",
+      "description": "Mikoto utilise son pouvoir de contrôle sur l'électricité pour aider à maintenir l'ordre dans la Cité Académique, qu'habitent surtout des étudiants psychiquement doués.",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tmdb:46261",
+      "type": "series",
+      "name": "Fairy Tail",
+      "poster": "https://image.tmdb.org/t/p/w500/iuRJ2QRRNMIu2VdEIuLIaJvt1PZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bifZUqMGfI2WdPMLKQAiTsJbwCj.jpg",
+      "description": "Dans le pays de Fiore, il existe parmi le commun des mortels des hommes et des femmes qui manipulent la magie : ils sont appelés des mages. Pour mieux les contrôler, des guildes ont été créées et mises sous la responsabilité du conseil des mages. Outre la nécessité de contrôle des mages, ce réseau a une autre utilité, en effet il permet de fournir un large choix de mages au client, et un large choix de missions au mage par le biais des avis. Parmi toutes ces guildes, une en particulier fait beaucoup parler d'elle : bien sûr par les actes réalisés par ses membres, mais aussi (et surtout) pour les dégâts collatéraux provoqués par ces mêmes membres à chaque mission qu’ils effectuent. Cette guilde s’appelle Fairy Tail. L'histoire se focalise notamment sur les missions effectuées par l'une des équipes de mages de Fairy Tail, composée de Natsu, Lucy et Happy, auxquels viendront se greffer assez rapidement Erza et Grey.",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tmdb:223911",
+      "type": "series",
+      "name": "Renegade Immortal",
+      "poster": "https://image.tmdb.org/t/p/w500/2jEJSCLFjniFT7z4YvyY9Ywo1lc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/crn53sSGWRZ8wAtEGso52nepEkz.jpg",
+      "description": "Il raconte l'histoire de Wang Lin, un jeune homme ordinaire vivant à la campagne, qui, poussé par son cœur, se lance dans la quête de l'immortalité. Son objectif n'est pas seulement d'atteindre la longévité, mais aussi de se débarrasser des fourmis qui se cachent derrière. Il croyait fermement en l'humanité et s'est engagé sur la voie de la cultivation avec des qualifications médiocres. Après avoir connu des hauts et des bas, grâce à sa sagesse, il a progressivement atteint le sommet et s'est fait un nom dans le monde de la cultivation par ses propres moyens.",
       "releaseInfo": "2023"
-    },
-    {
-      "id": "tmdb:63164",
-      "type": "series",
-      "name": "Sergent Keroro",
-      "poster": "https://image.tmdb.org/t/p/w500/sVUH4noryqXBUHlXu5oHQXWgRaA.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/A5uC0yDFpZPEWqWcZ6SxJnPhZOb.jpg",
-      "description": "Le Sergent Keroro est le capitaine d'une équipe de force spéciale de cinq aliens (ressemblant à des grenouilles) et provenant de la 58e planète du système nuageux et pluvieux Gamma. Cette équipe a pour mission ultra-secrète d'infiltrer la planète Terre et de ramener avec elle des informations afin de l'envahir. Rapidement, le caractère loufoque de chaque personnage fait échouer la mission et l'équipe est démasquée par les humains, démantelée et capturée.",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "tmdb:71785",
-      "type": "series",
-      "name": "Osomatsu-san",
-      "poster": "https://image.tmdb.org/t/p/w500/cclQpHoFTuR3rCw2KfJEmIJAb0k.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kdTRIa25We8UDRNuBC9fhXRlHGY.jpg",
-      "description": "Osomatsu-san fait suite aux deux séries sorties dans les années 60 puis 80, où les sextuplés Matsuno, spécialistes de bêtises en tout genre, sont maintenant adolescents. Leur quotidien déjanté est de retour après 27 ans d'absence.",
-      "releaseInfo": "2015"
-    },
-    {
-      "id": "tmdb:20695",
-      "type": "series",
-      "name": "Yu-Gi-Oh! 5D's",
-      "poster": "https://image.tmdb.org/t/p/w500/gzILSA68CddzQ2uMybfRznFKRNr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/skDqFjFqGtPIqcwLkqzqV4aSlCb.jpg",
-      "description": "Plusieurs dizaines d'années après la conclusion de Yu-Gi-Oh! GX, le jeu Duel de Monstres a changé ; les « Rinding Duels (Turbo Duels) » révolutionnant les duels dans 5D's. Ces duels sont joués dans des stades géants, et les duellistes font de la moto équipée pour les duels, appelés D-wheel (Duel Runners). Domino City a aussi changé sous la direction du chef des forces de sécurité, Rex Goodwin. De riches et puissantes personnes vivent dans ce qui est maintenant connue comme la Nouvelle Domino City, alors que les plus pauvres ont fui et vivent principalement dans les bas-fonds connus sous le nom de Satellite.",
-      "releaseInfo": "2008"
-    },
-    {
-      "id": "tmdb:67460",
-      "type": "series",
-      "name": "Yu-Gi-Oh! Arc-V",
-      "poster": "https://image.tmdb.org/t/p/w500/sJ0FEXMb4tcRW8kPIdLJUco5H6K.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pRejrAALzDQsrCm2nh7xa5cK4HA.jpg",
-      "description": "Grâce à la Leo Corporation, dirigée par Reiji Akaba, de nouvelles avancées technologiques, comme la Solid Vision, un système holographique qui donne vie aux Monstres de Duel, donnant aux Monstres une masse physique et des environnements, laisse les joueurs interagir directement avec eux.\n\nCela a donné naissance aux Action Duel, dans lesquels chaque duelliste peut traverser différents environnements pour localiser des Cartes d'Action pour les aider lors d'un moment critique.\n\nL'histoire suit Yûya Sakaki, un élève de seconde année au collège You Show Duel School de la ville de Maiami, dont le père a subitement disparu trois années auparavant alors qu'il devait participer à un duel très important. Durant son combat contre le champion actuel des Action Duel, Strong Nishijima, Yûya éveille un nouveau pouvoir de par le biais de son pendentif, connu comme l'Invocation Pendulum.",
-      "releaseInfo": "2014"
     }
   ]
 }

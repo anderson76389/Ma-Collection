@@ -19,6 +19,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1260263",
+      "type": "movie",
+      "name": "Os Farofeiros 3",
+      "poster": "https://image.tmdb.org/t/p/w500/8VINm6QWFqh2GgNQxIb9scxxe9w.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1FwuEcVE9xDlljPncsOHBAIE12m.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1794652",
       "type": "movie",
       "name": "Raio-X Lula 3",
@@ -32,6 +40,23 @@
       "name": "Se Eu Fosse Você 3",
       "poster": "https://image.tmdb.org/t/p/w500/blMdOSGF1Q9cfHoWYzSkPtY91ts.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7hA3JQ4sS48v2IWmUmlZ7c38K6Z.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1461062",
+      "type": "movie",
+      "name": "Memórias do Cárcere",
+      "poster": "https://image.tmdb.org/t/p/w500/hIp9Z4AyXysR9BsqZxWLy2wf69r.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zv14fXix09QuVMrDNqs4WeQzCJm.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1610820",
+      "type": "movie",
+      "name": "Les Mariages de Saint Antoine",
+      "poster": "https://image.tmdb.org/t/p/w500/6Y6BDuoDcNNaJzKBXgIzaut7n9w.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hILmNUH51sXpkLXd9ecEUCljU1q.jpg",
+      "description": "Le monde change. Lisbonne aussi. Et ses traditions ne sont pas épargnées par cette transformation. Les mariages de Saint Antoine traversent une crise sans précédent et menacent de disparaître au cœur d'une ville qui n'est plus la même.",
       "releaseInfo": "2026"
     },
     {
@@ -90,7 +115,7 @@
       "id": "tmdb:1393615",
       "type": "movie",
       "name": "Feito Pipa",
-      "poster": "https://image.tmdb.org/t/p/w500/rPsBg6qUjYFd0uVaw75dQngXOko.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/r57aBaVsIzaMqUYlX6UwvX5duh2.jpg",
       "background": "https://image.tmdb.org/t/p/w780/q3U4EThxyLPSN3YV6IBEXNVcKTD.jpg",
       "releaseInfo": "2026"
     },
@@ -142,30 +167,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/s99RBLQXE0GaqrlprP1HwV5HOQO.jpg",
       "background": "https://image.tmdb.org/t/p/w780/pt9wLsvNywyPT3485P30CPRICU.jpg",
       "description": "Roberta, épuisée de gérer seule la maison et les enfants, décide de partir en vacances, laissant son mari s'occuper d'eux. Résultat : la maison est sens dessus dessous, Fred tentant de concilier vie de famille et travail. Entre rires et chaos, le film montre comment une famille peut surmonter les difficultés grâce à l'union.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1272129",
-      "type": "movie",
-      "name": "O Rei da Internet",
-      "poster": "https://image.tmdb.org/t/p/w500/7XwnN6bGkJWY9SYGZslciMs7QTW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bJJze6KU8OlVKK2iNd0cOj9Q1s3.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1352384",
-      "type": "movie",
-      "name": "Rio de Sangue",
-      "poster": "https://image.tmdb.org/t/p/w500/k6afis4jZrXZZ9ImvZD9NW9qhyB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1pICQHePvH9pUwSFIZLRTMh7CeH.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1292079",
-      "type": "movie",
-      "name": "O Advogado de Deus",
-      "poster": "https://image.tmdb.org/t/p/w500/cznm4sLHV1bKqUNhiLvfItifnLG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lzdABFABF7Cu9i03wHEi4riQbOm.jpg",
       "releaseInfo": "2026"
     }
   ]

@@ -27,10 +27,18 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:939541",
+      "type": "movie",
+      "name": "Christmas at the Kringles",
+      "poster": "https://image.tmdb.org/t/p/w500/oVxkhheRVWSacimUZBuMemQX85E.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/k3S20laYwvbJfC7bGRnb5lAejBG.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1496696",
       "type": "movie",
       "name": "Breeder",
-      "poster": "https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1ru0fNB2dy6cjVXwGnzd8jgMQEn.jpg",
       "background": "https://image.tmdb.org/t/p/w780/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
       "description": "Une éleveuse de caniches excentrique attire un étudiant fauché dans son ranch isolé en lui promettant de financer ses recherches. Mais, comme il s'en rend vite compte, il y a un hic.",
       "releaseInfo": "2026"
@@ -42,6 +50,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg",
       "background": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
       "description": "L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant plus rien à perdre, Matt se tourne vers un traitement expérimental qui lui rend miraculeusement son apparence... mais altère profondément sa perception de la réalité. Il sombre alors dans une spirale destructrice, consumé par un irrépressible désir de vengeance.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1125627",
+      "type": "movie",
+      "name": "DreamQuil",
+      "poster": "https://image.tmdb.org/t/p/w500/jiTZ0Ti3p7jfI80h6ppGSdqIuBt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aRfZdEvvPYAoJNn25qJTTYmcyi2.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -78,12 +94,30 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1634905",
+      "type": "movie",
+      "name": "Vampire Carnival",
+      "poster": "https://image.tmdb.org/t/p/w500/ihxByv2GHUxz7g82mhVlYp9pCj3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ttko8eB0KwTTcfgIPmm8JqKH14Y.jpg",
+      "description": "Lorsqu'une jeune femme en deuil se rend dans une mystérieuse fête foraine itinérante installée dans sa petite ville, elle se laisse entraîner dans un monde dangereux fait de plaisirs et de tromperies.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1400837",
       "type": "movie",
       "name": "Malfaisante",
       "poster": "https://image.tmdb.org/t/p/w500/a6AztQlJvKy2tEOc10M7WXIF5gX.jpg",
       "background": "https://image.tmdb.org/t/p/w780/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
       "description": "Une jeune fille, Bela, développe dans son foyer une relation avec une entité troublante qui ressemble étrangement à sa mère. Son « autre maman » n'est pas que le fruit de son imagination. Cette entité sinistre et manipulatrice a l'intention d'anéantir la famille de Bela.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1547905",
+      "type": "movie",
+      "name": "The Night Driver",
+      "poster": "https://image.tmdb.org/t/p/w500/d0H0ItSIMgv9OXvvseDstol38PR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cKlniV5CSZ5K25PSbyL6RStYGzH.jpg",
+      "description": "Un représentant pharmaceutique, Hurdis Jones, cherche désespérément à rentrer chez lui auprès de sa femme Cheryl et de sa famille après avoir survécu à une rencontre avec un tueur psychopathe. Cependant, il se retrouve traqué sans relâche à travers le pays par ce dernier, qui le fait accuser de plusieurs meurtres en cours de route.",
       "releaseInfo": "2026"
     },
     {
@@ -136,39 +170,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/akMSRVUZRBZlR9nzbEhRPoQ4xSu.jpg",
       "background": "https://image.tmdb.org/t/p/w780/zQmaXGt8MYNRZaV2YVqkFbCoTWq.jpg",
       "description": "Lorsque Kate rejoint les amis de son petit ami dans un lieu de retraite isolé à la campagne, de vieilles blessures refont surface alors que d’étranges lumières apparaissent dans le ciel. À mesure que le malaise s’installe, les membres du groupe commencent à changer : ils deviennent d’un calme déconcertant, aimables et « gentils ». Considérée comme instable, Kate lutte pour convaincre les autres que quelque chose ne va pas avant que la force qui est à l’origine de tout cela ne se propage.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1613037",
-      "type": "movie",
-      "name": "Buzzkill",
-      "poster": "https://image.tmdb.org/t/p/w500/uLftvCgy9WFGRnrGbMer7i61Zkn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ul0nXmrjwg73ZfL9l6F7ABsRp1z.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1229906",
-      "type": "movie",
-      "name": "Family",
-      "poster": "https://image.tmdb.org/t/p/w500/cTXGUz1Mle56A6vAK2GAf1j8Wtn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zC6PVkXlTKDhThohbLl2qycCcjI.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1376400",
-      "type": "movie",
-      "name": "Crawlers",
-      "poster": "https://image.tmdb.org/t/p/w500/lNXeEpg4yLSRwXwOeR5lbPgwbqL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ayJsUQ4bEG6yY0UB6lMboiaDfYE.jpg",
-      "description": "Un homme revient d'un voyage en hébergeant involontairement une nouvelle race d'arachnide. Bientôt, les habitants des son immeuble sont mis en quarantaine et doivent se débrouiller seuls face à une invasion d'araignées venimeuses.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1314122",
-      "type": "movie",
-      "name": "Bloody Tennis",
-      "poster": "https://image.tmdb.org/t/p/w500/3lc1DsvKGUEtAcd8Od0viYk327Y.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8dFWk2VWYKFnujoDWibTdFpnVmd.jpg",
       "releaseInfo": "2026"
     }
   ]

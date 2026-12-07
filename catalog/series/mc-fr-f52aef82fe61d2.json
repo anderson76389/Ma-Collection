@@ -19,6 +19,15 @@
       "releaseInfo": "2000"
     },
     {
+      "id": "tmdb:8514",
+      "type": "series",
+      "name": "RuPaul's Drag Race",
+      "poster": "https://image.tmdb.org/t/p/w500/5uJqA1IwhY1z9MEyGWBOiMiKODp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rmZGy5l6v9SLov4Dhd4B9VP49jZ.jpg",
+      "description": "Ces reines rivalisent pour décrocher la couronne et remporter les 100 000 $ mis en jeu dans cette série primée aux Emmys et animée par RuPaul.",
+      "releaseInfo": "2009"
+    },
+    {
       "id": "tmdb:30957",
       "type": "series",
       "name": "The Amazing Race",
@@ -28,14 +37,6 @@
       "releaseInfo": "2001"
     },
     {
-      "id": "tmdb:87012",
-      "type": "series",
-      "name": "The Great British Bake Off",
-      "poster": "https://image.tmdb.org/t/p/w500/zZBzkM3XXZHOauKlHSv3Vg6e4iZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jRuc6rFAEY6tEV5wc9kopEGJfuo.jpg",
-      "releaseInfo": "2017"
-    },
-    {
       "id": "tmdb:94038",
       "type": "series",
       "name": "Canada's Drag Race : que la meilleure gagne",
@@ -43,24 +44,6 @@
       "background": "https://image.tmdb.org/t/p/w780/7Iw6wdO2NVW0YbYvUm9H35LFfSe.jpg",
       "description": "Les drag queens mettent en valeur leur charisme, leur caractère unique, leur culot et leur talent canadiens pour devenir la première superstar du drag au Canada et gagner le grand prix de 100 000 $.",
       "releaseInfo": "2020"
-    },
-    {
-      "id": "tmdb:234613",
-      "type": "series",
-      "name": "Les Traîtres (Canada)",
-      "poster": "https://image.tmdb.org/t/p/w500/6mrgzGZIZuAN6tx1lPxL0iWtx56.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sexNBB5fScor0mpzJaiHfe0olSD.jpg",
-      "description": "Vingt inconnus arrivent dans un manoir pour participer à un jeu de rôle policier.",
-      "releaseInfo": "2023"
-    },
-    {
-      "id": "tmdb:75817",
-      "type": "series",
-      "name": "The Great Canadian Baking Show",
-      "poster": "https://image.tmdb.org/t/p/w500/x6A8MzTrd7x2LVv90zFHUZTOHrv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2YPyaKoBFrxqR8g6f4J5TOvHJaE.jpg",
-      "description": "Version canadienne de la compétition de pâtisserie britannique à succès. 10 boulangers amateurs de partout au Canada s'affrontent dans une série de défis culinaires thématiques.",
-      "releaseInfo": "2017"
     },
     {
       "id": "tmdb:92301",

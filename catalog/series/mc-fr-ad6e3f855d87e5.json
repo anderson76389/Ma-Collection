@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:343245",
+      "type": "series",
+      "name": "Sexploitation : le système Andrew Tate",
+      "poster": "https://image.tmdb.org/t/p/w500/2WiOzg59SvGveBuZFTnfXdALcdv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/j6DK0WDzRkUBMCUeWS4SEXAjKZy.jpg",
+      "description": "Découvrez le rôle joué par Andrew Tate et son frère dans la création d'un empire mondial derrière lequel se cache un réseau d'exploitation sexuelle.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:337700",
       "type": "series",
       "name": "Unies face au tueur",
@@ -164,14 +173,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/ihtZZ9TGptqXdtv0L7rK2ofIzF2.jpg",
       "background": "https://image.tmdb.org/t/p/w780/rkWdrO1eZlITg0rYdt1S8XApkFr.jpg",
       "description": "Le meurtre de l'un des leurs bouleverse à jamais des groupes d'amis. La perte tragique d'un membre de leur cercle intime — et leur terrifiante proximité avec le meurtrier — les hantent tandis qu'ils découvrent des secrets et se confrontent à une vérité douloureuse.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:292175",
-      "type": "series",
-      "name": "Fatal Destination",
-      "poster": "https://image.tmdb.org/t/p/w500/v2JhIST4PR3QzF1ePEpPX06xC45.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/92Y0EIIQyE0kfnAuTxpGBOzvoBb.jpg",
       "releaseInfo": "2025"
     }
   ]

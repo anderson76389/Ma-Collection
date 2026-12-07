@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:252721",
+      "type": "series",
+      "name": "Singapura",
+      "poster": "https://image.tmdb.org/t/p/w500/yPoy5Exmd9P2JSJya0inyYzIU7n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/peIH5qDOzW4b0wEw2C6rOF6ulVK.jpg",
+      "description": "Justine débarque à Singapour bien décidée à se réinventer. Dans cette cité ultramoderne où les buildings côtoient la mangrove, elle découvre la communauté uniformisée des expatriés français et Élisa, un électron libre qui la fascine instantanément. Lorsqu’un meurtre frappe ce cercle hautement fermé, Justine et Adam Wong, l’inspecteur en charge du dossier, se retrouvent plongés dans un monde de secrets et de faux-semblants.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:340555",
       "type": "series",
       "name": "Les Duos impossibles de Jérémy Ferrari : 11e édition",
@@ -169,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/2GQ4UNnmXXO6UP0BL7puKAxqIj9.jpg",
       "background": "https://image.tmdb.org/t/p/w780/foPRINQeMTaaDml6GrhWp5AOWFc.jpg",
       "description": "Un jour, j’ai ouvert mon placard. J’y ai trouvé du latex, du silicone, des invités, des faux-cils, du talon aiguille, des fausses dents, du khôl, des lentilles, de la moumoute, de la talonnette… J’ai tout mis. Pas en même temps bien sûr.",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:279039",
-      "type": "series",
-      "name": "Prost",
-      "poster": "https://image.tmdb.org/t/p/w500/sAnvBxjpdZKamepHBUczLzUbSKl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/klm4qTdpONKrFdjM0I2YmhxHRdr.jpg",
-      "description": "Le parcours d'Alain Prost, quadruple champion du monde de Formule 1 et lauréat de 51 courses, assurément le plus grand et le meilleur pilote automobile français de l'histoire de la F1.",
       "releaseInfo": "2024"
     }
   ]

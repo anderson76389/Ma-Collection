@@ -1,12 +1,12 @@
 {
   "metas": [
     {
-      "id": "tmdb:1786829",
+      "id": "tmdb:1386749",
       "type": "movie",
-      "name": "Une nounou en cadeau",
-      "poster": "https://image.tmdb.org/t/p/w500/gG14F6TIydzRXQB9yOKDV0t1R23.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jIkHqDc4jWKfDaf1T6YHmNqhKoG.jpg",
-      "description": "Jen, une cadre d'entreprise qui déteste Noël, se voit confier à contrecœur la garde des deux enfants de sa sœur. Heureusement, son séduisant voisin Adam l'aide à surmonter les catastrophes des fêtes et à redécouvrir les liens familiaux.",
+      "name": "L'Amoureux mystère de Noël",
+      "poster": "https://image.tmdb.org/t/p/w500/yxXGhlcM5rjtxY28JJaQGqDQcIq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7MPeSTZk4xF7271i9coWyVbqfYZ.jpg",
+      "description": "Cette année, Marie est fermement décidée à trouver l'amoureux idéal et fêter Noël à ses côtés. L'homme de ses rêves doit répondre aux dix critères listés dans son journal intime. Lorsqu'elle échange par erreur le sien avec celui d'un parfait inconnu qui se révèle être également son homme parfait, elle décide de le retrouver à tout prix.",
       "releaseInfo": "2026"
     },
     {
@@ -94,15 +94,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1787254",
-      "type": "movie",
-      "name": "Enfants d'Hier",
-      "poster": "https://image.tmdb.org/t/p/w500/h7xcj1M1uGEbHN26kC6Qkkl7Wou.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hL9B9mW3IGlrcVHjARHwNujMsMh.jpg",
-      "description": "Noah, 21 ans, retourne dans le foyer d’accueil de son adolescence pour y récupérer des affaires. Un lieu rempli de souvenirs, duquel les jeunes doivent s'en aller à 18 ans. Sa rencontre avec Thaïs, une adolescente occupant désormais son ancienne chambre, va provoquer en lui une urgence de dire ce qui ne peut être prononcé.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1700625",
       "type": "movie",
       "name": "Jean qui sème",
@@ -170,6 +161,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/gF6Ijrq5bixh4qemCuroRwXtbBc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/tK3QdOOrX4qEkmSlvrmc8cK7iOU.jpg",
       "description": "Dans une prison de haute sécurité, l'arrivée d'un nouveau détenu entraîne une série de meurtres barbares. Enfermés dans leurs cellules, les prisonniers doivent s'unir pour démasquer un fantôme surnaturel s'ils ne veulent pas être les victimes de la prochaine mise en scene macabre.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1668929",
+      "type": "movie",
+      "name": "Quando Ninguém Vê",
+      "poster": "https://image.tmdb.org/t/p/w500/cYStZJ1MbO4gsIf5XJI6O6UqAVL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mQYE46TBYzD8wAT78pWqiBpFpPv.jpg",
       "releaseInfo": "2026"
     }
   ]

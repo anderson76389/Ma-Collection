@@ -1,12 +1,37 @@
 {
   "metas": [
     {
+      "id": "tmdb:1849276",
+      "type": "movie",
+      "name": "Les résistantes",
+      "poster": "https://image.tmdb.org/t/p/w500/kaJqBumLyPLPP1vvq5HjDdHXRzc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nES6YxzRlOhUoHtZm0UQ0q6VLWa.jpg",
+      "description": "Dans le monde, près d'une femme sur trois a subi des violences conjugales ou sexuelles. Mais partout, loin des projecteurs, des résistantes imaginent des solutions concrètes pour sauver des vies. De l'Inde à l'Afghanistan, de l'Afrique à l'Iran, en passant par les Etats-Unis, la France et l'Ukraine, l'autrice Sarah Barukh, elle-même ancienne victime, part à leur rencontre.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1777575",
+      "type": "movie",
+      "name": "Le Noël d'Ernest et Célestine",
+      "poster": "https://image.tmdb.org/t/p/w500/7MkyPjYtscKP5oxPVZT6XjZJU99.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/d9fdoxoPKpHsdEZXDsUqRAHnRjI.jpg",
+      "description": "La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1822084",
       "type": "movie",
       "name": "Marseille, la révolution Tapie",
       "poster": "https://image.tmdb.org/t/p/w500/wc749KaH8MSZ3DxRrGsiT82GIwL.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ecK8xV7RKeJETMoGznfENxaLYRl.jpg",
       "description": "En 1986, alors que l'Olympique de Marseille est à nouveau en faillite, Gaston Deferre rencontre Bernard Tapie à l'ambassade de Russie. Tout va très vite : une révolution va bouleverser l'OM et l'ensemble du football français. Trois ans plus tard il réalise le doublé coupe de France et Championnat, avec Gérard Gili, Eric Di Meco et Jean-Pierre Papin.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1826104",
+      "type": "movie",
+      "name": "Enthéorie",
+      "poster": "https://image.tmdb.org/t/p/w500/2dtVY0SGOQfsiktxdYUFaNfeh6P.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -52,15 +77,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1776617",
-      "type": "movie",
-      "name": "Artus – Le Show XXL",
-      "poster": "https://image.tmdb.org/t/p/w500/yPVQ9t4AuVqEqYJ7odmQlXV6rps.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pk8A8bTrK68odyKCOaHKyG3N9Nn.jpg",
-      "description": "Artus relève un défi inédit : devenir le premier humoriste à jouer son spectacle à La Plénitude Arena, la plus grande salle couverte d'Europe. Une soirée hors normes, entre rire XXL et communion géante avec le public. Un événement à la croisée du stand-up et du show à l'américaine, qui prouve que l'humour français n'a plus peur des très grands formats.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1624363",
       "type": "movie",
       "name": "Lomu",
@@ -100,7 +116,7 @@
       "id": "tmdb:1739978",
       "type": "movie",
       "name": "Zidane, nouvelle vie",
-      "poster": "https://image.tmdb.org/t/p/w500/A5eV6aluvbWaK0if00tsFBAHFTK.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/kVzGqfdOVuf8OVuKHaCiuF83PPI.jpg",
       "background": "https://image.tmdb.org/t/p/w780/tFfT4VB2auVkOUf3IkQEFdwAG2e.jpg",
       "description": "Nouvelle Vie, un documentaire exclusif qui explore la transition fascinante de l'icône du football Zinedine Zidane de joueur légendaire à entraîneur respecté. Ce film rare offre un regard intime sur la nouvelle étape de la carrière de Zidane après sa retraite, ses réflexions personnelles et ses premiers pas en tant que manager.",
       "releaseInfo": "2026"
@@ -157,24 +173,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/iZiqyKyO2puMBbKej6EQjgdUNjq.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ArKHOpI7d5tI6z5g3Wu8ziySQ2.jpg",
       "description": "Une petite ferme en permaculture tenue par un couple de jeunes quarantenaires. Les limaces viennent d’envahir le champ. La vente du tracteur pour éponger leurs dettes est un coup dur pour le père qui, à bout, décide de remettre en cause toute la philosophie de la ferme et de partir acheter de l’anti-limaces chimique...",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1463188",
-      "type": "movie",
-      "name": "Boy George & Culture Club",
-      "poster": "https://image.tmdb.org/t/p/w500/dH32lHEdcEeKfperjPbx8U7SqyL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gm6bt0ag8Yzm0X0HY0qMhNcxcSN.jpg",
-      "description": "Dans le contexte de la Grande-Bretagne des années 1980, quatre jeunes hommes – Boy George, Roy Hay, Mikey Craig et Jon Moss – ont formé un groupe multiracial, ethniquement diversifié et sexuellement libéré, avec un style et un son qui ont remis en question le statu quo à l'époque des Nouveaux Romantiques et de la Grande-Bretagne de Margaret Thatcher.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1707407",
-      "type": "movie",
-      "name": "Back 2 Back - Paris dans la légende",
-      "poster": "https://image.tmdb.org/t/p/w500/rIA7VMg9bDSQkxN8H1YThfVzWZY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kdaa8SW16Bk8JzJCROa19VROP0W.jpg",
-      "description": "Ce soir-là, au bout du suspense et de 120 minutes indécises, le Paris-SG de Luis Enrique est entré dans la légende. Une deuxième victoire consécutive en finale de Ligue des Champions qui propulse le club parisien dans une autre dimension. De la Puskas Arena au Parc des Princes, en passant par la Géorgie sur les traces de Kvaratskhelia, l’Espagne dans la ville d’Enrique, le Portugal chez João Neves, le Brésil avec l’ancien attaquant de Paris Lucas Moura, les rues de Budapest en compagnie de la famille Zaïre-Emery… les caméras de Canal+ vous font revivre l’histoire de ce « Back 2 back » de façon inédite !",
       "releaseInfo": "2026"
     }
   ]

@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:283437",
+      "type": "series",
+      "name": "Westend Girl",
+      "poster": "https://image.tmdb.org/t/p/w500/hIcXmSejGRDJa4542kVSi0YWXOX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mvjLfuC7Jb1QQ93OlRxoJOX5OME.jpg",
+      "description": "Le monde de Ronja s’effondre lorsque ses parents sont arrêtés pour trafic de drogue. Jusqu’où ira-t-elle pour les faire libérer ? Inspirée d’une histoire vraie, la série “Westend Girl”  est un mélange décoiffant de thriller et de récit d’apprentissage.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:279382",
       "type": "series",
       "name": "Eldorado",
@@ -82,6 +91,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:308054",
+      "type": "series",
+      "name": "Una novia por Navidad",
+      "poster": "https://image.tmdb.org/t/p/w500/36PGC8OpMuLEfXDI8bqnkx0Cje5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fQa7T5Ugv8aWjfCC6hDSse0aBjA.jpg",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:307006",
       "type": "series",
       "name": "Le complot Caravaggio",
@@ -138,6 +155,7 @@
       "name": "Mix Tape",
       "poster": "https://image.tmdb.org/t/p/w500/jaovc65Em3383rGHYUelOFE5u8p.jpg",
       "background": "https://image.tmdb.org/t/p/w780/pilSzXl6oXc5OpFsRiBtnIRIK9u.jpg",
+      "description": "Angleterre, années 1980. Daniel et Alison sont amoureux et fans de musique. Mais la vie va les séparer jusqu’à des retrouvailles vingt-six ans plus tard. Romance nostalgique, rythmée par une formidable BO New Wave, la série “Mix Tape” dépeint aussi avec réalisme un milieu prolétaire miné par la violence et l’alcoolisme.",
       "releaseInfo": "2025"
     },
     {
@@ -156,15 +174,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/bEuqzz3urh8ZYGB8hokULtiBujg.jpg",
       "description": "Un après-midi d'été, sur un mini-golf. 18 trous, et une vingtaine de personnes qui se croisent, essayant toutes de se détendre, un club de golf à la main. Toutes se heurtant aux petites et grandes difficultés de la vie. Et oui, sur un mini-golf aussi.",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:276483",
-      "type": "series",
-      "name": "Affamés",
-      "poster": "https://image.tmdb.org/t/p/w500/yfNuh0oaPWUdhzAVNSNd91THLbh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lArw9DJCNEWPa4xp7wVz0tOJ9qC.jpg",
-      "description": "Ronnie, adolescente souffrant d’anorexie mentale, est emmenée de force par sa mère en hôpital psychiatrique. Si son premier contact avec la thérapeute en chef se passe mal, la jeune fille fait rapidement la connaissance des autres patients de son âge, qui souffrent également de troubles du comportement alimentaire ou d’autres maladies mentales : Kimmi, Esta, Melly, Nick et Gina. Bien que relativement accueillant, ce petit groupe d’adolescents ne suffit pas à calmer la réticence de Ronnie : le premier repas du séjour déclenche chez elle une crise d’angoisse, si bien qu’elle décide de fuguer de l’hôpital.",
-      "releaseInfo": "2024"
     }
   ]
 }
