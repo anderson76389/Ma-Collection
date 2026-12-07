@@ -220,6 +220,9 @@ test("compte web = Better Auth / Cloudflare, jamais Supabase",()=>{
   assert.doesNotMatch(account,/\/rest\/v1\/|\/auth\/v1\/|supabaseUrl/);
   assert.doesNotMatch(config,/sb_secret_|supabaseUrl/);
   assert.match(read("index.html"),/kovelyx-cloud-push\.js/);
+  assert.doesNotMatch(read("index.html"),/id="account-cloud-signup"/);
+  assert.doesNotMatch(read("account-ui.js"),/account\.cloudSignup\(/);
+  assert.match(read("account-ui.js"),/await account\.cloudLogin\(email,pass\)/);
 });
 
 test("un échec HTTP de transfert ne valide jamais le manifeste",async()=>{
