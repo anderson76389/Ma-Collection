@@ -3233,7 +3233,7 @@ function bingecatMarkHtml(extraClass) {
 // contents never appear in the browser URL or a referrer.
 async function uploadForBingecat(customConfig = assembleFilteredDatabase()) {
   if (!customConfig.length) {
-    showToast('Pick at least one folder before sending to BingeCat.', 'error');
+    showToast('Sélectionnez au moins un dossier avant l’envoi vers BingeCat.', 'error');
     return;
   }
   if (!BINGECAT_IMPORT_ENDPOINT) {
@@ -3264,7 +3264,7 @@ async function uploadForBingecat(customConfig = assembleFilteredDatabase()) {
     }
     const continueUrl = String(data.continue_url || '').trim();
     if (!continueUrl) throw new Error('BingeCat did not return a continuation URL.');
-    showToast('Opening BingeCat import...', 'success');
+    showToast('Ouverture de l’import BingeCat…', 'success');
     window.location.assign(continueUrl);
   } catch (error) {
     showToast(error instanceof Error ? error.message : 'BingeCat import failed.', 'error');
@@ -3282,7 +3282,7 @@ function exportForBingecat() {
 
 async function exportForSelfHost() {
   if (!window.MaCollectionServices || typeof window.MaCollectionServices.generateSelfHostExport !== 'function') {
-    showToast('AIO Streams setup is not ready yet.', 'error');
+    showToast('La configuration AIO Streams n’est pas encore prête.', 'error');
     return;
   }
   
@@ -3574,7 +3574,7 @@ async function compileAndDownloadJSON(skipConfirm, includeBingecat = false) {
     URL.revokeObjectURL(url);
 
     if (popup) popup.classList.remove('open');
-    showToast("Your custom collection file has been downloaded.", "success");
+    showToast("Votre fichier de collection personnalisée a été téléchargé.", "success");
   }, 900);
 }
 
@@ -3611,16 +3611,18 @@ function applyLocaleDict(collections, localeDict) {
         else if (isBasedOnCategory && f.id === 'folder-BSPLAY01') f.name = 'Pièces de théâtre';
         else f.name = t(f.name);
       }
-      (f.sources || []).forEach(s => {
-        if (s.title) s.title = t(s.title, true);
-        if (s.name) s.name = t(s.name, true);
-        if (s.genre) s.genre = t(s.genre, true);
-      });
-      (f.catalogSources || []).forEach(s => {
-        if (s.title) s.title = t(s.title, true);
-        if (s.name) s.name = t(s.name, true);
-        if (s.genre) s.genre = t(s.genre, true);
-      });
+      const translateSource = s => {
+        if (window.MaCollectionFrenchLabels?.localizeSource)
+          window.MaCollectionFrenchLabels.localizeSource(s, t);
+        else {
+          const isAddon = String(s.provider || (s.tmdbSourceType ? "tmdb" : "addon")).toLowerCase() === "addon";
+          if (s.title || (isAddon && s.name)) s.title = t(s.title || s.name, true);
+          if (s.name) s.name = t(s.name, true);
+          if (s.genre && !isAddon) s.genre = t(s.genre, true);
+        }
+      };
+      (f.sources || []).forEach(translateSource);
+      (f.catalogSources || []).forEach(translateSource);
     });
   });
   return collections;
@@ -3632,7 +3634,7 @@ function applyLocaleDict(collections, localeDict) {
 let frenchCatalogLocalePromise = null;
 async function getFrenchCatalogLocale() {
   if (!frenchCatalogLocalePromise) {
-    frenchCatalogLocalePromise = fetch('locales/fr.json?v=23', { cache: 'no-cache' })
+    frenchCatalogLocalePromise = fetch('locales/fr.json?v=24', { cache: 'no-cache' })
       .then(async (res) => {
         if (!res.ok) throw new Error('Dictionnaire des catalogues français inaccessible (HTTP ' + res.status + ')');
         const dict = await res.json();
@@ -4872,16 +4874,16 @@ function wireSeKeyTest(buttonId, fieldId, testFnName) {
   if (!btn || !field || !testFn) return;
   btn.addEventListener('click', async () => {
     const key = field.value.trim();
-    if (!key) { showToast('Enter a key first.', 'error'); return; }
+    if (!key) { showToast('Saisissez d’abord une clé.', 'error'); return; }
     const original = btn.textContent;
     btn.textContent = '…';
     btn.disabled = true;
     const result = await testFn(key);
     btn.disabled = false;
     btn.textContent = original;
-    if (result.unreachable) showToast('Could not reach the server to check that key. Try again in a moment.', 'error');
-    else if (result.ok) showToast('✓ That key works.', 'success');
-    else showToast('That key was rejected. Double-check it.', 'error');
+    if (result.unreachable) showToast('Le serveur de validation de la clé est inaccessible. Réessayez dans un instant.', 'error');
+    else if (result.ok) showToast('✓ Cette clé fonctionne.', 'success');
+    else showToast('Cette clé a été refusée. Vérifiez-la.', 'error');
   });
 }
 
@@ -4922,7 +4924,7 @@ function wireSimpleSettings() {
     const n = document.getElementById('se-addon-name');
     const u = document.getElementById('se-addon-url');
     const url = (u && u.value || '').trim();
-    if (!url) { showToast('Enter the addon’s manifest link to add it.', 'error'); return; }
+    if (!url) { showToast('Saisissez le lien du manifeste de l’extension pour l’ajouter.', 'error'); return; }
     seGatherSettings();
     seEnsureAddons().push({ name: (n && n.value || '').trim() || url, url, note: '', checked: true });
     renderSimpleSettings();
@@ -5296,12 +5298,12 @@ function endWalkthrough() {
   // Mark as completed
   localStorage.setItem('ma_collection_tour_done', '1');
 
-  showToast("Pick your folders and customize away.", "success");
+  showToast("Choisissez vos dossiers et personnalisez votre collection.", "success");
 
   // One-time navigation hint (shown only after the very first tour completion)
   if (!localStorage.getItem('ma_collection_nav_hint_shown')) {
     localStorage.setItem('ma_collection_nav_hint_shown', '1');
-    setTimeout(() => showToast('Tip: use arrow keys or swipe to navigate sections.', 'success'), 3500);
+    setTimeout(() => showToast('Astuce : utilisez les flèches ou balayez l’écran pour naviguer entre les sections.', 'success'), 3500);
   }
 }
 
