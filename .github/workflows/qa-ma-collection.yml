@@ -61,6 +61,7 @@ jobs:
           node --check scripts/audit-kaptain-complet.mjs
           node scripts/audit-kaptain-complet.mjs
           node --test tests/renommage-ma-collection.test.mjs
+          node --test tests/catalogue-french-export.test.mjs
           node --test tests/kovelyx-cloud-push.test.mjs
           node --test tests/monitor-ma-collection.test.mjs
           node --test tests/account-config-resilience.test.mjs
