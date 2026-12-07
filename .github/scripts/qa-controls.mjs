@@ -577,7 +577,7 @@ try {
       await page.locator(item.field).fill("qa-valid-"+item.id);
       await page.locator(item.button).click();
       await page.waitForFunction(before=>document.querySelectorAll("#toast-container .toast").length>before,count,{timeout:10000});
-      assert.equal(await page.locator("#toast-container .toast-message").last().textContent(),"✓ That key works.");
+      assert.equal(await page.locator("#toast-container .toast-message").last().textContent(),"✓ Cette clé fonctionne.");
       const invalid=await page.evaluate(async ({fn,id})=>window.MaCollectionServices[fn]("qa-invalid-"+id),item);
       assert.equal(invalid.ok,false, item.id+" doit refuser une mauvaise clé");
       assert.equal(invalid.unreachable,undefined);
@@ -641,9 +641,10 @@ try {
   await run("FR : sous-catégories sans parenthèses ni doublons, titres naturels",async()=>{
     const result=await page.evaluate(()=>{
       const rows=[{id:"qa",title:"Test",folders:[{id:"f",title:"Nouvelles séries",
-        sources:[{title:"Action Films (Films)",name:"Nouveaux animés (Animés)",genre:"Séries (Films)"},
-                 {title:"Films - Films",name:"Séries Séries",genre:"Films (Films) (Films)"},
-                 {title:"Films Action",name:"Action Séries",genre:"Prix du jury (1946–2025)"}]}]}];
+        sources:[{provider:"tmdb",title:"Action Films (Films)",name:"Nouveaux animés (Animés)",genre:"Séries (Films)"},
+                 {provider:"tmdb",title:"Films - Films",name:"Séries Séries",genre:"Films (Films) (Films)"},
+                 {provider:"tmdb",title:"Films Action",name:"Action Séries",genre:"Prix du jury (1946–2025)"},
+                 {provider:"addon",addonId:"qa",type:"movie",catalogId:"qa",name:"Action Films",genre:"Action"}]}]}];
       return window.MaCollectionExport.applyLocaleDict(rows,{});
     });
     const folder=result[0].folders[0];
@@ -657,6 +658,9 @@ try {
     assert.equal(folder.sources[2].title,"Films d'action");
     assert.equal(folder.sources[2].name,"Séries d'action");
     assert.equal(folder.sources[2].genre,"Prix du jury — 1946–2025");
+    assert.equal(folder.sources[3].title,"Films d\'action");
+    assert.equal(folder.sources[3].genre,"Action");
+    assert.equal(folder.sources[3].catalogId,"qa");
     await page.evaluate(()=>{
       const e=document.createElement("span");
       e.id="qa-fr-no-parentheses";
