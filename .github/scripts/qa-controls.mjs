@@ -324,10 +324,8 @@ try {
                   "access-control-allow-methods":"GET, POST, OPTIONS",
                   "access-control-expose-headers":"set-auth-token"};
       if (req.method()==="OPTIONS") return route.fulfill({status:204,headers:cors});
-      const signup=req.url().includes("/sign-up/email");
-      const body=signup?{user}:{
-        user,token:"qa-better-auth-token-test-1234567890"
-      };
+      if (req.url().includes("/sign-up/email")) return route.fulfill({status:403,headers:cors,contentType:"application/json",body:JSON.stringify({error:"Inscriptions fermées"})});
+      const body={user,token:"qa-better-auth-token-test-1234567890"};
       await route.fulfill({
         status:200,contentType:"application/json",
         headers:cors,
@@ -336,19 +334,17 @@ try {
     });
     try {
       assert.equal(await page.locator("#account-view-cloud").evaluate(n=>n.hidden),false);
-      assert.equal(await page.locator("#account-cloud-signup").isDisabled(),false,
+      assert.equal(await page.locator("#account-cloud-signup").count(),0,"Aucune inscription sur le serveur privé");
+      assert.equal(await page.locator("#account-cloud-login").isDisabled(),false,
         "Le Worker Kovelyx connu doit rendre la connexion disponible");
       assert.equal(await page.locator("#account-cloud-key").count(),0,
         "Aucune clé publique Supabase dans le compte Kovelyx");
       await page.locator("#account-cloud-url").fill(testHost);
       await page.locator("#account-cloud-server-save").click();
-      assert.equal(await page.locator("#account-cloud-signup").isDisabled(),false);
+      assert.equal(await page.locator("#account-cloud-login").isDisabled(),false);
       await page.locator("#account-cloud-email").fill("qa@example.org");
       await page.locator("#account-cloud-password").fill("motdepasse-de-test-123");
-      await page.locator("#account-cloud-signup").click();
-      await page.waitForFunction(()=>document.querySelector("#account-cloud-status")?.textContent.includes("Compte créé"),{timeout:10000});
       assert.equal(await page.evaluate(()=>window.MaCollectionAccount.status().cloudSignedIn),false);
-      await page.locator("#account-cloud-password").fill("motdepasse-de-test-123");
       await page.locator("#account-cloud-login").click();
       await page.waitForFunction(()=>window.MaCollectionAccount.status().cloudSignedIn===true,{timeout:10000});
       assert.equal(await page.locator("#account-cloud-logout").isHidden(),false);
@@ -360,7 +356,7 @@ try {
       assert.equal(state.email,"qa@example.org");
       assert.equal(state.passwordValue,"");
       assert.equal(state.backend,testHost);
-      assert(requests.some(url=>url.includes("/sign-up/email")));
+      assert(!requests.some(url=>url.includes("/sign-up/email")),"Aucune demande d’inscription ne doit être envoyée");
       assert(requests.some(url=>url.includes("/sign-in/email")));
       await page.locator("#account-cloud-logout").click();
       assert.equal(await page.evaluate(()=>window.MaCollectionAccount.status().cloudSignedIn),false);
