@@ -7,7 +7,7 @@ import { webcrypto } from "node:crypto";
 const source = readFileSync(new URL("../kovelyx-cloud-push.js", import.meta.url), "utf8");
 const read = path => readFileSync(new URL("../"+path, import.meta.url), "utf8");
 
-function harness({metadataLanguageSchema=false,ready=true, cloudError=null, readbackCorrupt=false, readbackUnavailable=false, chunkErrorStatus=null, manifestErrorStatus=null, posterErrorStatus=null, confirmReplace=true}={}) {
+function harness({collectionLayoutSchema=false,metadataLanguageSchema=false,ready=true, cloudError=null, readbackCorrupt=false, readbackUnavailable=false, chunkErrorStatus=null, manifestErrorStatus=null, posterErrorStatus=null, confirmReplace=true}={}) {
   const elements = new Map();
   const downloads = [], blobs = new Map();
   class Element {
@@ -55,7 +55,7 @@ function harness({metadataLanguageSchema=false,ready=true, cloudError=null, read
     addEventListener(){}
   };
   const calls=[],published=[],chunks=new Map();
-  let activeHead=null; const preferenceRows=new Map();
+  let activeHead=null, layoutHead=null; const layoutChunks=new Map(), preferenceRows=new Map();
   const profile="11111111-1111-4111-8111-111111111111";
   const initial=[{id:"discover",title:"Découverte",folders:[{id:"trending",title:"Ancien",sources:[{provider:"tmdb",tmdbSourceType:"DISCOVER",mediaType:"movie"}]}]}];
   const exportText=JSON.stringify(initial);
@@ -79,21 +79,28 @@ function harness({metadataLanguageSchema=false,ready=true, cloudError=null, read
             .map(item=>({payload:readbackCorrupt?{...item,text:"corrompu"}:item})):[];
           return new Response(JSON.stringify({items:rows,nextOffset:null}),{status:200});
         }
+        if(path.includes("snapshotKind=layout")) {
+          const hash=new URL("https://worker.example"+path).searchParams.get("snapshotHash");
+          const rows=hash===layoutHead?.sha256?[...layoutChunks.values()].sort((a,b)=>a.index-b.index).map(payload=>({payload})):[];
+          return new Response(JSON.stringify({items:rows,nextOffset:null}),{status:200});
+        }
         const items=activeHead?[{category:"preferences",itemKey:"catalogue_collections",
           deleted:false,revision:1,payload:{schema:1,sha256:activeHead.sha256,
             parts:activeHead.parts,utf8Bytes:activeHead.utf8Bytes}}]:[];
+        if(layoutHead)items.push({category:"preferences",itemKey:"catalogue_layout",deleted:false,revision:layoutHead.revision+1,
+          payload:{schema:1,sha256:layoutHead.sha256,parts:layoutHead.parts,utf8Bytes:layoutHead.utf8Bytes}});
         items.push(...preferenceRows.values());
         return new Response(JSON.stringify({items,nextOffset:null}),{status:200});
       }
       if(path==="/v1/catalogue-manifest") {
         if(manifestErrorStatus) return new Response(JSON.stringify({error:"refus distant"}),{status:manifestErrorStatus,headers:{"content-type":"application/json"}});
         published.push(options.body);
-        activeHead=options.body;
+        if(options.body.kind==="layout")layoutHead=options.body;else activeHead=options.body;
         return new Response(JSON.stringify({revision:1}),{status:201});
       }
       if(path==="/v1/catalogue-chunk") {
         if(chunkErrorStatus) return new Response(JSON.stringify({error:"refus distant"}),{status:chunkErrorStatus,headers:{"content-type":"application/json"}});
-        chunks.set(options.body.payload.index, options.body.payload);
+        (options.body.itemKey.startsWith("snapshot:layout:")?layoutChunks:chunks).set(options.body.payload.index, options.body.payload);
         return new Response(JSON.stringify({revision:1}),{status:201});
       }
       throw new Error("Unexpected path: "+path);
@@ -111,7 +118,7 @@ function harness({metadataLanguageSchema=false,ready=true, cloudError=null, read
     TextEncoder,structuredClone,Response,
     fetch:async url=>{
       assert.equal(url,"https://worker.example/ready");
-      return new Response(JSON.stringify({status:"ok",catalogueSnapshotSchema:ready?1:undefined,metadataLanguageSchema:metadataLanguageSchema?1:undefined}),{status:200});
+      return new Response(JSON.stringify({status:"ok",catalogueSnapshotSchema:ready?1:undefined,metadataLanguageSchema:metadataLanguageSchema?1:undefined,collectionLayoutSchema:collectionLayoutSchema?1:undefined}),{status:200});
     }
   };
   vm.runInNewContext(source,context);
@@ -527,4 +534,37 @@ test("ancien Worker : ne pas annoncer une langue synchronisée ni empêcher la p
   assert.equal(h.published.length,1);
   assert.equal(h.calls.filter(x=>x.path==="/v1/sync"&&x.options.method==="POST").length,1);
   assert.match(h.elements.get("mc-kovelyx-cloud-status").textContent,/ne prend pas encore en charge la langue Cloud/);
+});
+
+test("disposition complète : ordre, visibilité et noms français sans effacer les extensions",()=>{
+ const {api}=harness();
+ const old={show_catalog_type:false,hide_unreleased_content:true,items:[
+   {key:"addon",addon_id:"test",enabled:false,order:0,custom_title:"Mon extension"},
+   {key:"collection_a",collection_id:"a",is_collection:true,enabled:false,custom_title:"Old English",order:1},
+   {key:"collection_b",collection_id:"b",is_collection:true,enabled:false,order:2},
+   {key:"collection_removed",collection_id:"removed",is_collection:true,order:3}
+ ]};
+ const result=api.layoutForCollections(old,[{id:"b"},{id:"a"},{id:"c"}],["a","c"]);
+ assert.deepEqual(Array.from(result.items,x=>x.key),["addon","collection_b","collection_a","collection_c"]);
+ assert.deepEqual(Array.from(result.items,x=>x.enabled),[false,false,true,true]);
+ assert.equal(result.items[2].custom_title,"");
+ assert.equal(result.items[0].custom_title,"Mon extension");
+ assert.equal(result.hide_unreleased_content,true);
+ assert.equal(old.items[1].custom_title,"Old English");
+});
+test("la publication de profil envoie et vérifie aussi la disposition, sans republier si identique",async()=>{
+ const h=harness({collectionLayoutSchema:true});
+ await h.api.open();await h.api.publish();
+ assert.deepEqual(h.published.map(x=>x.kind),["collections","layout"]);
+ assert.equal(h.elements.get("mc-kovelyx-cloud-status").dataset.error,"false");
+ assert.match(h.elements.get("mc-kovelyx-cloud-status").textContent,/Ordre et visibilité des collections enregistrés et relus/);
+ const item=h.calls.find(x=>x.path==="/v1/catalogue-chunk"&&x.options.body.itemKey.startsWith("snapshot:layout:"));
+ assert.equal(JSON.parse(item.options.body.payload.text).items[0].collection_id,"discover");
+ await h.api.publish();
+ assert.equal(h.published.length,2);
+});
+test("Worker précédent : les collections restent publiables, mais la disposition non vérifiée est annoncée",async()=>{
+ const h=harness();await h.api.open();await h.api.publish();
+ assert.equal(h.published.length,1);
+ assert.match(h.elements.get("mc-kovelyx-cloud-status").textContent,/ordre et la visibilité de l’accueil ne sont pas encore confirmés/);
 });
