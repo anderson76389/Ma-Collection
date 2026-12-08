@@ -306,8 +306,21 @@
     }
   }
 
+  // Keep the relative positions of unselected entries; reorder the selected entries
+  // according to the incoming configuration, including newly selected entries.
+  function reorderSelected(rows, incoming) {
+    const selected = new Set(incoming.map(row => row.id));
+    const byId = new Map(rows.map(row => [row.id, row]));
+    const ordered = incoming.map(row => byId.get(row.id));
+    let next = 0;
+    return rows.map(row => selected.has(row.id) ? ordered[next++] : row);
+  }
+
   function mergeCollections(existing, incoming) {
     if (!Array.isArray(existing) || !Array.isArray(incoming)) throw new Error("Format des collections invalide.");
+    // Reject duplicate identities before merging rather than publishing an ambiguous order.
+    compareCollections(existing, existing);
+    compareCollections(incoming, incoming);
     const output = existing.map(row => structuredClone(row));
     const index = new Map(output.map((row, position) => [row.id, position]));
     for (const category of incoming) {
@@ -323,9 +336,9 @@
         if (fi === undefined) { folderIndex.set(folder.id, folders.length); folders.push(folder); }
         else folders[fi] = { ...folders[fi], ...folder };
       }
-      output[pos] = { ...previous, ...category, folders };
+      output[pos] = { ...previous, ...category, folders:reorderSelected(folders, category.folders) };
     }
-    return output;
+    return reorderSelected(output, incoming);
   }
 
   function canonical(value) {

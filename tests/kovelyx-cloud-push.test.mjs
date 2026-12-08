@@ -137,6 +137,20 @@ test("une fusion conserve les collections et dossiers déjà présents",()=>{
   assert.equal(previous[0].folders[1].title,"Avant");
 });
 
+test("la fusion applique l'ordre de la sélection, conserve les catégories et dossiers hors sélection",()=>{
+  const {api}=harness();
+  const previous=[{id:"a",folders:[{id:"one"},{id:"keep"},{id:"two"}]},{id:"remote",folders:[]},{id:"b",folders:[]}];
+  const incoming=[{id:"b",folders:[]},{id:"a",folders:[{id:"two",title:"Deux"},{id:"one"}]},{id:"new",folders:[]}];
+  const merged=api.mergeCollections(previous,incoming);
+  assert.deepEqual(Array.from(merged,c=>c.id),["b","remote","a","new"]);
+  assert.deepEqual(Array.from(merged[2].folders,f=>f.id),["two","keep","one"]);
+  assert.equal(merged[2].folders[0].title,"Deux");
+  assert.deepEqual(Array.from(previous,c=>c.id),["a","remote","b"]);
+  const layout=api.layoutForCollections({items:[]},merged,incoming.map(c=>c.id));
+  assert.deepEqual(Array.from(layout.items,row=>row.collection_id),["b","remote","a","new"]);
+  assert.throws(()=>api.mergeCollections(previous,[incoming[0],incoming[0]]),/double/);
+});
+
 test("les blocs n'interrompent jamais une paire UTF-16",()=>{
   const {api}=harness();
   const pieces=api.split("a".repeat(5999)+"😀"+"b".repeat(6100));
