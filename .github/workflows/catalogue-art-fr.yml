@@ -1,0 +1,28 @@
+name: Vérifier les illustrations françaises des catalogues
+on:
+  pull_request:
+    paths:
+      - catalogue-art-fr.js
+      - kovelyx-export.js
+      - index.html
+      - tests/catalogue-art-fr.test.mjs
+      - .github/workflows/catalogue-art-fr.yml
+  push:
+    branches: [main]
+    paths:
+      - catalogue-art-fr.js
+      - kovelyx-export.js
+      - tests/catalogue-art-fr.test.mjs
+      - .github/workflows/catalogue-art-fr.yml
+permissions:
+  contents: read
+jobs:
+  artwork:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check catalogue-art-fr.js && node --check kovelyx-export.js
+      - run: node --test tests/catalogue-art-fr.test.mjs tests/catalogue-french-export.test.mjs
