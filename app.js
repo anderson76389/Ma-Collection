@@ -3683,9 +3683,9 @@ function assembleFilteredDatabase(optimize) {
             const cust = window.maCollectionCustomize || {};
             
             // Discovery filters must not rewrite fixed lists or addon routes.
-            const canApplyNegativeFilters=String(clonedSource.provider||'tmdb').toLowerCase()==='tmdb' &&
+            const isDiscover=String(clonedSource.provider||'tmdb').toLowerCase()==='tmdb' &&
               String(clonedSource.tmdbSourceType||'').toUpperCase()==='DISCOVER';
-            if (canApplyNegativeFilters) {
+            if (isDiscover) {
             if (cust.excludeAnimation) clonedSource.filters.withoutGenres = [clonedSource.filters.withoutGenres,'16'].filter(Boolean).join('|');
             // Negative Filters
             if (cust.excludeAnime || window.maCollectionExcludeAnime) {
@@ -3710,14 +3710,11 @@ function assembleFilteredDatabase(optimize) {
             }
             // Region and Language — only for TMDB / Discover catalog sources.
             // Addon / For You / other providers keep their own region wiring.
-            const providerLower = String(clonedSource.provider || 'tmdb').toLowerCase();
-            const isAddon = providerLower === 'addon' || clonedSource.provider === 'addon';
-            const isForYouFolder = String(folder.title || '').trim().toLowerCase() === 'for you';
-            const isDiscover = String(clonedSource.tmdbSourceType || '').toUpperCase() === 'DISCOVER';
-            const isTmdbSource = providerLower === 'tmdb' || (!clonedSource.provider && !!clonedSource.tmdbSourceType);
-            const skipRegionLang = isAddon || isForYouFolder || (!isDiscover && !isTmdbSource);
+            const isForYouFolder = folder.id === 'folder-25429024' ||
+              folder.id === '6c49e433-e0ae-4ad3-9610-b19c0988a58b' ||
+              ['for you', 'pour vous', 'pour toi'].includes(String(folder.title || '').trim().toLowerCase());
 
-            if (!skipRegionLang) {
+            if (isDiscover && !isForYouFolder) {
               const f = clonedSource.filters;
               const isStreamingDiscover = isDiscover && (
                 f.watch_region != null || f.watchRegion != null
@@ -3736,6 +3733,7 @@ function assembleFilteredDatabase(optimize) {
               if (cust.foreignNative === false && cust.locale) {
                 // If foreign language is off, force to user chosen language
                 f.withOriginalLanguage = cust.locale;
+                if (Object.hasOwn(f, "with_original_language")) f.with_original_language = cust.locale;
                 // Scale vote floor down so filtered rows still fill with titles
                 const curFloor = f.voteCountGte ?? f['vote_count.gte'];
                 const nFloor = Number(curFloor);

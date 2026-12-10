@@ -571,13 +571,17 @@
         custom_title:chosen.has(c.id) ? "" : (row.custom_title || "")};
     });
     const output = [];
-    let inserted = false;
+    let next = 0;
+    let lastCollectionEnd = 0;
+    let hadCollection = false;
     for (const row of old) {
       if (isCollection(row)) {
-        if (!inserted) { output.push(...items); inserted = true; }
+        hadCollection = true;
+        if (next < items.length) output.push(items[next++]);
+        lastCollectionEnd = output.length;
       } else output.push({...row});
     }
-    if (!inserted) output.push(...items);
+    output.splice(hadCollection ? lastCollectionEnd : output.length, 0, ...items.slice(next));
     return {...previous, items:output.map((row,order)=>({...row,order}))};
   }
 
