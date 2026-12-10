@@ -41,3 +41,19 @@ test('les vingt collections de référence possèdent un dictionnaire de libell�
   }
  }
 });
+
+test('la langue de découverte respecte les listes fixes et la sélection Pour vous',async()=>{
+ const {runInNewContext}=await import('node:vm');
+ const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
+ const start=app.indexOf('function assembleFilteredDatabase(');
+ const fn=app.slice(start,app.indexOf('// Gate any export',start));
+ const database=[{folders:['Films','Pour vous'].map(title=>({title,sources:['LIST','DISCOVER'].map(kind=>({
+   provider:'tmdb',title:kind,tmdbSourceType:kind,filters:{with_original_language:'en'}
+ }))}))}];
+ const [category]=runInNewContext(fn+';assembleFilteredDatabase(false)',{database,computeExportViewMode:()=>'',gifsAllowedForCategory:()=>true,
+  getFolderKey:f=>f.title,getSourceKey:s=>s.title,selectedMap:{Films:{LIST:true,DISCOVER:true},'Pour vous':{LIST:true,DISCOVER:true}},
+  window:{maCollectionCustomize:{foreignNative:false,locale:'fr'}}});
+ assert.deepEqual({...category.folders[0].sources[0].filters},database[0].folders[0].sources[0].filters);
+ assert.equal(category.folders[0].sources[1].filters.with_original_language,'fr');
+ assert.equal(category.folders[1].sources[1].filters.with_original_language,'en');
+});

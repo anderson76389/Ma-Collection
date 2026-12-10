@@ -585,3 +585,12 @@ test("Worker précédent : les collections restent publiables, mais la dispositi
  assert.equal(h.published.length,1);
  assert.match(h.elements.get("mc-kovelyx-cloud-status").textContent,/ordre et la visibilité de l’accueil ne sont pas encore confirmés/);
 });
+
+test('une republication conserve les extensions intercalées entre les catégories',()=>{
+ const {api}=harness();
+ const previous={items:[{key:'collection_a'},{key:'extension',custom_title:'Mes séries'},{key:'collection_b'},{key:'fin'}]};
+ const next=api.layoutForCollections(previous,[{id:'b'},{id:'a'},{id:'c'}],['a','b','c']);
+ assert.deepEqual(Array.from(next.items,x=>x.key),['collection_b','extension','collection_a','collection_c','fin']);
+ assert.equal(next.items[1].custom_title,'Mes séries');
+ assert.deepEqual(api.layoutForCollections(next,[{id:'b'},{id:'a'},{id:'c'}],['a','b','c']),next);
+});
