@@ -1,10 +1,18 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-07T15:59:10.720Z",
+  "checked_at": "2026-12-11T08:48:44.818Z",
   "expected": 262,
-  "verified_current": 261,
+  "verified_current": 259,
   "verified_retained": 261,
   "failures": [
+    {
+      "list_id": 8677462,
+      "reason": "Contenu tronqué : instantané refusé"
+    },
+    {
+      "list_id": 8690665,
+      "reason": "Contenu tronqué : instantané refusé"
+    },
     {
       "list_id": 8690687,
       "reason": "Contenu tronqué : instantané refusé"
@@ -16,7 +24,10 @@
       "reason": "Contenu tronqué : instantané refusé"
     }
   ],
-  "retained_after_failure": [],
-  "changed": 28,
+  "retained_after_failure": [
+    8677462,
+    8690665
+  ],
+  "changed": 27,
   "limitation": "Les archives publiques déjà validées restent utilisables en cas de panne ou disparition amont. Fraîcheur et disponibilité locale sont distinctes ; listes Trakt et collections actives inchangées."
 }
