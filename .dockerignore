@@ -25,3 +25,10 @@ node_modules/**
 **/private-keys/**
 account-config.local.js
 **/account-config.local.js
+
+.dev.vars
+.dev.vars.*
+**/.dev.vars
+**/.dev.vars.*
+.wrangler
+**/.wrangler

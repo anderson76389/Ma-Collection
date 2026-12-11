@@ -23,6 +23,10 @@ class PortableBackupTests(unittest.TestCase):
         (self.root / ".env").write_text("API_TOKEN=never-export-me\n")
         (self.root / "secrets.json").write_text('{"secret":"not-in-backup"}')
         (self.root / "key.pem").write_text("PRIVATE KEY")
+        for name in (".dev.vars", ".dev.vars.production", ".wrangler/state", "db.sqlite-wal"):
+            path = self.root / "src" / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text("local-only")
         subprocess.run(["git", "-C", str(self.root), "add", "-A"], check=True)
         self.archive = Path(self.tmp.name) / "portable.zip"
 

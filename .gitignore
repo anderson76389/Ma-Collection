@@ -31,7 +31,7 @@ sample_translations.txt
 *.pre-v1fixes
 *.bak-*
 # Dependencies installed locally; use npm install instead of committing node_modules
-/node_modules/
+node_modules/
 
 # Temporary YouTube/video downloads recreated by server.py
 /temp_yt_downloads/
@@ -56,3 +56,9 @@ sample_translations.txt
 *.pfx
 *.jks
 *.key
+
+*.keystore
+*.sqlite-wal
+*.sqlite-shm
+*.db-wal
+*.db-shm

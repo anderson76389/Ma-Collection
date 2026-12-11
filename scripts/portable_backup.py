@@ -22,11 +22,12 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = "BACKUP-MANIFEST.json"
 CHUNK = 1024 * 1024
 SECRET_BASENAMES = {
-    ".env", ".env.local", ".env.production", ".env.development",
+    ".dev.vars", ".env", ".env.local", ".env.production", ".env.development",
     "credentials.json", "secrets.json", "token.json", "tokens.json",
     "account-config.local.js", "id_rsa", "id_ed25519",
 }
-SECRET_EXTENSIONS = (".pem", ".p12", ".pfx", ".key", ".keystore", ".jks", ".sqlite", ".sqlite3", ".db")
+SECRET_EXTENSIONS = (".pem", ".p12", ".pfx", ".key", ".keystore", ".jks", ".sqlite", ".sqlite3", ".db",
+                     ".sqlite-wal", ".sqlite-shm", ".db-wal", ".db-shm")
 
 
 def safe_name(name: str) -> bool:
@@ -43,9 +44,9 @@ def private_name(name: str) -> bool:
     p = PurePosixPath(name)
     base = p.name.lower()
     return (
-        base in SECRET_BASENAMES or base.startswith(".env.") or
+        base in SECRET_BASENAMES or base.startswith((".env.", ".dev.vars.")) or
         base.endswith(SECRET_EXTENSIONS) or
-        any(part.lower() in {"node_modules", ".git", ".venv", "__pycache__", "secrets", "private-keys"}
+        any(part.lower() in {"node_modules", ".git", ".wrangler", ".venv", "__pycache__", "secrets", "private-keys"}
             for part in p.parts)
     )
 
