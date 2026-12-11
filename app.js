@@ -707,6 +707,13 @@ function initializeDatabase() {
     database = [...priority.flatMap(id => window.NUVIO_DATABASE.filter(row => row.id === id)),
       ...window.NUVIO_DATABASE.filter(row => !priority.includes(row.id))];
     window.database = database;
+    for (const category of database) {
+      for (const folder of category.folders || []) {
+        if (!folder.sources?.length && folder.catalogSources?.length) {
+          folder.sources = window.MaCollectionCatalogUtils.folderSources(folder);
+        }
+      }
+    }
     updateMaArtMedia(database);
     // Actualiser uniquement les selections annuelles, jamais les decennies historiques.
     window.MaCollectionCatalogUtils?.updateRollingYearFilters(database);
