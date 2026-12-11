@@ -1,7 +1,7 @@
 name: Archiver les listes TMDB publiques en lecture seule
 on:
   push:
-    branches: [main, fix/independence-assets-20261101]
+    branches: [main]
     paths:
       - scripts/archive-tmdb-lists.mjs
       - tests/archive-tmdb-lists.test.mjs
@@ -16,6 +16,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   snapshot:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 50
     steps:
