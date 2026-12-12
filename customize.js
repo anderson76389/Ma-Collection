@@ -382,8 +382,8 @@
           </div>
           <div class="cust-field-main">
             <div class="cust-field-labels">
-              <label for="cust-locale" class="cust-field-title">Interface & Catalog Language</label>
-              <p class="cust-field-hint">Translates folder names and discovery metadata where supported</p>
+              <label for="cust-locale" class="cust-field-title">Langue des catalogues et des affiches</label>
+              <p class="cust-field-hint">Les variantes françaises sont appliquées aux dossiers compatibles.</p>
             </div>
             <div class="cust-select-wrap">
               <select id="cust-locale" class="cust-select">
@@ -408,6 +408,7 @@
           </div>
         </div>
 
+        <div id="cust-art"></div>
         <div class="cust-field-card cust-toggle-card">
           <div class="cust-field-icon-wrap">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
@@ -432,7 +433,15 @@
       window.customizeState.country = e.target.value;
       window.customizeState.countries = [e.target.value];
     });
-    document.getElementById('cust-locale').addEventListener('change', (e) => window.customizeState.locale = e.target.value);
+    const showArt=()=>{
+      window.ExpressArt?.follow(window.customizeState.locale);
+      window.ExpressArt?.mount(document.getElementById('cust-art'),window.collectionData);
+    };
+    showArt();
+    document.getElementById('cust-locale').addEventListener('change', e=>{
+      window.customizeState.locale=e.target.value;
+      showArt();
+    });
     document.getElementById('cust-foreign').addEventListener('change', (e) => window.customizeState.foreignNative = e.target.checked);
   }
 
@@ -621,7 +630,7 @@
   function getCategoryCover(cat) {
     if (!cat || !cat.folders) return '';
     for (let f of cat.folders) {
-      if (f.coverImageUrl) return f.coverImageUrl;
+      if (f.coverImageUrl) return window.ExpressArt?.visual(cat,f).coverImageUrl || f.coverImageUrl;
       if (f.heroBackdropUrl) return f.heroBackdropUrl;
     }
     return '';
@@ -721,7 +730,8 @@
        orderedForStep(folders,window.customizeState.streamingOrder).forEach(f => {
           const title = f.title || '';
           const isChecked = window.customizeState.selectedStreaming.has(title) ? 'checked' : '';
-          html += renderLogoCard(title, f.titleLogoUrl || f.coverImageUrl || '', isChecked);
+          const art=window.ExpressArt?.visual(streamingCat,f)||f;
+          html += renderLogoCard(title, art.titleLogoUrl || art.coverImageUrl || '', isChecked);
        });
        html += '</div>';
     }
@@ -780,7 +790,8 @@
        orderedForStep(netCat.folders,window.customizeState.networkOrder).forEach(f => {
           const title = f.title || '';
           const isChecked = window.customizeState.selectedNetworks.has(title) ? 'checked' : '';
-          html += renderLogoCard(title, f.titleLogoUrl || f.coverImageUrl || '', isChecked);
+          const art=window.ExpressArt?.visual(netCat,f)||f;
+          html += renderLogoCard(title, art.titleLogoUrl || art.coverImageUrl || '', isChecked);
        });
        html += '</div>';
     }

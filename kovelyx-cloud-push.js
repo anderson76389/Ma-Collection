@@ -33,11 +33,12 @@
     '<option value="merge">Fusionner : conserver les catégories/dossiers existants</option>',
     '<option value="replace">Appliquer exactement ma configuration (remplacement confirmé)</option>',
     '</select>',
-    '<label for="mc-kovelyx-cloud-language">Langue des métadonnées TMDB</label>',
+    '<label for="mc-kovelyx-cloud-language">Langue des métadonnées et des catégories</label>',
     '<select id="mc-kovelyx-cloud-language"><option value="fr">Français</option><option value="en">Anglais</option><option value="keep">Conserver le réglage du profil</option></select>',
+    '<fieldset id="mc-cloud-art" style="border:0;margin:6px 0"></fieldset>',
     '<p class="mc-cloud-muted">Les titres, l’ordre et la visibilité des collections choisies suivent ce profil sur PC, téléphone, tablette et TV. Les autres profils ne changent pas.</p></section>',
-    '<section class="mc-cloud-card"><h3>3. Affiches personnalisées</h3>',
-    '<label for="mc-kovelyx-cloud-poster-provider">Affiches sur ce profil</label>',
+    '<section class="mc-cloud-card"><h3>3. Affiches des films et séries</h3>',
+    '<label for="mc-kovelyx-cloud-poster-provider">Affiches des œuvres sur ce profil</label>',
     '<select id="mc-kovelyx-cloud-poster-provider" style="width:100%;padding:12px;margin:7px 0 14px;background:#191628;color:white;border-radius:9px;border:1px solid #8b5cf6">',
     '<option value="keep">Conserver les affiches et réglages existants</option>',
     '<option value="bttr">Activer Bttr Posters pour ce profil</option>',
@@ -48,7 +49,7 @@
     '<div><label for="mc-kovelyx-cloud-bttr-source">Source des notes</label>',
     '<select id="mc-kovelyx-cloud-bttr-source" style="width:100%;padding:10px;margin:7px 0 10px;background:#191628;color:white;border:1px solid #8b5cf6;border-radius:8px">',
     '<option value="Average">Moyenne</option><option value="TM">TMDB</option><option value="IM">IMDb</option><option value="RT">Rotten Tomatoes</option><option value="TR">Trakt</option></select></div>',
-    '<div><label for="mc-kovelyx-cloud-bttr-lang">Langue des affiches</label>',
+    '<div><label for="mc-kovelyx-cloud-bttr-lang">Langue des affiches de films et séries</label>',
     '<select id="mc-kovelyx-cloud-bttr-lang" style="width:100%;padding:10px;margin:7px 0 10px;background:#191628;color:white;border:1px solid #8b5cf6;border-radius:8px">',
     '<option value="fr">Français</option><option value="en">Anglais</option><option value="es">Espagnol</option><option value="de">Allemand</option></select></div></div>',
     '<div class="mc-cloud-toggles">',
@@ -66,7 +67,9 @@
     '<details><summary>Informations sur la synchronisation</summary><p>TMDB, Trakt et les extensions chargent les œuvres sur chaque appareil. Aucune clé privée n’est envoyée. Les GIF des dossiers sont conservés lorsqu’ils sont activés.</p></details></section></div>',
     '<footer class="mc-cloud-footer"><progress id="mc-kovelyx-cloud-progress" max="100" value="0" hidden aria-label="Progression du transfert"></progress>',
     '<p id="mc-kovelyx-cloud-status" role="status" aria-live="polite"></p>',
-    '<div id="mc-kovelyx-cloud-launch" hidden><a class="quick-push-btn-primary" href="kovelyx://">Ouvrir Kovelyx sur cet appareil</a><p>Si le navigateur ne lance pas Kovelyx, ouvrez l’application et sélectionnez le profil publié.</p></div>',
+    '<div id="mc-kovelyx-cloud-launch" hidden>',
+    (/Android/i.test(window.navigator?.userAgent || "") ? '<a class="quick-push-btn-primary" href="kovelyx://">Ouvrir Kovelyx sur cet appareil</a>' : ''),
+    '<p>Ouvrez Kovelyx et sélectionnez le profil synchronisé sur vos appareils.</p></div>',
     '<div class="quick-push-actions"><button type="button" id="mc-kovelyx-cloud-cancel" class="quick-push-btn-secondary">Fermer</button>',
     '<button type="button" id="mc-kovelyx-cloud-send" class="quick-push-btn-primary">Synchroniser ce profil sur mes appareils</button></div></footer>',
     '</div>'
@@ -98,7 +101,10 @@
     #mc-kovelyx-cloud-bttr-preview{width:78px!important;height:117px!important}
     .mc-cloud-muted,.mc-cloud-summary details{color:var(--text-muted,#b0adbf);font-size:.82rem}
     .mc-cloud-summary summary{cursor:pointer;margin-top:8px}
-    .mc-cloud-footer{flex:none;padding:12px 20px;background:var(--bg-primary,#181622);border-top:1px solid #a78bfa28}
+    #mc-kovelyx-cloud-launch:not([hidden]){display:grid;gap:8px;margin:10px 0}
+    #mc-kovelyx-cloud-launch a{display:inline-flex;align-items:center;justify-content:center;justify-self:start;box-sizing:border-box;line-height:1.35}
+    #mc-kovelyx-cloud-launch p{margin:0;font-size:.84rem;line-height:1.45}
+    .mc-cloud-footer{flex:none;max-height:40dvh;overflow:auto;box-sizing:border-box;padding:12px 20px;background:var(--bg-primary,#181622);border-top:1px solid #a78bfa28}
     #mc-kovelyx-cloud-status{font-size:.83rem;line-height:1.5;margin:0 0 5px;max-height:130px;overflow:auto}
     #mc-kovelyx-cloud-status[data-error="true"]{color:#fca5a5}
     #mc-kovelyx-cloud-progress{height:7px;width:100%;margin-bottom:8px;accent-color:#a78bfa}
@@ -122,6 +128,7 @@
   }
   function setBusy(value) {
     busy = value;
+    if ($("mc-cloud-art")) $("mc-cloud-art").disabled=value;
     if (!value && $("mc-kovelyx-cloud-progress")) $("mc-kovelyx-cloud-progress").hidden=true;
     for (const id of ["mc-kovelyx-cloud-backup", "mc-kovelyx-cloud-compare"])
       if ($(id)) $(id).disabled = value;
@@ -641,10 +648,29 @@
     } finally { setBusy(false); }
   }
 
+  function showCategoryArt(){
+    const field=$("mc-cloud-art");
+    if(!field||!window.ExpressArt)return;
+    const rows=window.MaCollectionExport?.assembleFilteredDatabase?.() || [];
+    window.ExpressArt.mount(field,rows,clearComparison);
+  }
+  $("mc-kovelyx-cloud-language")?.addEventListener("change",event=>{
+    const value=event.target.value;
+    if(value!=="keep"){
+      window.ExpressArt?.follow(value);
+      $("mc-kovelyx-cloud-bttr-lang").value=value;
+      updatePosterPreview();
+      showCategoryArt();
+    }
+    clearComparison();
+  });
+
   async function open() {
     if (busy) return;
     view.hidden = false;
     clearComparison();
+    window.ExpressArt?.follow($("mc-kovelyx-cloud-language")?.value);
+    showCategoryArt();
     const signed = account()?.status()?.cloudSignedIn;
     $("mc-kovelyx-cloud-account").textContent = signed ? "Vérification de la session…" :
       "Connectez-vous au compte Kovelyx Cloudflare utilisé sur vos appareils.";
