@@ -2455,6 +2455,11 @@ const LIVE_TV_FILTER_MAP = {
 
 const livePreviewCache = {};
 
+function previewTmdbKey() {
+  const keys = window.MaCollectionServices?.peekVaultFields?.()?.keys;
+  return seSettings.tmdbKey || keys?.tmdbKey || keys?.aioTmdbKey;
+}
+
 async function fetchLiveTitles(folder, source) {
   if (!source || (source.provider && source.provider.toLowerCase() !== 'tmdb')) return null;
   const isTV = window.MaCollectionCatalogUtils?.isTelevisionSource(source)
@@ -2462,8 +2467,7 @@ async function fetchLiveTitles(folder, source) {
   const isLandscape = (folder.tileShape || '').toUpperCase() === 'LANDSCAPE';
   const type = (source.tmdbSourceType || '').toUpperCase();
 
-  const keys = window.MaCollectionServices?.peekVaultFields?.()?.keys;
-  const apiKey = seSettings.tmdbKey || keys?.tmdbKey || keys?.aioTmdbKey;
+  const apiKey = previewTmdbKey();
   if (!apiKey) return null;
   let url;
   try {
@@ -2535,17 +2539,35 @@ async function fillFauxTiles(folder, source, container) {
   const isLandscape = (folder.tileShape || '').toUpperCase() === 'LANDSCAPE';
   const baseUrl = isLandscape ? 'https://image.tmdb.org/t/p/w780' : 'https://image.tmdb.org/t/p/w342';
   const tiles = container.querySelectorAll('.nv-faux-tile');
-  paths.forEach((p, i) => {
-    if (!tiles[i] || !p) return;
+  const strip = container.classList.contains('nv-faux-strip');
+  const posters = paths.filter((path, index) =>
+    path && (!strip || index < 8 || window.MA_ART_HOME_POSTERS?.[path])
+  ).slice(0, tiles.length);
+  for (const tile of tiles) tile.style.display = 'none';
+  const loads = posters.map((path, index) => {
     const img = document.createElement('img');
     img.alt = '';
-    img.addEventListener('load',  () => img.classList.add('loaded'));
-    img.addEventListener('error', () => img.remove());
-    img.src = (!isLandscape && window.MA_ART_HOME_POSTERS?.[p]) || baseUrl + p;
-    if (img.complete && img.naturalWidth) img.classList.add('loaded');
-    tiles[i].appendChild(img);
+    const local = window.MA_ART_HOME_POSTERS?.[path];
+    img.src = local || baseUrl + path;
+    tiles[index].appendChild(img);
+    return img.decode().catch(() => {
+      if (!local) throw Error('Affiche indisponible');
+      img.src = baseUrl + path;
+      return img.decode();
+    }).then(() => {
+      tiles[index].style.removeProperty('display');
+      img.classList.add('loaded');
+    }).catch(error => {
+      img.remove();
+      throw error;
+    });
   });
-  return true;
+  try {
+    await Promise.any(loads);
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 // ---- Detail sheet (Nuvio detail-screen feel) ----------------------------
@@ -2579,7 +2601,7 @@ function openPreviewDetail(folder, category) {
     layoutDemo = (demoSources.length ? demoSources : [{ title: 'Catalogue' }]).map(s => `
       <div class="nv-faux-row">
         <span class="nv-faux-row-label">${escapeHtml(s.title || 'Catalogue')}</span>
-        <div class="nv-faux-strip">${Array.from({ length: 8 }).map(tile).join('')}</div>
+        <div class="nv-faux-strip">${Array.from({ length: 12 }).map(tile).join('')}</div>
       </div>`).join('');
   }
 
@@ -2654,11 +2676,23 @@ function openPreviewDetail(folder, category) {
       tabs.forEach((tab, index) => tab.addEventListener('click', () => {
         if (tab.getAttribute('aria-pressed') !== 'true') showSource(index);
       }));
-      showSource(0);
+      const cachedIndex = previewTmdbKey() ? 0 : demoSources.findIndex(hasPosters);
+      showSource(Math.max(0, cachedIndex));
     } else {
       const strips = overlay.querySelectorAll('.nv-faux-strip');
-      Promise.all(demoSources.map((src, i) => strips[i] ? fillFauxTiles(folder, src, strips[i]) : Promise.resolve(false)))
-        .then(results => markLoaded(results.some(Boolean), demoSources.some(hasPosters)));
+      let loaded = false;
+      const previews = demoSources.map(async (source, index) => {
+        const strip = strips[index];
+        const available = strip && await fillFauxTiles(folder, source, strip);
+        if (!available) strip?.closest('.nv-faux-row')?.remove();
+        if (available && !loaded) {
+          loaded = true;
+          markLoaded(true, hasPosters(source));
+        }
+      });
+      Promise.all(previews).then(() => {
+        if (!loaded) markLoaded(false, false);
+      });
     }
   }
 
