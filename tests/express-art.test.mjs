@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {runInNewContext} from 'node:vm';
-import {loadBundledArtIndex} from '../studio-art-provider.mjs';
+import {loadBundledArtIndex,prepareArtPack,applyArtPack} from '../studio-art-provider.mjs';
 import {createPicker} from '../express-art.mjs';
 const inventory=await loadBundledArtIndex(async url=>({ok:true,json:()=>JSON.parse(readFileSync(new URL(url)))}));
 const {decorate,choices}=createPicker(inventory);
@@ -13,9 +13,10 @@ const rows=scope.window.NUVIO_DATABASE;
 const genres=rows.find(c=>c.title==='Genres');
 const action=genres.folders[0];
 
-test('161 dossiers, 13 styles FR, GIF correspondant et sources intactes',()=>{
-  let count=0;
+test('161 dossiers, 13 styles FR, survol français et GIF personnels conservés et sources intactes',()=>{
   const paths=new Map(inventory.map(x=>[x.path,x]));
+  let count=0;
+
   for(const c of rows)for(const f of c.folders){
     const auto=decorate(c,f,'auto','fr');
     assert.equal(decorate(c,f,'auto','en'),f);
@@ -28,7 +29,9 @@ test('161 dossiers, 13 styles FR, GIF correspondant et sources intactes',()=>{
       assert.ok(out.coverImageUrl.endsWith(entry.path));
       assert.equal(out.sources,f.sources);
       assert.equal(out.id,f.id);
-      if(f.focusGifEnabled!==false)assert.equal(paths.get(new URL(out.focusGifUrl).pathname.slice(1))?.pair,entry.pair,f.title);
+      if (f.focusGifEnabled!==false)assert.equal(paths.get(new URL(out.focusGifUrl).pathname.slice(1))?.pair,entry.pair,f.title);
+      const custom={...f,focusGifUrl:'https://example.org/animation.gif',focusGifEnabled:true};
+      assert.equal(decorate(c,custom,style,'fr').focusGifUrl,custom.focusGifUrl);
     }
   }
   assert.equal(count,161);
@@ -45,4 +48,15 @@ test('les choix Studio, les GIF désactivés et les chaînes homonymes sont prot
   const history=networks.folders.find(f=>f.id==='folder-I7A4OFK0');
   assert.ok(history);
   for(const x of choices(networks,history).values()) assert.equal(x.group,'networks');
+});
+
+test('le Studio conserve le GIF de la catégorie malgré une image de survol JPEG',async()=>{
+  const entry=choices(genres,action).get('aurora');
+  const media=await prepareArtPack(entry,inventory,{probe:async()=>true});
+  assert.equal(media.keepExistingAnimation,true);
+  const draft={artwork:{focusGifUrl:action.focusGifUrl},focusGifEnabled:true};
+  applyArtPack(draft,media);
+  assert.match(draft.artwork.focusGifUrl,/\.gif$/);
+  assert.equal(draft.artwork.focusGifUrl,action.focusGifUrl);
+  assert.equal(draft.focusGifEnabled,true);
 });

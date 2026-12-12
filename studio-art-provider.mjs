@@ -138,12 +138,18 @@ export function matchingStyle(inventory,folder,baseline,reference,group=''){
   const shape=vaultShape(reference);
   return choices.find(x=>shape&&vaultShape(x)===shape)||choices[0]||null;
 }
+// A JPEG hover state can be previewed in the gallery, but it is never
+// an animation. Keep the existing GIF when applying a French cover.
+export function pairedAnimation(cover,inventory){
+  const media=vaultMotion(cover,inventory);
+  return media && !/\.jpe?g$/i.test(media.path) ? media : null;
+}
 export async function prepareArtPack(cover,inventory,{probe=probeMedia,motion=true}={}){
   if(cover?.kind!=='cover')return null;
   const url=await resolveArt(cover,probe);
   if(!url)return null;
   const [animation,backdrop,logo]=await Promise.all([
-    motion?resolveArt(vaultMotion(cover,inventory),probe):Promise.resolve(''),
+    motion?resolveArt(pairedAnimation(cover,inventory),probe):Promise.resolve(''),
     resolveArt(relatedArt(cover,inventory,'backdrop'),probe),
     resolveArt(relatedArt(cover,inventory,'logo'),probe)
   ]);
