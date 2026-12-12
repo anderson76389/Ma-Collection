@@ -131,7 +131,13 @@
     return updated;
   }
 
-  const api = { isTelevisionSource, isRecentLabel, rollingDays, mondayUtc, updateRollingYearFilters, updateRollingWeekFilters };
+  function folderSources(folder) {
+    if (Array.isArray(folder?.sources) && folder.sources.length) return folder.sources;
+    if (!Array.isArray(folder?.catalogSources)) return [];
+    return folder.catalogSources.map(source => ({ ...source, provider: 'addon' }));
+  }
+
+  const api = { folderSources, isTelevisionSource, isRecentLabel, rollingDays, mondayUtc, updateRollingYearFilters, updateRollingWeekFilters };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   if (root) root.MaCollectionCatalogUtils = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

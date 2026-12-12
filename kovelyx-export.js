@@ -47,7 +47,8 @@
     if (!Array.isArray(selected) || !selected.length) throw Error("Sélectionnez au moins un dossier.");
     const localized = await api.applyLocaleToCollection(selected) || selected;
     const decorated = window.MaCollectionImportStudio?.decorateCollections?.(localized) || localized;
-    const frenchArt = window.MaCollectionFrenchArtwork?.apply(decorated) || decorated;
+    const frenchArt = window.ExpressArt ? await window.ExpressArt.apply(decorated)
+      : window.MaCollectionFrenchArtwork?.apply(decorated) || decorated;
     validateForKovelyx(frenchArt);
     return JSON.stringify(frenchArt, null, 2);
   }

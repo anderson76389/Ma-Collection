@@ -1,4 +1,10 @@
 {
   "name": "ma-collection",
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "wrangler": "4.173.1"
+  },
+  "scripts": {
+    "build": "node services/catalogue-recovery-cloudflare/prepare-inline.mjs"
+  }
 }

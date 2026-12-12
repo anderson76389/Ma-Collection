@@ -34,3 +34,13 @@ test('accepts independent custom artwork, rejects scripts, and falls back to loc
  input[0].folders[0].coverImageUrl='javascript:alert(1)';
  assert.equal(collectionBackupToDraft(input,catalogue()).collection[0].folders[0].coverImageUrl,'https://my-art.example/cover.webp');
 });
+
+test('restaure un dossier dont la sauvegarde et le catalogue local utilisent catalogSources',()=>{
+  const legacy={id:'legacy',title:'Films',addonId:'extension',type:'movie',catalogId:'films'};
+  const data=[{id:'c',title:'Section',folders:[{id:'f',title:'Films',sources:[],catalogSources:[legacy]}]}];
+  const before=structuredClone(data);
+  const {collection,report}=collectionBackupToDraft(data,data);
+  assert.equal(report.matchedSources,1);
+  assert.deepEqual(collection[0].folders[0].sources,[{...legacy,provider:'addon'}]);
+  assert.deepEqual(data,before);
+});

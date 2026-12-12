@@ -50,14 +50,14 @@ jobs:
           node --test tests/cloudflare-inline-bundle.test.mjs tests/cloudflare-ensure-workers-dev.test.mjs tests/cloudflare-build-alignment.test.mjs
       - name: Valider les deux variantes sans publication ni jeton Cloudflare
         run: |
-          npx --yes wrangler@4.156.0 deploy --dry-run --config services/catalogue-recovery-cloudflare/wrangler.toml --outdir /tmp/ma-collection-worker-assets-build
-          npx --yes wrangler@4.156.0 deploy --dry-run --config services/catalogue-recovery-cloudflare/wrangler.inline.toml --outdir /tmp/ma-collection-worker-inline-build
-          npx --yes wrangler@4.156.0 deploy --dry-run --config wrangler.toml --outdir /tmp/ma-collection-worker-root-build
+          npx --yes wrangler@4.173.1 deploy --dry-run --config services/catalogue-recovery-cloudflare/wrangler.toml --outdir /tmp/ma-collection-worker-assets-build
+          npx --yes wrangler@4.173.1 deploy --dry-run --config services/catalogue-recovery-cloudflare/wrangler.inline.toml --outdir /tmp/ma-collection-worker-inline-build
+          npx --yes wrangler@4.173.1 deploy --dry-run --config wrangler.toml --outdir /tmp/ma-collection-worker-root-build
       - name: Tester le véritable runtime Cloudflare en local (sans clé)
         shell: bash
         run: |
           set -euo pipefail
-          npx --yes wrangler@4.156.0 dev --local --config services/catalogue-recovery-cloudflare/wrangler.inline.toml --ip 127.0.0.1 --port 18898 >/tmp/ma-collection-worker-dev.log 2>&1 &
+          npx --yes wrangler@4.173.1 dev --local --config services/catalogue-recovery-cloudflare/wrangler.inline.toml --ip 127.0.0.1 --port 18898 >/tmp/ma-collection-worker-dev.log 2>&1 &
           worker_pid=$!
           trap 'kill "$worker_pid" 2>/dev/null || true' EXIT
           ready=0

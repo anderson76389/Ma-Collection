@@ -16,3 +16,9 @@ command = "node services/catalogue-recovery-cloudflare/prepare-inline.mjs"
 name = "CATALOGUE_READ_LIMIT"
 namespace_id = "7638901"
 simple = { limit = 600, period = 60 }
+
+# Les prévisualisations de branches utilisent un compteur séparé de la production.
+[[previews.ratelimits]]
+name = "CATALOGUE_READ_LIMIT"
+namespace_id = "7638902"
+simple = { limit = 600, period = 60 }

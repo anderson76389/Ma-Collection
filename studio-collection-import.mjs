@@ -1,9 +1,10 @@
 /** Offline inspection and explicit migration of collection backups to our own catalogue. */
+import './scripts/catalog-utils.js';
 import {isKaptainUrl} from './scripts/kaptain-url-policy.mjs';
 import {captureDraft,sourceKey,folderId,STUDIO_FIELDS,assetUrl,validateDraft,applyDraft,originalsFor,decorateExport} from './studio-avance-core.mjs';
 export const MAX_BACKUP_BYTES=16*1024*1024;
 const arr=x=>Array.isArray(x)?x:[];
-const sources=f=>arr(f.sources).length?f.sources:arr(f.catalogSources).map(s=>({...s,provider:'addon'}));
+const sources=folder=>globalThis.MaCollectionCatalogUtils.folderSources(folder);
 export function inspectCollectionBackup(input){
   if(!Array.isArray(input)||!input.length||input.length>100)throw Error('Une liste de 1 à 100 catégories est attendue.');
   const report={categories:input.length,folders:0,addonSources:0,tmdbSources:0,traktSources:0,otherSources:0,kaptainImages:0,emptyFolders:0,addonInstances:0};
@@ -36,6 +37,9 @@ export function inspectCollectionBackup(input){
  */
 export function collectionBackupToDraft(input,catalogue){
   const report=inspectCollectionBackup(input);
+  catalogue=catalogue.map(category=>({...category,folders:category.folders.map(folder=>
+    folder.sources?.length || !folder.catalogSources?.length ? folder : {...folder,sources:sources(folder)}
+  )}));
   const draft=captureDraft(catalogue,{},'Collection importée');
   const sections=new Map(draft.sections.map(s=>[s.id,s]));
   const originals=new Map(catalogue.map(c=>[String(c.id),c]));

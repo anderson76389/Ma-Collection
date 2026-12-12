@@ -153,7 +153,7 @@
     if (!Array.isArray(customized) || !customized.some(c => Array.isArray(c.folders) && c.folders.length))
       throw Error("Aucun dossier à exporter.");
     // Sécurité : aucune clé secrète de l'assistant dans les JSON de catalogues.
-    return JSON.stringify(customized,null,2);
+    return JSON.stringify(window.ExpressArt ? await window.ExpressArt.apply(customized) : customized,null,2);
   }
   async function copyText(text) {
     if(navigator.clipboard?.writeText){try{await navigator.clipboard.writeText(text);return;}catch(_){}}

@@ -153,6 +153,7 @@
   function stepHtml(step) {
     const rows = folders();
     if (step === 0) return `
+      <div id="mc-import-art"></div>
       <div class="mc-import-card"><strong>${selected.length} catégories • ${rows.length} dossiers sélectionnés</strong>
       <p>Les sélections et filtres déjà faits dans Ma-Collection sont conservés. Vous pouvez encore modifier les catalogues avant l'import.</p></div>
       ${state.destination === "kovelyx" ? `<div class="mc-import-card"><strong>Choisir le mode de connexion</strong>
@@ -256,9 +257,15 @@
         "Import local dans Kovelyx."}</p>`;
   }
   function bind() {
+    if(byId("mc-import-art")) window.ExpressArt?.mount(byId("mc-import-art"),selected);
     const keyControls = current().querySelectorAll("[data-key]");
     keyControls.forEach(input => {
-      const update = () => { state[input.dataset.key] = input.value; if (["posterProvider","bttrSource","bttrLanguage"].includes(input.dataset.key)) updateBttrPreview(); };
+      const update = () => { state[input.dataset.key] = input.value;
+        if(input.dataset.key==="tmdbLanguage"){
+          window.ExpressArt?.follow(input.value);
+          state.bttrLanguage=input.value;
+        }
+         if (["posterProvider","bttrSource","bttrLanguage"].includes(input.dataset.key)) updateBttrPreview(); };
       input.addEventListener("change", update);
       if (input.tagName === "INPUT" || input.tagName === "TEXTAREA") input.addEventListener("input", update);
     });
@@ -339,7 +346,11 @@
   function open(destination, onFinish, reset=true) {
     state.destination = destination==="nuvio" ? "nuvio" : destination==="cloud" ? "cloud" : "kovelyx";
     state.onFinish = onFinish;
-    if (reset) state.step = 0;
+    if (reset) {
+      state.step = 0;
+      const locale=window.customizeState?.locale;
+      if (locale==='en'||locale==='fr') state.tmdbLanguage=state.bttrLanguage=locale;
+    }
     node.hidden = false;
     draw();
     byId("mc-import-close")?.focus();
