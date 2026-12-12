@@ -16,3 +16,16 @@ test('Workers Builds racine et déploiement manuel ciblent le même Worker exist
   assert.match(inline,/^main\s*=\s*"\.\/worker-inline\.mjs"\s*$/m);
   assert.match(root,/^command\s*=\s*"node services\/catalogue-recovery-cloudflare\/prepare-inline\.mjs"\s*$/m);
 });
+
+test('wrangler preview isole son compteur sans relâcher la limite de production',()=>{
+  const [prod,preview]=root.split('[[previews.ratelimits]]');
+  assert.ok(preview,'Bloc de prévisualisation requis par Workers Builds');
+  for(const block of [prod.split('[[ratelimits]]')[1],preview]){
+    assert.match(block,/^name\s*=\s*"CATALOGUE_READ_LIMIT"$/m);
+    assert.match(block,/^simple\s*=\s*\{\s*limit\s*=\s*600,\s*period\s*=\s*60\s*\}$/m);
+  }
+  const namespace=block=>block.match(/^namespace_id\s*=\s*"(\d+)"$/m)?.[1];
+  assert.equal(namespace(prod),'7638901');
+  assert.ok(namespace(preview));
+  assert.notEqual(namespace(prod),namespace(preview));
+});
