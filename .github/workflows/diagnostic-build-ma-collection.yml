@@ -1,0 +1,30 @@
+name: Diagnostic temporaire du build Ma-Collection
+on:
+  push:
+    branches: [correctif/sources-catalogues-decembre]
+    paths: ['.github/workflows/diagnostic-build-ma-collection.yml']
+permissions: {}
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Identifier les erreurs sans publier les journaux
+        env:
+          ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          node --input-type=module <<'JS'
+          const {ACCOUNT,TOKEN}=process.env
+          if(!/^[a-f0-9]{32}$/i.test(ACCOUNT)||!TOKEN) process.exit(1)
+          const res=await fetch('https://api.cloudflare.com/client/v4/accounts/'+ACCOUNT+'/builds/builds/ad13320e-2178-45a0-8ced-0ac3568ed398/logs',{headers:{Authorization:'Bearer '+TOKEN},redirect:'error'})
+          console.log('Diagnostic HTTP',res.status)
+          if(!res.ok) process.exit(1)
+          const {result}=await res.json()
+          const lines=result.lines.map(l=>JSON.stringify(l))
+          console.log('Diagnostic lignes',lines.length,!!result.truncated)
+          for(const [i,l] of lines.entries()){
+            const flags=['error','failed','npm ci','npm run build','wrangler deploy','versions upload','preview','ratelimit','rate limit','binding','permission','token','authentication','not found','missing','exceeded','limit','quota','not supported','invalid','cannot','not allowed','compatibility','dependencies','lockfile','timeout','build command','deploy command','git clone','branch','alias','workers.dev','version','esbuild','resolve','package.json','unauthorized','internal error','account','name mismatch','unexpected','non-zero','configuration','namespace','workers.api','syntax','size','assets','install','cache','directory','file','route','refused','secret','already exists','provision','migration','script','durable object'].filter(f=>l.toLowerCase().includes(f))
+            if(flags.length)console.log('Diagnostic étape',i,flags.join(','),l.match(/code: [0-9]{4,7}\b/ig)||[])
+          }
+          JS
