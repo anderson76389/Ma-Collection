@@ -130,14 +130,30 @@
     if (!cloudConfigured()) throw new Error("Configurez l'adresse du Worker Kovelyx Cloudflare.");
   }
 
+  // Délai en mémoire par serveur et usage. Aucun jeton ni profil conservé ici.
+  const pauses = new Map();
+  function quotaError(until) {
+    return new Error("Limite temporaire du Cloud (HTTP 429). Réessayez dans " +
+      Math.max(1, Math.ceil((until-Date.now())/1000)) + " s.");
+  }
   async function apiRequest(path, options = {}) {
     assertCloudConfigured();
-    const response = await fetch(cfg().cloudUrl + path, {
+    const server = cfg().cloudUrl;
+    const key = server + (path.startsWith("/v1/") ? "/v1/" : path);
+    if (pauses.get(key) > Date.now()) throw quotaError(pauses.get(key));
+    pauses.delete(key);
+    const response = await fetch(server + path, {
       method: options.method || "GET",
       mode: "cors", cache: "no-store", credentials: "omit",
       headers: cloudHeaders(options.token),
       ...(options.body === undefined ? {} : { body: JSON.stringify(options.body) })
     });
+    if (response.status === 429) {
+      const seconds = Number(response.headers.get("retry-after"));
+      const until = Date.now() + 1000 * (Number.isSafeInteger(seconds) && seconds > 0 ? Math.min(seconds,3600) : 60);
+      pauses.set(key,Math.max(pauses.get(key)||0,until));
+      if (!options.acceptError) throw quotaError(pauses.get(key));
+    }
     if (!response.ok && !options.acceptError) {
       const problem = await response.clone().json().catch(() => ({}));
       const message = problem.error || problem.message ||

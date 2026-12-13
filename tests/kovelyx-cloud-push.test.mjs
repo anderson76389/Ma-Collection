@@ -7,7 +7,7 @@ import { webcrypto } from "node:crypto";
 const source = readFileSync(new URL("../kovelyx-cloud-push.js", import.meta.url), "utf8");
 const read = path => readFileSync(new URL("../"+path, import.meta.url), "utf8");
 
-function harness({collectionLayoutSchema=false,metadataLanguageSchema=false,ready=true, cloudError=null, readbackCorrupt=false, readbackUnavailable=false, chunkErrorStatus=null, manifestErrorStatus=null, posterErrorStatus=null, confirmReplace=true}={}) {
+function harness({readyStatus=200,collectionLayoutSchema=false,metadataLanguageSchema=false,ready=true, cloudError=null, readbackCorrupt=false, readbackUnavailable=false, chunkErrorStatus=null, manifestErrorStatus=null, posterErrorStatus=null, confirmReplace=true}={}) {
   const elements = new Map();
   const downloads = [], blobs = new Map();
   class Element {
@@ -118,6 +118,7 @@ function harness({collectionLayoutSchema=false,metadataLanguageSchema=false,read
     TextEncoder,structuredClone,Response,
     fetch:async url=>{
       assert.equal(url,"https://worker.example/ready");
+      if(readyStatus!==200)return new Response("{}",{status:readyStatus});
       return new Response(JSON.stringify({status:"ok",catalogueSnapshotSchema:ready?1:undefined,metadataLanguageSchema:metadataLanguageSchema?1:undefined,collectionLayoutSchema:collectionLayoutSchema?1:undefined}),{status:200});
     }
   };
@@ -593,4 +594,15 @@ test('une republication conserve les extensions intercalées entre les catégori
  assert.deepEqual(Array.from(next.items,x=>x.key),['collection_b','extension','collection_a','collection_c','fin']);
  assert.equal(next.items[1].custom_title,'Mes séries');
  assert.deepEqual(api.layoutForCollections(next,[{id:'b'},{id:'a'},{id:'c'}],['a','b','c']),next);
+});
+
+test("une limite de disponibilité suspend les nouvelles publications sans accuser la version",async()=>{
+  const h=harness({readyStatus:429});
+  await h.api.open();
+  await h.api.publish();
+  const status=h.elements.get("mc-kovelyx-cloud-status");
+  assert.match(status.textContent,/HTTP 429/);
+  await h.api.publish();
+  assert.match(status.textContent,/Réessayez dans \d+ s/);
+  assert.equal(h.published.length,0);
 });

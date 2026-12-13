@@ -61,3 +61,28 @@ test("le compte web se connecte au véritable protocole Better Auth et la sessio
   assert.notEqual(window.MaCollectionAccount.status().cloudSessionEpoch,epoch);
   assert.equal(calls.filter(c=>c.url.endsWith("/rest/v1/")).length,0);
 });
+
+test("HTTP 429 respecte Retry-After sans relance automatique ni déconnexion",async()=>{
+  let now=100000, attempts=0;
+  const window={location:{search:""},MA_COLLECTION_ACCOUNT:{cloudUrl:"https://worker.example",enabled:true}};
+  const fetch=async url=>{
+    if(url.endsWith("/api/auth/sign-in/email")) return new Response(JSON.stringify({user:{id:"alice",email:"test@example.fr"}}),
+      {headers:{"set-auth-token":"better-auth-token-test-1234567890"}});
+    if(url.endsWith("/v1/me")) return new Response('{"id":"alice"}');
+    attempts++;
+    return attempts===1 ? new Response("{}",{status:429,headers:{"Retry-After":"900"}}) : new Response("{}");
+  };
+  const ctx={window,fetch,localStorage:store(),sessionStorage:store(),URL,URLSearchParams,Response,TextEncoder,TextDecoder,crypto:webcrypto,console,Date:class extends Date{static now(){return now}}};
+  vm.runInNewContext(src("account-config.js"),ctx);
+  vm.runInNewContext(src("account-vault.js"),ctx);
+  const api=window.MaCollectionAccount;
+  await api.cloudLogin("test@example.fr","mot-de-passe-assez-long");
+  await assert.rejects(api.cloudFetch("/v1/sync"),/900 s/);
+  now+=60000;
+  await assert.rejects(api.cloudFetch("/v1/profiles"),/840 s/);
+  assert.equal(attempts,1);
+  assert.equal(api.status().cloudSignedIn,true);
+  now+=840000;
+  assert.ok((await api.cloudFetch("/v1/profiles")).ok);
+  assert.equal(attempts,2);
+});

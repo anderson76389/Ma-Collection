@@ -697,6 +697,7 @@
     if (!view.hidden) $(signed && profiles.length ? "mc-kovelyx-cloud-profile" : "mc-kovelyx-cloud-login").focus();
   }
 
+  let readyPause;
   async function publish() {
     if (busy) return;
     const profileId = $("mc-kovelyx-cloud-profile").value;
@@ -710,9 +711,16 @@
     try {
       // /ready ne contient jamais de données de compte : refus précoce des Workers obsolètes.
       const server = window.MaCollectionBackendConfig.current().url;
+      if (readyPause?.server === server && Date.now() < readyPause.until)
+        throw new Error("Limite temporaire du Cloud. Réessayez dans " + Math.ceil((readyPause.until-Date.now())/1000) + " s.");
       const readyResponse = await fetch(server + "/ready", { mode:"cors",cache:"no-store",credentials:"omit" });
+      if (readyResponse.status === 429) {
+        readyPause = {server,until:Date.now()+60000};
+        throw new Error("Limite temporaire du Cloud (HTTP 429). Réessayez dans une minute.");
+      }
+      if (!readyResponse.ok) throw new Error("Cloud indisponible (HTTP " + readyResponse.status + "). Publication annulée.");
       const ready = await readyResponse.json().catch(() => ({}));
-      if (!readyResponse.ok || ready.status !== "ok" || ready.catalogueSnapshotSchema !== 1)
+      if (ready.status !== "ok" || ready.catalogueSnapshotSchema !== 1)
         throw new Error("Votre Worker Kovelyx Cloudflare est trop ancien pour les catalogues. Mettez-le à jour après sauvegarde D1.");
       status("Préparation des catalogues sans identifiants privés…");
       const exporter = window.MaCollectionKovelyx;
