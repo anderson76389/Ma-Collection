@@ -24,3 +24,14 @@ test('la suppression amont ne rend pas indisponible une ancienne copie valide',a
  assert.equal(status.verified_current,0);assert.equal(status.verified_retained,1);
  assert.deepEqual(status.retained_after_failure,[42]);assert.deepEqual(status.missing.map(x=>x.list_id),[48]);
 });
+
+import {recoverPublicList} from '../scripts/archive-tmdb-lists.mjs';
+test('une nouvelle lecture complète et publique peut récupérer une liste tronquée',async()=>{
+  const data={public:true,total_pages:1,total_results:2,results:[{id:7,media_type:'movie'}]};
+  const complete={...data,results:[{id:8,media_type:'movie'},...data.results]};
+  const result=await recoverPublicList(42,async path=>path.includes('language=fr-FR')?complete:data);
+  assert.deepEqual(result.items.map(x=>x.media_id),[8,7]);
+  for(const retry of [data,{...complete,public:false},{...data,total_results:1}])
+    await assert.rejects(recoverPublicList(42,async path=>path.includes('language=fr-FR')?retry:data));
+  await assert.rejects(recoverPublicList(42,async()=>({...data,total_results:0,results:[]})),/vide/);
+});

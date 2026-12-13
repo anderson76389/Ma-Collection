@@ -257,13 +257,20 @@
         "Import local dans Kovelyx."}</p>`;
   }
   function bind() {
-    if(byId("mc-import-art")) window.ExpressArt?.mount(byId("mc-import-art"),selected);
+    const refreshArt=()=>{
+      window.ExpressArt?.follow(state.tmdbLanguage);
+      if(byId("mc-import-art")) window.ExpressArt?.mount(byId("mc-import-art"),selected);
+    };
+    if(byId("mc-import-art")) refreshArt();
     const keyControls = current().querySelectorAll("[data-key]");
     keyControls.forEach(input => {
       const update = () => { state[input.dataset.key] = input.value;
         if(input.dataset.key==="tmdbLanguage"){
-          window.ExpressArt?.follow(input.value);
           state.bttrLanguage=input.value;
+          const language=current().querySelector('[data-key="bttrLanguage"]');
+          if(language)language.value=input.value;
+          refreshArt();
+          updateBttrPreview();
         }
          if (["posterProvider","bttrSource","bttrLanguage"].includes(input.dataset.key)) updateBttrPreview(); };
       input.addEventListener("change", update);

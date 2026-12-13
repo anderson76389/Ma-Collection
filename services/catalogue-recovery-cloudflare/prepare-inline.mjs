@@ -14,7 +14,9 @@ export const INLINE_ENTRY=join(dirname(fileURLToPath(import.meta.url)),'dist','a
 
 export async function prepareInline(output=INLINE_ENTRY){
   const manifest=await prepareAssets();
-  if(manifest.lists.length!==261||manifest.missing.length!==1||
+  if(manifest.lists.length+manifest.missing.length!==262||
+      manifest.missing.length>1||manifest.missing.some(x=>x.list_id!==8690687)||
+      new Set([...manifest.lists,...manifest.missing].map(x=>x.list_id)).size!==262||
       manifest.coverage.tmdb_unique!==262)
     throw Error('Inventaire de secours inattendu : publication refusée');
   const files=Object.create(null);
