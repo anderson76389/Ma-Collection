@@ -1,5 +1,5 @@
-import {loadArtIndex,artInventory,folderArtChoices,pairedAnimation} from './studio-art-provider.mjs?v=9';
-import {ART_HOSTS,archivedUrl,vaultMotion,vaultStyle,VAULT_STYLES} from './studio-archived-art.mjs?v=9';
+import {loadArtIndex,artInventory,folderArtChoices,pairedAnimation} from './studio-art-provider.mjs?v=10';
+import {ART_HOSTS,archivedUrl,vaultMotion,vaultStyle,VAULT_STYLES} from './studio-archived-art.mjs?v=11';
 
 // Stable folder ID → Ma-Art family and stock filename. Never match a translated
 // title alone (e.g. History is also a network). Preserve custom Studio covers.

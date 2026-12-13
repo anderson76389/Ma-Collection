@@ -40,7 +40,13 @@ jobs:
             git config user.email actions@users.noreply.github.com
             git add -- data/catalogue-archives/tmdb/
             if ! git diff --cached --quiet; then
-              git commit -m 'Archive des identifiants des listes TMDB publiques [skip ci]'
+              # Un changement de contenu doit déclencher Workers Builds.
+              # Si seul le rapport a changé, économiser une compilation.
+              message='Archive des identifiants des listes TMDB publiques'
+              if git diff --cached --quiet -- 'data/catalogue-archives/tmdb/[0-9]*.json'; then
+                message+=' [skip ci]'
+              fi
+              git commit -m "$message"
               git pull --rebase origin "$GITHUB_REF_NAME"
               git push
             fi

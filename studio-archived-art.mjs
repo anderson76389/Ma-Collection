@@ -152,5 +152,14 @@ export function vaultRelated(entry,inventory,kind){
  return lookupArt(inventory).byPair.get(JSON.stringify([kind,entry.group,entry.key,entry.pair,vaultArtLanguage(entry)]))||null;
 }
 export function vaultMotion(entry,inventory){
- return entry?.kind==='cover'?vaultRelated(entry,inventory,'animation'):null;
+ if(entry?.kind!=='cover')return null;
+ // Pour les plateformes, les fichiers de survol des thèmes sont parfois
+ // des JPEG avec un suffixe .gif. La variante classique est animée.
+ if(entry.group==='streaming-services'){
+   const rows=lookupArt(inventory).byKey.get(artKey(entry.key))||[];
+   const animated=rows.find(x=>x.kind==='animation' && x.group===entry.group &&
+     x.key===entry.key && x.style==='classic' && /\.gif$/i.test(x.path));
+   if(animated)return animated;
+ }
+ return vaultRelated(entry,inventory,'animation');
 }
