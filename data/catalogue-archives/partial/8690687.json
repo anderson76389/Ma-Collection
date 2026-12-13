@@ -1,0 +1,18 @@
+{
+  "source": "https://www.themoviedb.org/list/8690687-the-wachowskis-portfolio-movies",
+  "checked_on": "2026-12-13",
+  "complete": false,
+  "expected_count": 9,
+  "observed_count": 8,
+  "observed_movie_ids": [
+    603,
+    9303,
+    604,
+    83542,
+    605,
+    7459,
+    624860,
+    76757
+  ],
+  "note": "Relevé partiel hors des archives validées. La position et l’identifiant du film absent sont inconnus. Ne pas importer comme liste complète."
+}

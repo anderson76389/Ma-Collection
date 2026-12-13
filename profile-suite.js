@@ -7,8 +7,8 @@ import {
 import {renderSuiteScreen} from './profile-suite-view.mjs?v=12';
 import {captureDraft} from './studio-avance-core.mjs?v=3';
 import {isGeneratedFolderArt} from './studio-art-generator.mjs';
-import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,alternateArtUrl,folderArtChoices,matchingStyle,prepareArtPack,resolveArt} from './studio-art-provider.mjs?v=9';
-import {vaultStyle,vaultMotion,isMotionVideo,archivedChoices,filterVault,VAULT_STYLES,vaultShape,vaultGroupLabel,readArtFavorites,writeArtFavorites,vaultArtLanguage} from './studio-archived-art.mjs?v=10';
+import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,alternateArtUrl,folderArtChoices,matchingStyle,prepareArtPack,resolveArt} from './studio-art-provider.mjs?v=10';
+import {vaultStyle,vaultMotion,isMotionVideo,archivedChoices,filterVault,VAULT_STYLES,vaultShape,vaultGroupLabel,readArtFavorites,writeArtFavorites,vaultArtLanguage} from './studio-archived-art.mjs?v=11';
 import {mergeMaArtLogoInventory,enrichMaArtLogos} from './studio-ma-art-logos.mjs?v=5';
 import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from './profile-picker-core.mjs?v=3';
 
@@ -730,7 +730,7 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
           const {mirrorMediaUrl}=await import('./studio-media-portable.mjs?v=2');
           const url=mirrorMediaUrl(host,entry.path);
           if(!url||!coverFor(url))throw Error('Adresse HTTPS indépendante invalide.');
-          const {probeMedia}=await import('./studio-art-provider.mjs?v=7');
+          const {probeMedia}=await import('./studio-art-provider.mjs?v=10');
           if(!await probeMedia(url))throw Error('Le fichier n’est pas accessible à cette adresse.');
           if(job!==vaultJob||draft!==target||root.hidden||screen!=='vault')return;
           if(entry.kind==='cover'){f.cover=url;delete f.artPack;}

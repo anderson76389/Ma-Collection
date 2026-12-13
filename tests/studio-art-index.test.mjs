@@ -74,3 +74,14 @@ test('le sélecteur Français retrouve les 13 styles du pack réel et leurs vari
    assert(choices.some(x=>vaultArtLanguage(x)==='fr'),label+' : affiche FR manquante');
  }
 });
+
+test('les styles de chaque plateforme réutilisent son propre GIF classique',async()=>{
+ const inventory=await loadBundledArtIndex(fetcher);
+ const animations=inventory.filter(x=>x.group==='streaming-services' && x.kind==='animation' && x.style==='classic');
+ assert(animations.length>=19);
+ for(const animation of animations){
+   const covers=inventory.filter(x=>x.key===animation.key && x.group===animation.group && x.kind==='cover');
+   assert(covers.length>0,animation.key);
+   for(const cover of covers)assert.equal(vaultMotion(cover,inventory)?.path,animation.path);
+ }
+});

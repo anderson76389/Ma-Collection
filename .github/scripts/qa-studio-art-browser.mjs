@@ -52,6 +52,26 @@ try{
     const animation=await root.locator('[data-art="focusGifUrl"]').inputValue();
     assert(new URL(cover).hostname.endsWith('.mailpromahe.workers.dev'));
     assert(animation,'L’animation associée doit être chargée');
+    const media=new URL(animation);
+    assert.equal(media.origin,'https://ma-art-images-static.mailpromahe.workers.dev');
+    assert.match(media.pathname,/\.gif$/i);
+    // Le type HTTP et le suffixe ne prouvent pas que le fichier est animé.
+    const response=await page.request.get(animation,{maxRedirects:0,timeout:30000});
+    assert.equal(response.status(),200);
+    const bytes=await response.body();
+    assert.match(bytes.subarray(0,6).toString('ascii'),/^GIF8[79]a$/);
+    const frames=await page.evaluate(async encoded=>{
+      const data=Uint8Array.from(atob(encoded),c=>c.charCodeAt(0));
+      const decoder=new ImageDecoder({type:'image/gif',data});
+      try{
+        await decoder.tracks.ready;
+        const second=await decoder.decode({frameIndex:1});
+        second.image.close();
+        return decoder.tracks.selectedTrack.frameCount;
+      }finally{decoder.close();}
+    },bytes.toString('base64'));
+    assert(frames>1,'Une seule image GIF');
+    console.log('MA_ART_GIF_OK',viewport.width,frames);
     assert.equal(await page.evaluate(()=>JSON.stringify(window.collectionData)),before,'Mutation avant validation du profil');
     assert.deepEqual(errors,[],'Erreurs JS');assert.deepEqual(upstream,[],'Requête Kaptain détectée');
     console.log('STUDIO_ART_BROWSER_OK',viewport.width,'variants',await variants.count(),'cover',cover,'animation',animation);
