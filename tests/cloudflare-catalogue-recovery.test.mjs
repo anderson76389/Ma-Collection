@@ -1,3 +1,4 @@
+import {retained,expectedMissing} from './archive-count.mjs';
 import test,{before,after} from 'node:test';
 import assert from 'node:assert/strict';
 import {mkdtemp,readdir,readFile,writeFile,rm} from 'node:fs/promises';
@@ -39,10 +40,10 @@ after(async()=>{if(root)await rm(root,{recursive:true,force:true});});
 
 test('261 vraies listes préparées sans réseau ni secret, 262 attendues',async()=>{
   assert.equal(manifest.schema,1);
-  assert.equal(manifest.lists.length,261);
+  assert.equal(manifest.lists.length,retained);
   assert.equal(manifest.coverage.tmdb_unique,262);
-  assert.deepEqual(manifest.missing.map(x=>x.list_id),[8690687]);
-  assert.equal((await readdir(join(folder,'_mc_data','lists'))).length,261);
+  assert.deepEqual(manifest.missing.map(x=>x.list_id),expectedMissing);
+  assert.equal((await readdir(join(folder,'_mc_data','lists'))).length,retained);
   assert(validManifest(manifest));
   const disk=JSON.parse(await readFile(join(folder,'_mc_data','manifest.json'),'utf8'));
   assert.deepEqual(disk,manifest);
@@ -52,15 +53,15 @@ test('HTTP Cloudflare natif : santé, listing, pagination, filtre et CORS',async
   const health=await cloudWorker.fetch(req('/health'),env);
   assert.equal(health.status,200);
   const summary=await health.json();
-  assert.equal(summary.available,261);
+  assert.equal(summary.available,retained);
   assert.equal(summary.expected,262);
-  assert.equal(summary.complete,false);
+  assert.equal(summary.complete,retained===262);
   assert.equal(summary.network_required,false);
   assert.equal(summary.artwork_available,false);
 
   const index=await cloudWorker.fetch(req('/v1/tmdb/lists'),env);
   assert.equal(index.status,200);
-  assert.equal((await index.json()).lists.length,261);
+  assert.equal((await index.json()).lists.length,retained);
   const id=manifest.lists[0].list_id;
   const data=JSON.parse(await readFile(join(folder,'_mc_data','lists',id+'.json'),'utf8'));
   const page=await cloudWorker.fetch(req('/v1/tmdb/lists/'+id+'?offset=1&limit=2'),env);
@@ -88,8 +89,8 @@ test('HTTP Cloudflare natif : santé, listing, pagination, filtre et CORS',async
 
 test('aucune copie Trakt/addons fictive, archive manquante = 503',async()=>{
   const missing=await cloudWorker.fetch(req('/v1/tmdb/lists/8690687'),env);
-  assert.equal(missing.status,503);
-  assert.equal((await missing.json()).error,'archive_tmdb_indisponible');
+  assert.equal(missing.status,retained===262?200:503);
+  if(retained!==262)assert.equal((await missing.json()).error,'archive_tmdb_indisponible');
   const dependencies=await cloudWorker.fetch(req('/v1/dependencies'),env);
   const doc=await dependencies.json();
   assert.equal(doc.trakt_references,364);

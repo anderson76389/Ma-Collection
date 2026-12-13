@@ -42,9 +42,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Valider les 261 vraies listes et tester le Worker sans API distante
+      - name: Valider les listes disponibles et tester le Worker sans API distante
         run: node --test tests/cloudflare-catalogue-recovery.test.mjs tests/cloudflare-verify-live.test.mjs
-      - name: Compiler les 261 archives directement dans le Worker et tester toutes les routes
+      - name: Compiler les archives disponibles directement dans le Worker et tester toutes les routes
         run: |
           node services/catalogue-recovery-cloudflare/prepare-inline.mjs
           node --test tests/cloudflare-inline-bundle.test.mjs tests/cloudflare-ensure-workers-dev.test.mjs tests/cloudflare-build-alignment.test.mjs
@@ -73,11 +73,11 @@ jobs:
             tail -40 /tmp/ma-collection-worker-dev.log
             exit 1
           fi
-          node -e 'const h=JSON.parse(require("node:fs").readFileSync("/tmp/ma-collection-worker-health","utf8"));if(h.available!==261||h.expected!==262||h.complete!==false||h.network_required!==false)process.exit(1)'
+          node -e 'const h=JSON.parse(require("node:fs").readFileSync("/tmp/ma-collection-worker-health","utf8"));if(h.available!==(h.complete?262:261)||h.expected!==262||JSON.stringify(h.missing)!==(h.complete?"[]":"[8690687]")||h.network_required!==false)process.exit(1)'
           curl --fail --silent 'http://127.0.0.1:18898/v1/tmdb/lists/8659010?limit=10' \
             | node -e 'let s="";process.stdin.on("data",x=>s+=x).on("end",()=>{const v=JSON.parse(s);if(v.list_id!==8659010||v.items.length!==10||v.original_order_preserved!==true)process.exit(1)})'
           missing="$(curl --silent --output /tmp/ma-collection-worker-missing --write-out '%{http_code}' http://127.0.0.1:18898/v1/tmdb/lists/8690687)"
-          test "$missing" = "503"
+          test "$missing" = "$(node -p 'JSON.parse(require("fs").readFileSync("/tmp/ma-collection-worker-health","utf8")).complete?200:503')"
           forbidden="$(curl --silent --output /tmp/ma-collection-worker-internal --write-out '%{http_code}' http://127.0.0.1:18898/_mc_data/manifest.json)"
           test "$forbidden" = "404"
-          echo 'CLOUDFLARE_NATIVE_OK : 261 listes verifiees, 1 absente, donnees internes inaccessibles'
+          echo 'CLOUDFLARE_NATIVE_OK : archives vérifiées, données internes inaccessibles'

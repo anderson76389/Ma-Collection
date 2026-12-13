@@ -78,6 +78,7 @@ async function main() {
         dossiers: 0, sources: 0, hebdomadaire: 0, tmdb_direct: 0,
         liste_tiers: 0, addon_externe: 0, tmdb_special: 0, autre: 0,
         dossiers_sans_nouveautes: [], dossiers_hebdomadaires: 0 };
+      if (!category.folders.length) throw Error(name+" : catégorie vide "+category.title);
       const uniqueFolderIds = new Set();
       for (const folder of category.folders) {
         details.dossiers++;
@@ -86,6 +87,8 @@ async function main() {
           errors.push(name + ": identifiant de dossier dupliqué " + folder.id);
         if (folder.id) uniqueFolderIds.add(folder.id);
 
+        if (!Array.isArray(folder.sources) || !folder.sources.some(s=>s?.provider))
+          throw Error(name+" : dossier sans source "+folder.title);
         let updates = 0;
         for (const source of folder.sources || []) {
           const status = sourceStatus(category, source);

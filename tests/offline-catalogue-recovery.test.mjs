@@ -1,3 +1,4 @@
+import {retained,expectedMissing} from './archive-count.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createServer} from 'node:http';
@@ -91,9 +92,32 @@ test('les inventaires falsifiés, IDs répétés et SHA-256 erronés sont refus�
 
 test('vraie archive versionnée: les 261 listes et leurs empreintes sont disponibles hors réseau',async()=>{
   const index=await loadRepositoryIndex();
-  assert.equal(index.entries.size,261);
+  assert.equal(index.entries.size,retained);
   assert.equal(index.recovery.coverage.tmdb_unique,262);
-  assert.deepEqual([...index.blockers.keys()],[8690687]);
+  assert.deepEqual([...index.blockers.keys()],expectedMissing);
   assert.equal(index.recovery.coverage.sources,3716);
   assert.equal(index.recovery.coverage.trakt_references,364);
+});
+
+test('chaque catégorie contient des sources et les listes archivées répondent au type demandé',async()=>{
+  const {readCollections}=await import('../scripts/tmdb-own-lists.mjs');
+  const {readFile}=await import('node:fs/promises');
+  const snapshots=new Map();
+  for(const rows of (await readCollections()).values())for(const c of rows){
+    assert.ok(c.title?.trim() && c.folders?.length,c.id);
+    for(const f of c.folders){
+      assert.ok(f.title?.trim() && f.sources?.some(s=>s?.provider),c.title+' / '+f.id);
+      for(const s of f.sources){
+        if(s.provider!=='tmdb'||s.tmdbSourceType!=='LIST')continue;
+        const id=Number(s.tmdbId);
+        if(expectedMissing.includes(id))continue;
+        if(!snapshots.has(id)){
+          const data=JSON.parse(await readFile(new URL('../data/catalogue-archives/tmdb/'+id+'.json',import.meta.url)));
+          snapshots.set(id,new Set(data.items.map(x=>x.media_type)));
+        }
+        assert.ok(snapshots.get(id).has(s.mediaType.toLowerCase()),c.title+' / '+f.title+' : liste vide pour '+s.mediaType+' '+id);
+      }
+    }
+  }
+  assert.equal(snapshots.size,retained);
 });

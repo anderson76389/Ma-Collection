@@ -25,8 +25,27 @@ export async function snapshotPublicList(id,get) {
     results.push(...data.results);
   }
   const items=itemKeys(results);
+  if(!items.length && !expected)throw Error('Liste vide : ancienne copie conservée');
   if(items.length!==expected)throw Error('Contenu tronqué : instantané refusé');
   return {schema:1,original_list_id:id,public:true,items,sha256:hash(items)};
+}
+
+// Relire toutes les pages en français si TMDB a renvoyé un résultat incomplet.
+// Ne jamais fusionner les pages de deux réponses ni accepter un comptage différent.
+export async function recoverPublicList(id,get) {
+  let expected;
+  try {
+    return await snapshotPublicList(id,async path=>{
+      const data=await get(path);
+      expected=Number(data.total_results??data.item_count);
+      return data;
+    });
+  } catch(error) {
+    if(!error.message.startsWith('Contenu tronqué'))throw error;
+    const retry=await snapshotPublicList(id,path=>get(path+'&language=fr-FR'));
+    if(retry.items.length!==expected)throw Error('Liste modifiée pendant la seconde lecture');
+    return retry;
+  }
 }
 
 async function main() {
@@ -48,7 +67,7 @@ async function main() {
   // Sequential requests respect API capacity and never reveal the bearer token.
   for(const list of lists) {
     try {
-      const snapshot=await snapshotPublicList(list.oldId,get);
+      const snapshot=await recoverPublicList(list.oldId,get);
       const file=join(STORE,list.oldId+'.json');
       const previous=await readFile(file,'utf8').then(JSON.parse).catch(e=>{if(e.code==='ENOENT')return null;throw e;});
       if(!validRetainedArchive(list.oldId,previous)||previous.sha256!==snapshot.sha256) {

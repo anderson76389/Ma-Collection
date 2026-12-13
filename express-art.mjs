@@ -203,8 +203,10 @@ export function createPicker(inventory) {
     const current=folder.focusGifUrl || '';
     const factory=Object.hasOwn(stock,folder.id) && current.startsWith(archivedUrlPrefix)
       && current.endsWith('/'+stock[folder.id][2]);
-    const motion=entry.language==='fr' && (factory || !current)
-      ? vaultMotion(entry,inventory) : pairedAnimation(entry,inventory);
+    const candidate=entry.language==='fr' ? vaultMotion(entry,inventory) : pairedAnimation(entry,inventory);
+    // Un aperçu fixe ne doit jamais écraser une animation GIF existante.
+    const keepGif=/\.gif(?:[?#]|$)/i.test(current) && !/\.gif$/i.test(candidate?.path||'');
+    const motion=(!current || factory) && !keepGif ? candidate : null;
     const out={...folder,coverImageUrl:archivedUrl(entry.path),titleLogoUrl:null,
       hideTitle:true,tileShape:entry.shape||folder.tileShape};
     if (motion && folder.focusGifEnabled!==false) {
@@ -248,12 +250,15 @@ function follow(value){
 function fill(select,items,value){
   select.replaceChildren(...items.map(([id,text])=>new Option(text,id,false,id===value)));
 }
+const pendingMounts=new WeakMap();
 async function mount(el,rows,onChange=()=>{}){
   if(!el)return;
+  const ticket={};pendingMounts.set(el,ticket);
   el.textContent='Chargement des affiches…';
   el.className='express-art';
   el.dataset.noTranslate='';
   try {await ready();} catch(err){
+    if(pendingMounts.get(el)!==ticket)return;
     el.textContent=err.message;
     const retry=document.createElement('button');
     retry.type='button';retry.textContent='Réessayer';retry.onclick=()=>mount(el,rows,onChange);
@@ -262,7 +267,7 @@ async function mount(el,rows,onChange=()=>{}){
     keep.onclick=()=>{style='original';overrides.clear();el.textContent='Affiches originales conservées.';onChange();};
     el.append(retry,keep);return;
   }
-  if(!el.isConnected)return;
+  if(!el.isConnected||pendingMounts.get(el)!==ticket)return;
   el.innerHTML=`<strong>Affiches des catégories</strong>
     <label>Style général<select></select></label>
     <div><label>Catégorie<select></select></label><label>Style de cette catégorie<select></select></label></div>
@@ -295,15 +300,21 @@ async function mount(el,rows,onChange=()=>{}){
     track.replaceChildren();
     for(const f of (changed.length?changed:c.folders).slice(0,3)){
       const image=document.createElement('img');
-      image.alt=f.title; image.referrerPolicy='no-referrer';
-      image.onerror=()=>{image.replaceWith(document.createTextNode(f.title+' · aperçu indisponible'));};
+      image.alt=f.title; image.referrerPolicy='no-referrer';image.decoding='async';
+      const original=c.folders.find(row=>row.id===f.id)?.coverImageUrl;
+      image.onerror=()=>{
+        if(original && original!==f.coverImageUrl && image.getAttribute('src')!==original){
+          image.alt=f.title+' · aperçu original de secours';
+          image.src=original;
+        }else image.replaceWith(document.createTextNode(f.title+' · aperçu indisponible'));
+      };
       if(f.coverImageUrl){image.src=f.coverImageUrl;track.append(image);}
     }
     el.querySelector('small').textContent=changed.length?
       changed.length+' sur '+c.folders.length+' · '+(groups.has(c.id)?'Visuels de marque':'Affiches françaises')+' · '+(changed[0].localizedArtwork?'Titre français':names.get(effective(c.id)==='auto'?'cinema':effective(c.id))):
       'Affiches originales conservées pour cette catégorie.';
   }
-  all.onchange=()=>{style=all.value;overrides.clear();paint();onChange();};
+  all.onchange=()=>{style=all.value;paint();onChange();};
   section.onchange=()=>{sectionId=section.value;paint();};
   local.onchange=()=>{if(local.value==='inherit')overrides.delete(sectionId);else overrides.set(sectionId,local.value);paint();onChange();};
   paint();

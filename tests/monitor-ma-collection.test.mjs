@@ -1,3 +1,4 @@
+import {retained,expectedMissing} from './archive-count.mjs';
 import test,{before,after} from 'node:test';
 import assert from 'node:assert/strict';
 import {mkdtemp,readFile,rm} from 'node:fs/promises';
@@ -40,15 +41,15 @@ test('contrôle quotidien : seulement 4 lectures et aucune API externe',async()=
   const calls=[];
   const result=await checkWorkerPublic({fetcher:mockWorker(calls),recovery});
   assert.equal(result.mode,'quick');
-  assert.equal(result.available,261);
-  assert.deepEqual(result.missing,[8690687]);
+  assert.equal(result.available,retained);
+  assert.deepEqual(result.missing,expectedMissing);
   assert.equal(calls.length,4);
   assert(calls.every(url=>url.startsWith(MONITORED_ORIGIN+'/')));
 });
 test('contrôle hebdomadaire : vérification intégrale des 261 listes',async()=>{
   const calls=[];
   const result=await checkWorkerPublic({fetcher:mockWorker(calls),recovery,deep:true});
-  assert.equal(result.verified,261);
+  assert.equal(result.verified,retained);
   assert(calls.length>=265);
 });
 test('une ancienne page HTML, un 404 ou une mauvaise origine font échouer le suivi',async()=>{

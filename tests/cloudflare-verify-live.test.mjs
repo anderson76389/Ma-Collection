@@ -1,3 +1,4 @@
+import {retained,expectedMissing} from './archive-count.mjs';
 import test,{before,after} from 'node:test';
 import assert from 'node:assert/strict';
 import {mkdtemp,readFile,rm} from 'node:fs/promises';
@@ -61,9 +62,9 @@ test('relecture intégrale du déploiement : vrais IDs, ordre, hash et page suiv
   calls.length=0;
   const result=await verifyLive(domain,archive,localFetch);
   assert.equal(result.origin,domain);
-  assert.equal(result.verified,261);
+  assert.equal(result.verified,retained);
   assert.equal(result.expected,262);
-  assert.deepEqual(result.missing,[8690687]);
+  assert.deepEqual(result.missing,expectedMissing);
   assert(calls.length>=265);
   assert(calls.every(x=>x.startsWith(domain+'/')));
   if(archive.tmdb_lists.some(x=>x.items.length>100))

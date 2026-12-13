@@ -29,7 +29,8 @@ test('161 dossiers, 13 styles FR, survol français et GIF personnels conservés 
       assert.ok(out.coverImageUrl.endsWith(entry.path));
       assert.equal(out.sources,f.sources);
       assert.equal(out.id,f.id);
-      if (f.focusGifEnabled!==false)assert.equal(paths.get(new URL(out.focusGifUrl).pathname.slice(1))?.pair,entry.pair,f.title);
+      if (f.focusGifEnabled!==false && /\.gif$/i.test(f.focusGifUrl||'')) assert.match(out.focusGifUrl,/\.gif$/i,f.title);
+      else if (f.focusGifEnabled!==false)assert.equal(paths.get(new URL(out.focusGifUrl).pathname.slice(1))?.pair,entry.pair,f.title);
       const custom={...f,focusGifUrl:'https://example.org/animation.gif',focusGifEnabled:true};
       assert.equal(decorate(c,custom,style,'fr').focusGifUrl,custom.focusGifUrl);
     }
