@@ -10,11 +10,20 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1287520",
+      "type": "movie",
+      "name": "November 1963",
+      "poster": "https://image.tmdb.org/t/p/w500/aJdGySccVwjH0F4QMbNziOnIukZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mFg8dG2mDA4MIHJ0Leu2FZvMCGJ.jpg",
+      "description": "November 1963, 48 heures avant l'assassinat du président John F. Kennedy.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1381273",
       "type": "movie",
       "name": "Paper Tiger",
       "poster": "https://image.tmdb.org/t/p/w500/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
       "description": "New York, Queens, 1986. Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
       "releaseInfo": "2026"
     },
@@ -30,9 +39,9 @@
       "id": "tmdb:1437511",
       "type": "movie",
       "name": "Comment braquer une banque",
-      "poster": "https://image.tmdb.org/t/p/w500/uvTMQzEU3b4GJLVv2HD318rb1sB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
-      "description": "Une équipe de braqueurs filme ses hold-up en direct et devient viral. Mais leur célébrité grandissante attire l'attention d'un agent du FBI et d'une ingénieure informatique déterminés à les arrêter. Alors que cet improbable duo se rapproche dangereusement d’eux, le gang décide de tout miser sur le braquage le plus ambitieux de leur carrière.",
+      "poster": "https://image.tmdb.org/t/p/w500/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "description": "Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté et d'une brillante experte en informatique. Alors que les autorités se rapprochent de leur piste, le groupe prépare son coup le plus ambitieux, quitte à tout risquer.",
       "releaseInfo": "2026"
     },
     {
@@ -40,7 +49,7 @@
       "type": "movie",
       "name": "Model Citizen",
       "poster": "https://image.tmdb.org/t/p/w500/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mC5Y5jmodmTp7T7eyQ8tTBnQRg5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jwNH0YUhtClIxtbNtUQEPXXHtuA.jpg",
       "description": "Un homme sort du coma et découvre que son bien-être est désormais placé sous la responsabilité d’un avatar numérique mis à sa disposition par le gouvernement.",
       "releaseInfo": "2026"
     },
@@ -168,14 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/42egzT6e4CIEdrEo4Xc31DKyGjA.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mATo9RWAc7IWGVbetpmmKJqWDiJ.jpg",
       "description": "Dans une société gouvernée par une IA sensible, un détective privé enquêtant sur un meurtre tombe sur un groupe rebelle capable d'ébranler le chef numérique.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1361969",
-      "type": "movie",
-      "name": "All Night Wrong",
-      "poster": "https://image.tmdb.org/t/p/w500/jFN9LcCG4a02wRWm2qfJ6nLY8BO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qmAcOMXT6oyzHntXvPM5jVUYX2n.jpg",
       "releaseInfo": "2026"
     }
   ]

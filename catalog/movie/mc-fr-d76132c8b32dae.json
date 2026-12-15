@@ -19,6 +19,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1620918",
+      "type": "movie",
+      "name": "Norm Macdonald : Une vie pas si normale",
+      "poster": "https://image.tmdb.org/t/p/w500/sQw3m4hl1xyoT9zr7shnNCHDKI3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hE90kqyiFm9apunHLQirvdO7KyR.jpg",
+      "description": "Plongez dans un univers parallèle avec ce documentaire consacré au maître de l'humour pince-sans-rire, Norm Macdonald, dont la vie et la carrière furent intransigeantes mais pleines de contradictions.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1096228",
       "type": "movie",
       "name": "Musk",
@@ -49,8 +58,8 @@
       "id": "tmdb:1755291",
       "type": "movie",
       "name": "NAZA",
-      "poster": "https://image.tmdb.org/t/p/w500/yJ0FMDiMfdVHWCRqxt9WzAJ0C5S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/b4Gyj8VRoJAeU13jfKPuOTMr5GL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
       "description": "Filmé la nuit depuis les toits de Tel Aviv, ce documentaire se centre sur les victimes civiles des opérations militaires israéliennes à Gaza.",
       "releaseInfo": "2026"
     },
@@ -169,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/dOWWCLSwXS1MBtGEFeItbloiUEN.jpg",
       "background": "https://image.tmdb.org/t/p/w780/oGD1dZvojZssnd9Ua6RUalEEHQu.jpg",
       "description": "La police arrête une femme qui affirme qu'elle vient d'accoucher. Mais ni le bébé ni le sang ne sont les siens. Les mensonges se succèdent dans ce documentaire sur un crime réel.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1693002",
-      "type": "movie",
-      "name": "Le Meurtre de Rachel Nickell",
-      "poster": "https://image.tmdb.org/t/p/w500/ibTNWrpUGsSuv7PbVRIgr97jDVs.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yKeYZOmBMQUMKpMlJJF8q4riYpl.jpg",
-      "description": "À Londres, une jeune mère est tuée en plein jour à Wimbledon Common devant son bambin. Ce documentaire revient sur l'affaire criminelle qui s'est étendue sur plusieurs années.",
       "releaseInfo": "2026"
     }
   ]

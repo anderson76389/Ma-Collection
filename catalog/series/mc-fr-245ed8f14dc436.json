@@ -19,6 +19,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:231801",
+      "type": "series",
+      "name": "GET JIRO",
+      "poster": "https://image.tmdb.org/t/p/w500/li3TH09EF6JyHPVoTvub4nPOfwU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg",
+      "description": "Sino : Le futur. Los Angeles est sous la coupe de chefs cuisiniers d'élite. Jiro, un maître sushi mêlé à un conflit culinaire sanglant dans l'impitoyable milieu de la restauration cherche à se venger grâce à ses talents de chef.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:318918",
       "type": "series",
       "name": "LEGO One Piece",
@@ -168,15 +177,6 @@
       "name": "KPop Demon Hunters Lyric Videos",
       "poster": "https://image.tmdb.org/t/p/w500/dTqYRhRzKayrCcDVqIS3bXOiRR5.jpg",
       "background": "https://image.tmdb.org/t/p/w780/qyj4vs8223qaaWRoa5V37NMKTYt.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:291904",
-      "type": "series",
-      "name": "Le Monde merveilleusement bizarre de Gumball",
-      "poster": "https://image.tmdb.org/t/p/w500/hAwR0TolHvxWbDeaDRKDumhsJ6A.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xkhniKa1PGj78h3T9xDuV9jG8ZB.jpg",
-      "description": "Qu'il combatte un empire de la malbouffe, affronte une intelligence artificielle douée de sentiments ou essaie d'empêcher Joe la Banane de porter des pantalons, Gumball entraîne Darwin, Anaïs et le reste des habitants d’Elmore dans ses aventures.",
       "releaseInfo": "2025"
     }
   ]

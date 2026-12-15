@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:285919",
+      "type": "series",
+      "name": "Accidental Tourist",
+      "poster": "https://image.tmdb.org/t/p/w500/rqB9W1D9djdKG5vs8TwE5zbfOna.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mlbdvFoXsRmoDvKGLbJG6XwxT5h.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:338641",
       "type": "series",
       "name": "Adultery",
@@ -80,6 +88,7 @@
       "name": "The Dark",
       "poster": "https://image.tmdb.org/t/p/w500/mcrx2gcVd5mVVOQrdEWXayFbvVB.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ym3eW2NwcOqa1tBdSmckk8Oy3kG.jpg",
+      "description": "Une détective enquête sur une mort mystérieuse dans la campagne écossaise, soupçonnant qu'il s'agit du début d'une série meurtrière menaçant la paisible communauté rurale.",
       "releaseInfo": "2026"
     },
     {
@@ -155,14 +164,6 @@
       "name": "The Summit",
       "poster": "https://image.tmdb.org/t/p/w500/phg9CzkvuYGHGZYG6y6CHSZOOv.jpg",
       "background": "https://image.tmdb.org/t/p/w780/lC1SOQ73UjSDXEgRgAZJFWuupG2.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:271935",
-      "type": "series",
-      "name": "Betrayal",
-      "poster": "https://image.tmdb.org/t/p/w500/3Niu8rDeZCWQ8R70UK6Yv4bJCCk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oaRXcSmlLUJrtbad5wn0IXtVA9.jpg",
       "releaseInfo": "2026"
     }
   ]

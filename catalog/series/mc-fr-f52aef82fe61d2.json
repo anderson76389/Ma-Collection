@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:37678",
-      "type": "series",
-      "name": "The Voice (États-Unis)",
-      "poster": "https://image.tmdb.org/t/p/w500/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
-      "description": "Les meilleurs chanteurs du pays s’affrontent dans un grand concours de chant, dont le gagnant est couronné « The Voice ». Le programme repose sur un format innovant en quatre étapes : les auditions à l’aveugle, les battles, les épreuves éliminatoires et, les prestations en direct.",
-      "releaseInfo": "2011"
-    },
-    {
       "id": "tmdb:14658",
       "type": "series",
       "name": "Survivor",
@@ -19,13 +10,13 @@
       "releaseInfo": "2000"
     },
     {
-      "id": "tmdb:8514",
+      "id": "tmdb:37678",
       "type": "series",
-      "name": "RuPaul's Drag Race",
-      "poster": "https://image.tmdb.org/t/p/w500/5uJqA1IwhY1z9MEyGWBOiMiKODp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rmZGy5l6v9SLov4Dhd4B9VP49jZ.jpg",
-      "description": "Ces reines rivalisent pour décrocher la couronne et remporter les 100 000 $ mis en jeu dans cette série primée aux Emmys et animée par RuPaul.",
-      "releaseInfo": "2009"
+      "name": "The Voice (États-Unis)",
+      "poster": "https://image.tmdb.org/t/p/w500/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
+      "description": "Les meilleurs chanteurs du pays s’affrontent dans un grand concours de chant, dont le gagnant est couronné « The Voice ». Le programme repose sur un format innovant en quatre étapes : les auditions à l’aveugle, les battles, les épreuves éliminatoires et, les prestations en direct.",
+      "releaseInfo": "2011"
     },
     {
       "id": "tmdb:30957",

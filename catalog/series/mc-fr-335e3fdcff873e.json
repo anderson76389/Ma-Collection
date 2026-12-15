@@ -10,6 +10,15 @@
       "releaseInfo": "2015"
     },
     {
+      "id": "tmdb:34045",
+      "type": "series",
+      "name": "Soeurs épouses",
+      "poster": "https://image.tmdb.org/t/p/w500/lnSXPiP9nYx23AbaekTCdTBq722.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bpD0l55NTyHzIGX0QdTdogTk1ro.jpg",
+      "description": "Série documentaire suivant le quotidien d'une famille polygame de l'Utah, aux États-Unis.",
+      "releaseInfo": "2010"
+    },
+    {
       "id": "tmdb:268",
       "type": "series",
       "name": "Dans les coulisses des urgences",

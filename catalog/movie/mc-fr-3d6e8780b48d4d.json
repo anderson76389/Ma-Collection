@@ -1,10 +1,28 @@
 {
   "metas": [
     {
+      "id": "tmdb:1170608",
+      "type": "movie",
+      "name": "Dune : Troisième partie",
+      "poster": "https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "description": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1003596",
+      "type": "movie",
+      "name": "Avengers : Doomsday",
+      "poster": "https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+      "description": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1300968",
       "type": "movie",
       "name": "Hunger Games : Lever de soleil sur la moisson",
-      "poster": "https://image.tmdb.org/t/p/w500/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "description": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais.",
       "releaseInfo": "2026"
@@ -91,6 +109,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1481529",
+      "type": "movie",
+      "name": "Piège glacial",
+      "poster": "https://image.tmdb.org/t/p/w500/m1OZzUcU5xMN3ZJK93njjqq1kah.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fiMhHTj1BcYBdM15hRLbSNg3hBs.jpg",
+      "description": "Quand une avalanche contrôlée tourne mal, Martia, géologue, son ex-mari et leur fille se retrouvent prisonniers d'une télécabine, privés de tout contact avec l'extérieur.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1284186",
       "type": "movie",
       "name": "Sacrifice",
@@ -121,8 +148,8 @@
       "id": "tmdb:1368337",
       "type": "movie",
       "name": "L'Odyssée",
-      "poster": "https://image.tmdb.org/t/p/w500/jKf0p3fhO893ROvRuvuSDsZSvK6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/e0WY2Y5ED4KvAY1QXdroyMDHVwu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
       "description": "Ulysse, roi d'Ithaque, entreprend un périple périlleux pour regagner son royaume après la guerre de Troie. Alors qu'ils traversent la Méditerranée avec ses soldats, ils se retrouvent bientôt à lutter non seulement contre les éléments, mais aussi contre une multitude d'obstacles mortels et de créatures mythiques.",
       "releaseInfo": "2026"
     },
@@ -150,33 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/ncHImt9szlNQaNM2iY3vcgSdDp.jpg",
       "background": "https://image.tmdb.org/t/p/w780/AsaeoBF2xIXnSwQ1oT4rbhthozv.jpg",
       "description": "La détective Enola Holmes poursuit ses aventures à Malte, où son projet de mariage se complique quand elle doit résoudre une périlleuse affaire liée à la disparition de Sherlock.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1081003",
-      "type": "movie",
-      "name": "Supergirl",
-      "poster": "https://image.tmdb.org/t/p/w500/1rtTSqlITti6l6NLouxVO0xFqto.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/heZQmyNvkH236ha2M3JckdUQQqb.jpg",
-      "description": "Lorsqu’un ennemi inattendu et impitoyable surgit, Kara Zor-El est forcée, malgré elle, de faire équipe avec un compagnon improbable. Ensemble, ils se lancent dans une épopée cosmique où la vengeance et la justice sont en jeu, et où Kara doit affronter ses origines pour trouver sa propre voie en tant qu’héroïne.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1284465",
-      "type": "movie",
-      "name": "On l'appelait Robin des Bois",
-      "poster": "https://image.tmdb.org/t/p/w500/7MEcMhm889D8zIDINnBKOYNiSg1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lh3BDkmWJh998n4fQcHYcVi7dpm.jpg",
-      "description": "Hanté par son passé après une vie de crimes et de violence, Robin des Bois est laissé pour mort à l’issue d’un combat qu’il pensait être le dernier. Recueilli par une femme mystérieuse, il se voit offrir une ultime chance de rédemption…",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1228710",
-      "type": "movie",
-      "name": "The Mandalorian and Grogu",
-      "poster": "https://image.tmdb.org/t/p/w500/dSGk2j6cBKHKdofvsILHaRQscum.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
-      "description": "L'Empire maléfique est tombé et les seigneurs de guerre impériaux restent dispersés dans toute la galaxie. Alors que la nouvelle République naissante travaille pour protéger tout ce que la rébellion s'est battue, ils ont fait appel à Din Djarin et à son jeune apprenti Grogu.",
       "releaseInfo": "2026"
     }
   ]

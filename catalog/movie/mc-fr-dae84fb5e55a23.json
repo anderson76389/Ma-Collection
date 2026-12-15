@@ -13,7 +13,7 @@
       "id": "tmdb:1496696",
       "type": "movie",
       "name": "Breeder",
-      "poster": "https://image.tmdb.org/t/p/w500/1ru0fNB2dy6cjVXwGnzd8jgMQEn.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
       "background": "https://image.tmdb.org/t/p/w780/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
       "description": "Une éleveuse de caniches excentrique attire un étudiant fauché dans son ranch isolé en lui promettant de financer ses recherches. Mais, comme il s'en rend vite compte, il y a un hic.",
       "releaseInfo": "2026"
@@ -23,8 +23,16 @@
       "type": "movie",
       "name": "Clayface",
       "poster": "https://image.tmdb.org/t/p/w500/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "description": "L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant plus rien à perdre, Matt se tourne vers un traitement expérimental qui lui rend miraculeusement son apparence... mais altère profondément sa perception de la réalité. Il sombre alors dans une spirale destructrice, consumé par un irrépressible désir de vengeance.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1742441",
+      "type": "movie",
+      "name": "V/H/S/MIXTAPE",
+      "poster": "https://image.tmdb.org/t/p/w500/uS8yoiA6NfsuYeOTbVfpem8Ib9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yIDZiYea2Bah1yLYz14jlC89WJ5.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -103,7 +111,7 @@
       "type": "movie",
       "name": "Buddy",
       "poster": "https://image.tmdb.org/t/p/w500/lfdInOrdyTGXOuFBOLefamy6AgI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg",
       "description": "Des enfants piégés dans une émission de télévision en apparence joyeuse doivent trouver un moyen d'échapper à l'emprise sinistre de Buddy, la peluche adorée mais malveillante qui anime l'émission.",
       "releaseInfo": "2026"
     },
@@ -121,7 +129,7 @@
       "type": "movie",
       "name": "Insidious : L'Invasion du Lointain",
       "poster": "https://image.tmdb.org/t/p/w500/4l9Tb3HgfFONb33IIvJfJ5Zpyp4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/p40lmrdI4blcAPZQMTPaiy5v5Ym.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3KBNJDhN5SpcQxWCNHcvBS9IeXp.jpg",
       "description": "Gemma, une jeune mère élève sa fille dans la maison de son enfance. Elle découvre qu'elle peut voyager dans le Lointain, ce royaume purgatoire des âmes perdues au cœur de l'univers d'Insidious. Lorsqu'une entité malveillante s'en prend à elle, Gemma révèle un pouvoir qui change tout : elle ne se contente pas d'entrer dans le Lointain, elle peut ramener dans le monde réel ce qui s'y trouve. Une fois que les démons prennent conscience de son pouvoir, notre monde devient alors leur terrain de jeu.",
       "releaseInfo": "2026"
     },
@@ -167,15 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/aRfFP8stzodl0bo8ywoNZXdaVwo.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7t6f6VxA2ZXbbZSVctgt7bZG2DI.jpg",
       "description": "Un homme acquiert un androïde à intelligence artificielle pour faire face à la perte de sa femme. En essayant de créer un partenaire vraiment sensible, il transforme un \"lovebot\" inoffensif en une compagne dangereuse.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1481343",
-      "type": "movie",
-      "name": "La Bouche du Diable",
-      "poster": "https://image.tmdb.org/t/p/w500/9IKCSvhoKUM6LwD279FxuIvr8OL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pLyaH6k69OJHnONSmN3R7Peh6HE.jpg",
-      "description": "En Thaïlande, cinq amis explorent les grottes de la Bouche du Diable pour une dernière aventure avant de se lancer dans la vie d'adultes. Mais ils découvrent rapidement qu'une chose se met à les traquer sous l'eau… une chose rapide, silencieuse et mortelle. Dans l'obscurité étouffante, la confiance se volatilise, la panique se répand, et chaque erreur se transforme en une lutte pour la survie.",
       "releaseInfo": "2026"
     }
   ]

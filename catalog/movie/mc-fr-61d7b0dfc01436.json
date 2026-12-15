@@ -23,7 +23,7 @@
       "type": "movie",
       "name": "Godzilla Minus Zero",
       "poster": "https://image.tmdb.org/t/p/w500/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
       "description": "Japon après la Seconde Guerre mondiale, Shikishima Koichi, un ancien pilote kamikaze survit à une rencontre avec Godzilla et souffre de symptômes de stress post-traumatique. Lorsque la créature réapparaît des années plus tard, un groupe de soldats et de vétérans doit s'unir pour vaincre le monstre avant qu'il ne puisse détruire le Japon.",
       "releaseInfo": "2026"
     },
@@ -34,6 +34,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/6eXDHPwPDTZTgf4wuGIP49bxxJV.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ceOdqFmZy5kKImbGThuDHuifGpm.jpg",
       "description": "L'histoire suit Fujino, une adolescente surdouée confiante en son talent de mangaka, et Kyômoto, une jeune fille recluse qui pratique le dessin sans relâche. Une passion commune pour l'art va lier ces deux jeunes filles de province d'une amitié indéfectible.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:822653",
+      "type": "movie",
+      "name": "Puella Magi Madoka Magica Le Film - La Nuit de Walpurgis : Ressuscitée",
+      "poster": "https://image.tmdb.org/t/p/w500/tc7wW6whJSvxM9f5RdqmQVpdl6n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
+      "description": "Devil Homura a réécrit la réalité pour offrir à Madoka et à ses amies une vie paisible. Des anomalies viennent toutefois perturber ce monde apparemment parfait : deux nouvelles Magical Girls surgissent à la recherche de la Loi des Cycles, tandis que la sorcière Walpurgisnacht réapparaît.",
       "releaseInfo": "2026"
     },
     {
@@ -66,7 +75,7 @@
       "id": "tmdb:1620313",
       "type": "movie",
       "name": "Le Château d’Arioka",
-      "poster": "https://image.tmdb.org/t/p/w500/q0CWp4udY4AxuxlmebuIRNT3lyW.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/zfENg5RmiKjIMJmohNrbXe8PHSA.jpg",
       "background": "https://image.tmdb.org/t/p/w780/dk1EJbIBFKByf1ZyoAIm0GNRnl4.jpg",
       "description": "Dans le Japon féodal, le seigneur Murashige se retranche dans son château et y fait prisonnier son ennemi, le stratège Kanbei, qu’il décide d’épargner. Au fil des saisons, des crimes inexpliqués viennent troubler l’ordre des lieux; Murashige mène l’enquête, mais se heurte chaque fois à une pièce manquante que seul Kanbei, depuis sa cellule, semble capable de déchiffrer. Entre méfiance et emprise, leur relation se transforme, tandis que de nouveaux meurtres surviennent et que Murashige perd peu à peu le contrôle de ce qui se joue dans son propre château…",
       "releaseInfo": "2026"
@@ -126,6 +135,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1623568",
+      "type": "movie",
+      "name": "アギトー超能力戦争ー",
+      "poster": "https://image.tmdb.org/t/p/w500/j0w7wmslhyT79L6PXYeGPBbnVZX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/seiGSDA3rcgKIAcom0nZzXTqogH.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1548708",
       "type": "movie",
       "name": "SAKAMOTO DAYS",
@@ -159,23 +176,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/2hInkj878sjY7zfN9LUwtq4K4je.jpg",
       "background": "https://image.tmdb.org/t/p/w780/eeiZikJBrnx5H5AQOaTD9Lt6DU3.jpg",
       "description": "Alors que chaque groupe poursuit sa mission, une bataille féroce éclate autour des prisonniers tatoués. Qui est ami, et qui est ennemi ? Ce combat les mène tous jusqu'à la prison d'Abashiri, où Noppera-bô, l'homme qui détient toutes les réponses, est enfermé...",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1279865",
-      "type": "movie",
-      "name": "Une aube nouvelle",
-      "poster": "https://image.tmdb.org/t/p/w500/37ZnI0Yj52PYwtjDkKbeFJxlT1D.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uuVLGMIIGwz9QbBlvDvGlfU5HkI.jpg",
-      "description": "Demain, la fabrique Obinata de feux d'artifice, fondée il y a 330 ans, risque d'être administrativement saisie pour être détruite. Keitarō, fils de l'ancien patron aujourd'hui disparu, continue d'habiter seul dans la maison et poursuit la vision de son père en travaillant sur le Shuhari, un feu d'artifice mythique représentant l'univers tout entier. Il est rejoint par son frère Chicchi et de son amie d'enfance Kaoru, hantés par les souvenirs du passé, pour peut-être faire naître une nouvelle aube…",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1543797",
-      "type": "movie",
-      "name": "木挽町のあだ討ち",
-      "poster": "https://image.tmdb.org/t/p/w500/zarwRdOKi27bsY0CaOd7cxr57sL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/apOAqQBb8gBLQW8UX2JWBgiG3tq.jpg",
       "releaseInfo": "2026"
     }
   ]

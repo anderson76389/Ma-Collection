@@ -28,14 +28,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1590613",
-      "type": "movie",
-      "name": "Cerita Lila",
-      "poster": "https://image.tmdb.org/t/p/w500/80CcJdrV3ewqPawFMAFGIrldgR5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9rZVlvA5Nk3SA4GJk1ySUbZLtTg.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1469930",
       "type": "movie",
       "name": "Projet Sacrifice",
@@ -166,6 +158,14 @@
       "name": "Sore: Istri Dari Masa Depan",
       "poster": "https://image.tmdb.org/t/p/w500/u4pNXPmBuYeTtksakUCZgJ1zpSB.jpg",
       "background": "https://image.tmdb.org/t/p/w780/qSn03vfLRhsaje74b6B2d3vZEcU.jpg",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1367947",
+      "type": "movie",
+      "name": "Gowok: Kamasutra Jawa",
+      "poster": "https://image.tmdb.org/t/p/w500/k5nijiJPCn7cFF4KMEkHXnUIgEg.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mOXU0BMEQGyxuje25CtlyCHbQ4U.jpg",
       "releaseInfo": "2025"
     }
   ]

@@ -45,6 +45,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1280300",
+      "type": "movie",
+      "name": "The Whistler",
+      "poster": "https://image.tmdb.org/t/p/w500/sX8tqkFR1aqZaLQ4Jgb8jEMB4RN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qz8m7DGpuhc4RJmCbHsdueQKkTg.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1318467",
       "type": "movie",
       "name": "The Last Kiss",
@@ -74,8 +82,8 @@
     {
       "id": "tmdb:1101383",
       "type": "movie",
-      "name": "La fin d'Oak Street",
-      "poster": "https://image.tmdb.org/t/p/w500/yZINaQysj32K2DS2EW4Iy1bK4Bm.jpg",
+      "name": "La Fin d'Oak Street",
+      "poster": "https://image.tmdb.org/t/p/w500/sLFjeadRka39hPaLhia8OjGANlc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
       "description": "Lorsqu’un mystérieux événement cosmique arrache Oak Street à sa paisible banlieue et la transporte vers un lieu inconnu, la famille Platt, désorientée dans ce nouvel environnement hostile, comprend vite qu’il leur faudra rester unis pour survivre.",
       "releaseInfo": "2026"
@@ -167,15 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/5GjWHaN6XW9RbeUqqYbzfKSThqX.jpg",
       "background": "https://image.tmdb.org/t/p/w780/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
       "description": "Lorsque son fermier bien-aimé est retrouvé mort dans des circonstances mystérieuses, un troupeau de moutons conclut qu'il devra résoudre le meurtre lui-même. Cette quête l'oblige à quitter son pâturage pour la première fois et à se confronter à une réalité brutale : le monde des humains est bien plus complexe qu'il y paraît dans les livres.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1399525",
-      "type": "movie",
-      "name": "Rose of Nevada",
-      "poster": "https://image.tmdb.org/t/p/w500/1x34FPfKP8uYO7LlzopbHpJFGAh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8nchwqjrC1YGT8aNNsHtGz87VTT.jpg",
-      "description": "Dans un village de pêcheurs, un bateau apparaît mystérieusement dans le vieux port. La Rose de Nevada, perdue en mer avec tous ses hommes il y a 30 ans, est de retour. Pour les quelques personnes qui s'en souviennent, c'est un signe. La Rose of Nevada doit reprendre la mer, peut-être qu'alors la chance du village dévasté tournera. Nick accepte un emploi à bord du bateau pour tenter de subvenir aux besoins de sa famille. À ses côtés, Liam, nouvellement arrivé, se joint à l'équipage, afin d'échapper à son passé. Ils prennent la mer et, après un voyage réussi, rentrent au port. Mais quelque chose ne va pas. Ils ont remonté le temps et les villageois les accueillent comme s'ils étaient l'équipage d'origine.",
       "releaseInfo": "2026"
     }
   ]

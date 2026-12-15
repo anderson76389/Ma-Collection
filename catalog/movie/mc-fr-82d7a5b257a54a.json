@@ -6,6 +6,7 @@
       "name": "Drummer Boy",
       "poster": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
       "background": "https://image.tmdb.org/t/p/w780/5KF459N6jOfRV7kV9XV7ZQdCLKK.jpg",
+      "description": "Deux frères ils se retrouvent de part et d'autre de la guerre d'Indépendance américaine.",
       "releaseInfo": "2026"
     },
     {
@@ -13,17 +14,8 @@
       "type": "movie",
       "name": "The Mosquito Bowl",
       "poster": "https://image.tmdb.org/t/p/w500/9vqBni5nflDX9CmvftTB08Q9kca.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
       "description": "Après Pearl Harbor, quatre stars de football américain universitaire s'engagent dans les Marines, découvrant la force de la fraternité et le prix de la guerre.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1484085",
-      "type": "movie",
-      "name": "L'Apaisement",
-      "poster": "https://image.tmdb.org/t/p/w500/jyA0upiu2odWwMndtygMWUYlgCu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1H3Jfx6JstIY1P3ePh04zp5HOTc.jpg",
-      "description": "Au début de la guerre en Irak, la décision, prise en une fraction de seconde par un marine américain, entraîne une fusillade qui dévaste une famille irakienne. Des années plus tard, avec l’aide d’un journaliste du New Yorker, il cherche à retrouver la femme qui a survécu, et sa famille.  L'Apaisement est inspiré de faits réels.",
       "releaseInfo": "2026"
     },
     {
@@ -172,6 +164,15 @@
       "name": "The World Will Tremble",
       "poster": "https://image.tmdb.org/t/p/w500/31CKSlZdsvdY8bysV5WeR2YvTim.jpg",
       "background": "https://image.tmdb.org/t/p/w780/a3bAi97mvFrX6iCCBeXiqRzwGHa.jpg",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1009640",
+      "type": "movie",
+      "name": "Valiant One",
+      "poster": "https://image.tmdb.org/t/p/w500/sT8Z14RDCAd6szzxzWFAU4xcMwg.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wPSZXVqe84X8SINvJGiKYZhkSG1.jpg",
+      "description": "En raison des tensions entre la Corée du Nord et la Corée du Sud, un hélicoptère américain s'écrase du côté nord-coréen. Les survivants doivent maintenant lutter ensemble pour protéger un spécialiste civil de la technologie et trouver le moyen de s'en sortir sans l'aide du soutien militaire américain.",
       "releaseInfo": "2025"
     }
   ]

@@ -18,15 +18,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1437696",
-      "type": "movie",
-      "name": "Fatherland",
-      "poster": "https://image.tmdb.org/t/p/w500/z8qlHO94lYIsZ7EKS4FVe6TwsGo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
-      "description": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines, coupée en deux par la guerre froide.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1560681",
       "type": "movie",
       "name": "Les Couleurs du mal : Noir",
@@ -157,7 +148,7 @@
       "type": "movie",
       "name": "Wujek foliarz",
       "poster": "https://image.tmdb.org/t/p/w500/sCyCIkpBzJb0gZvPdRgwoXjvvWd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/DwRNhzn6yidczoiBZwZy8gdD64.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uQLOCmfUYqN0gqKjlVWrHlv7P0c.jpg",
       "releaseInfo": "2025"
     },
     {
@@ -166,6 +157,15 @@
       "name": "100 dni do matury",
       "poster": "https://image.tmdb.org/t/p/w500/vxS3Jx24pThJb3p9FbacVdBxtCy.jpg",
       "background": "https://image.tmdb.org/t/p/w780/sIUzCwQDgQQUvEobokAgMfsIn9D.jpg",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1325482",
+      "type": "movie",
+      "name": "La Mort avant le mariage",
+      "poster": "https://image.tmdb.org/t/p/w500/AwqmOW8xFQOByOvnAjkVotx0Eyl.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vgLIWB6i15FOdhOCirPZ6Qw5Wvh.jpg",
+      "description": "Des parents tradis font face à leurs préjugés tout en gérant une crise à la laiterie du village quand leur fille Maja arrive avec son fiancé. Est-ce que l'amour vaincra ?",
       "releaseInfo": "2025"
     }
   ]

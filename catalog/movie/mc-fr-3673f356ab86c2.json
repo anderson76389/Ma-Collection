@@ -10,11 +10,20 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1594516",
+      "type": "movie",
+      "name": "Il était une fois Disney World : Le vœu magique de Noël",
+      "poster": "https://image.tmdb.org/t/p/w500/bPBuJHRoQVEB3u7gbmQTNEO1HDI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+      "description": "Lindsey et sa famille se rendent à Walt Disney World pour passer un Noël magique. Mais leurs espoirs de vacances sont vite anéantis lorsque Lindsey découvre que sa chambre est juste à côté de celle de Philip, un garçon avec qui elle a eu récemment un premier rendez-vous catastrophique, et qui est lui aussi en voyage en famille. Au fil de leur séjour, leurs chemins se croisent et la glace se dissipe lorsqu'ils réalisent qu'ils ne sont finalement pas si différents. Grâce à la magie de Walt Disney World, le vœu que Lindsey a fait au Puits aux Souhaits de Cendrillon pourrait bien transformer leur rivalité en romance.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1400336",
       "type": "movie",
       "name": "Mon beau-père, ma belle-fille et moi",
       "poster": "https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
       "description": "Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui.",
       "releaseInfo": "2026"
     },
@@ -23,7 +32,7 @@
       "type": "movie",
       "name": "Protection (très) rapprochée",
       "poster": "https://image.tmdb.org/t/p/w500/2RtUijWe9PxnckIFugctHLj2xe5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
       "description": "Quand une garde du corps intraitable est chargée de protéger une star de cinéma, les étincelles fusent, des secrets éclatent au grand jour et Noël devient soudain très compliqué.",
       "releaseInfo": "2026"
     },
@@ -34,15 +43,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/8KKRRkvbIFrvwFzvg8026PquZWv.jpg",
       "background": "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
       "description": "Coincés par une tempête de neige durant les fêtes de fin d'année, Ryan Mitchell et Hannah Hendricks, deux éditeurs que tout oppose, doivent se rendre en voiture à New York, où chacun espère sauver sa carrière. Après un parcours semé d'embuches et de détours dans des petites villes, l'esprit des fêtes transforme leur rivalité farouche en une chose inattendue.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1195803",
-      "type": "movie",
-      "name": "Wicker",
-      "poster": "https://image.tmdb.org/t/p/w500/fjoHeK9kmoN46dUPGVpZA5rD27g.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "description": "Mise au ban de son village, une pêcheuse solitaire commande au vannier local un mari en osier. Cet époux improbable se révèle doté d’une sensibilité et de talents qui dépassent toutes ses attentes. À son contact, elle découvre un désir insoupçonné et, peu à peu, s’éprend véritablement de lui. Mais bientôt, son étrange mari attise les convoitises, la jalousie et les fantasmes des villageois, faisant vaciller les certitudes d’une communauté jusque-là bien ordonnée.",
       "releaseInfo": "2026"
     },
     {
@@ -94,8 +94,8 @@
       "id": "tmdb:950028",
       "type": "movie",
       "name": "L'Invitation",
-      "poster": "https://image.tmdb.org/t/p/w500/vpMsWT25ITYeYLiUb2HFU9rfzy4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/uihwBgT2XEThMGykwZGghMsTgVm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg",
       "description": "Le mariage de Joe et Angela ne tient plus qu’à un fil. Lorsqu’ils invitent leurs énigmatiques voisins à souper, la soirée prend une tournure inattendue. Est-ce que ce sera l’étincelle qui ravivera la flamme de leur couple, ou le feu qui le réduira en cendres?",
       "releaseInfo": "2026"
     },

@@ -1,6 +1,31 @@
 {
   "metas": [
     {
+      "id": "tmdb:331480",
+      "type": "series",
+      "name": "Mais qui diable est Hamish ?",
+      "poster": "https://image.tmdb.org/t/p/w500/wiAsnfYLidXtPArvaZkWLTD7ROz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
+      "description": "Inspiré d’événements réels, l’escroc le plus audacieux d’Australie revient au pays en quête d’un nouveau départ et pour trouver de nouvelles cibles.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:345067",
+      "type": "series",
+      "name": "The Elite: 61 Giorni All'Inferno",
+      "poster": "https://image.tmdb.org/t/p/w500/8EZ7I6RFVhEgJGKv2dL03Omn5Zk.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:341792",
+      "type": "series",
+      "name": "L'Elite : Army Rangers",
+      "poster": "https://image.tmdb.org/t/p/w500/lTLD2orOkHUOKNBbMPvITib1e7k.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cmrm3W9mNQNNNeOfLcEMv3u93UY.jpg",
+      "description": "Un aperçu inédit de l'école des Rangers de l'armée américaine, l'une des formations de leadership les plus exigeantes au monde. Pendant 62 jours éprouvants, une promotion de soldats surmonte des défis physiques et mentaux extrêmes pour prouver qu'elle possède les qualités requises pour obtenir l'une des plus hautes distinctions militaires : le prestigieux insigne de Ranger.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:340784",
       "type": "series",
       "name": "Un puzzle macabre",
@@ -42,7 +67,7 @@
       "name": "Fightland",
       "poster": "https://image.tmdb.org/t/p/w500/qRlOEIiwkfLy6ERRMbyQNGQQ6Lc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/a0gOfhPiVGjS55HX9aIXInMVXc5.jpg",
-      "description": "Produite par Curtis Jackson aka. \"50 Cent\", cette série dramatique policière vous plonge dans l'univers impitoyable et sans concession de la boxe britannique. L'histoire suit un champion de boxe déchu, ancien détenu, qui revient à Londres pour se venger de la famille mafieuse qu'il tient pour responsable de sa trahison. Starz a commandé huit épisodes. Le tournage vient de commencer à Londres.",
+      "description": "La nuit où Duke Kilroy devient champion du monde des poids lourds, son frère Calvin perd la vie à la suite d'une violente agression. Dévasté, Duke perd pied et se retrouve condamné à huit ans de prison aux États-Unis. À sa libération, une révélation troublante le pousse à rentrer chez lui à Londres, consumé par un désir de vengeance contre celui qu’il pense responsable de sa chute : Kingsley Marshall, ancien promoteur devenu caïd. Mais Kingsley s’est volatilisé, laissant derrière lui sa femme, Joy — le grand amour de Duke — et leurs enfants, livrés à eux-mêmes.",
       "releaseInfo": "2026"
     },
     {
@@ -150,33 +175,6 @@
       "name": "The Moors Murders: A Search for Justice",
       "poster": "https://image.tmdb.org/t/p/w500/lDsMTpo0cfkKLNaN9Tgqeoh3Fl6.jpg",
       "background": "https://image.tmdb.org/t/p/w780/cTkwJRTK6ouaYUsumfu2vYtwwT3.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:294876",
-      "type": "series",
-      "name": "Hip Hop Was Born Here",
-      "poster": "https://image.tmdb.org/t/p/w500/aStCmjI0JEflLbPgVTcrelGOltx.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qx3Sr8j1rFsedhCbsnxDahUf75F.jpg",
-      "description": "Suivez LL Cool J à travers l'histoire du Hip-Hop, en revenant sur les titres, artistes et influences culturelles qui ont façonné le genre en phénomène mondial.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:259909",
-      "type": "series",
-      "name": "Dexter - Résurrection",
-      "poster": "https://image.tmdb.org/t/p/w500/teZOzBZhugzh7UfW6xuPp4wJ5oU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "description": "Après avoir survécu à ses blessures, Dexter se retrouve à New York. Il tente de renouer une relation avec son fils mais des meurtres rituels ensanglantent Big Apple.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:292462",
-      "type": "series",
-      "name": "Tyler Perry's Divorced Sistas",
-      "poster": "https://image.tmdb.org/t/p/w500/dBowsOrmRk3RXGyDpYGdVPbdcX0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/42kBhsVAasbFWDavwQgZujiBHKy.jpg",
-      "description": "Rasheda, Geneva, Naomi, Tiffany et Bridgette, cinq amies proches, naviguent au quotidien entre les défis liés aux relations amoureuses, au mariage et... au divorce. Alors qu'elles s'appuient les unes sur les autres pour traverser leurs chagrins et guérir, leur plus grande épreuve vient de leur propre entourage.",
       "releaseInfo": "2025"
     }
   ]

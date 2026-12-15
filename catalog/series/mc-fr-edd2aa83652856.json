@@ -5,18 +5,18 @@
       "type": "series",
       "name": "En aparté",
       "poster": "https://image.tmdb.org/t/p/w500/ncHQu8udR0YQhM2FlSibQ6Obeh0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8yODTFCkRbhnwpksRKMpQWjzmDY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ysRvD7vx7T3yfkrQU5iGuV73L3i.jpg",
       "description": "En aparté est une émission de télévision française présentée par la journaliste Pascale Clark et diffusée en clair sur Canal+ entre septembre 2001 et juin 2007. Elle reprend en 2021 avec Nathalie Levy en voix-off.",
       "releaseInfo": "2001"
     },
     {
-      "id": "tmdb:111412",
+      "id": "tmdb:252500",
       "type": "series",
-      "name": "Un bon moment",
-      "poster": "https://image.tmdb.org/t/p/w500/6nkjrMNx4x5xVbOyBwacfrFf1NM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vkEywcBMux7nekCH9YY3aXokVlY.jpg",
-      "description": "Kyan Khojandi et Bruno Muschio (Navo) reçoivent différents invités chaque semaine afin de passer un bon moment.",
-      "releaseInfo": "2020"
+      "name": "Le Cercle",
+      "poster": "https://image.tmdb.org/t/p/w500/lPz9qDxB4j6GcCFaXK94lyc3JNP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5hMNHnDysQtvdhZE6GGV3MIaNhV.jpg",
+      "description": "Tant qu'il y aura du cinéma, LE CERCLE sera là. C'est la seule émission télévisée de débats critiques 100% consacrée au cinéma. Chaque semaine, elle offre des joutes enflammées, joyeuses et sans condescendance, sur les films à l'affiche ; et invite avec \"Le questionnaire du CERCLE\" les réalisatrices et réalisateurs à venir partager leur passion cinéphile.",
+      "releaseInfo": "2005"
     },
     {
       "id": "tmdb:235904",
@@ -31,7 +31,7 @@
       "id": "tmdb:270963",
       "type": "series",
       "name": "Loups garous",
-      "poster": "https://image.tmdb.org/t/p/w500/1YbGpoXRL7xcdz8GWQ2V6cr3QUa.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/nO3CQhY2nZ1lvo7BlS0vZFCu5ZJ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/70loME9Irj16JudlK1Jo5Izhp90.jpg",
       "description": "\"Les Loups-Garous de Thiercelieux\", le jeu de société français le plus vendu au monde, est réinventé comme jamais auparavant : CANAL+ transforme ce jeu culte en une expérience sociale grandeur nature. Treize joueurs, spécialistes en stratégie et en dissimulation, s’affrontent en temps réel pour une partie de Loups Garous grandeur nature.",
       "releaseInfo": "2024"
@@ -46,22 +46,12 @@
       "releaseInfo": "2025"
     },
     {
-      "id": "tmdb:252721",
+      "id": "tmdb:343623",
       "type": "series",
-      "name": "Singapura",
-      "poster": "https://image.tmdb.org/t/p/w500/yPoy5Exmd9P2JSJya0inyYzIU7n.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/peIH5qDOzW4b0wEw2C6rOF6ulVK.jpg",
-      "description": "Justine débarque à Singapour bien décidée à se réinventer. Dans cette cité ultramoderne où les buildings côtoient la mangrove, elle découvre la communauté uniformisée des expatriés français et Élisa, un électron libre qui la fascine instantanément. Lorsqu’un meurtre frappe ce cercle hautement fermé, Justine et Adam Wong, l’inspecteur en charge du dossier, se retrouvent plongés dans un monde de secrets et de faux-semblants.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:77771",
-      "type": "series",
-      "name": "Intérieur Sport",
-      "poster": "https://image.tmdb.org/t/p/w500/2KT6Cnpfnm1Iq7VwrldIqmFr2WM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5LoBFrIYChyxZckG5Do9YSeQOrh.jpg",
-      "description": "Intérieur sport propose de s'immerger dans le quotidien des sportifs de haut niveau, que ce soit lors de leur préparation aux grands événements ou en pleine compétition.",
-      "releaseInfo": "2007"
+      "name": "UEFA Champions League",
+      "poster": "https://image.tmdb.org/t/p/w500/6ZcbEhNPfKTuzKJyKNKKKdZw5QN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/88JUOw5GglJGGiuwHjSSQhLPW78.jpg",
+      "releaseInfo": "1955"
     }
   ]
 }

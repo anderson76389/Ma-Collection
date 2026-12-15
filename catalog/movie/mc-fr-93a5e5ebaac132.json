@@ -4,7 +4,7 @@
       "id": "tmdb:1300968",
       "type": "movie",
       "name": "Hunger Games : Lever de soleil sur la moisson",
-      "poster": "https://image.tmdb.org/t/p/w500/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "description": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais.",
       "releaseInfo": "2026"
@@ -19,11 +19,20 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:858035",
+      "type": "movie",
+      "name": "Klara et le Soleil",
+      "poster": "https://image.tmdb.org/t/p/w500/zJZ1ii7XPAJkdBWKIQN2fyyz5cQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+      "description": "Klara est une amie artificielle qui ne souhaite qu'une chose: trouver le foyer idéal. Lorsque Klara rencontre Josie, chacune perçoit immédiatement chez l'autre une âme soeur. Josie entretient une relation compliquée avec sa mère et toutes deux ont traversé de lourdes épreuves, mais l'émerveillement sincère de Klara et sa loyauté sans faille commencent peu à peu à apaiser les blessures de cette famille et à apporter de la lumière dans l'univers complexe de Josie.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1400940",
       "type": "movie",
       "name": "Clayface",
       "poster": "https://image.tmdb.org/t/p/w500/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "description": "L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant plus rien à perdre, Matt se tourne vers un traitement expérimental qui lui rend miraculeusement son apparence... mais altère profondément sa perception de la réalité. Il sombre alors dans une spirale destructrice, consumé par un irrépressible désir de vengeance.",
       "releaseInfo": "2026"
     },
@@ -31,7 +40,7 @@
       "id": "tmdb:1248832",
       "type": "movie",
       "name": "Digger",
-      "poster": "https://image.tmdb.org/t/p/w500/hw3MKgKWk9ZtpsyI3yX8qALXvF.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/gPCCGMQCrrMNM3mR3vqIdbdJxJ5.jpg",
       "background": "https://image.tmdb.org/t/p/w780/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
       "description": "L’homme le plus puissant du monde se lance dans une mission frénétique pour prouver qu’il est le sauveur de l’humanité avant que le désastre qu’il a déclenché ne détruise tout.",
       "releaseInfo": "2026"
@@ -67,9 +76,9 @@
       "id": "tmdb:843352",
       "type": "movie",
       "name": "Legend of the White Dragon",
-      "poster": "https://image.tmdb.org/t/p/w500/k0L5ZQP4PjdNziVGvcOeaihXyCc.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/cWCOqVMg0Iv6ZukIRCC3gTJb0sM.jpg",
       "background": "https://image.tmdb.org/t/p/w780/iBfpVJCn2nKSkuWjv1Wp4GTiqoG.jpg",
-      "description": "Dans un futur apocalyptique, une ville a été décimée. Des grandes batailles ont été menées et des héros ont été blâmés, dépouillés de leurs titres et chassés.",
+      "description": "Après trois ans de cavale, Erik Reed, alias le White Dragon, revient à Virtuo City pour laver son nom et retrouver sa famille. Mais Dragon Prime, un mystérieux ennemi assoiffé de vengeance, est prêt à tout pour l'anéantir une bonne fois pour toutes.",
       "releaseInfo": "2026"
     },
     {
@@ -102,8 +111,8 @@
     {
       "id": "tmdb:1101383",
       "type": "movie",
-      "name": "La fin d'Oak Street",
-      "poster": "https://image.tmdb.org/t/p/w500/yZINaQysj32K2DS2EW4Iy1bK4Bm.jpg",
+      "name": "La Fin d'Oak Street",
+      "poster": "https://image.tmdb.org/t/p/w500/sLFjeadRka39hPaLhia8OjGANlc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
       "description": "Lorsqu’un mystérieux événement cosmique arrache Oak Street à sa paisible banlieue et la transporte vers un lieu inconnu, la famille Platt, désorientée dans ce nouvel environnement hostile, comprend vite qu’il leur faudra rester unis pour survivre.",
       "releaseInfo": "2026"
@@ -158,7 +167,7 @@
       "type": "movie",
       "name": "Supergirl",
       "poster": "https://image.tmdb.org/t/p/w500/1rtTSqlITti6l6NLouxVO0xFqto.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/heZQmyNvkH236ha2M3JckdUQQqb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/54KIfdTEzOliHDKx0OkzYGqAICx.jpg",
       "description": "Lorsqu’un ennemi inattendu et impitoyable surgit, Kara Zor-El est forcée, malgré elle, de faire équipe avec un compagnon improbable. Ensemble, ils se lancent dans une épopée cosmique où la vengeance et la justice sont en jeu, et où Kara doit affronter ses origines pour trouver sa propre voie en tant qu’héroïne.",
       "releaseInfo": "2026"
     },
@@ -169,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/8GRMeKaDFnuzXBzqGiDMzCFDnwQ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
       "description": "Si vous découvriez que nous ne sommes pas seuls, si quelqu'un vous le montrait, vous le prouvait, cela vous effraierait-il ?",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1083884",
-      "type": "movie",
-      "name": "Signal One",
-      "poster": "https://image.tmdb.org/t/p/w500/bi7Aeaozl51cd5K6vAn8tI1lOW0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3gN540zmAiJW1v6mFoNiciamxc2.jpg",
-      "description": "Un informaticien est recruté par un milliardaire de la tech pour travailler sur un projet qui pourrait changer la place de l'humanité dans l'univers.",
       "releaseInfo": "2026"
     }
   ]

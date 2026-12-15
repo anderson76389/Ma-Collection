@@ -97,11 +97,20 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1773368",
+      "type": "movie",
+      "name": "Un Noël danois",
+      "poster": "https://image.tmdb.org/t/p/w500/1fdNNzXLhFW0uXfbK88bJGUi8HP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/v9Fl90gwiw1OoQlyXpoaAMULyik.jpg",
+      "description": "Marie, cadre spécialisée dans la tech hôtelière à Chicago, rentre à Copenhague pour les fêtes et aider dans l'auberge familiale. Lorsque Ryan Miller s'enregistre, un quiproquo lui fait croire qu'il est journaliste de voyage. Elle lui propose une visite guidée festive à la recherche du hygge pour sauver l'établissement d'une vente, et tous deux finissent par se rapprocher.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1770388",
       "type": "movie",
       "name": "La course au cadeau de Noël",
-      "poster": "https://image.tmdb.org/t/p/w500/dvf2rRn1ga8aD76xSr3fYlj3pKz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6UnOXbsTOG1uosZ2blqlSzeYOls.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/4qHHkaiKVF3gscQV3r2G3Mz3UGH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qWnqbnKEyPLACWEZhnJe64yUuKY.jpg",
       "description": "Lorsque Lindsay, une assistante ambitieuse, doit dénicher le jouet le plus convoité de la saison pour décrocher une promotion tant attendue, elle fait équipe avec Erik, un père veuf séduisant, qui part lui aussi à la recherche de ce jouet pour sa fille. Mais alors que leur mission pragmatique se transforme en un voyage de Noël réconfortant, elle se retrouve contrainte de choisir entre la carrière qu’elle a toujours poursuivie et la joie inattendue de l’amour, de la famille et de la magie de Noël !",
       "releaseInfo": "2026"
     },
@@ -112,6 +121,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/rzByMC9x3FdKp4u4DrThqyLxQpY.jpg",
       "background": "https://image.tmdb.org/t/p/w780/9ApCYxqPSr9OKuxaCeNMxuo4wnd.jpg",
       "description": "Mélanie Patterson est une passionnée des fêtes de fin d'année, qui met une petite touche de Noël, dans tous les évènements qu'elle organise. Son seul problème : elle dépense toujours trop... Ce qui lui vaut de perdre son emploi. Elle décide alors de se mettre à son compte et de lancer sa nouvelle carrière, à l'occasion du réveillon qu'elle organise chaque année pour tous les habitants de son quartier.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1773195",
+      "type": "movie",
+      "name": "Un strike pour Noël",
+      "poster": "https://image.tmdb.org/t/p/w500/84oHAWdRbaprfAJXcJUUh3s6u2O.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/maXw6aS1ot5SpBFwJIt7HjV9xdp.jpg",
+      "description": "Audrey Bell est une restauratrice éphémère globe-trotteuse qui rentre chez elle pour Thanksgiving en apprenant que le bowling adoré de son défunt grand-père, Wonderlanes, sera vendu. Audrey accepte de rester pour une dernière saison des fêtes à Wonderlanes et décide de relancer son emblématique tournoi de bowling pour jeunes Winter Wonderlanes. Pour faire de la publicité pour l'événement, elle s'associe à contrecœur à Jason Miller , un journaliste local, et à son petit ami de lycée...",
       "releaseInfo": "2026"
     },
     {
@@ -155,23 +173,6 @@
       "name": "Aurore va au bal",
       "poster": "https://image.tmdb.org/t/p/w500/AlbyFi87kKys1l15khp52GiQZiZ.jpg",
       "description": "C'est enfin l'heure du bal de fin d'année ! Aurore rêvait d'y aller avec Nathan, le capitaine de l'équipe de basket, mais c'était foutu d'avance. Heureusement qu'il y a Mélanie, sa meilleure amie, que personne n'a invitée non plus. Le problème, c'est qu'au bal il y a aussi des monstres. Cet été, qui devait clore le chapitre du lycée, sera plus sombre que prévu.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1762164",
-      "type": "movie",
-      "name": "Mon sucre d'amour",
-      "poster": "https://image.tmdb.org/t/p/w500/htrGMQJ59jl6gDQ4SPHiWWRNhAx.jpg",
-      "description": "Joakim et ses deux potes se retrouvent pour une soirée pyjama entre mecs. Mais le crush de Joakim arrive à l’improviste…",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1744151",
-      "type": "movie",
-      "name": "Trois femmes et un secret",
-      "poster": "https://image.tmdb.org/t/p/w500/zo6NjsW43vh0hdrrN92kKMwaWbn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o4e82ZB7XwZJvdLOUUgMzmevkvT.jpg",
-      "description": "Loréna, Jacquie et Célia passent une soirée entre amies lorsque Craig, l'ex de Jacquie, débarque et les agresse. En tentant de se défendre, Loréna le frappe à la tête et le tue accidentellement. Les trois amies doivent alors se débarrasser du corps, car Jacquie refuse d'aller à la police : elle craint que Troy, le frère de Craig, ne cherche à se venger.",
       "releaseInfo": "2026"
     }
   ]

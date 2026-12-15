@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:1629109",
+      "type": "movie",
+      "name": "Unholy Night",
+      "poster": "https://image.tmdb.org/t/p/w500/81ihdQpZDOfsKCQQrsGYLnGMkhu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/n32q6TVuhIBacyCOGwfGULOKG95.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1642568",
       "type": "movie",
       "name": "The Last Temptation of Becky",
@@ -38,7 +46,7 @@
       "id": "tmdb:1496696",
       "type": "movie",
       "name": "Breeder",
-      "poster": "https://image.tmdb.org/t/p/w500/1ru0fNB2dy6cjVXwGnzd8jgMQEn.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
       "background": "https://image.tmdb.org/t/p/w780/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
       "description": "Une éleveuse de caniches excentrique attire un étudiant fauché dans son ranch isolé en lui promettant de financer ses recherches. Mais, comme il s'en rend vite compte, il y a un hic.",
       "releaseInfo": "2026"
@@ -48,7 +56,7 @@
       "type": "movie",
       "name": "Clayface",
       "poster": "https://image.tmdb.org/t/p/w500/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "description": "L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant plus rien à perdre, Matt se tourne vers un traitement expérimental qui lui rend miraculeusement son apparence... mais altère profondément sa perception de la réalité. Il sombre alors dans une spirale destructrice, consumé par un irrépressible désir de vengeance.",
       "releaseInfo": "2026"
     },
@@ -58,14 +66,6 @@
       "name": "DreamQuil",
       "poster": "https://image.tmdb.org/t/p/w500/jiTZ0Ti3p7jfI80h6ppGSdqIuBt.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aRfZdEvvPYAoJNn25qJTTYmcyi2.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1796809",
-      "type": "movie",
-      "name": "Remain Calm",
-      "poster": "https://image.tmdb.org/t/p/w500/mwS8LsBd7FWp0XomfzVpynrGhHR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mJ7zo8mMjXtvgf70EMiiT9aiola.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -90,7 +90,7 @@
       "type": "movie",
       "name": "Devour",
       "poster": "https://image.tmdb.org/t/p/w500/uFyMcnWabsIwESf5odkMFvTRydp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kqzTOVIF5ITH7OfSUx0ybEZXd0W.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zJhkZYzpETIAkxpbnHvCGDuXy8H.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -115,7 +115,7 @@
       "id": "tmdb:1547905",
       "type": "movie",
       "name": "The Night Driver",
-      "poster": "https://image.tmdb.org/t/p/w500/d0H0ItSIMgv9OXvvseDstol38PR.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/56zHwAljfyon2gQk2q1Ha3p8LsT.jpg",
       "background": "https://image.tmdb.org/t/p/w780/cKlniV5CSZ5K25PSbyL6RStYGzH.jpg",
       "description": "Un représentant pharmaceutique, Hurdis Jones, cherche désespérément à rentrer chez lui auprès de sa femme Cheryl et de sa famille après avoir survécu à une rencontre avec un tueur psychopathe. Cependant, il se retrouve traqué sans relâche à travers le pays par ce dernier, qui le fait accuser de plusieurs meurtres en cours de route.",
       "releaseInfo": "2026"
@@ -125,7 +125,7 @@
       "type": "movie",
       "name": "Infirmary",
       "poster": "https://image.tmdb.org/t/p/w500/n9MospSE1BoXx2gNJdR6gnWbEzd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qkxk9URcK33HK54YSXFPQO8aqJH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/A6AjbZs37ZcglsEl5R2Y1Mzmg4p.jpg",
       "description": "Un gardien a disparu lors de sa première nuit dans un ancien hôpital psychiatrique en 2023. Les images de sa caméra montrent des incidents inexplicables qui continuent de déconcerter les enquêteurs.",
       "releaseInfo": "2026"
     },

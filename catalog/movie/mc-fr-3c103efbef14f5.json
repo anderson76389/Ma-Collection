@@ -64,6 +64,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1437696",
+      "type": "movie",
+      "name": "Fatherland",
+      "poster": "https://image.tmdb.org/t/p/w500/z8qlHO94lYIsZ7EKS4FVe6TwsGo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+      "description": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines, coupée en deux par la guerre froide.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1318413",
       "type": "movie",
       "name": "Pressure",
@@ -168,15 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/5Af6vLWQk8gj5099GhgpgY0jCiu.jpg",
       "background": "https://image.tmdb.org/t/p/w780/66goUG18qJdtbnJ7R4HIsibUMKI.jpg",
       "description": "Avant la Coupe du Monde de la FIFA 2002, le capitaine irlandais Roy Keane quitte l'équipe à leur camp d'entraînement à Saipan après une dispute houleuse avec le sélectionneur Mick McCarthy.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1159539",
-      "type": "movie",
-      "name": "Peter Hujar's Day",
-      "poster": "https://image.tmdb.org/t/p/w500/awq1O9RRi6JW74fDmGXJJGD5le8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ickUXG5jIuBmjgiLIjseX8nlm6M.jpg",
-      "description": "En décembre 1974, l’écrivaine Linda Rosenkrantz et le photographe Peter Hujar enregistrent une conversation dans l’appartement new-yorkais de cette dernière, alors qu’elle travaille sur un projet de livre qui consiste à demander à des artistes de raconter leur journée de la veille. Leur échange révèle un aperçu de la scène artistique new-yorkaise et des luttes personnelles qui ont jalonné la vie de l’artiste. Célèbre pour son intransigeance, Hujar est considéré comme l’un des personnages les plus importants de la scène culturelle de New York dans les années 1970 et 1980.",
       "releaseInfo": "2025"
     }
   ]

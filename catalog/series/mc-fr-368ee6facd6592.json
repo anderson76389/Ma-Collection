@@ -17,19 +17,19 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:88439",
-      "type": "series",
-      "name": "Planet America",
-      "poster": "https://image.tmdb.org/t/p/w500/bfjHMhpSpdmJW5txgQtfyLhbVpI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tTZqXO6b30r9JKmzjpENVbWdsxS.jpg"
-    },
-    {
       "id": "tmdb:338661",
       "type": "series",
       "name": "Shakedown",
       "poster": "https://image.tmdb.org/t/p/w500/aZskL2s5Xlku1VxMDqoT0OX9x4p.jpg",
       "background": "https://image.tmdb.org/t/p/w780/9KgzJQxl34nzBNoYazfSoMUFT3A.jpg",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:88439",
+      "type": "series",
+      "name": "Planet America",
+      "poster": "https://image.tmdb.org/t/p/w500/bfjHMhpSpdmJW5txgQtfyLhbVpI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tTZqXO6b30r9JKmzjpENVbWdsxS.jpg"
     },
     {
       "id": "tmdb:337947",
@@ -40,12 +40,12 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:245253",
+      "id": "tmdb:338435",
       "type": "series",
-      "name": "Day Job",
-      "poster": "https://image.tmdb.org/t/p/w500/ihzIn5cd6quhQETWlIP95mhHfnJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1v3WLitwPZDkcy43NN9pVDYI7ad.jpg",
-      "releaseInfo": "2024"
+      "name": "The Great Food Con",
+      "poster": "https://image.tmdb.org/t/p/w500/vLGKob4luRlywXZG28cqIkMjFnr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hFLh4rah80uWzbzktBm5h8KftxE.jpg",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:342249",
@@ -53,14 +53,6 @@
       "name": "Mark of a Murderer",
       "poster": "https://image.tmdb.org/t/p/w500/lFZglvD8E9MmMmZdVPu1enGeuN.jpg",
       "background": "https://image.tmdb.org/t/p/w780/h74L4l6vc8gqfZUWQae65tDX1mq.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:338435",
-      "type": "series",
-      "name": "The Great Food Con",
-      "poster": "https://image.tmdb.org/t/p/w500/vLGKob4luRlywXZG28cqIkMjFnr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hFLh4rah80uWzbzktBm5h8KftxE.jpg",
       "releaseInfo": "2026"
     },
     {

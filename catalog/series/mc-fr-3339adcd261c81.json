@@ -37,13 +37,13 @@
       "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:290856",
+      "id": "tmdb:202297",
       "type": "series",
-      "name": "Marshals: A Yellowstone Story",
-      "poster": "https://image.tmdb.org/t/p/w500/jPOKjzCG8tgUigtWyA4ME9fNeia.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
-      "description": "Le ranch du Yellowstone derrière lui, Kayce Dutton rejoint une unité des U.S. Marhals. Cowboy et ancien Navy SEAL, il apporte la justice dans le Montana. Lui et ses coéquipiers sont le dernier rempart de la région dans la guerre contre la violence.",
-      "releaseInfo": "2026"
+      "name": "Fire Country : Pompiers sur Appel",
+      "poster": "https://image.tmdb.org/t/p/w500/2qhBMwFtQIUQId8nhaywVqKTPLw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
+      "description": "En quête de rédemption et d'une peine de prison raccourcie, le jeune condamné Bode Donovan rejoint un programme de lutte contre les incendies qui le ramène dans sa petite ville natale du nord de la Californie, où lui et d'autres détenus travaillent aux côtés de pompiers d'élite pour éteindre d'énormes incendies dans la région.",
+      "releaseInfo": "2022"
     },
     {
       "id": "tmdb:203489",
@@ -73,13 +73,30 @@
       "releaseInfo": "2020"
     },
     {
-      "id": "tmdb:133174",
+      "id": "tmdb:255834",
       "type": "series",
-      "name": "All the Queen's Men",
-      "poster": "https://image.tmdb.org/t/p/w500/99ld1qIW343tT9RTjmlQ5CJubsa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8cRV6nGfJGbqcqUwh1ZpTigqCzU.jpg",
-      "description": "Madame, une femme d'affaires redoutable et sans scrupules, dirige une troupe de stripteaseurs masculins dans un club pour adultes d'Atlanta où les tensions et les scandales ne manquent jamais.",
-      "releaseInfo": "2021"
+      "name": "Garfield",
+      "poster": "https://image.tmdb.org/t/p/w500/olvmCQDMf08abnAB7kWBhZZC8zd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
+      "description": "Jon Arbuckle vit en ville avec Garfield, un chat paresseux, sarcastique et amateur de lasagnes. Qu'il soit en quête de son prochain repas ou qu'il transforme une journée ordinaire en une aventure absurde, Garfield vit la vie à sa façon.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:286277",
+      "type": "series",
+      "name": "Rubble & Crew",
+      "poster": "https://image.tmdb.org/t/p/w500/AbL8GIkcrAW0Q9fkmlvjuqWfVmp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bU61zseAE4I4S9uu4cUHFa1kP1H.jpg",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:331480",
+      "type": "series",
+      "name": "Mais qui diable est Hamish ?",
+      "poster": "https://image.tmdb.org/t/p/w500/wiAsnfYLidXtPArvaZkWLTD7ROz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
+      "description": "Inspiré d’événements réels, l’escroc le plus audacieux d’Australie revient au pays en quête d’un nouveau départ et pour trouver de nouvelles cibles.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:239334",
@@ -91,12 +108,22 @@
       "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:286277",
+      "id": "tmdb:341792",
       "type": "series",
-      "name": "Rubble & Crew",
-      "poster": "https://image.tmdb.org/t/p/w500/AbL8GIkcrAW0Q9fkmlvjuqWfVmp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bU61zseAE4I4S9uu4cUHFa1kP1H.jpg",
-      "releaseInfo": "2023"
+      "name": "L'Elite : Army Rangers",
+      "poster": "https://image.tmdb.org/t/p/w500/lTLD2orOkHUOKNBbMPvITib1e7k.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cmrm3W9mNQNNNeOfLcEMv3u93UY.jpg",
+      "description": "Un aperçu inédit de l'école des Rangers de l'armée américaine, l'une des formations de leadership les plus exigeantes au monde. Pendant 62 jours éprouvants, une promotion de soldats surmonte des défis physiques et mentaux extrêmes pour prouver qu'elle possède les qualités requises pour obtenir l'une des plus hautes distinctions militaires : le prestigieux insigne de Ranger.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:283141",
+      "type": "series",
+      "name": "Lil Kev",
+      "poster": "https://image.tmdb.org/t/p/w500/rnWr6Xr72Lsqf2JH52BdticR3Dc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fMCewQBoRlPQOZcSmGJOf3cWDMO.jpg",
+      "description": "Inspirée de l'enfance et de l'humour de Kevin Hart, LIL KEV est une série d'animation qui jette un regard drôle et satirique sur les réalités de la vie au sein de la communauté noire, sans tabou. Un mélange entre Les Simpson et Sur Écoute.",
+      "releaseInfo": "2025"
     },
     {
       "id": "tmdb:240903",
@@ -115,6 +142,13 @@
       "background": "https://image.tmdb.org/t/p/w780/9hg7CnKOwNTpCWPDqQFlnuzHr8c.jpg",
       "description": "Germany Shore envoie des filles et des garçons dans le sud, où ils vont participer à la fête de leur vie. Ils sont tous jeunes, sexy et prêts à faire la fête ! Les habitants vivent pendant 2 semaines dans une villa de rêve où ils font la fête.",
       "releaseInfo": "2021"
+    },
+    {
+      "id": "tmdb:345067",
+      "type": "series",
+      "name": "The Elite: 61 Giorni All'Inferno",
+      "poster": "https://image.tmdb.org/t/p/w500/8EZ7I6RFVhEgJGKv2dL03Omn5Zk.jpg",
+      "releaseInfo": "2026"
     }
   ]
 }

@@ -1,12 +1,37 @@
 {
   "metas": [
     {
+      "id": "tmdb:345086",
+      "type": "series",
+      "name": "Rojo y negro",
+      "poster": "https://image.tmdb.org/t/p/w500/j1ujVDZECy5Y5oI41NYkw9uXdqb.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:344349",
+      "type": "series",
+      "name": "Nous réconcilier ?",
+      "poster": "https://image.tmdb.org/t/p/w500/3nxzrBS5yp33zmuKB506X3BDVPd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2ctz5ulf7VisHiDHJdQ77nko9cl.jpg",
+      "description": "Nous Réconcilier ? est une expérience audiovisuelle adaptée d’une initiative citoyenne portée par l’association Nous Réconcilier, née à la suite du massacre du 7 octobre et de la destruction de Gaza.  Les fondateurs de l’association, Violette Nahmias, Bruno Nahon et Idir Serghine, ont alors fait l’expérience intime d’une réalité : un conflit qui se déroule à des milliers de kilomètres peut avoir, ici en France, des répercussions très concrètes, jusqu’à fracturer des familles, des amitiés et notre capacité à dialoguer.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:344348",
       "type": "series",
       "name": "Face à l'histoire : Le fantôme de Philippe Pétain",
       "poster": "https://image.tmdb.org/t/p/w500/teIUOfXfP6velI2OEvfpXyyWQJu.jpg",
       "background": "https://image.tmdb.org/t/p/w780/fp0G47YbDBM0Au05lEEoycm2DfP.jpg",
       "description": "En juin 1940, la France s’effondre et Pétain accède au pouvoir. Le Maréchal va alors emprunter le chemin tragique et honteux de la collaboration avec les nazis et mettre en place la Révolution nationale qui vise à exclure du corps social les « mauvais Français ». Que s’est-il passé dans l’esprit de cet homme entre 1940 et 1944 ? Comment un peuple s’est-il livré à un seul homme en juin 1940 ? Devant ce père protecteur de la nation, héros de Verdun, recours providentiel appelé à la rescousse du peuple français face à l’invasion éclair de la Wehrmacht en mai-juin 1940, aurions-nous été maréchalistes comme tous les autres dans la débâcle ? Comment la figure du maréchal a-t-elle ressurgi dans le débat politique ces dernières décennies ? De quelle manière les défenseurs et nostalgiques de Pétain tentent-ils de le réhabiliter, encore aujourd'hui, usant d'une dangereuse révision des vérités historiques ?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:300923",
+      "type": "series",
+      "name": "Nourrices",
+      "poster": "https://image.tmdb.org/t/p/w500/vE9ZOCi4EHk4oihqaCa225N1AvG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bIZOuY10NVRM08Zr4CoKxm9EdcB.jpg",
+      "description": "Paris, 1889. Pour offrir un avenir meilleur à son bébé, Rose quitte son Morvan natal et devient nourrice au service d’une grande famille bourgeoise. Mais derrière l’élégance des salons, elle découvre une ville aussi fascinante que dangereuse. Lorsqu’une collègue disparaît sans laisser de trace, Rose se retrouve entraînée malgré elle dans un monde de secrets et de menaces, où chaque pas peut la faire basculer. Pour survivre, elle s’allie à Odette, une sage-femme audacieuse prête à braver les interdits. Ensemble, dans une atmosphère de plus en plus oppressante, elles devront affronter les puissants de la capitale… avant que le piège ne se referme sur elles.",
       "releaseInfo": "2026"
     },
     {
@@ -41,6 +66,13 @@
       "name": "Il faut de nous pour faire un monde - Les voyages de Nicky",
       "background": "https://image.tmdb.org/t/p/w780/kd9QdQZJaf7rzJpkAimbfD5leeI.jpg",
       "description": "Karl Sanchez, plus connu sous son nom de drag queen Nicky Doll, explore la richesse humaine et culturelle de chaque pays.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:341502",
+      "type": "series",
+      "name": "Les frères Pom",
+      "background": "https://image.tmdb.org/t/p/w780/AokMAfevguW7jU1Ol03rGOnHLbn.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -137,42 +169,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/ggwTeFvxfupy5jUji9hTLyyW9Jc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/bqjm9hYKQwxg1ineCOieubLl5mP.jpg",
       "description": "À travers des interviews et des débats, le journaliste interrogera celles et ceux qui participent aux choix proposés aux Français pour l’avenir du pays.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:324185",
-      "type": "series",
-      "name": "Les Chaises musicales infernales",
-      "poster": "https://image.tmdb.org/t/p/w500/cJKD1QDZRGTnI0x8Pu350B7DPbE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qIX82j0iQNXBEQ05AkXMH21arw2.jpg",
-      "description": "Bienvenue dans le jeu des chaises musicales version XXL ! Une course infernale endiablée, drôle, familiale et pleine de rebondissements ! Une seule règle : s'asseoir sur une chaise quand la musique s'arrête ou être éliminé du jeu ! Qui réussira à se qualifier pour l'étape suivante, qui atteindra la finale et gagnera de l'argent pour son association ?!",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:329160",
-      "type": "series",
-      "name": "Qui ment ?",
-      "poster": "https://image.tmdb.org/t/p/w500/pQNZ6JPot3F6eP4Lx11NmDLwHes.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/owXqMkEY5zh5o1xMJSa8g1uduGP.jpg",
-      "description": "Place à un tout nouveau comedy game mêlant quiz, bluff, humour et enquête. Présenté par Bruno Guillon, dans Qui ment ?, la culture générale ne suffit pas : il faut aussi savoir observer, écouter et faire confiance à son instinct.\n\nPour la première fois, des candidats vont devoir affronter un défi inédit : identifier les personnalités qui disent vrai… et surtout démasquer celles qui inventent leurs réponses pour mieux les piéger.\n\nUn jeu de stratégie et de manipulation bienveillante où chaque réponse peut être un indice, chaque hésitation un signal… et où le plus convaincant des menteurs peut être celui que personne ne soupçonne.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:326830",
-      "type": "series",
-      "name": "L'Amérique et nous - 250 ans d'amour/haine !",
-      "poster": "https://image.tmdb.org/t/p/w500/8YCIGHsHvZY6ae33KVAdTv50XAE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xkB6rR55qinu3LzCoBSTSxKKh9n.jpg",
-      "description": "Depuis 250 ans, les Etats-Unis et la France entretiennent une relation particulière nourrie de valeurs communes, mais parfois abîmée par des visions du monde différentes.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:324748",
-      "type": "series",
-      "name": "Colonna, une tragédie corse",
-      "poster": "https://image.tmdb.org/t/p/w500/9ljn295hg1CZqlOygMkm5b0uQyq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/txpoKEkHJY6m5OnamizJ8ljQ7Tw.jpg",
-      "description": "À travers le destin d'un militant clandestin de la lutte armée, la mini-série raconte par la voix des protagonistes de cette histoire 60 ans de malentendus entre la Corse et Paris.",
       "releaseInfo": "2026"
     }
   ]

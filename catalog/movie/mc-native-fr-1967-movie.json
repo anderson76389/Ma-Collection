@@ -36,7 +36,7 @@
       "id": "tmdb:1773195",
       "type": "movie",
       "name": "Un strike pour Noël",
-      "poster": "https://image.tmdb.org/t/p/w500/yNCm44kxZ938J7XrNWawGUVXaUf.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/84oHAWdRbaprfAJXcJUUh3s6u2O.jpg",
       "background": "https://image.tmdb.org/t/p/w780/maXw6aS1ot5SpBFwJIt7HjV9xdp.jpg",
       "description": "Audrey Bell est une restauratrice éphémère globe-trotteuse qui rentre chez elle pour Thanksgiving en apprenant que le bowling adoré de son défunt grand-père, Wonderlanes, sera vendu. Audrey accepte de rester pour une dernière saison des fêtes à Wonderlanes et décide de relancer son emblématique tournoi de bowling pour jeunes Winter Wonderlanes. Pour faire de la publicité pour l'événement, elle s'associe à contrecœur à Jason Miller , un journaliste local, et à son petit ami de lycée...",
       "releaseInfo": "2026"
@@ -94,10 +94,33 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1700297",
+      "type": "movie",
+      "name": "Des filles et des chiens",
+      "poster": "https://image.tmdb.org/t/p/w500/yGE2LLEhwXmkr0G1UOYNewiIRPO.jpg",
+      "description": "Deux amies se baladent dans un parc...",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1705840",
+      "type": "movie",
+      "name": "Sous l'Olympe deux amis",
+      "poster": "https://image.tmdb.org/t/p/w500/e1l8TGxhBO8DVqVVMWD1stjBICj.jpg",
+      "description": "Court-métrage",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1700625",
       "type": "movie",
       "name": "Jean qui sème",
       "poster": "https://image.tmdb.org/t/p/w500/kWcvumpH2t21K592i8N85xfafd2.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1673953",
+      "type": "movie",
+      "name": "Man'mi",
+      "poster": "https://image.tmdb.org/t/p/w500/nEtRMBbga6RmvXq4SbAGhKai4ZO.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -143,32 +166,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/m3Cl4Fu2lqCbEE2nEmeXKkDJwsp.jpg",
       "background": "https://image.tmdb.org/t/p/w780/AsnZYgCKfB4OXvzoJrw4Ld7mp89.jpg",
       "description": "L’ouverture d'un nouveau buffet à volonté dans la petite ville de Westridge coïncide avec l'apparition d'un immense gouffre au cœur du comté. Tandis que les habitants disparaissent un à un, une série de publicités locales devient notre seule fenêtre sur l’émergence d'une force sinistre et incontrôlable.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1376457",
-      "type": "movie",
-      "name": "Soumsoum, la nuit des astres",
-      "poster": "https://image.tmdb.org/t/p/w500/vHSXd1UZIRoTV3OKMb4XObcgymU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5u2rcM3QRlRYP6caBN6vZabvxEj.jpg",
-      "description": "Dans un village isolé du Tchad, Kellou est traversée par des visions qu’elle ne comprend pas. Grâce à sa rencontre avec Aya, une exilée aux secrets douloureux, elle va découvrir une autre façon de regarder son passé, ses rêves et son village. Mais en prenant la défense d’Aya, que le chef du village tente de chasser, elle se heurte à la peur et à la colère des habitants, et devra se battre pour garder sa liberté.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1393326",
-      "type": "movie",
-      "name": "Ghost in the Cell",
-      "poster": "https://image.tmdb.org/t/p/w500/gF6Ijrq5bixh4qemCuroRwXtbBc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tK3QdOOrX4qEkmSlvrmc8cK7iOU.jpg",
-      "description": "Dans une prison de haute sécurité, l'arrivée d'un nouveau détenu entraîne une série de meurtres barbares. Enfermés dans leurs cellules, les prisonniers doivent s'unir pour démasquer un fantôme surnaturel s'ils ne veulent pas être les victimes de la prochaine mise en scene macabre.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1668929",
-      "type": "movie",
-      "name": "Quando Ninguém Vê",
-      "poster": "https://image.tmdb.org/t/p/w500/cYStZJ1MbO4gsIf5XJI6O6UqAVL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mQYE46TBYzD8wAT78pWqiBpFpPv.jpg",
       "releaseInfo": "2026"
     }
   ]

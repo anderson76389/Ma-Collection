@@ -154,6 +154,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:205002",
+      "type": "series",
+      "name": "Il était une fois la planète Terre",
+      "poster": "https://image.tmdb.org/t/p/w500/8AT3cdGkqAyDOf0fDUp4k3CxTtF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3ZXBYjKCc7OyG1d4BY0Qubzrf62.jpg",
+      "description": "Découvrez les créatures et les paysages étranges, étonnants et époustouflants d’un monde perdu et plein de vie ; et découvrez comment la vie a non seulement survécu aux événements cataclysmiques de cette époque préhistorique, mais aussi prospéré.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:323111",
       "type": "series",
       "name": "Michael Jackson : Le Verdict",
@@ -169,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/utyZY9NKMC0Ci9Rh0ohW9giFKee.jpg",
       "background": "https://image.tmdb.org/t/p/w780/gHPr19knxIUckVn2r11Jjb4WvjM.jpg",
       "description": "L'un des plus grands joueurs de tennis de tous les temps, Rafael Nadal, revient sur sa carrière, son héritage et sa dernière saison.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:316992",
-      "type": "series",
-      "name": "La Seconde Guerre Mondiale avec Tom Hanks",
-      "poster": "https://image.tmdb.org/t/p/w500/g4VANxbljdPWad4PfFpq4VbdaYa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xVN8rq2VM9cvFmM0grv1AFnhO6d.jpg",
-      "description": "Vingt épisodes, 200 territoires, 40 langues. La série réexamine le conflit à travers le prisme d’un nouveau siècle. RMC Découverte en a acquis l’exclusivité française. Tom Hanks, producteur de “Band of Brothers” et de “The Pacific”, en assure la narration et la production exécutive. Elle couvre tout, de 1939 à l’ère atomique : les grandes batailles, mais aussi la Shoah et le quotidien des civils. Sept historiens la racontent, dont Antony Beevor, l’auteur de “Stalingrad”, et Simon Sebag Montefiore, celui de “Staline”. Les archives, pour beaucoup rarement vues, ont été rassemblées avec le musée officiel de la Seconde Guerre mondiale des États-Unis.",
       "releaseInfo": "2026"
     }
   ]

@@ -54,14 +54,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1590613",
-      "type": "movie",
-      "name": "Cerita Lila",
-      "poster": "https://image.tmdb.org/t/p/w500/80CcJdrV3ewqPawFMAFGIrldgR5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9rZVlvA5Nk3SA4GJk1ySUbZLtTg.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1469930",
       "type": "movie",
       "name": "Projet Sacrifice",
@@ -171,6 +163,14 @@
       "name": "Kafir: Gerbang Sukma",
       "poster": "https://image.tmdb.org/t/p/w500/vmggNXdqYLql6rUYR96r0YjnL6U.jpg",
       "background": "https://image.tmdb.org/t/p/w780/r3EO5gWWbfeKdq64Qwaerj8WNcE.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1319520",
+      "type": "movie",
+      "name": "พนักงานใหม่ (โปรดรับไว้พิจารณา)",
+      "poster": "https://image.tmdb.org/t/p/w500/dOu6nV4S4VBpTwnsKgc30lR1aVO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nyjtKo3D4avnkqUI9LXd7WeVfV.jpg",
       "releaseInfo": "2026"
     }
   ]

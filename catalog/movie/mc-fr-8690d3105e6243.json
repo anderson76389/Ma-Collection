@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1003596",
+      "type": "movie",
+      "name": "Avengers : Doomsday",
+      "poster": "https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+      "description": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1137888",
       "type": "movie",
       "name": "L'Homme à la hotte",
@@ -14,7 +23,7 @@
       "type": "movie",
       "name": "Violent Night 2",
       "poster": "https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
       "description": "Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un père Noël toujours aussi blasé et bagarreur (David Harbour) doit défendre les commerçants terrorisés par un chef de gang (Jared Harris) et ses hommes. Privé de sa magie après avoir perdu l'esprit de Noël, il devra retrouver foi en la bonté humaine et appeler en renfort ultime la redoutable Mère Noël (Kristen Bell).",
       "releaseInfo": "2026"
     },
@@ -31,7 +40,7 @@
       "id": "tmdb:1300968",
       "type": "movie",
       "name": "Hunger Games : Lever de soleil sur la moisson",
-      "poster": "https://image.tmdb.org/t/p/w500/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "description": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais.",
       "releaseInfo": "2026"
@@ -48,9 +57,9 @@
       "id": "tmdb:1437511",
       "type": "movie",
       "name": "Comment braquer une banque",
-      "poster": "https://image.tmdb.org/t/p/w500/uvTMQzEU3b4GJLVv2HD318rb1sB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
-      "description": "Une équipe de braqueurs filme ses hold-up en direct et devient viral. Mais leur célébrité grandissante attire l'attention d'un agent du FBI et d'une ingénieure informatique déterminés à les arrêter. Alors que cet improbable duo se rapproche dangereusement d’eux, le gang décide de tout miser sur le braquage le plus ambitieux de leur carrière.",
+      "poster": "https://image.tmdb.org/t/p/w500/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "description": "Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté et d'une brillante experte en informatique. Alors que les autorités se rapprochent de leur piste, le groupe prépare son coup le plus ambitieux, quitte à tout risquer.",
       "releaseInfo": "2026"
     },
     {
@@ -67,7 +76,7 @@
       "type": "movie",
       "name": "Ghost Soldier",
       "poster": "https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
       "description": "Fitzgerald, un homme solitaire au passé mystérieux qui mène une vie tranquille dans sa ville natale. Lorsqu'une puissante multinationale étrangère tente de s'emparer des terres de sa communauté pour toucher le gros lot, Fitz révèle qu'il est un ex-soldat des forces spéciales et concepteur d'armes, devenant une armée à lui seul que ses ennemis ne peuvent vaincre.",
       "releaseInfo": "2026"
     },
@@ -93,7 +102,7 @@
       "type": "movie",
       "name": "The Mongoose",
       "poster": "https://image.tmdb.org/t/p/w500/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uAe2LEuZ2xg312FY7D8Ei4bl0aG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bySCyjQXNPgsnLTlgJpSMnRazPD.jpg",
       "description": "Accusé d'un crime qu'il n'a pas commis et n'ayant plus rien à perdre, un héros de guerre aux prises avec un syndrome de stress post-traumatique entraîne les forces de l'ordre dans une course-poursuite effrénée à travers tout le pays, avec l'aide de ses frères d'armes, tandis qu'un public captivé encourage sa fuite.",
       "releaseInfo": "2026"
     },
@@ -128,7 +137,7 @@
       "type": "movie",
       "name": "WWE Money in the Bank 2026",
       "poster": "https://image.tmdb.org/t/p/w500/wRFDnH3XzwDKV9QU3DTYNU8XX2R.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vdwmT1oZcDgkjvmyu7OYw1z6GYx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cBdvNr1kLHeuXlNjlnnJFscPA42.jpg",
       "description": "L'édition 2026 de Money in the Bank (commercialisé sous le nom de Money in the Bank: New Orleans) est un Premium Live Event de catch (lutte professionnelle) produit par la World Wrestling Entertainment, une fédération de catch américaine qui est télédiffusée et visible en paiement à la séance sur Netflix. L'événement aura lieu le 10 octobre 2026 au Smoothie King Center à la Nouvelle-Orléans (Louisiane). Il s'agit de la 17e édition de Money in the Bank.",
       "releaseInfo": "2026"
     },
@@ -137,7 +146,7 @@
       "type": "movie",
       "name": "Devour",
       "poster": "https://image.tmdb.org/t/p/w500/uFyMcnWabsIwESf5odkMFvTRydp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kqzTOVIF5ITH7OfSUx0ybEZXd0W.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zJhkZYzpETIAkxpbnHvCGDuXy8H.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -165,15 +174,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/kpp9eauMipD9vFqiMFD97uejRdb.jpg",
       "background": "https://image.tmdb.org/t/p/w780/r5RYEmZzm1Z6imS7XfiKPnMlyc7.jpg",
       "description": "Lorsqu'une attaque mondiale coordonnée plonge la planète dans le chaos, le président américain et son dernier agent des services secrets montent à bord de \"The Beast\", une limousine high-tech militarisée et dotée d'un arsenal défensif impressionnant, pour se lancer dans une course effrénée qui décidera du sort du monde libre.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1547905",
-      "type": "movie",
-      "name": "The Night Driver",
-      "poster": "https://image.tmdb.org/t/p/w500/d0H0ItSIMgv9OXvvseDstol38PR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cKlniV5CSZ5K25PSbyL6RStYGzH.jpg",
-      "description": "Un représentant pharmaceutique, Hurdis Jones, cherche désespérément à rentrer chez lui auprès de sa femme Cheryl et de sa famille après avoir survécu à une rencontre avec un tueur psychopathe. Cependant, il se retrouve traqué sans relâche à travers le pays par ce dernier, qui le fait accuser de plusieurs meurtres en cours de route.",
       "releaseInfo": "2026"
     }
   ]

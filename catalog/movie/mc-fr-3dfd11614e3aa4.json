@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1532610",
+      "type": "movie",
+      "name": "Tabloïd",
+      "poster": "https://image.tmdb.org/t/p/w500/nJbTPpeu8Y2xlHtwE2gsDeExsr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+      "description": "Avec une équipe de journalistes aussi talentueux qu'indésirables, ils vont déclencher une révolution de l'information à coups de scandales, de sexe et de faits divers - et faire basculer la presse dans une nouvelle ère...",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1084409",
       "type": "movie",
       "name": "A Talent for Murder",

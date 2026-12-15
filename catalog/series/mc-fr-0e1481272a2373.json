@@ -37,6 +37,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:311648",
+      "type": "series",
+      "name": "내가 떨릴 수 있게",
+      "poster": "https://image.tmdb.org/t/p/w500/aGX71DFozG55achSbKd225LHGMj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4vqJTCRzckYrsqqaXCiN1ObJBNL.jpg",
+      "description": "Yeon-su a grandi dans une famille conservatrice, où la courtoisie et la discipline priment sur tout, ce qui lui a quelque peu compliqué la découverte de sa véritable personnalité. Un jour, elle se retrouve impliquée dans une entreprise spécialisée dans les jouets érotiques et fait la connaissance de Dokgo Dal, qui lui ouvre les portes d’un tout autre univers. Alors que leur amour s’épanouit, Yeon-su découvre non seulement ses émotions, mais prend également conscience de l’importance du désir physique, ce qui l’amène à atteindre une véritable maturité.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:293607",
       "type": "series",
       "name": "100 jours en espionne",
@@ -86,6 +95,15 @@
       "name": "소년, 주의",
       "poster": "https://image.tmdb.org/t/p/w500/c4UsTWKi91QJX3JUjRQw0MfE2Ch.jpg",
       "background": "https://image.tmdb.org/t/p/w780/AnaPwTBGbjHcqlQXB7G29GRbiL8.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:316197",
+      "type": "series",
+      "name": "Dive into You",
+      "poster": "https://image.tmdb.org/t/p/w500/21pLXbvuyfgUaAhhxkuvoX1pAN1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jseW3HucgNjN2CwJa3MiOlF4xMO.jpg",
+      "description": "Une actrice et son frère jumeau voyagent dans le temps – et échangent leurs corps – pour sauver la vie de leur ami.",
       "releaseInfo": "2026"
     },
     {
@@ -157,24 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/b5jBoSQ7CW1zDJURuctD30mATuO.jpg",
       "background": "https://image.tmdb.org/t/p/w780/eBD46F44qKGPZiRLffO4q3JF8Hc.jpg",
       "description": "Une fan inconditionnelle décroche un poste dans une entreprise de mode, pour découvrir peu après que celle-ci a été cofondée par son idole absolue. Bien décidée à rester professionnelle, elle dissimule son identité de fan, mais se laisse rapidement déstabiliser par le PDG de l’entreprise, un véritable bourreau de travail. Alors que des sentiments amoureux secrets et non réciproques ainsi que des difficultés personnelles soigneusement cachées viennent compliquer les relations entre les trois protagonistes, elle se retrouve tiraillée entre son obsession de toujours et une nouvelle relation aussi inattendue que troublante.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:301418",
-      "type": "series",
-      "name": "The Affair Was Just The Beginning",
-      "poster": "https://image.tmdb.org/t/p/w500/dyusVtoZ2h3RV6jbgTeqzRBMV7a.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1dmI5vRSEzdLSIMoCSDamiwInfT.jpg",
-      "description": "Une entrepreneuse à succès, dont la vie semble parfaite, voit tout s’effondrer lorsqu’elle découvre que son mari dissimule un meurtre qui aurait été commis par leur fille. Alors que la famille s’efforce de cacher la vérité, un maître chanteur anonyme affirme avoir tout enregistré, les entraînant dans un dangereux engrenage de mensonges, de secrets et de trahisons.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:294095",
-      "type": "series",
-      "name": "A Bona Fide Killer",
-      "poster": "https://image.tmdb.org/t/p/w500/snVma1wanEn9p4hWgQxZ211vQdG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/j9AqsMJxuq7NEYJX4Q1vSfKb5CG.jpg",
-      "description": "Une mère de famille apparemment ordinaire mène secrètement une double vie : elle est en réalité une tireuse d’élite légendaire qui rend justice là où la loi échoue. Après trois années de retraite, elle reprend du service et doit désormais jongler entre la protection de sa famille et l’élimination de dangereux criminels, tandis qu’un journaliste déterminé et un détective tenace se rapprochent dangereusement de son identité secrète.",
       "releaseInfo": "2026"
     }
   ]

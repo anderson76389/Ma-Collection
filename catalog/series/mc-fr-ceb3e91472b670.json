@@ -27,6 +27,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:231801",
+      "type": "series",
+      "name": "GET JIRO",
+      "poster": "https://image.tmdb.org/t/p/w500/li3TH09EF6JyHPVoTvub4nPOfwU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg",
+      "description": "Sino : Le futur. Los Angeles est sous la coupe de chefs cuisiniers d'élite. Jiro, un maître sushi mêlé à un conflit culinaire sanglant dans l'impitoyable milieu de la restauration cherche à se venger grâce à ses talents de chef.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:318918",
       "type": "series",
       "name": "LEGO One Piece",
@@ -168,15 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/uUE4zRhAhgCXCSQTOWrJXrK4RcZ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/yRqFvu6rIytqZlzY0pBVvZG3W0S.jpg",
       "description": "Des garçons échoués sur une île tropicale se retrouvent entièrement livrés à eux‑mêmes, sans la moindre présence adulte. D'abord décidés à instaurer des règles et à préserver un semblant de civilisation, ils se répartissent les rôles et organisent la vie du groupe. Mais très vite, les tensions, la violence et la soif de pouvoir s'installent.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:235685",
-      "type": "series",
-      "name": "The Pendragon Cycle: Rise of the Merlin",
-      "poster": "https://image.tmdb.org/t/p/w500/wXfTsO7pqAqo94f0AHaas9rjBNh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eebiQ5JEaZeVyyxZK1kS9wCoBpb.jpg",
-      "description": "Merlin, fils d'une princesse atlante et du barde Taliesin, poursuit la vision de son père d'une Grande-Bretagne unifiée dans la paix. Alors que l'île est sous occupation romaine, Merlin part à la recherche d'un roi capable de ramener l'ordre sur ces terres.",
       "releaseInfo": "2026"
     }
   ]

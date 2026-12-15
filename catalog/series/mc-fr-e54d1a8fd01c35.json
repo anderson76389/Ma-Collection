@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:45790",
-      "type": "series",
-      "name": "JoJo's Bizarre Adventure",
-      "poster": "https://image.tmdb.org/t/p/w500/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
-      "description": "L’histoire sur des décennies des aventures étranges de la famille Joestar, de leur destin lié à Dio, leur ennemi juré et l'héritage de ce dernier. Chaque illustre membre est surnommé Jojo, un nom composé de la contraction des mêmes syllabes de leur nom et prénom et possède un tatouage en forme d'étoile à la base du cou. Ils ont tous la particularité de développer des pouvoirs hors du commun, d’abord le hamon, puis le stand, la représentation physique de leur esprit combatif.\n\nA partir de Steel Ball Run, l’histoire repart à zéro et suit les aventures de Johnny Joestar, un jockey paraplégique qui concourt à la Steel Ball Run, une course reliant San Diego et New York afin de remporter le premier prix et de donner un sens à sa vie. Mais sa rencontre avec Gyro Zeppeli, un concurrent armé d'étranges sphères d’aciers bouleversera son existence. Surtout, la course cache un objectif plus grand qui les feront affronter des adversaires dotés de stands imprévisibles et dangereux.",
-      "releaseInfo": "2012"
-    },
-    {
       "id": "tmdb:121651",
       "type": "series",
       "name": "株式会社スターダム",
@@ -27,15 +18,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:134667",
-      "type": "series",
-      "name": "Moi quand je me réincarne en épée",
-      "poster": "https://image.tmdb.org/t/p/w500/Avn1pnxeDznpJStZFq4jOxPM4Ek.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg",
-      "description": "Bien qu’elle soit une jeune fille-chat fougueuse, Fran, orpheline, mène une vie de labeur depuis qu’elle a été réduite en esclavage. Pensant que ses derniers jours sont arrivés à la suite d’une attaque d’un monstre, son chemin croise alors celui d’une mystérieuse épée qui lui permet d’abattre son adversaire. Il s’avère que celle-ci était auparavant un jeune homme qui, à la suite d’un tragique accident de voiture, s’est réincarné dans un nouveau monde. Liés désormais par un pacte, nos deux héros sont fin prêts à se frayer un chemin vers la liberté et à vivre une vie d’aventure !",
-      "releaseInfo": "2022"
-    },
-    {
       "id": "tmdb:335790",
       "type": "series",
       "name": "I'm Dating a Dark Summoner",
@@ -43,6 +25,15 @@
       "background": "https://image.tmdb.org/t/p/w780/ew8rknzuC55Qai4roLSz69qdtPy.jpg",
       "description": "La nouvelle venue dans le groupe du prêtre coincé Ronnie est Amona, une invocatrice sombre et une semi-démone utilisant la magie et les pouvoirs infernaux. On pensait que les deux allaient s’entendre comme chiens et chats et rester en mauvais termes… À la grande surprise du reste du groupe, lors de la première soirée, ils se sont retrouvés à coucher ensemble !",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:134667",
+      "type": "series",
+      "name": "Moi quand je me réincarne en épée",
+      "poster": "https://image.tmdb.org/t/p/w500/Avn1pnxeDznpJStZFq4jOxPM4Ek.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg",
+      "description": "Bien qu’elle soit une jeune fille-chat fougueuse, Fran, orpheline, mène une vie de labeur depuis qu’elle a été réduite en esclavage. Pensant que ses derniers jours sont arrivés à la suite d’une attaque d’un monstre, son chemin croise alors celui d’une mystérieuse épée qui lui permet d’abattre son adversaire. Il s’avère que celle-ci était auparavant un jeune homme qui, à la suite d’un tragique accident de voiture, s’est réincarné dans un nouveau monde. Liés désormais par un pacte, nos deux héros sont fin prêts à se frayer un chemin vers la liberté et à vivre une vie d’aventure !",
+      "releaseInfo": "2022"
     },
     {
       "id": "tmdb:283938",
@@ -54,15 +45,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:230050",
-      "type": "series",
-      "name": "A Returner's Magic Should Be Special",
-      "poster": "https://image.tmdb.org/t/p/w500/yiuyTrTGJe4I4XFgI652qSeB6Yn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg",
-      "description": "Sur une terre dominée par le redoutable Labyrinthe des Ombres, la majeure partie de l'humanité a été anéantie. Pour sauver leur planète d'une catastrophe imminente, six courageux héros livrent une bataille périlleuse... et échouent. Mais une lueur d'espoir apparaît lorsque Désir, l'un des derniers mages, est soudain renvoyé treize ans en arrière ! Désormais armé de la connaissance de ce sinistre futur, pourra-t-il changer le cours de l'histoire et ainsi sauver le monde ?",
-      "releaseInfo": "2023"
-    },
-    {
       "id": "tmdb:280042",
       "type": "series",
       "name": "A Wild Last Boss Appeared!",
@@ -72,12 +54,12 @@
       "releaseInfo": "2025"
     },
     {
-      "id": "tmdb:286361",
+      "id": "tmdb:320377",
       "type": "series",
-      "name": "Magical Sisters Lulu & Lilly",
-      "poster": "https://image.tmdb.org/t/p/w500/1lziKy50ykj6T5blCMnrQweB7HW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8z6AOYD2nofxafAZDhuzkQQFdnC.jpg",
-      "description": "Deux sœurs devenues distantes obtiennent des pouvoirs magiques temporaires et deviennent des idols secrètes, sans savoir que l’autre vit la même vie.",
+      "name": "TANK CHAIR",
+      "poster": "https://image.tmdb.org/t/p/w500/8nRWyGcv6y200JSaOBSUmFh9wp3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cFxouAuLIa54PEwYlCFdJwCm0lc.jpg",
+      "description": "Nagi Taira, l'assassin ultime, s'est retrouvé dans le coma après avoir protégé sa petite sœur d'une balle. Seule une \"pulsion meurtrière\" peut le réveiller ! Estimant que la \"pulsion meurtrière ultime\" est la clé qui permettra de réveiller Nagi pour de bon, sa petite sœur Shizuka l'emmène commencer sa \"rééducation\" contre de redoutables ennemis !",
       "releaseInfo": "2026"
     },
     {
@@ -90,39 +72,21 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:335194",
+      "id": "tmdb:230050",
       "type": "series",
-      "name": "Magical Explorer",
-      "poster": "https://image.tmdb.org/t/p/w500/b9LtxUfUrhsuq8lYvlhXq2I5gAw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oxS6i62MRfIeXFKN2F3uEipKwt7.jpg",
-      "description": "Réincarné dans son jeu « bishojo » préféré, Kousuke se retrouve affublé du pire rôle qui soit : celui d’un acolyte insignifiant. Mais fort de sa connaissance du jeu et de la plus grande réserve de mana de ce monde, il pourrait bien finir par surpasser le héros ! Kousuke doit désormais réécrire son destin et se frayer un chemin à coups d’épée vers les fins heureuses des héroïnes !",
-      "releaseInfo": "2026"
+      "name": "A Returner's Magic Should Be Special",
+      "poster": "https://image.tmdb.org/t/p/w500/yiuyTrTGJe4I4XFgI652qSeB6Yn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg",
+      "description": "Sur une terre dominée par le redoutable Labyrinthe des Ombres, la majeure partie de l'humanité a été anéantie. Pour sauver leur planète d'une catastrophe imminente, six courageux héros livrent une bataille périlleuse... et échouent. Mais une lueur d'espoir apparaît lorsque Désir, l'un des derniers mages, est soudain renvoyé treize ans en arrière ! Désormais armé de la connaissance de ce sinistre futur, pourra-t-il changer le cours de l'histoire et ainsi sauver le monde ?",
+      "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:312850",
+      "id": "tmdb:286361",
       "type": "series",
-      "name": "Nia Liston: The Merciless Maiden",
-      "poster": "https://image.tmdb.org/t/p/w500/iSP99hEjoLqSVAnH4JHKa9kI4eL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5obfnImCRn0LzQnRb4jxuCJRlxd.jpg",
-      "description": "Aux portes de la mort, une guerrière intrépide et invaincue, succombe à ses blessures et se réincarne dans le corps frêle et maladif de Nia Liston. À la recherche d’un adversaire capable de se hisser à sa hauteur, la jeune fille entreprend de recouvrer sa force, en dépit de ce nouveau corps dont elle va devoir percer les secrets si elle souhaite retrouver sa splendeur d’antan.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:305313",
-      "type": "series",
-      "name": "Romelia War Chronicle",
-      "poster": "https://image.tmdb.org/t/p/w500/2wqyITVWs1wZMih2VraylRjqzCo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6LeBjYSPULKwSv5R6sX6Iovwoad.jpg",
-      "description": "Sa victoire sur le Roi-Démon aurait dû être le triomphe de Romélia. Au lieu de cela, son fiancé, le prince Henri, rompt leurs fiançailles et la renvoie dans une province en ruines. Mais Romélia ne se laisse pas abattre. Elle jure de lever une armée, de reconstruire le royaume et ce, malgré des conflits qui continuent. Son histoire ne fait que commencer…",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:336654",
-      "type": "series",
-      "name": "My Girlfriend's Friend",
-      "poster": "https://image.tmdb.org/t/p/w500/saOqlHkybF06dYdFycUTROZI75o.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
-      "description": "Un jeune homme vit sa première relation amoureuse, mais son bonheur est perturbé par l'amie de sa petite amie. Cette dernière tente de le séduire de manière insistante par des approches provocantes. Il se retrouve tiraillé entre sa loyauté et un désir interdit.",
+      "name": "Magical Sisters Lulu & Lilly",
+      "poster": "https://image.tmdb.org/t/p/w500/1lziKy50ykj6T5blCMnrQweB7HW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8z6AOYD2nofxafAZDhuzkQQFdnC.jpg",
+      "description": "Deux sœurs devenues distantes obtiennent des pouvoirs magiques temporaires et deviennent des idols secrètes, sans savoir que l’autre vit la même vie.",
       "releaseInfo": "2026"
     },
     {
@@ -135,30 +99,30 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:302020",
+      "id": "tmdb:335194",
       "type": "series",
-      "name": "Tetsuryō! Meet With Railroad Girls",
-      "poster": "https://image.tmdb.org/t/p/w500/vHXCic8xST3Htbb7O98RKQR1pSv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3jnuPu5CMCDWX7h9JM7SAuF2Ick.jpg",
-      "description": "Misaki, jeune étudiante en quête de repères, traverse des journées incertaines sans savoir ce que l’avenir lui réserve. Mais son quotidien bascule lorsqu’elle découvre le club universitaire de voyages ferroviaires, le club « Tetsuryo » ! Aux côtés de nouvelles camarades, elle s’embarque dans des expéditions à travers le Japon, portée par la magie des rails et l’envie de trouver ce qui la fait vraiment vibrer au fond d’elle. Chaque trajet devient l’occasion d’explorer de nouveaux horizons, de tisser des liens et de transformer l’ordinaire en souvenirs inoubliables…",
+      "name": "Magical Explorer",
+      "poster": "https://image.tmdb.org/t/p/w500/b9LtxUfUrhsuq8lYvlhXq2I5gAw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oxS6i62MRfIeXFKN2F3uEipKwt7.jpg",
+      "description": "Réincarné dans son jeu « bishojo » préféré, Kousuke se retrouve affublé du pire rôle qui soit : celui d’un acolyte insignifiant. Mais fort de sa connaissance du jeu et de la plus grande réserve de mana de ce monde, il pourrait bien finir par surpasser le héros ! Kousuke doit désormais réécrire son destin et se frayer un chemin à coups d’épée vers les fins heureuses des héroïnes !",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:321518",
+      "id": "tmdb:336654",
       "type": "series",
-      "name": "The World's Strongest Witch",
-      "poster": "https://image.tmdb.org/t/p/w500/lsvgBC8lyMhiyK6UorRWgkjFRoM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bM9pGax5PQCvipy7zifscXsVJ8Z.jpg",
-      "description": "Rejetée par sa famille après l'éveil de son pouvoir jugé inutile, Lorna se retrouve seule, sans ressources et au bord du désespoir. Mais elle découvre bientôt que sa compétence de rang SSS, \"Internet\", est en réalité un don extraordinaire. Grâce au savoir illimité que ce pouvoir lui apporte, elle peut mettre la main sur des objets de grande valeur, acquérir sans effort des équipements rares et ainsi changer le cours de sa vie.",
+      "name": "My Girlfriend's Friend",
+      "poster": "https://image.tmdb.org/t/p/w500/saOqlHkybF06dYdFycUTROZI75o.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
+      "description": "Un jeune homme vit sa première relation amoureuse, mais son bonheur est perturbé par l'amie de sa petite amie. Cette dernière tente de le séduire de manière insistante par des approches provocantes. Il se retrouve tiraillé entre sa loyauté et un désir interdit.",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:285899",
+      "id": "tmdb:312850",
       "type": "series",
-      "name": "A Tale of the Secret Saint",
-      "poster": "https://image.tmdb.org/t/p/w500/4WfTtcDLBycYQzryGYwZRpyxBvZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wpNi39uaat5A1VhaVpdcQlKuMB5.jpg",
-      "description": "Fia a toujours rêvé de devenir une grande chevalière, même si elle ne manie pas très bien l'épée. Mais tandis qu'elle est à l'article de la mort, un combat réveille en elle des souvenirs de sa vie antérieure : celle de la sainte légendaire qui avait vaincu le roi des démons. Ses pouvoirs lui reviennent, mais ses anciens ennemis refont également surface.",
+      "name": "Nia Liston: The Merciless Maiden",
+      "poster": "https://image.tmdb.org/t/p/w500/iSP99hEjoLqSVAnH4JHKa9kI4eL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5obfnImCRn0LzQnRb4jxuCJRlxd.jpg",
+      "description": "Aux portes de la mort, une guerrière intrépide et invaincue, succombe à ses blessures et se réincarne dans le corps frêle et maladif de Nia Liston. À la recherche d’un adversaire capable de se hisser à sa hauteur, la jeune fille entreprend de recouvrer sa force, en dépit de ce nouveau corps dont elle va devoir percer les secrets si elle souhaite retrouver sa splendeur d’antan.",
       "releaseInfo": "2026"
     },
     {
@@ -168,6 +132,42 @@
       "poster": "https://image.tmdb.org/t/p/w500/dmOW3kfhfm4BOqINfsifY6QL64o.jpg",
       "background": "https://image.tmdb.org/t/p/w780/8iJ4IPl8BPVOL7C6lFKq2zeLdDs.jpg",
       "description": "Zabelle Sheran Sharm, reine de Bonta et gardienne du Dofus Ébène, rêve d'unifier les nations du Monde des Douze. Mais son règne tyrannique et sa soif de pouvoir plongent les terres dans la misère. Une prophétie, énoncée par son fils Shedar, annonce sa chute, prédisant qu'un garçon aux yeux bleu azur mettra fin à son pouvoir.\n\nCe garçon, c'est Welsh, un jeune cuisinier de Brassica. Sa vie bascule le jour où un dragon noir, Asalar, attaque son village. Pour sauver son monde, Welsh n'a plus le choix, il doit trouver le Dofus Ivoire, seul artefact capable de vaincre Zabelle.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:305313",
+      "type": "series",
+      "name": "Romelia War Chronicle",
+      "poster": "https://image.tmdb.org/t/p/w500/2wqyITVWs1wZMih2VraylRjqzCo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6LeBjYSPULKwSv5R6sX6Iovwoad.jpg",
+      "description": "Sa victoire sur le Roi-Démon aurait dû être le triomphe de Romélia. Au lieu de cela, son fiancé, le prince Henri, rompt leurs fiançailles et la renvoie dans une province en ruines. Mais Romélia ne se laisse pas abattre. Elle jure de lever une armée, de reconstruire le royaume et ce, malgré des conflits qui continuent. Son histoire ne fait que commencer…",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:297903",
+      "type": "series",
+      "name": "PSYREN",
+      "poster": "https://image.tmdb.org/t/p/w500/TyohYN5o2dLfkBurnISpBl0TLe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qRgXreXNyUO30yAniTckVAho2va.jpg",
+      "description": "Ageha est dégoûté par notre monde et rêve d’une vie meilleure. Un soir, il trouve une étrange carte rouge sur laquelle il est écrit Psyren. Il s’agirait d’une société secrète à l’origine de nombreux enlèvements.\n\nPeu après, l’une de ses camarades, qui semblait connaître cette société, disparaît devant ses yeux. Ageha décide alors de la sauver : il utilise la carte rouge et se retrouve soudainement projeté dans un monde parallèle. A présent, Ageha doit lutter pour survivre et arriver jusqu’au bout du jeu, car c’est le seul moyen pour lui de retrouver son monde originel, qui n’est peut-être pas si horrible que ça finalement.\n\nDans cette entreprise, il n’est pas seul. D’autres personnes sont dans la même galère. Et c’est ensemble, qu’ils vont affronter le danger et peut-être même le vaincre…",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:283692",
+      "type": "series",
+      "name": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "poster": "https://image.tmdb.org/t/p/w500/l2bXeBO6f2ZXgKh0ipYKyeMT98v.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/k5G4ALskmO8GcSOO3fN8fePa9Ny.jpg",
+      "description": "Takahiro Satô est arraché à son quotidien lorsqu’il se réincarne dans l'univers de son jeu vidéo préféré : un monde galactique où se jouent des batailles spatiales, peuplé de colonies interstellaires mais aussi jonché de dangers. Très vite, il devient « Hiro », un mercenaire équipé d'un vaisseau spatial ultrasophistiqué et accompagné de deux beautés !",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:285899",
+      "type": "series",
+      "name": "A Tale of the Secret Saint",
+      "poster": "https://image.tmdb.org/t/p/w500/4WfTtcDLBycYQzryGYwZRpyxBvZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wpNi39uaat5A1VhaVpdcQlKuMB5.jpg",
+      "description": "Fia a toujours rêvé de devenir une grande chevalière, même si elle ne manie pas très bien l'épée. Mais tandis qu'elle est à l'article de la mort, un combat réveille en elle des souvenirs de sa vie antérieure : celle de la sainte légendaire qui avait vaincu le roi des démons. Ses pouvoirs lui reviennent, mais ses anciens ennemis refont également surface.",
       "releaseInfo": "2026"
     },
     {

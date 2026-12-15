@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:341984",
+      "type": "series",
+      "name": "Lucy Worsley's Keys to the Castle",
+      "poster": "https://image.tmdb.org/t/p/w500/qYLNKdVT65MG2JGw6EFZxUBvu8t.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5akskfB5kGBNmwWizvtUe44AnW9.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:335981",
       "type": "series",
       "name": "Le Cinéma selon Cunk",
@@ -155,14 +163,6 @@
       "name": "Lucy Worsley: Victorian Murder Club",
       "poster": "https://image.tmdb.org/t/p/w500/yCcSg608Whxdnexs0y6zvNjRxJG.jpg",
       "background": "https://image.tmdb.org/t/p/w780/leJGEqoL74j8evd84NfBtKhGYw7.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:308652",
-      "type": "series",
-      "name": "The Million Pound Shaman Scam",
-      "poster": "https://image.tmdb.org/t/p/w500/bYYw7XPNRGUk9wuDiH1W99JfdBg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gu3CJ3mYh0hg8r3vetJq1o71d8A.jpg",
       "releaseInfo": "2026"
     }
   ]

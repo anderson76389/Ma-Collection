@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1532610",
+      "type": "movie",
+      "name": "Tabloïd",
+      "poster": "https://image.tmdb.org/t/p/w500/nJbTPpeu8Y2xlHtwE2gsDeExsr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+      "description": "Avec une équipe de journalistes aussi talentueux qu'indésirables, ils vont déclencher une révolution de l'information à coups de scandales, de sexe et de faits divers - et faire basculer la presse dans une nouvelle ère...",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1286656",
       "type": "movie",
       "name": "I Play Rocky",
@@ -61,6 +70,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/6CdoTKnRQHJkjRGxTefFGkPQplB.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mj3RFamNUleZB94zMWgGnJkQCAH.jpg",
       "description": "Biopic sur George Washington, l'un des Pères fondateurs des États-Unis par les Américains.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1437696",
+      "type": "movie",
+      "name": "Fatherland",
+      "poster": "https://image.tmdb.org/t/p/w500/z8qlHO94lYIsZ7EKS4FVe6TwsGo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+      "description": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines, coupée en deux par la guerre froide.",
       "releaseInfo": "2026"
     },
     {
@@ -148,7 +166,7 @@
       "type": "movie",
       "name": "Nuremberg",
       "poster": "https://image.tmdb.org/t/p/w500/6iYLH0TjqCyEkCYadpLUMHr9S8J.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mxKVTRDApGP2vtsruji4cNGXioD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bf5TG9RODkPXmtJSgf8Iymof1wl.jpg",
       "description": "Washington, 1945. Hitler s'est suicidé, l'Allemagne a capitulé et les Alliés détiennent 22 officiers nazis, dont Hermann Göring, plus haut gradé du Troisième Reich. Contrairement à ses collègues, qui préconisent leur exécution, Robert H. Jackson, juge à la Cour suprême des États-Unis, obtient que ceux-ci soient traduits devant une cour internationale. Un an avant l'ouverture du procès à Nuremberg, Jackson confie à un psychiatre de l'armée américaine, Douglas Kelley, le mandat d'évaluer les accusés. Secondé par son traducteur, Kelley se met à la tâche, en privilégiant le cas du Reichsmarschall Göring, un pervers narcissique, qui s'engage avec lui dans un jeu du chat et de la souris.",
       "releaseInfo": "2025"
     },
@@ -159,24 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/7MfS2Q7kHIdGeRe17Z26q5N9MPm.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xLcPsJ7lZ4pVHJiAgMvDwmm4v0r.jpg",
       "description": "Palestine, 1936. La grande révolte arabe, destinée à faire émerger un État indépendant, se prépare alors que le territoire est sous mandat britannique.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1287322",
-      "type": "movie",
-      "name": "Christy",
-      "poster": "https://image.tmdb.org/t/p/w500/e3x0tJ1EfSBsBFGEv2WCKfII4cv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lD8AzRc21Y19IstxSuNEpifoLKo.jpg",
-      "description": "Inspiré d'une histoire vraie, Christy retrace l'ascension tumultueuse de la boxeuse Christy Martin, qui est passée de l'anonymat à la célébrité. La légendaire ténacité de Christy sur le ring masque des combats plus intimes avec sa famille, son identité et une relation instable qui pourrait bien devenir une question de vie ou de mort.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1299655",
-      "type": "movie",
-      "name": "Blue Moon",
-      "poster": "https://image.tmdb.org/t/p/w500/a0Inm46kc3sMZBTCQgW1P7kjuk5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/28PLbMHktbX8TnuEWSiTrRbI4p8.jpg",
-      "description": "Lors de la soirée du 31 mars 1943, le célèbre parolier Lorenz Hart broie du noir au bar Sardi, pendant que son ex-collaborateur Richard Rodgers célèbre la première de sa comédie musicale à succès Oklahoma !",
       "releaseInfo": "2025"
     }
   ]

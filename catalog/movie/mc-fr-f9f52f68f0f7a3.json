@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tmdb:1584720",
+      "type": "movie",
+      "name": "Recep İvedik 8 - Bölüm 1: Veresiye",
+      "poster": "https://image.tmdb.org/t/p/w500/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1301248",
+      "type": "movie",
+      "name": "2 Aile Arasında",
+      "poster": "https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+      "description": "Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1561834",
       "type": "movie",
       "name": "Avec toi pour toujours",
@@ -156,23 +173,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/s2f1VLaVuWSq6nYELqQhnqiKHKh.jpg",
       "background": "https://image.tmdb.org/t/p/w780/j4oYX4LgNnoRYHnkafGYeyVLULi.jpg",
       "description": "Mümtaz, un homme solitaire dans la quarantaine, fait la rencontre de Derya juste avant qu'ils ne se fassent tous les deux percuter par un camion. Depuis cet accident, il se réveille chaque jour depuis trois ans dans le corps d'une personne différente, qui vit sa dernière journée. Un jour, lors d'une cérémonie de remise de prix, il retrouve Derya sans savoir qu’elle aussi subit ce même étrange phénomène, se réveillant chaque matin dans le corps d’une inconnue, et ce, depuis trois ans.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1422227",
-      "type": "movie",
-      "name": "Aşk Sadece Bir An",
-      "poster": "https://image.tmdb.org/t/p/w500/rwiMs8Lr6FAjvXEiQzTJyxLqZee.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oz4HTAYTtT0p8kdruZOAKV20nh9.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1392117",
-      "type": "movie",
-      "name": "Ébullition",
-      "poster": "https://image.tmdb.org/t/p/w500/zR15QwfJmC5nVczX95cXmnCl4x.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mnrqxJaBMLGmqJKlq2UfFZFDdSr.jpg",
-      "description": "Sina Bora, chef et propriétaire de l'un des restaurants les plus fréquentés d'Istanbul, vit une nuit pleine de défis personnels et professionnels. Avant l'ouverture, Sina apprend que son père doit être opéré d'urgence. Tiraillé entre sa famille et son restaurant en difficulté, Sina doit aussi gérer des problèmes d’approvisionnement, un personnel sous tension et une inspection inattendue. La situation empire avec l’offre de rachat de Renzo, son ancien mentor. Au fil de la nuit, Sina va devoir jongler entre sa famille et son travail, entre son côté humain et son rôle de chef. « Umami » est un film captivant qui plonge les spectateurs dans le dur univers de la cuisine, à travers les épreuves d’un chef talentueux poussé dans ses retranchements.",
       "releaseInfo": "2025"
     }
   ]

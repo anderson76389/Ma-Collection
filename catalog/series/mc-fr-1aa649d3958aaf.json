@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:343253",
+      "type": "series",
+      "name": "TIMBERLAKE",
+      "poster": "https://image.tmdb.org/t/p/w500/hJuKsrigX79HdvkCcRd0oUK0nqN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
+      "description": "Après 30 ans de succès inégalé et d’exposition médiatique incessante, Justin Timberlake fait le point sur sa vie actuelle, les scandales, les gros titres et les conséquences d’un rythme effréné.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:254630",
       "type": "series",
       "name": "12 12 12",
@@ -169,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/8502I2bOEMQpJGB0h489YButCYp.jpg",
       "background": "https://image.tmdb.org/t/p/w780/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
       "description": "Alors que le bonheur menace la Terre, tous les espoirs reposent sur le plus malheureux des humains.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:252000",
-      "type": "series",
-      "name": "Down Cemetery Road",
-      "poster": "https://image.tmdb.org/t/p/w500/uI1jhghuwrwBBxbOpzjZBiTr3Ke.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6ZrfmfAtOy19UzXorO0t7RdRSJw.jpg",
-      "description": "Lorsqu’une enfant disparaît après l’explosion d’une maison, une voisine inquiète et une détective privée font équipe pour la retrouver. À mesure que les masques tombent et qu’un complot militaire se dessine, c’est un véritable chaos qui s’abat sur la paisible banlieue d’Oxford.",
       "releaseInfo": "2025"
     }
   ]

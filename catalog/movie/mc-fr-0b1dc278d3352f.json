@@ -62,6 +62,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1857518",
+      "type": "movie",
+      "name": "The Cunning",
+      "poster": "https://image.tmdb.org/t/p/w500/oSbyPqla8cb8kXpR9WcY5L8rw9A.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ilgqQF9WNsbRqPsrl0r7xweRnV7.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1823608",
       "type": "movie",
       "name": "Stellar Web",
@@ -83,7 +91,7 @@
       "type": "movie",
       "name": "The Mongoose",
       "poster": "https://image.tmdb.org/t/p/w500/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uAe2LEuZ2xg312FY7D8Ei4bl0aG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bySCyjQXNPgsnLTlgJpSMnRazPD.jpg",
       "description": "Accusé d'un crime qu'il n'a pas commis et n'ayant plus rien à perdre, un héros de guerre aux prises avec un syndrome de stress post-traumatique entraîne les forces de l'ordre dans une course-poursuite effrénée à travers tout le pays, avec l'aide de ses frères d'armes, tandis qu'un public captivé encourage sa fuite.",
       "releaseInfo": "2026"
     },
@@ -106,12 +114,27 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1654581",
+      "type": "movie",
+      "name": "नय्यी नवेल्ली",
+      "poster": "https://image.tmdb.org/t/p/w500/aZEKuzGt7ObqoKjTM4kcMd0klYy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vodgHodsVp7tUeoyZMhanADnXUy.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1561726",
       "type": "movie",
       "name": "Masterplan",
       "poster": "https://image.tmdb.org/t/p/w500/a13BTR3jJWr2ARoLvTC3f5gQhfw.jpg",
       "background": "https://image.tmdb.org/t/p/w780/fAlQZsCOCvxOj0PmFmt4i8IWR2u.jpg",
       "description": "Quand un voleur légendaire jette son dévolu sur La Joconde, il recrute deux jeunes inconnus pour l'aider (Chiara, une experte italienne du cybercrime et Jay, un spécialiste français des explosifs) avant de leur révéler qu'il est leur père. Au milieu de retrouvailles chaotiques, cette nouvelle famille devra apprendre à collaborer et éviter de s'entretuer si elle veut réussir le casse du siècle.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1798565",
+      "type": "movie",
+      "name": "The Bible Camp Games",
+      "poster": "https://image.tmdb.org/t/p/w500/3MnwghmRCq9ZixX3Gq2Os5L7577.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -148,32 +171,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/mY3iQP4LH71TMmtXEg65nAxvYZI.jpg",
       "background": "https://image.tmdb.org/t/p/w780/eJ4vMJJlnxnKqdJCBDXvNmE0LVp.jpg",
       "description": "Kevin Hart collabore avec les créateurs de contenu numérique Kai Cenat et Druski pour une diffusion en direct historique dans sa maison « intelligente », mais les choses dégénèrent dans l'humour et un meurtre se produit devant les caméras, piégeant le trio et leurs invités célèbres dans une comédie d'horreur attirant des millions d'internautes.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1529372",
-      "type": "movie",
-      "name": "डोंट बी शाय!",
-      "poster": "https://image.tmdb.org/t/p/w500/lBeDq7KmZaQNnnIXgExCAmfLMqT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xnGBwwD9QjeQeRKzDEVp0cNAEFe.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1196456",
-      "type": "movie",
-      "name": "The Male Gaze : Des lendemains meilleurs",
-      "poster": "https://image.tmdb.org/t/p/w500/WPkcXbjN2zB37jqdyckEIlRoab.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1QbVmIceSMSgrUCZvW3gquojbL1.jpg",
-      "description": "Partez pour un voyage enrichissant depuis le Mexique jusqu'en Espagne, avec un détour par l'Autriche, puis par la Chine avec un dernier arrêt en Grèce, au travers de ces cinq courts métrages émouvants où des hommes homosexuels surmontent divers obstacles en acceptant qui ils sont et où ils vont - les choses ne peuvent que s'arranger.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1032863",
-      "type": "movie",
-      "name": "The Love Hypothesis",
-      "poster": "https://image.tmdb.org/t/p/w500/6hfjkMZIsAOVdNC4NAAmCYthC7r.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg",
-      "description": "Tiré du best-seller cité par le New York Times, The Love Hypothesis suit Olive (Lili Reinhart), une doctorante qui embrasse sur un coup de tête Adam Carlsen (Tom Bateman), le professeur le plus intimidant de son département à la fac. Leur besoin mutuel d'une fausse relation se transforme en une expérience de chimie capable, contre toute attente, de résoudre l'équation de l'amour.",
       "releaseInfo": "2026"
     }
   ]

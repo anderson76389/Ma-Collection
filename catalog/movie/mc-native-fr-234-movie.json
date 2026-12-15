@@ -52,15 +52,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1484148",
-      "type": "movie",
-      "name": "C'est vrai ce mensonge ?",
-      "poster": "https://image.tmdb.org/t/p/w500/pDGQkYQXDJlNup4FvnScZDNqS7y.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4MrM3SfbohbfmZu0APiyXPOI653.jpg",
-      "description": "Rescapé d’un accident de voiture, qui lui vaut une amnésie post-traumatique, Felix, un financier quinquagénaire, rentre chez lui après presque deux mois d’hôpital. Pour fêter son retour, sa femme, Anne, qui a fait redécorer leur luxueuse demeure en son absence, lui a réservé une surprise en invitant leurs amis proches. Soudain, Micha, une jeune femme, débarque de nulle part. Vivant dans un quartier déshérité, elle recherche sa fille Emily, une adolescente disparue depuis des semaines, sans que, selon elle, la police s’en soucie.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1692196",
       "type": "movie",
       "name": "Un été sur le bitume",
@@ -76,6 +67,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/4Iyg95kSzBZMfNA8brn7Ga6mFYS.jpg",
       "background": "https://image.tmdb.org/t/p/w780/bXrX36bWUnEtHUBIWOin8ouA31u.jpg",
       "description": "Gladys, la cinquantaine, vit à l’écart de la société, sans logement, sans carte Vitale, sans banque. Rien ne compte pour elle, même pas le sexe, l’alcool et la danse qu’elle pratique pourtant avec une frénésie joyeuse. Un matin, elle rencontre par hasard une amie de lycée, Eugénie, qui va tenter de l’aider contre sa volonté…",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1598323",
+      "type": "movie",
+      "name": "O Barqueiro",
+      "poster": "https://image.tmdb.org/t/p/w500/vtZrZE34dJKJy5GUqodU08mj7RB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/h4t8ODPoQKJRpLnBKQeZGnJ8zgb.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -98,7 +97,7 @@
       "id": "tmdb:1412182",
       "type": "movie",
       "name": "Impatience du coeur",
-      "poster": "https://image.tmdb.org/t/p/w500/eYSvP9FGoSb18pmdp9VVYkzCCuU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/q3RaqRDPzx8RwJwi9Xu90v5ftQl.jpg",
       "background": "https://image.tmdb.org/t/p/w780/cUnkCjnYzWKc3mK71hwa5t5ZLaS.jpg",
       "description": "Lors d'une soirée, Isaac, un jeune militaire, tombe sous le charme d'Ilona. Pour attirer son attention, il flirte avec sa sœur Edith, avant de découvrir que celle-ci est paraplégique. C'est le début d'une relation inattendue, faite de honte, d'amour et de faux espoirs... Une adaptation contemporaine du roman de Stefan Zweig La pitié dangereuse.",
       "releaseInfo": "2026"

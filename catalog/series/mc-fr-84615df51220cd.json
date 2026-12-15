@@ -9,6 +9,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:340978",
+      "type": "series",
+      "name": "그냥사람친구",
+      "poster": "https://image.tmdb.org/t/p/w500/m7tPU2jmjL58RTWeEIfl0TxNWtP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/t0mlVTdcexJcZkd2fh0zDQhp0j4.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:299764",
       "type": "series",
       "name": "뜨거운 안녕",
@@ -32,6 +40,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/ox52xrCfPq9iHWX1YX8DC03vBqz.jpg",
       "background": "https://image.tmdb.org/t/p/w780/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
       "description": "En quête de liberté, la meilleure pickpocket de Séoul infiltre le gouvernement colonial japonais pour lui dérober des secrets, mais tombe amoureuse du fils de sa cible.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:338236",
+      "type": "series",
+      "name": "100일의 거짓말: 비밀문서",
+      "poster": "https://image.tmdb.org/t/p/w500/cYgLHUdstqLuDL5hkDkmKKCYYz9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yTZCPjL82A5fU2kvfG1fWjRhBGb.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -150,23 +166,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/vPGOqul3AvA7J2tAL59blyprUkz.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xrzle63zw2MduVGmTFeKNXKqUla.jpg",
       "description": "Noh Ki-jun s'impose comme la figure de proue de l'équipe d'audit interne, notamment après avoir mis au jour une affaire de corruption au sein de la direction. Cependant, son ascension tant attendue se transforme en chute libre lorsque l'énigmatique et redoutable Joo In-ah, la nouvelle responsable des audits le rétrograde. Alors qu'il reçoit une information anonymes à propos d'une liaison de sa supérieure, il décide d'enquêter.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:328649",
-      "type": "series",
-      "name": "언니네 산지직송 in 칼라페",
-      "poster": "https://image.tmdb.org/t/p/w500/9gyAxwWjamPWmD3D1w2PfwMaHfT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gyjfYT3ckLoG2zZPKzKUlYRNhOs.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:281965",
-      "type": "series",
-      "name": "Mad Concrete Dreams",
-      "poster": "https://image.tmdb.org/t/p/w500/o3E92RqEkinlYlQffTxoe26fasQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uyXmG9UoUrCaDwAK3HtXtPSImeU.jpg",
-      "description": "Un propriétaire immobilier criblé de dettes accepte de mettre en scène un faux enlèvement pour sauver sa famille et ses biens, mais le plan dégénère en un véritable enlèvement et la situation s'envenime dangereusement.",
       "releaseInfo": "2026"
     }
   ]

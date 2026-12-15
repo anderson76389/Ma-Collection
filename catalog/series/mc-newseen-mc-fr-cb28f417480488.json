@@ -1,31 +1,31 @@
 {
   "metas": [
     {
-      "id": "tmdb:110948",
+      "id": "tmdb:112211",
       "type": "series",
-      "name": "Le Snoopy Show",
-      "poster": "https://image.tmdb.org/t/p/w500/4jlmgpiiNyyG8drumnuUwuyopqB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o04090TAInK18zXAkp71Duq8Qbx.jpg",
-      "description": "Le plus acrobate, le plus intelligent et le plus rêveur de tous les chiens est de retour pour de nouvelles aventures, entouré de son meilleur ami Woodstock et du reste de ses fidèles compagnons.",
+      "name": "Platonic",
+      "poster": "https://image.tmdb.org/t/p/w500/kdE8GU9Gc5CEcWn3zqzCFxmp0Kd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aZerXLRyZMuGjQXI61f2CmSig7o.jpg",
+      "description": "Deux anciens meilleurs amis se retrouvent après de nombreuses années. L'amitié dévorante des deux quadragénaires chamboule leurs vies de façon hilarante.",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:119181",
+      "type": "series",
+      "name": "Physical",
+      "poster": "https://image.tmdb.org/t/p/w500/qZNM9Xq32pv2CPstcABf18ru3lw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/g7dUj2TTXht4bQ4yxc9r5o0Yntq.jpg",
+      "description": "Femme au foyer dans la Californie des années 80, Sheila Rubin affronte à l’abri des regards de redoutables démons intérieurs. Mais sa vie bascule lorsqu’elle découvre l’aérobic, qui lui ouvre la voie du succès et de l’émancipation.",
       "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:245318",
+      "id": "tmdb:278624",
       "type": "series",
-      "name": "Margo a des problèmes d'argent",
-      "poster": "https://image.tmdb.org/t/p/w500/vnxkopX2BRNlUbE5xtb6S62eSN6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/r1lGjwTRF0RGYFHzvt3SupArmRy.jpg",
-      "description": "Fille d'une ancienne serveuse chez Hooters et d'un ex-catcheur pro, Margo, écrivaine en herbe, vient d'arrêter ses études. Face à l'arrivée d'un bébé et d'une pile de factures grandissante qu'elle ne peut payer, Margo doit trouver une solution pour s'en sortir.",
+      "name": "Lucky",
+      "poster": "https://image.tmdb.org/t/p/w500/mZD2tsOsW8FTqgS40hOqWic4KkU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mKrhRPB7rMvy0bIU1l1NYhgh1eI.jpg",
+      "description": "Quand un coup de plusieurs millions tourne mal, Lucky, escroc virtuose, prend la fuite pour échapper au FBI et à un trafiquant sans pitié. Elle doit lutter pour sa survie, et pour quitter le métier.",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:103913",
-      "type": "series",
-      "name": "Téhéran",
-      "poster": "https://image.tmdb.org/t/p/w500/lkOD0iXtwwUJSIT6UgVfpgRJOho.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2hpvEPS5ckA00g0H55gsxLWynNt.jpg",
-      "description": "Tamar, hackeuse du Mossad infiltrée à Téhéran sous une fausse identité, a pour mission de neutraliser un réacteur nucléaire. Mise en échec et bloquée en Iran, elle va monter une opération qui pourrait mettre ses proches en danger.",
-      "releaseInfo": "2020"
     }
   ]
 }

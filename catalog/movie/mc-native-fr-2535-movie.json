@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1859290",
+      "type": "movie",
+      "name": "Gospel pour 100 voix au Dôme de Paris",
+      "poster": "https://image.tmdb.org/t/p/w500/bqKm75eRDRp9nWeGdxGjN2GokFk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9qN6WLuKYp51xekjoLNyqsV89NG.jpg",
+      "description": "Après avoir largement conquis le public à travers toute l'Europe, la célèbre troupe musicale Gospel de 100 voix fait son grand retour sur scène pour une nouvelle série de concerts exceptionnels. Cette vaste tournée internationale passera par de nombreux pays, de la France au Royaume-Uni, en passant par la Suisse, la Belgique, l'Allemagne, l'Italie, les Pays-Bas, l'Autriche, la Tunisie, mais aussi, pour la toute première fois, par la Martinique. Cette étape inédite représente une date particulièrement symbolique, aux allures de véritable retour aux sources pour ces artistes originaires des Antilles et de La Réunion. Captation le 30 mai 2026 au Dôme de Paris du Palais des Sports à Paris 15ème.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1836737",
       "type": "movie",
       "name": "Arditi : le jeu de la vie",
@@ -16,15 +25,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/hV9dUVPGx1KLPOFPguCerV8gL4t.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xP4buNKjCSUKLGofGogLVsL0k5d.jpg",
       "description": "Imprévisible, parfois gênante, parfois hilarante, mais toujours révélatrice : l'impertinence surgit là où la télévision, par nature, cherche à tout maîtriser. Pourtant, la télévision n'est jamais aussi vivante que lorsqu'elle accepte d'être un peu bousculée. À travers des archives soigneusement choisies et des témoignages, ce documentaire retrace l'évolution de cette liberté d'expression qui traverse l'histoire du petit écran, et interroge les règles implicites du plateau. Entre liberté et contraintes, enjeux d'images et impératifs éditoriaux, la télévision entretient un rapport complexe avec cette insolence qu'elle redoute, mais qu'elle sait aussi utiliser pour créer des séquences cultes.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1828757",
-      "type": "movie",
-      "name": "Alain Souchon accompagné par Ours & Pierre Souchon",
-      "poster": "https://image.tmdb.org/t/p/w500/oFbu5YQNmKO10CyofoTmfduNBBf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uG1jGvBCHYNhfbIwnmQDQbnSH5L.jpg",
-      "description": "Il y a un peu plus de six ans, Alain Souchon publiait un nouvel album acclamé par la critique, \"Ame Fifties\". S'en est suivie une tournée triomphale de plus de 100 dates qui, bien que malmenée par les aléas de la crise sanitaire, a rassemblé un public toujours plus nombreux. En 2024, Alain Souchon repart pour une nouvelle tournée exceptionnelle accompagné de Ours et de Pierre Souchon. C'est tous les trois sur scène qu'ils revisitent le répertoire du chanteur, entre titres incontournables, perles rares et quelques surprises. Ils apporteront leur regard sur des chansons qu'ils ont vu naître et qui les ont accompagnés tout au long de leur carrière. Né de cette collaboration, l'album \"Studio Saint-Germain\" certifié album d'Or, véritable succès de l'année 2025. Captation entre les 13 juin et 15 juin 2025 au Dôme de Paris à Paris 15ème.",
       "releaseInfo": "2026"
     },
     {

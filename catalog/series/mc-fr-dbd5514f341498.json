@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:345210",
+      "type": "series",
+      "name": "Furie meurtrière Qu'est-il arrivé à Todd Stermer",
+      "poster": "https://image.tmdb.org/t/p/w500/zccrDxyGI2Jb2iVNXRk3wzXHdSm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/AgHgwB0Ma11LOaKuBRHXqKhOKax.jpg",
+      "description": "Une famille en plein tumulte. Des soupçons qui surgissent à chaque instant. Un foyer déchiré. Lorsqu’un mari adoré périt brûlé vif, son épouse soutient qu’il s’agit d’un accident ; la famille, quant à elle, se retrouve cruellement divisée quant à la responsabilité du drame.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:288120",
       "type": "series",
       "name": "Vienna Game",
@@ -50,7 +59,7 @@
       "type": "series",
       "name": "VisionQuest",
       "poster": "https://image.tmdb.org/t/p/w500/bWPktguPGslrdM79SNQt4OWYyJS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
       "description": "Une nouvelle version de Vision ayant échappé à ceux qui cherchaient à faire de lui une arme, vit dans la clandestinité. En quête d’un nouveau sens à sa vie, il consulte les IA intégrées à son programme, notamment Friday, Edith, Jarvis et le tristement célèbre Ultron. Son existence discrète prend fin lorsque sa tête est mise à prix, le contraignant à prendre la fuite avec Thomas Shepherd, un garçon mystérieux qui pourrait bien être la réincarnation du fils de Vision. Tout en échappant à ses poursuivants, Vision doit se confronter à sa propre nature, résister à l’influence d’Ultron et percer le mystère qui entoure son jeune compagnon s’il veut survivre.",
       "releaseInfo": "2026"
     },
@@ -169,14 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/wP0GdqwVu2g1y3q1KzBXuSrdTvX.jpg",
       "background": "https://image.tmdb.org/t/p/w780/AhzF2bkYYybcCT4PnqpoagRGBWJ.jpg",
       "description": "Dans le Los Angeles des années 80, un groupe de lycéens privilégiés d'un lycée huppé explore son identité, sa sexualité, la jalousie et l'obsession, et découvre les dangers qui se cachent sous la surface de l'adolescence américaine.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:330292",
-      "type": "series",
-      "name": "20/20 Britain's Most Notorious Crime Investigations",
-      "poster": "https://image.tmdb.org/t/p/w500/xvJXaJbpsLLe0fHSrRBwt81ZuH5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2eNy1hhGsIe7FnH6WsGNH3YaiW3.jpg",
       "releaseInfo": "2026"
     }
   ]

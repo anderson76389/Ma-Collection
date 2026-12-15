@@ -18,15 +18,6 @@
       "releaseInfo": "1983"
     },
     {
-      "id": "tmdb:14951",
-      "type": "series",
-      "name": "Nature",
-      "poster": "https://image.tmdb.org/t/p/w500/dmsnC5rDVGeBvjCUGPXhvoGw5Qx.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cg5mTWpFagPzHMG887GPKe1kskM.jpg",
-      "description": "Des documentaires époustouflants transportent les téléspectateurs vers des endroits éloignés allant des plaines africaines torrides aux splendeurs glaciales de l'Antarctique glacial. L'émission se concentre principalement sur les animaux et les écosystèmes du monde entier.",
-      "releaseInfo": "1982"
-    },
-    {
       "id": "tmdb:10478",
       "type": "series",
       "name": "Washington Week with The Atlantic",
@@ -35,20 +26,20 @@
       "releaseInfo": "1967"
     },
     {
+      "id": "tmdb:80715",
+      "type": "series",
+      "name": "Firing Line with Margaret Hoover",
+      "poster": "https://image.tmdb.org/t/p/w500/mlQw5tYmmwJlKWbcrp6En5FKCKp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qtrGIULBsMXXtXP8pyDIKAgIfIh.jpg",
+      "releaseInfo": "2018"
+    },
+    {
       "id": "tmdb:93645",
       "type": "series",
       "name": "Christopher Kimball's Milk Street Television",
       "poster": "https://image.tmdb.org/t/p/w500/qfMSLBEk1YGWXLbI3kky8DoJCLB.jpg",
       "background": "https://image.tmdb.org/t/p/w780/um9TdBKpzZ2Ficcev22ZUuRKfrq.jpg",
       "releaseInfo": "2017"
-    },
-    {
-      "id": "tmdb:18940",
-      "type": "series",
-      "name": "Cook's Country",
-      "poster": "https://image.tmdb.org/t/p/w500/vSe1ojqtDBiEvnUiU1c5GFxVuia.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mBV27trF7gkA9RBFwVwnFAepCN6.jpg",
-      "releaseInfo": "2008"
     },
     {
       "id": "tmdb:5467",

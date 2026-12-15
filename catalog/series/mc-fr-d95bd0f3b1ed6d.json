@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:270596",
+      "type": "series",
+      "name": "Le Meurtre de JonBenét Ramsey",
+      "poster": "https://image.tmdb.org/t/p/w500/6Vq0ZFj9lOE8EbUGbhgpTDgKwQI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+      "description": "Après le meurtre de leur fille, Patsy et John Ramsey affrontent le deuil et l'opinion publique, tandis qu'une enquête mal menée s'enlise entre tensions et frénésie médiatique.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:288672",
       "type": "series",
       "name": "Orgueil et Préjugés",
@@ -64,6 +73,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:287296",
+      "type": "series",
+      "name": "Honey",
+      "poster": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
+      "description": "En 1982, Marta, agent secret du MI6, doit échapper à la détection de Friedrich Bauman, le nouveau chef du contre-espionnage de la Stasi, alors qu'elle opérait en territoire hostile pendant la guerre froide.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:335981",
       "type": "series",
       "name": "Le Cinéma selon Cunk",
@@ -95,7 +113,7 @@
       "type": "series",
       "name": "The Body",
       "poster": "https://image.tmdb.org/t/p/w500/pi1hkk70TvHSSSenNFkryRPb0nG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
       "description": "Le soir d'Halloween, un rite d'initiation vire au cauchemar, faisant basculer une troupe de danseuses dans la culpabilité catholique, les désirs impies et les visions étranges.",
       "releaseInfo": "2026"
     },
@@ -160,24 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/iTVhDUbzUFUJ18jrcYM4rw7qGk.jpg",
       "background": "https://image.tmdb.org/t/p/w780/tJSM9kwCWHXgoYbrfmJ2vwiizWq.jpg",
       "description": "Des ados tentent de gérer une petite pizzeria en jonglant entre le lycée, une boss survoltée et un salaire minimum. Une série inspirée de vidéos populaires sur les réseaux sociaux.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:314360",
-      "type": "series",
-      "name": "YAGA",
-      "poster": "https://image.tmdb.org/t/p/w500/wSbmXrDTm7g3USFAT6oKL8MGDfJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg",
-      "description": "Alors qu’un détective privé enquête sur la disparition du jeune héritier d’une puissante entreprise de pêche, il se retrouve en désaccord avec un détective local méfiant, un charismatique professeur d’université qui aime les hommes plus jeunes, et un labyrinthe de suspects énigmatiques, de vies secrètes et de magie ancienne.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:275139",
-      "type": "series",
-      "name": "Phony",
-      "poster": "https://image.tmdb.org/t/p/w500/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/roUD5m2nj6k88azMFsiqBae29cr.jpg",
-      "description": "À son réveil après un accident de voiture, le lycéen Sonny Cooke trouve sa mère, Ellen, légèrement changée. Le problème, c'est qu'il est le seul à le remarquer et que personne ne le croit. Coincé avec cette femme qu'il soupçonne d'être un dangereux imposteur, Sonny tente de prouver qu'il n'est pas fou.",
       "releaseInfo": "2026"
     }
   ]

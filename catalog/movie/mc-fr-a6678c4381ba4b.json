@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1732479",
+      "type": "movie",
+      "name": "Le 14e",
+      "poster": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg",
+      "description": "Ce documentaire d'Ava DuVernay, nommée aux Oscars, retrace la bataille autour du 14e amendement de la Constitution américaine et s'interroge sur l'appartenance et la citoyenneté.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1802703",
       "type": "movie",
       "name": "Rob Lowe: The Outsider",
@@ -138,8 +147,8 @@
       "id": "tmdb:1755291",
       "type": "movie",
       "name": "NAZA",
-      "poster": "https://image.tmdb.org/t/p/w500/yJ0FMDiMfdVHWCRqxt9WzAJ0C5S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/b4Gyj8VRoJAeU13jfKPuOTMr5GL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
       "description": "Filmé la nuit depuis les toits de Tel Aviv, ce documentaire se centre sur les victimes civiles des opérations militaires israéliennes à Gaza.",
       "releaseInfo": "2026"
     },
@@ -168,15 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7Ud7QIJo21odjCaev6V4md9sK16.jpg",
       "description": "DON’T LOOK BACK IN ANGER retrace les retrouvailles des frères Liam et Noel Gallagher et la tournée triomphale à guichets fermés qui s’en est suivie. Oasis Live '25 a marqué l'un des retours rock les plus attendus de notre époque. Le film documentaire offre un regard intimiste sur le plus grand événement musical de 2025, capturant tout autant l'expérience et les émotions du groupe que celles de ses fans partout à travers le monde.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1739206",
-      "type": "movie",
-      "name": "L'Envers du sport : Mister T, l'icône tous risques",
-      "poster": "https://image.tmdb.org/t/p/w500/xHLK9OqYHkVyvLqsz6HsKKEnoZU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/laiVx3X4J7GNUyWWNvwGpSgT7MX.jpg",
-      "description": "Icône des années 80, Mr. T a marqué toute une époque. Dans ce documentaire, il révèle lui-même l'histoire derrière la crête, les chaînes et sa réplique culte.",
       "releaseInfo": "2026"
     }
   ]

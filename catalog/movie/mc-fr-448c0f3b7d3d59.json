@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1625106",
+      "type": "movie",
+      "name": "Permafrost",
+      "poster": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "description": "L'histoire suit Marcus Tell et Ann Wilding, le duo le plus improbable de la police suédoise, contraints de s'unir lorsque leurs enquêtes, apparemment très différentes, aboutissent à la même conclusion dramatique : une attaque pendant la semaine des prix Nobel à Stockholm.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1757174",
       "type": "movie",
       "name": "Noël dans ta peau",
@@ -44,6 +53,23 @@
       "background": "https://image.tmdb.org/t/p/w780/56VfTGANetZ5IIYQsXuciNePM28.jpg",
       "description": "Dans cette histoire vraie méconnue, un bureaucrate suédois se transforme en héros de guerre inattendu lorsqu'il tente de sauver des Juifs pendant la Seconde Guerre mondiale.",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1275785",
+      "type": "movie",
+      "name": "Bamse och havets hemlighet",
+      "poster": "https://image.tmdb.org/t/p/w500/kPPdjitatE1HKQHWO8XhKA64FjG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uMCUAQQ9QLVrEqFMrMIf4XAgA8K.jpg",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1569364",
+      "type": "movie",
+      "name": "Zara Larsson - Up Close",
+      "poster": "https://image.tmdb.org/t/p/w500/1QwSiYgH31nR1NWaWoWYGWFyhxh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a2h3vug6Ui4BcdufdnfOgvZHBXu.jpg",
+      "description": "Ce documentaire nous plonge au cœur du quotidien de la pop star suédoise Zara Larsson, dont la carrière a démarré à l'âge de dix ans. En la suivant aux quatre coins du monde lors d'une année charnière marquée par la finalisation d'un nouvel album, le film dévoile une facette intime et sans filtre de l'artiste, sur scène comme en coulisses. C'est le portrait d'une chanteuse ambitieuse qui cherche à atteindre les sommets de l'industrie musicale, partagée entre ses réussites, le poids de la célébrité et le sentiment que rien de ce qu'elle accomplira ne suffira jamais à la satisfaire.",
+      "releaseInfo": "2025"
     },
     {
       "id": "tmdb:1275788",
@@ -149,32 +175,6 @@
       "name": "Äkta skräck",
       "poster": "https://image.tmdb.org/t/p/w500/jCycQOTqW4yJEhwfy9k8D7404cq.jpg",
       "background": "https://image.tmdb.org/t/p/w780/bx32cywdTdEm62CYGRnLXAGeEcn.jpg",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:1149153",
-      "type": "movie",
-      "name": "Sommartider",
-      "poster": "https://image.tmdb.org/t/p/w500/lsphf6qh1ostVE3al31GK1t417V.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/75rYNLpOhqAolN6GIc37N1gwmXF.jpg",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:1275945",
-      "type": "movie",
-      "name": "Avicii: I'm Tim",
-      "poster": "https://image.tmdb.org/t/p/w500/yhWAzYX8zwBRcWsFH70t8yDSkoa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xmPdcsxOXukLUcF7dJd2z2rmUpV.jpg",
-      "description": "Avant Avicii, il y avait Tim. Découvrez, de sa propre bouche, comment un talent musical prodigieux est devenu l'un des artistes ayant le plus influencé sa génération.",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:1127108",
-      "type": "movie",
-      "name": "Une partie de toi",
-      "poster": "https://image.tmdb.org/t/p/w500/elZEpTbXxt3T7rw2RhdDPlyUgwI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gGW1Je4CaAc1m5QEre6WjA97VKP.jpg",
-      "description": "Une adolescente essaie de remonter la pente dans ce drame d'apprentissage émouvant mêlant douceur et amertume, qui s'intéresse à la vie des proches après une tragédie.",
       "releaseInfo": "2024"
     }
   ]

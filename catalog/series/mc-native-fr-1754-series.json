@@ -7,6 +7,15 @@
       "releaseInfo": "2027"
     },
     {
+      "id": "tmdb:283437",
+      "type": "series",
+      "name": "Westend Girl",
+      "poster": "https://image.tmdb.org/t/p/w500/hIcXmSejGRDJa4542kVSi0YWXOX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/Ah25xbaLLM1AFXBRpLB3cpn1od4.jpg",
+      "description": "Le monde de Ronja s’effondre lorsque ses parents sont arrêtés pour trafic de drogue. Jusqu’où ira-t-elle pour les faire libérer ? Inspirée d’une histoire vraie, la série “Westend Girl”  est un mélange décoiffant de thriller et de récit d’apprentissage.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:279382",
       "type": "series",
       "name": "Eldorado",
@@ -166,15 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/bLtKSYKlqbFXv57JgFwtZOX40ze.jpg",
       "background": "https://image.tmdb.org/t/p/w780/rLUPHO2h3zXmuEVD1JSEAgEwj83.jpg",
       "description": "Une vieille console de jeux, un vélo retrouvé au fond d’un garage, un meuble d’époque… autant d’objets du quotidien, chargés d’histoire, qui peuvent retrouver une seconde vie… et même générer un beau bénéfice ! Aux quatre coins de la France, Adeline Toniutti part chez les Français, à la découverte de trésors inattendus. Qu’ils proviennent d’un héritage familial ou d’un carton oublié au grenier, chaque objet peut se révéler être une véritable pépite ! Accompagnée d’un commissaire‑priseur de la région, Adeline passe au crible chaque pièce de la maison. Les objets sont expertisés et estimés avant de révéler tout leur potentiel lors d’une vente aux enchères riche en surprises. À la clé, une belle plus‑value qui permettra aux familles de réaliser leurs rêves : un voyage, un mariage, des travaux ou un déménagement. Derrière chaque objet se cache une opportunité qui peut changer une vie !",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:324465",
-      "type": "series",
-      "name": "Cannorama",
-      "poster": "https://image.tmdb.org/t/p/w500/zUVMFxYzoenjKcIlWcDN7zMJaO0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ak4Qqv1QvrAVej5OOL27dpe1N8L.jpg",
-      "description": "Michel Denisot recevra chaque jour une personnalité au cœur de l’actualité cannoise pour un entretien privilégié, intime et incarné.",
       "releaseInfo": "2026"
     }
   ]

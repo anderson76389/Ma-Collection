@@ -1,10 +1,18 @@
 {
   "metas": [
     {
+      "id": "tmdb:285919",
+      "type": "series",
+      "name": "Accidental Tourist",
+      "poster": "https://image.tmdb.org/t/p/w500/rqB9W1D9djdKG5vs8TwE5zbfOna.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mlbdvFoXsRmoDvKGLbJG6XwxT5h.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:334629",
       "type": "series",
       "name": "Love Is Blind: South Africa",
-      "poster": "https://image.tmdb.org/t/p/w500/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5vxweLB8xLb6QaQ2IUgH48gXOD4.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg",
       "releaseInfo": "2026"
     },
@@ -22,6 +30,14 @@
       "name": "Alan Carr's Great Big Bucket List",
       "poster": "https://image.tmdb.org/t/p/w500/nb2igvS4qWtWHqsiJeEBeHizIfc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/9GxDqW5YV23UnUeB9MYz3rueVW.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:343872",
+      "type": "series",
+      "name": "PBB Extra",
+      "poster": "https://image.tmdb.org/t/p/w500/bd3yOyiJw75NauTWLXJywz7KI5N.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xmV0hHo09WDZFFM7SAzNzMDXU4t.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -58,11 +74,19 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:345528",
+      "type": "series",
+      "name": "Nayi Manzil",
+      "poster": "https://image.tmdb.org/t/p/w500/zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bB0xCQpxvUyxwCkdtVTrjonmf2x.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:320507",
       "type": "series",
       "name": "The Secret Lives of Mormon Wives: Orange County",
       "poster": "https://image.tmdb.org/t/p/w500/rEcJkRhfs663zsjWCJhtsbRWv7g.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ztlemjhfgbj6wtYosghkUjBOj8o.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5EHptJkOkxSUu03F9bqMUXMI4Co.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -115,6 +139,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:334759",
+      "type": "series",
+      "name": "Sweet Deceit",
+      "poster": "https://image.tmdb.org/t/p/w500/vMiMuswOQS3ufdzfjKH8Df7tvc8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/160WLvcboP94lwnnOd2fN5T9Nrq.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:330430",
       "type": "series",
       "name": "Love After Lockup: Relationship Rehab",
@@ -128,40 +160,6 @@
       "name": "Sam and Colby: Paranormal Investigators",
       "poster": "https://image.tmdb.org/t/p/w500/htpwxP4F3Zi3eHRHugWCz1KkKIO.jpg",
       "background": "https://image.tmdb.org/t/p/w780/bp2ILAUzQGkrOJ63jZ5GTCJhtdh.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:336872",
-      "type": "series",
-      "name": "Class Clowns",
-      "poster": "https://image.tmdb.org/t/p/w500/1k2jTpI7SdlrGuP4Mb3q07WBxoL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kKX4dCJ4pCcodHHd9o805QTa3lv.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:335032",
-      "type": "series",
-      "name": "Secret Life of a Vegas Casino",
-      "poster": "https://image.tmdb.org/t/p/w500/iv16FHCH9CdodgsRMeajUgXBeB8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/h6g4QtrLIh7EcPdFObAdvYIYL3C.jpg",
-      "description": "Des moments tirés de la vie réelle, souvent choquants, qui se succèdent 24 heures sur 24 : des clients indisciplinés, des événements exceptionnels source de forte pression et les efforts incessants nécessaires pour assurer chaque jour la sécurité et le divertissement de milliers de personnes.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:333016",
-      "type": "series",
-      "name": "Outside",
-      "poster": "https://image.tmdb.org/t/p/w500/rO739swp9hyYmtouNi9kNGhWtiu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jO7ytK2xq1witeQ5DgU1p7fy0Q0.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:335571",
-      "type": "series",
-      "name": "Les vrais Rooney",
-      "poster": "https://image.tmdb.org/t/p/w500/yIu8AuGmtUKQRdKGGCq6SgLYvl2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uUMK43Cj0ZvwwD67TiIn8JIiBmp.jpg",
-      "description": "Un aperçu du monde des Rooney alors que la légende du football Wayne jongle entre ses devoirs de père et Coleen, l'épouse de l'ancien capitaine de l'Angleterre, équilibre sa maternité avec ses ambitions commerciales.",
       "releaseInfo": "2026"
     }
   ]

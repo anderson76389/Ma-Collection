@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1623160",
+      "type": "movie",
+      "name": "Au nom d'un autre",
+      "poster": "https://image.tmdb.org/t/p/w500/25KobNlL95tUdQNxGSsKNybREYA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "description": "Le 24 décembre au matin, un homme entre dans un commissariat et avoue avoir tué deux ou trois personnes. Mais derrière ses aveux se cache une question à laquelle il est plus difficile de répondre : pourquoi a-t-il décidé de se rendre à ce moment-là et qu'espère-t-il obtenir ? Très vite, son histoire se retrouve liée à une affaire classée qui défie toute logique.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1568060",
       "type": "movie",
       "name": "Menteurs Parfaits",
@@ -34,6 +43,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/uvwAKeTTf9s0k69xelRXQbs6Hb7.jpg",
       "background": "https://image.tmdb.org/t/p/w780/5DEE6tP6FOkgfjvoQYvjNjvt3cn.jpg",
       "description": "Film documentaire qui retrace l’histoire d’Isabel Fuentes. En avril 2015, des individus — soupçonnés d’être des cambrioleurs — l’ont laissée entre la vie et la mort à son domicile, dans le village de Pazos, à Verín. Dès le début, le sergent de la Guardia Civil chargé de l’enquête a soupçonné que le récit des événements ne tenait pas debout et a cherché à protéger Isabel contre toute nouvelle agression.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1522071",
+      "type": "movie",
+      "name": "Ruega por nosotras",
+      "poster": "https://image.tmdb.org/t/p/w500/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
+      "description": "1974. Ana a 19 ans, vit à Barcelone et est considérée par sa famille aisée comme une jeune fille rebelle. Après avoir fugué une nuit, son père décide de la confier à la Junte de protection des femmes, une institution créée sous la dictature de Franco, spécialisée dans les « femmes déchues » ou « à risque de déchéance », dans le but de « réhabiliter les femmes immorales ». Ana est transférée à Madrid, où elle est admise dans un centre de rééducation dirigé par des religieuses et soumise à un régime disciplinaire brutal. Elle se lie d'amitié avec Sole, une fille de la campagne.",
       "releaseInfo": "2026"
     },
     {
@@ -72,6 +90,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1792069",
+      "type": "movie",
+      "name": "La última semana de Jesús",
+      "poster": "https://image.tmdb.org/t/p/w500/vyydLcjP4KJqeQENYmcajZ2bfIN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/r7ORSooNJYsL4sfNKkAbtMDuLMm.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1791526",
       "type": "movie",
       "name": "Pacifico",
@@ -93,7 +119,7 @@
       "type": "movie",
       "name": "La bola negra",
       "poster": "https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
       "description": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
       "releaseInfo": "2026"
     },
@@ -104,6 +130,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/xA2MZbFzIf0AvEXKml2FwiRkgtu.jpg",
       "background": "https://image.tmdb.org/t/p/w780/24JmHBUaZVmZRoEMjzejLL3sJc5.jpg",
       "description": "L'Esprit d'équipe relate l'histoire de Tío Mochales, une entreprise qui, il y a quelques années, régnait en souveraine incontestée du fromage espagnol. Aujourd'hui, ce n'est plus qu'une société un peu poussiéreuse qui tente de sauver les apparences. La dernière grande idée des dirigeants ? L'organisation d'une retraite rurale dans le village qui a vu naître la marque, afin de stimuler l'esprit d'équipe. Mais ce qui devait être une escapade pour renouer avec les \"valeurs traditionnelles\" devient un piège lorsque les participants découvrent que des licenciements sont à venir – et en grand nombre. Cette soi-disant parenthèse motivante se transforme alors rapidement en un vaste champ de bataille sur fond de flatteries, de trahisons et de fuites. Une comédie noire sur des bureaux délabrés, des cadres sans scrupules et des employés qui n'ont plus la patience nécessaire pour l'absurdité moderne des séminaires de team building.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1743695",
+      "type": "movie",
+      "name": "El Club del Pie Izquierdo",
+      "poster": "https://image.tmdb.org/t/p/w500/dcUSa8KQJvLjpdncudIIvmy6Sx8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6dDCdPSp7ULB1zYimKDE9D48795.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -138,40 +172,6 @@
       "name": "Barreda",
       "poster": "https://image.tmdb.org/t/p/w500/a25CyXmPJx6SrVFA9yirJTL9iAH.jpg",
       "background": "https://image.tmdb.org/t/p/w780/4pXBWLKMew7Xmtq3OgMQxTHp060.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1752312",
-      "type": "movie",
-      "name": "Papi Ricky: La Película",
-      "poster": "https://image.tmdb.org/t/p/w500/y0EhzwaNnpMezpIDNoBcRCoAhMN.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1210268",
-      "type": "movie",
-      "name": "Dégel",
-      "poster": "https://image.tmdb.org/t/p/w500/agaPM6fOIwG1kmBXAprimPxT4mQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9OGwh7Q3YaggcmJqUSSu6JXhswC.jpg",
-      "description": "Chili, 1992. Le pays reste marqué par des années de dictature. Alors qu’elle est gardée par ses grands-parents dans leur hôtel en station de ski, Inès, 9 ans, se lie d’amitié avec Hanna, une jeune sportive venue d’Allemagne. Lorsque celle-ci disparaît sans laisser de trace, l’enfant cherche à comprendre…",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1187326",
-      "type": "movie",
-      "name": "‎Tad l'explorateur et la Lampe magique",
-      "poster": "https://image.tmdb.org/t/p/w500/qCfO9njHx6TFOGXb4PdvLxRttLM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zbpimMxf6Ms96v3Zypuv8WltMSO.jpg",
-      "description": "Tad et Sara sont désormais les heureux parents d'Oli, une adorable et intrépide petite fille de deux ans. Le bonheur de la petite famille fait un peu de l'ombre à Momie, qui a l'impression de passer au second plan. Alors qu'en vacances à Londres, la bande met la main sur la lampe merveilleuse des Mille et Une Nuits, Momie formule un vœu inattendu : voyager dans le temps pour retourner à l'époque de sa jeunesse où tout le monde l'adorait.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1621552",
-      "type": "movie",
-      "name": "La captura",
-      "poster": "https://image.tmdb.org/t/p/w500/jCZFj8b6y8QoeWzAsRVE4ldEiNn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
-      "description": "Deux agents mexicains doivent survivre aux dernières heures de leur service après avoir froissé un chef de cartel dans ce drame policier inspiré de faits réels.",
       "releaseInfo": "2026"
     }
   ]

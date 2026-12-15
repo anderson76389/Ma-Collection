@@ -1,11 +1,20 @@
 {
   "metas": [
     {
+      "id": "tmdb:1391239",
+      "type": "movie",
+      "name": "Mona",
+      "poster": "https://image.tmdb.org/t/p/w500/6igPcpRqTffhFPodhJbWWWYRFP5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+      "description": "Lorsque Mona Friedman décroche un petit rôle dans un théâtre de quartier, cette femme au foyer discrète et effacée découvre un espace où, pour la première fois, elle peut exister pleinement. Elle se prend au jeu avec une intensité inattendue, jusqu’à transformer ce petit rôle en véritable combat personnel. Prête à tout pour lui donner du sens et en préserver l’intégrité artistique, elle n’hésite pas à tenir tête à un metteur en scène autoritaire. À mesure qu’elle s’affirme, elle trouve peu à peu sa place dans le monde - et se révèle à elle-même.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1452168",
       "type": "movie",
       "name": "Behemoth!",
       "poster": "https://image.tmdb.org/t/p/w500/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1ZEuaTo0pwpg3Gnzs52vwq3CeSX.jpg",
       "description": "Violoncelliste de talent, Alex Serian rentre chez lui à Los Angeles après vingt ans de tournée. La musique, fil conducteur et passion dévorante de son existence, entraîne alors Alex dans une aventure qui le transformera à jamais.",
       "releaseInfo": "2026"
     },
@@ -24,6 +33,7 @@
       "name": "Drummer Boy",
       "poster": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
       "background": "https://image.tmdb.org/t/p/w780/5KF459N6jOfRV7kV9XV7ZQdCLKK.jpg",
+      "description": "Deux frères ils se retrouvent de part et d'autre de la guerre d'Indépendance américaine.",
       "releaseInfo": "2026"
     },
     {
@@ -84,7 +94,7 @@
       "type": "movie",
       "name": "Apple Music Live : Lady Gaga MAYHEM Requiem",
       "poster": "https://image.tmdb.org/t/p/w500/5qJgfeZRcz6EOi6zUb9tpSlmDni.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yYXGiAPB2eh6bpyGRPZAPq0mPK5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wqTE2VsJSTJ2HSKURyCICrs484f.jpg",
       "description": "L’opéra du MAYHEM Ball de Lady Gaga a été détruit, place au MAYHEM Requiem, une célébration et une réinvention de son sixième album.",
       "releaseInfo": "2026"
     },
@@ -165,15 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/h8SxbXRZPukAcwASmHOl5CFUslA.jpg",
       "background": "https://image.tmdb.org/t/p/w780/qz7B5uDspnkoz068wLbLnleotwV.jpg",
       "description": "C'est le Muppet Show ! Kermit, Miss Piggy et la troupe adorée des Muppets sont de retour pour un événement spécial inédit. Musique, comédie et une bonne dose de chaos sont au rendez-vous quand ils remontent sur la scène du théâtre original des Muppets avec leur invitée très spéciale, Sabrina Carpenter",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1422562",
-      "type": "movie",
-      "name": "The Moment",
-      "poster": "https://image.tmdb.org/t/p/w500/A0yuyel8MvAxnxtfVOtdSuuMOA5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lQUsfSUcai6ZOHQHgobSlF0IDUV.jpg",
-      "description": "Une vedette montante de la pop affronte les complexités de la célébrité et la pression de l'industrie alors qu'elle se prépare pour sa première grande tournée.",
       "releaseInfo": "2026"
     }
   ]

@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1625106",
+      "type": "movie",
+      "name": "Permafrost",
+      "poster": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "description": "L'histoire suit Marcus Tell et Ann Wilding, le duo le plus improbable de la police suédoise, contraints de s'unir lorsque leurs enquêtes, apparemment très différentes, aboutissent à la même conclusion dramatique : une attaque pendant la semaine des prix Nobel à Stockholm.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1757174",
       "type": "movie",
       "name": "Noël dans ta peau",
@@ -68,7 +77,7 @@
       "type": "movie",
       "name": "Kraken",
       "poster": "https://image.tmdb.org/t/p/w500/uUCVGVWnBgIf6NV3AqHpJcCBC8T.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oV472EbPedkc5QzqolGc7sCgCnn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sN3DRrHA6ieb982e4lXuqCYtYfZ.jpg",
       "description": "Johanne, biologiste marine, mène des recherches dans une ferme piscicole à Vangsnes, un petit village situé au bord de l'un des fjords les plus profonds de Norvège, suite à une série de morts mystérieuses.",
       "releaseInfo": "2026"
     },
@@ -90,6 +99,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1275785",
+      "type": "movie",
+      "name": "Bamse och havets hemlighet",
+      "poster": "https://image.tmdb.org/t/p/w500/kPPdjitatE1HKQHWO8XhKA64FjG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uMCUAQQ9QLVrEqFMrMIf4XAgA8K.jpg",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:798580",
       "type": "movie",
       "name": "The Creeps : L’attaque des bonshommes de neige tueurs",
@@ -105,6 +122,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/5s33v65FEzVtt9X6G5EuHP9dbwx.jpg",
       "background": "https://image.tmdb.org/t/p/w780/lZYMXx74pWmbj5Q5jp1QaMvmuuR.jpg",
       "description": "Lorsqu'un nouveau troll sème la dévastation dans le pays, Nora, Andreas et le major Kris se lancent dans la plus périlleuse des missions.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1569364",
+      "type": "movie",
+      "name": "Zara Larsson - Up Close",
+      "poster": "https://image.tmdb.org/t/p/w500/1QwSiYgH31nR1NWaWoWYGWFyhxh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a2h3vug6Ui4BcdufdnfOgvZHBXu.jpg",
+      "description": "Ce documentaire nous plonge au cœur du quotidien de la pop star suédoise Zara Larsson, dont la carrière a démarré à l'âge de dix ans. En la suivant aux quatre coins du monde lors d'une année charnière marquée par la finalisation d'un nouvel album, le film dévoile une facette intime et sans filtre de l'artiste, sur scène comme en coulisses. C'est le portrait d'une chanteuse ambitieuse qui cherche à atteindre les sommets de l'industrie musicale, partagée entre ses réussites, le poids de la célébrité et le sentiment que rien de ce qu'elle accomplira ne suffira jamais à la satisfaire.",
       "releaseInfo": "2025"
     },
     {
@@ -149,32 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/8an9l8gq9TyCH4QOcC3LR8bBPE7.jpg",
       "background": "https://image.tmdb.org/t/p/w780/yoVgoGIPIC5n3TeUV18eBYCS3WS.jpg",
       "description": "Trentenaire, Joël doit retourner dans sa ville natale pour aider sa mère, Monika. Après avoir subi une crise cardiaque, durant laquelle elle a été cliniquement morte pendant plusieurs minutes, elle doit désormais intégrer une maison de retraite pour recevoir les soins nécessaires. Mais le soulagement de Joël est de courte durée. Peu après son arrivée, Monika commence à se comporter étrangement...",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1386343",
-      "type": "movie",
-      "name": "Nuit sans retour",
-      "poster": "https://image.tmdb.org/t/p/w500/mXn1fKSYaoETb2tpqzP4IwHKx1c.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/96Rm0V7cUN17or00cuSbyZkyzx7.jpg",
-      "description": "Lorsque deux individus poignardés déclenchent une guerre des gangs dans un magasin de campagne, les employés se retrouvent pris au piège et confrontés à un choix brutal : sacrifier ces deux personnes ou se battre. Pour survivre à cette nuit, les assiégés devront lutter avec une violence impitoyable.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1223601",
-      "type": "movie",
-      "name": "Sisu : Le Chemin de la vengeance",
-      "poster": "https://image.tmdb.org/t/p/w500/5zShXWMi5f4Cb883DnQbrpPZYIN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dblYnDLvHAjTcjpYgWUEZyNYbqP.jpg",
-      "description": "1946. Aatami Korpi retourne là où sa famille a été massacrée pendant la guerre. Il y démonte la maison familiale et la charge sur un camion, déterminé à la reconstruire en lieu sûr. Lorsque les Soviétiques apprennent son retour, l'assassin de sa famille met tout en œuvre pour en finir et tuer l'ancien soldat légendaire. Mais Aatami n’est pas surnommé « l'homme qui refuse de mourir » pour rien…",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1479178",
-      "type": "movie",
-      "name": "Se meg",
-      "poster": "https://image.tmdb.org/t/p/w500/rqrFGkSOEdKrwYn9u18CajycBfs.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fFpAo8tI342rG9rrp8btT2X03aW.jpg",
       "releaseInfo": "2025"
     }
   ]

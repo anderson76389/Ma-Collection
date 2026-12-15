@@ -19,15 +19,6 @@
       "releaseInfo": "2000"
     },
     {
-      "id": "tmdb:80748",
-      "type": "series",
-      "name": "FBI",
-      "poster": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
-      "description": "Les agents spéciaux de la branche new-yorkaise du FBI usent de tous leurs talents et leur expertise pour assurer la protection de la ville et du pays. Les membres de cette unité d'élite combattent aussi bien le terrorisme, le crime organisé que le contre-espionnage.",
-      "releaseInfo": "2018"
-    },
-    {
       "id": "tmdb:4026",
       "type": "series",
       "name": "CBS News Sunday Morning",
@@ -36,13 +27,13 @@
       "releaseInfo": "1979"
     },
     {
-      "id": "tmdb:6647",
+      "id": "tmdb:80748",
       "type": "series",
-      "name": "Amour, gloire et beauté",
-      "poster": "https://image.tmdb.org/t/p/w500/9UH96j82enxsocdTZ79e8P9MeOi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/slVKYnKNyfcPv35AG3MXlAq9IqV.jpg",
-      "description": "Les tribulations de la famille Forrester, un grand nom de la mode à Los Angeles.",
-      "releaseInfo": "1987"
+      "name": "FBI",
+      "poster": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
+      "description": "Les agents spéciaux de la branche new-yorkaise du FBI usent de tous leurs talents et leur expertise pour assurer la protection de la ville et du pays. Les membres de cette unité d'élite combattent aussi bien le terrorisme, le crime organisé que le contre-espionnage.",
+      "releaseInfo": "2018"
     },
     {
       "id": "tmdb:651",
@@ -53,13 +44,21 @@
       "releaseInfo": "1968"
     },
     {
-      "id": "tmdb:211288",
+      "id": "tmdb:2051",
       "type": "series",
-      "name": "Tracker",
-      "poster": "https://image.tmdb.org/t/p/w500/kjJMlFtMOtqHpLWHl1OJ3qhSV01.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
-      "description": "Colter Shaw est un loup solitaire, qui parcourt le pays à bord de son camping-car, utilisant ses talents de pisteur pour aider les particuliers et les forces de l'ordre à résoudre toutes sortes de crimes ou à retrouver les personnes disparues.",
-      "releaseInfo": "2024"
+      "name": "The Price Is Right",
+      "poster": "https://image.tmdb.org/t/p/w500/7MSqORrf1RZsmLUTQ2XoEJEtzt5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
+      "releaseInfo": "1972"
+    },
+    {
+      "id": "tmdb:126027",
+      "type": "series",
+      "name": "Ghosts : Fantômes à la maison",
+      "poster": "https://image.tmdb.org/t/p/w500/eeQxQnvX8RjvNLWzeaHXgLjjQsk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iF84KplrqtgTkx4fFYTA2JXiXIq.jpg",
+      "description": "A la mort de sa grand-tante, Sam hérite d'un manoir en ruine habité par les esprits de différents personnages morts sur les lieux à travers les siècles. Elle projette, avec son mari Jay, de transformer le manoir en hôtel. Suite à un accident qui l'a rapprochée de la mort, elle peut voir et entendre les fantômes.",
+      "releaseInfo": "2021"
     },
     {
       "id": "tmdb:248361",
@@ -68,24 +67,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/ah7Flh6FSq8WWxMkzRlazSFp2AX.jpg",
       "background": "https://image.tmdb.org/t/p/w780/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:290856",
-      "type": "series",
-      "name": "Marshals: A Yellowstone Story",
-      "poster": "https://image.tmdb.org/t/p/w500/jPOKjzCG8tgUigtWyA4ME9fNeia.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
-      "description": "Le ranch du Yellowstone derrière lui, Kayce Dutton rejoint une unité des U.S. Marhals. Cowboy et ancien Navy SEAL, il apporte la justice dans le Montana. Lui et ses coéquipiers sont le dernier rempart de la région dans la guerre contre la violence.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:226285",
-      "type": "series",
-      "name": "Elsbeth",
-      "poster": "https://image.tmdb.org/t/p/w500/9z0Om55O2jmS1QaKRz9UGxPkQyH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5PqkJBZdzkZnfg0LCuKcrHlspco.jpg",
-      "description": "Suite à la remise en cause de certaines arrestations conduisant à des soupçons de corruption, Elsbeth Tascioni, avocate de Chicago, est mandatée pour observer les enquêtes de l'unité des Affaires Sensibles de la police de New York.",
-      "releaseInfo": "2024"
     },
     {
       "id": "tmdb:30957",
@@ -97,6 +78,24 @@
       "releaseInfo": "2001"
     },
     {
+      "id": "tmdb:226285",
+      "type": "series",
+      "name": "Elsbeth",
+      "poster": "https://image.tmdb.org/t/p/w500/9z0Om55O2jmS1QaKRz9UGxPkQyH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5PqkJBZdzkZnfg0LCuKcrHlspco.jpg",
+      "description": "Suite à la remise en cause de certaines arrestations conduisant à des soupçons de corruption, Elsbeth Tascioni, avocate de Chicago, est mandatée pour observer les enquêtes de l'unité des Affaires Sensibles de la police de New York.",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:202297",
+      "type": "series",
+      "name": "Fire Country : Pompiers sur Appel",
+      "poster": "https://image.tmdb.org/t/p/w500/2qhBMwFtQIUQId8nhaywVqKTPLw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
+      "description": "En quête de rédemption et d'une peine de prison raccourcie, le jeune condamné Bode Donovan rejoint un programme de lutte contre les incendies qui le ramène dans sa petite ville natale du nord de la Californie, où lui et d'autres détenus travaillent aux côtés de pompiers d'élite pour éteindre d'énormes incendies dans la région.",
+      "releaseInfo": "2022"
+    },
+    {
       "id": "tmdb:1054",
       "type": "series",
       "name": "Les Feux de l'Amour",
@@ -104,6 +103,15 @@
       "background": "https://image.tmdb.org/t/p/w780/24plaX4WSNEbqx74MzZBLPwlpBE.jpg",
       "description": "L'histoire tourne autour de familles vivant à Genoa City, dans le Wisconsin, aux États-Unis. Les personnages du feuilleton sont répartis en différents clans et plusieurs familles. Au début, le feuilleton  était centré sur la rivalité entre les Brooks et les Foster, mais a  depuis fortement évolué. Aujourd'hui, les Chancellor possèdent une forte  notoriété historique dans la ville tandis que les Newman et les Abbott  dominent le monde de l'entreprise sur le plan national.",
       "releaseInfo": "1973"
+    },
+    {
+      "id": "tmdb:6647",
+      "type": "series",
+      "name": "Amour, gloire et beauté",
+      "poster": "https://image.tmdb.org/t/p/w500/9UH96j82enxsocdTZ79e8P9MeOi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/slVKYnKNyfcPv35AG3MXlAq9IqV.jpg",
+      "description": "Les tribulations de la famille Forrester, un grand nom de la mode à Los Angeles.",
+      "releaseInfo": "1987"
     },
     {
       "id": "tmdb:243875",
@@ -141,37 +149,30 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:303630",
+      "id": "tmdb:253391",
       "type": "series",
-      "name": "Cupertino",
-      "poster": "https://image.tmdb.org/t/p/w500/70AhJpOqU2oKyQF2paJA764CSje.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
-      "releaseInfo": "2026"
+      "name": "Sheriff Country",
+      "poster": "https://image.tmdb.org/t/p/w500/cRJ8IIKBvozOxQG0oTGhH2rd3Th.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mhTIUNa9BI019NuXrUBYYCkZ199.jpg",
+      "description": "Mickey Fox, la shériffe intègre de la petite ville rurale d'Edgewater, en Californie, et demi-soeur de Sharon Leone, chef de division chez Cal Fire, doit concilier les exigences de l'application de la loi avec les complexités de la maternité, la politique communautaire et un passé qui refuse de rester enfoui.",
+      "releaseInfo": "2025"
     },
     {
-      "id": "tmdb:319800",
+      "id": "tmdb:284736",
       "type": "series",
-      "name": "NCIS: New York",
-      "poster": "https://image.tmdb.org/t/p/w500/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
-      "description": "De retour dans sa ville natale de New York, l’agent du NCIS Sam Hanna rejoint le bureau local. Il y fait équipe avec un agent au tempérament rebelle, qu’il aide à encadrer au sein d’une nouvelle unité chargée de missions à haut risque, destinée à protéger l’une des villes et des ports les plus stratégiques au monde.",
-      "releaseInfo": "2026"
+      "name": "Boston Blue",
+      "poster": "https://image.tmdb.org/t/p/w500/81IhL3ckAgJ9J8vHazlUA5BNs8G.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lU3esiXkPlIccL8FUcrSE7LzOzy.jpg",
+      "description": "Danny Reagan, inspecteur de la police de New York, accepte un poste au sein du département de police de Boston et fait équipe avec Lena Silver, l'aînée d'une famille influente des forces de l'ordre. La famille Silver comprend la procureure de Boston, Mae Silver, l'inspectrice Lena Silver, la commissaire Sarah Silver, le jeune policier Jonah Silver et le pasteur baptiste renommé, le révérend Edwin Peters. Alors que Reagan s'installe dans sa nouvelle ville, il espère également renouer avec son plus jeune fils, Sean, qui débute sa carrière à Boston.",
+      "releaseInfo": "2025"
     },
     {
       "id": "tmdb:313630",
       "type": "series",
       "name": "Eternally Yours",
-      "poster": "https://image.tmdb.org/t/p/w500/gMKJJtwOnTkhkbdQabyo7OKTosb.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tzwHkyX36oOYThWaBtUa0yYc5l0.jpg",
       "background": "https://image.tmdb.org/t/p/w780/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:221122",
-      "type": "series",
-      "name": "FBI TRUE",
-      "poster": "https://image.tmdb.org/t/p/w500/5Vlyc2VqJTA0U4A4Sbq0juXc8Rm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fTiEqkbnUL9LzlXmRtgX1y67HfR.jpg",
-      "releaseInfo": "2023"
     }
   ]
 }

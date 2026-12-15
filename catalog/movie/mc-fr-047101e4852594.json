@@ -10,6 +10,51 @@
       "releaseInfo": "2027"
     },
     {
+      "id": "tmdb:1623160",
+      "type": "movie",
+      "name": "Au nom d'un autre",
+      "poster": "https://image.tmdb.org/t/p/w500/25KobNlL95tUdQNxGSsKNybREYA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "description": "Le 24 décembre au matin, un homme entre dans un commissariat et avoue avoir tué deux ou trois personnes. Mais derrière ses aveux se cache une question à laquelle il est plus difficile de répondre : pourquoi a-t-il décidé de se rendre à ce moment-là et qu'espère-t-il obtenir ? Très vite, son histoire se retrouve liée à une affaire classée qui défie toute logique.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1515392",
+      "type": "movie",
+      "name": "Bad Day",
+      "poster": "https://image.tmdb.org/t/p/w500/jVu8oo7wJutvTMKxxiL2xrzuEvw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "description": "Cameron Diaz incarne Joy dans cette comédie sur une mère célibataire qui, lors du pire jour de sa vie, se bat pour tenir une petite promesse faite à sa fille.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1625106",
+      "type": "movie",
+      "name": "Permafrost",
+      "poster": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "description": "L'histoire suit Marcus Tell et Ann Wilding, le duo le plus improbable de la police suédoise, contraints de s'unir lorsque leurs enquêtes, apparemment très différentes, aboutissent à la même conclusion dramatique : une attaque pendant la semaine des prix Nobel à Stockholm.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1552709",
+      "type": "movie",
+      "name": "Yann Marguet - Exister, définition",
+      "poster": "https://image.tmdb.org/t/p/w500/enx4DVNbM5nY3YyVK4taBG08MX3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1j6JI2GMaCmqilEHRTxCrBEOAkF.jpg",
+      "description": "Dans ce spectacle, Yann Marguet explore les questions les plus fondamentales de notre existence, avec la finesse et l’absurdité qui le caractérisent. De l’infiniment grand à l’infiniment con, il dissèque nos angoisses, nos espoirs et nos contradictions avec une plume à la fois poétique et percutante. Bien au-delà du simple stand-up, Exister : définition est un véritable tourbillon de réflexions, une mise en abîme drôle et touchante de notre condition humaine. Avec une mise en scène léchée et un texte ciselé, il nous invite à rire de ce vertige existentiel, pour finalement nous laisser avec une tendresse inattendue face à nos propres absurdités.  Captation les 16 & 17 mai 2025 à La Cigale à Paris dans le 18ème.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1866031",
+      "type": "movie",
+      "name": "Tous en scène : Le concours de danse",
+      "poster": "https://image.tmdb.org/t/p/w500/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5tjugOHNlHX3JHew207GG044nsJ.jpg",
+      "description": "Dans ce joyeux court-métrage d'animation qui réunit les personnages des films à succès \"Tous en scène\", un jeune Buster Moon enflamme la piste pour célébrer les fêtes.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1379537",
       "type": "movie",
       "name": "The Gallerist",
@@ -49,7 +94,7 @@
       "id": "tmdb:1480665",
       "type": "movie",
       "name": "Quasimodo, l'âme de Paris",
-      "poster": "https://image.tmdb.org/t/p/w500/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jWQbiarxfQwqghSVxVjoxuKLHdd.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
       "description": "Alors que le choléra menace de ravager Paris en 1830, un tailleur de pierres bossu que l’on prend pour un monstre pourrait être la clé du remède et devient la cible de la police. Prêt à tout pour protéger Agnès, une danseuse libre dont il est épris, il se retrouve au cœur du chaos révolutionnaire.",
       "releaseInfo": "2026"
@@ -58,7 +103,7 @@
       "id": "tmdb:1849616",
       "type": "movie",
       "name": "U2 Touch Down",
-      "poster": "https://image.tmdb.org/t/p/w500/76BlwfsFWHvX7ivFV1n3ZKVLVcS.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/zbsnf1PuY3GRbLGK3mkrDanoXIb.jpg",
       "background": "https://image.tmdb.org/t/p/w780/2VaGP2diuGaECyyjmna0e7Znw1Y.jpg",
       "description": "Spectacle spécial de la mi-temps donné par le groupe de rock U2 lors du premier match de la NFL disputé la veille de Thanksgiving le mercredi 25 novembre 2026.",
       "releaseInfo": "2026"
@@ -95,7 +140,7 @@
       "type": "movie",
       "name": "Protection (très) rapprochée",
       "poster": "https://image.tmdb.org/t/p/w500/2RtUijWe9PxnckIFugctHLj2xe5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
       "description": "Quand une garde du corps intraitable est chargée de protéger une star de cinéma, les étincelles fusent, des secrets éclatent au grand jour et Noël devient soudain très compliqué.",
       "releaseInfo": "2026"
     },
@@ -133,51 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/8Gcdl3XhM1CvEafZ9NBLdYaUk7t.jpg",
       "background": "https://image.tmdb.org/t/p/w780/kkierrbus8z4QpsexmSg8QSKqak.jpg",
       "description": "L'histoire de Mariaje et Nicasio, la mère et le grand-père de l'un des enfants décédés dans une explosion de gaz en octobre 1980, dans une ville du Pays basque. La tragédie a secoué la communauté locale ainsi que toute la nation espagnole, marquant la vie des habitants à jamais. Au fil d'un périple émotionnel imprévisible, Mariaje et Nicasio découvrent peu à peu, chacun à sa manière, comment surmonter cette perte.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1757174",
-      "type": "movie",
-      "name": "Noël dans ta peau",
-      "poster": "https://image.tmdb.org/t/p/w500/5u3H664XvI8bylp0yi8uGSq895n.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tiwSeVdbQSEb1FgjQbZvIGrYvLo.jpg",
-      "description": "Deux sœurs aux personnalités complètement différentes se voient contraintes d'échanger leurs vies quelques semaines avant Noël. Dans leurs nouveaux environnements, elles font face à leurs choix et trouvent l'amour au moment où elles s'y attendaient le moins.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1518204",
-      "type": "movie",
-      "name": "Allen",
-      "poster": "https://image.tmdb.org/t/p/w500/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/51fGmBW7WjyJouP9TjIcxRpCUNk.jpg",
-      "description": "Vingt ans après sa rencontre avec un alien, Petey n'a jamais pu tourner la page. Maintenant, son vieil ami est de retour, mais pour une raison compliquée... et inattendue.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1616687",
-      "type": "movie",
-      "name": "Never Surrender",
-      "poster": "https://image.tmdb.org/t/p/w500/nkE9esa0p8vBmY38jQasmVVRqoc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
-      "description": "Quand un gang meurtrier prend d'assaut sa maison isolée, un vétéran rongé par le remords et ses petits-enfants qu'il connaît à peine unissent leurs forces pour survivre.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1559980",
-      "type": "movie",
-      "name": "Le Gospel de Noël",
-      "poster": "https://image.tmdb.org/t/p/w500/xNF1YWXFIqIx5XriMSFLq6X7MSt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg",
-      "description": "Un pasteur en proie au doute emménage avec sa famille dans un quartier difficile de New York, où ils doivent sauver une église délabrée de la fermeture avant Noël.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1800250",
-      "type": "movie",
-      "name": "Un chocolatier à croquer pour Noël",
-      "poster": "https://image.tmdb.org/t/p/w500/pnO8USzjsQLcyJiZuBAu1UYYYqE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jQsvmKFWQcWkgPqtY5bzzuMzpic.jpg",
-      "description": "Charlotte, chiropractrice dévouée à son travail, reçoit un mystérieux chocolat dans son cabinet. Encouragée par sa meilleure amie Gemma et sa secrétaire Chloe, elle remonte la piste jusqu'à une chocolaterie où elle rencontre Cody, le patron. Celui-ci accepte de l'aider à identifier l'expéditeur anonyme, sans révéler qu'il est lui-même à l'origine de cette attention délicate.",
       "releaseInfo": "2026"
     }
   ]

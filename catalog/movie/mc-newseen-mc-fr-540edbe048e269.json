@@ -1,110 +1,121 @@
 {
   "metas": [
     {
-      "id": "tmdb:425743",
+      "id": "tmdb:139862",
       "type": "movie",
-      "name": "The First Emperor",
-      "poster": "https://image.tmdb.org/t/p/w500/qJWZsDVEHKyBc70QNRreuFFXuyO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jPPvlWLxLWSO9FND9KfjyiyKpS9.jpg",
-      "releaseInfo": "2006"
+      "name": "Rommel, le guerrier d'Hitler",
+      "poster": "https://image.tmdb.org/t/p/w500/3sBxS85qB58TLv8mO0YPW3M7DKU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/q77fnUaHG486dGgAdW4yrZFnqka.jpg",
+      "description": "1944. Surnommé le Renard du Désert depuis ses campagnes à la tête de l'Africa Korps, le Maréchal Rommel est chargé d’organiser les défenses allemandes en cas de débarquement alié en France. Dans son QG français, il accueille son nouvel adjoint, le Général Speidel. Rapidement les deux hommes sympathisent. Rommel qui compte beaucoup d’ennemis au sein du 3è Reich, sait qu’il peut faire confiance à Peidel, qui n’est pas un fanatique nazi. Persuadé que le débarquement approche, Rommel tente, en vain, de convaincre Hitler de lui accorder des renforts. Face au refus du Fuhrer, Speidel propose à Rommel de participer à un projet d’attentat contre le leader nazi. Le Débarquement a lieu, et l’Histoire s’accélère…",
+      "releaseInfo": "2012"
     },
     {
-      "id": "tmdb:375116",
+      "id": "tmdb:463568",
       "type": "movie",
-      "name": "Le Noël de LEGO",
-      "poster": "https://image.tmdb.org/t/p/w500/yvwHWBOxcqNq4Slw1730IltIzfH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yoPdmdmqoH26wCxHXUb49Md2289.jpg",
-      "description": "Direction Londres pour découvrir les derniers préparatifs avant l'ouverture de la plus grande boutique LEGO au monde. Le documentariste suit également la construction LEGO la plus imposante qui existe : un modèle géant du Tower Bridge de Londres qui a nécessité plus de six millions de briques !",
+      "name": "Milk",
+      "poster": "https://image.tmdb.org/t/p/w500/4PSXnlQ7uYIAaCOyOwIXWTcN7wR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a6RoAGxMaIxR9nLDCtYHmEZmoDu.jpg",
       "releaseInfo": "2015"
     },
     {
-      "id": "tmdb:864071",
+      "id": "tmdb:612584",
       "type": "movie",
-      "name": "Vénus : Mort d'une planète",
-      "poster": "https://image.tmdb.org/t/p/w500/u6Xxp0MyUgpRu5FAufV4fu4n68f.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fMfE3lpnnlO1ahA54izKKzfmvYU.jpg",
-      "description": "Planète inhospitalière voisine de la Terre, Vénus a-t-elle déjà abrité la vie ? Sans réponse à ce jour, la question mobilise les chercheurs depuis les débuts de l’ère spatiale.",
-      "releaseInfo": "2021"
+      "name": "L'Homme qui a défié Pékin",
+      "poster": "https://image.tmdb.org/t/p/w500/9LO8CPHeRE3bmAeAuMAkAMOyiF2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yxiUkW1REB3hKGLHpRyD66GEr3X.jpg",
+      "description": "Au printemps 1989, lorsque les étudiants occupent la place Tian'anmen à Pékin, Liu Xiaobo, chercheur en littérature chinoise et orateur hors pair, devient l’un des mentors du mouvement. Peu de temps avant que ne débute le massacre, dans la nuit du 3 au 4 juin, il supplie la jeunesse d’évacuer la place et entame une grève de la faim pour demander au pouvoir d'éviter la violence. Arrêté le 6 juin, il est envoyé en camp de rééducation. À sa libération, un an et demi plus tard, il choisit de demeurer en Chine et de résister de l’intérieur, tandis que nombre de ses compatriotes optent pour l’exil. Arrêté en 2008, pour avoir corédigé la Charte 08, programme pour une transition démocratique en Chine, il est condamné à onze ans de prison pour subversion du pouvoir de l’État. Toujours incarcéré en 2010, il ne peut recevoir en personne le prix Nobel de la paix qui lui est décerné et meurt en captivité sept ans plus tard, en juillet 2017.",
+      "releaseInfo": "2019"
     },
     {
-      "id": "tmdb:371537",
+      "id": "tmdb:121135",
       "type": "movie",
-      "name": "Charles Manson : 40 ans après",
-      "poster": "https://image.tmdb.org/t/p/w500/9ihVVPVBQnPQzgqpmEzC9iSwX7q.jpg",
-      "releaseInfo": "2009"
+      "name": "Jim Jones : la vraie histoire d'un gourou meurtrier",
+      "poster": "https://image.tmdb.org/t/p/w500/dtF1GosUnJyOtYuhTxCIi6KimW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ziZqwzrXhejnKg1K8wEfPWLj260.jpg",
+      "description": "Le 18 novembre 1978, Jim Jones, le gourou de la secte du Temple du Peuple ordonne le suicide collectif de plus de 900 personnes au Guyana, petit pays d'Amérique du Sud. Ces adeptes, dont des enfants, ont ingéré du cyanure pour mettre fin à leurs jours. Après quelques jours, les toutes premières vidéos et photos de ce terrible drame sont diffusées dans les journaux du monde entier. Retour sur l'histoire de Jim Jones et d'une tragédie humaine survenue il y a quarante-quatre ans.",
+      "releaseInfo": "2007"
     },
     {
-      "id": "tmdb:575196",
+      "id": "tmdb:1322916",
       "type": "movie",
-      "name": "Atlantic Salmon: Lost at Sea",
-      "poster": "https://image.tmdb.org/t/p/w500/5gSLAKue0AlQzYDKbdKAItFiS1O.jpg",
+      "name": "Fortitude: Forging the Trillion Dollar Space Economy",
+      "poster": "https://image.tmdb.org/t/p/w500/pDBENlcZwjhKfcbel7ue7IeEI5O.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aJPd27Y53Cf8YIh5VkMS8J68zui.jpg",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:503513",
+      "type": "movie",
+      "name": "Le piège des Kim",
+      "poster": "https://image.tmdb.org/t/p/w500/uE6cwzgPoOJRvkAbGzyMPLyjHsh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xs5ewlVyM0miZNniaDzkBrDcdGl.jpg",
+      "description": "Provocations nord-coréennes d’une part, funambulisme de Donald Trump d’autre part : sommes-nous aujourd’hui au bord d’une guerre nucléaire ? La situation est en fait beaucoup plus complexe que pourraient le laisser penser les gros titres des journaux.",
       "releaseInfo": "2018"
     },
     {
-      "id": "tmdb:1529498",
+      "id": "tmdb:275216",
       "type": "movie",
-      "name": "Codebreaker Alan Turing Persecution Of A Genius",
-      "poster": "https://image.tmdb.org/t/p/w500/8D9B5o7AjZbJnmit1GqEU5sY441.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9NnCSYsAe4wcGVl1kxCMvhnkgZD.jpg",
-      "releaseInfo": "2014"
+      "name": "WWII: Saving the Reality",
+      "poster": "https://image.tmdb.org/t/p/w500/xHNCs60r9kDUq1MFqRoWHHFSQ9h.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7Utp5HwxzBxAhEGL5Q6bZqR7klr.jpg",
+      "releaseInfo": "2013"
     },
     {
-      "id": "tmdb:887326",
+      "id": "tmdb:1155576",
       "type": "movie",
-      "name": "Surrender on the USS Missouri",
-      "poster": "https://image.tmdb.org/t/p/w500/kL93u95aI4uTKbqeRuAUiiZQ467.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ajbKGRvfxfNPcSZvZPnw7hLOo4j.jpg",
-      "releaseInfo": "2021"
+      "name": "Manufacturing Death: Birth of the Atom Bomb",
+      "poster": "https://image.tmdb.org/t/p/w500/iZwDk5O7uwsuM5ihAUNh5Mm4RI7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/n99gKvvWlkWHr5RiWhHixX2TaGR.jpg",
+      "description": "La naissance de la bombe atomique a changé le monde pour toujours. L'avènement des armes nucléaires a non seulement mis fin au plus grand conflit de l'histoire, mais a également inauguré une ère atomique et une ère déterminante de la «grande science».",
+      "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:1653169",
+      "id": "tmdb:418047",
       "type": "movie",
-      "name": "Columbine Shooting: Minute by Minute",
-      "poster": "https://image.tmdb.org/t/p/w500/aaeTrDorxjhgZ3vpWFm7k0GIlXV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qnaBdo078dgGukQtYDT3FOPSAIx.jpg",
-      "releaseInfo": "2026"
+      "name": "The Secret Life of Chaos",
+      "poster": "https://image.tmdb.org/t/p/w500/9wzBuTuxUmgxdZ37WQ4oWeISqY8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fOqpZEZlpeg90m1DLbsA9DdaH5B.jpg",
+      "releaseInfo": "2010"
     },
     {
-      "id": "tmdb:917184",
+      "id": "tmdb:998086",
       "type": "movie",
-      "name": "Les âmes des océans",
-      "poster": "https://image.tmdb.org/t/p/w500/3OkFSRVm8D6VU9FSyaHsDZXcVrt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/odwGw4LeyKhwbvr18V33IzwbdEF.jpg",
-      "description": "Dotés de capacités cognitives fascinantes et capables d'établir des liens familiaux très forts, les cétacés sont bien plus proches des humains qu'on pourrait le penser.",
-      "releaseInfo": "2021"
+      "name": "Most Shocking Celebrity Deaths of All Time",
+      "poster": "https://image.tmdb.org/t/p/w500/irOQOO8GYeYzklKhVj0Fq94e7jR.jpg",
+      "releaseInfo": "2019"
     },
     {
-      "id": "tmdb:683188",
+      "id": "tmdb:1000809",
       "type": "movie",
-      "name": "Wonders of the Great Barrier Reef with Iolo Williams",
-      "poster": "https://image.tmdb.org/t/p/w500/mooPvuM6eWekeJJggzaOK5FryXG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lkB21cXZT6JBTqD4tF6Ez9hM4cJ.jpg",
-      "releaseInfo": "2018"
+      "name": "13 Hours That Saved Britain",
+      "poster": "https://image.tmdb.org/t/p/w500/mHfsMjLduYpnLVisVqax6lAISde.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/u3Kv2rcE9gSQDEggm2aO7lMBE5o.jpg",
+      "description": "Dans ce documentaire, des experts reviennent sur le 15 septembre 1940, le jour de la bataille d'Angleterre qui a déterminé le destin de la nation.",
+      "releaseInfo": "2011"
     },
     {
-      "id": "tmdb:1222891",
+      "id": "tmdb:660698",
       "type": "movie",
-      "name": "Her War, Her Story: World War II",
-      "poster": "https://image.tmdb.org/t/p/w500/ixZVfrreqvFHNpp3zMLJEVIcc0Q.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8rMDL1yVPe9mtrowJW4G4HunUys.jpg",
-      "releaseInfo": "2022"
-    },
-    {
-      "id": "tmdb:1503662",
-      "type": "movie",
-      "name": "Che Guevara, naissance d'un mythe",
-      "poster": "https://image.tmdb.org/t/p/w500/fXjuYf8q0runZ4KafjyqD4ohX7T.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oBuY6SbN3QnQFRjAyw0j0Pwk7Jd.jpg",
-      "description": "Tant dans ses caricatures que dans ses hagiographies, Che fut le principal artisan de sa propre légende. Cinéphile, écrivain, photographe, Che Guevara n'a cessé de construire le mythe qui lui survivrait. Il s'est mis en scène en famille, au pouvoir ou au combat et est devenu internationalement l'une des grandes figures de la Révolution. Et même sa face cachée, c'est lui qui l'a médiatisée. Avec sa tenue de combat, sa barbe hirsute et son cigare au bec, il a transformé la crasse du guérillero en vertu et a revêtu avec autorité le costume de « l'éclair de guerre » prêt à plonger le monde dans l'abîme. Cinquante ans après sa mort, ce film, qui mêle témoignages de première main, documents inédits et archives méconnues, s'attaque à la reconstruction de l'image du guérillero héroïque.",
+      "name": "Faster Than Light: the Dream of Interstellar Flight",
+      "poster": "https://image.tmdb.org/t/p/w500/mbgJxB70uMFK2H8DXHUj5lAMgXx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lQS9il7YqGjmmBefZY27uG5wbzT.jpg",
       "releaseInfo": "2017"
     },
     {
-      "id": "tmdb:876226",
+      "id": "tmdb:414852",
       "type": "movie",
-      "name": "11 Septembre, l'avertissement du commandant Massoud",
-      "poster": "https://image.tmdb.org/t/p/w500/fhCLrwVSmocladWfgm4OUQEOPTh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vPjyBga94TzxfgfJUk3jYEwWold.jpg",
-      "releaseInfo": "2021"
+      "name": "Travis: The True Story of Travis Walton",
+      "poster": "https://image.tmdb.org/t/p/w500/Jkhw3BR0HOS1jCyOVIn3qlfTRb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lAn17L3jrbq0hjQVJHlQ6Gyallc.jpg",
+      "description": "La disparition de Travis Walton est un prétendu enlèvement par les extraterrestres qui fut très médiatisé. Le bûcheron Travis Walton disparut du 5 au 10 novembre 1975. Lorsqu'il reparut, désorienté et déshydraté, il prétendit avoir été enlevé par les occupants d'un objet volant non identifié.",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tmdb:1261845",
+      "type": "movie",
+      "name": "Turning Point",
+      "poster": "https://image.tmdb.org/t/p/w500/duEXOOAo35x8L1sJpSJ2najNqkg.jpg",
+      "releaseInfo": "2018"
     }
   ]
 }

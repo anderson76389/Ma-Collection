@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:342644",
+      "type": "series",
+      "name": "Mon meurtre préféré",
+      "poster": "https://image.tmdb.org/t/p/w500/og6owqe2vPaVptvyEiIJgzDar8F.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2Alt0VpP5H1yIVfeUemrQQmI1T6.jpg",
+      "description": "Karen Kilgariff et Georgia Hardstark emmènent leur podcast, qui connaît un immense succès, en tournée à travers les États-Unis ; elles y mêlent récits de faits divers, humour et témoignages profondément personnels issus de leur communauté passionnée, les « Murderinos ».",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:341164",
       "type": "series",
       "name": "Oobah : arnaques pour un monde meilleur",
@@ -164,15 +173,6 @@
       "name": "Alex vs ARod",
       "poster": "https://image.tmdb.org/t/p/w500/qZyWiRLcD2uuiyVKE2TukxLVMY.jpg",
       "background": "https://image.tmdb.org/t/p/w780/pMwpgzXcS6WYmazRGChUNjt2zyn.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:271053",
-      "type": "series",
-      "name": "I Love LA",
-      "poster": "https://image.tmdb.org/t/p/w500/6xrLXEQABvoVwGka9KDDAOt4lFs.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/52h1FHwHLVG7oafzHTAJkmUKNMu.jpg",
-      "description": "Cette série suit un groupe d'amis soudés qui se réunit après des années de séparation, naviguant dans les complexités de l'ambition, des relations et de la façon dont le temps les a changées.",
       "releaseInfo": "2025"
     }
   ]

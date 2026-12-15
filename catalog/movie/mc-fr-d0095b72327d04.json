@@ -1,6 +1,75 @@
 {
   "metas": [
     {
+      "id": "tmdb:1649424",
+      "type": "movie",
+      "name": "70 Up",
+      "poster": "https://image.tmdb.org/t/p/w500/fssXQF0BvwvAa8VXKVqRwPTmdVw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mndUwa51l1Nt95D7sLqXURyyiAr.jpg",
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:1389765",
+      "type": "movie",
+      "name": "Batman: Knightfall Part 2: Knightquest",
+      "poster": "https://image.tmdb.org/t/p/w500/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+      "description": "Batman gît brisé sous les coups du machiavélique Bane. Bruce Wayne, paralysé, ne peut plus protéger Gotham : un successeur s'impose. Jean-Paul Valley, alias Azrael, hérite de la cape du Chevalier Noir. Mais ses méthodes bien plus violentes suffiront-elles à stopper Bane ?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1170608",
+      "type": "movie",
+      "name": "Dune : Troisième partie",
+      "poster": "https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "description": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1003596",
+      "type": "movie",
+      "name": "Avengers : Doomsday",
+      "poster": "https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+      "description": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1841136",
+      "type": "movie",
+      "name": "the eternal sunshine tour",
+      "poster": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1876190",
+      "type": "movie",
+      "name": "Super Nick: The First Epik Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/8blcTVSJ6S4TkZBjf0dveuwWSsP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4AOCFdB03NucIfUTBCHQEu8gTMq.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1842604",
+      "type": "movie",
+      "name": "The Eternal Sunshine Diaries : The Making of the Tour",
+      "poster": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vyZFySUnPX2M4gZXyvhxdZYFwQi.jpg",
+      "description": "Ce documentaire suit Ariana Grande durant les 30 jours précédant le coup d'envoi de sa tournée à guichets fermés, capturant les préparatifs intenses menés par elle et son équipe pour donner vie à cette production ambitieuse. Parallèlement à la préparation de la tournée, Ariana finalise son huitième album studio, offrant un aperçu intime de son processus créatif durant une période charnière de sa carrière.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1515392",
+      "type": "movie",
+      "name": "Bad Day",
+      "poster": "https://image.tmdb.org/t/p/w500/jVu8oo7wJutvTMKxxiL2xrzuEvw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "description": "Cameron Diaz incarne Joy dans cette comédie sur une mère célibataire qui, lors du pire jour de sa vie, se bat pour tenir une petite promesse faite à sa fille.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1213643",
       "type": "movie",
       "name": "Killing Castro",
@@ -10,11 +79,46 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1532610",
+      "type": "movie",
+      "name": "Tabloïd",
+      "poster": "https://image.tmdb.org/t/p/w500/nJbTPpeu8Y2xlHtwE2gsDeExsr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+      "description": "Avec une équipe de journalistes aussi talentueux qu'indésirables, ils vont déclencher une révolution de l'information à coups de scandales, de sexe et de faits divers - et faire basculer la presse dans une nouvelle ère...",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1391239",
+      "type": "movie",
+      "name": "Mona",
+      "poster": "https://image.tmdb.org/t/p/w500/6igPcpRqTffhFPodhJbWWWYRFP5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+      "description": "Lorsque Mona Friedman décroche un petit rôle dans un théâtre de quartier, cette femme au foyer discrète et effacée découvre un espace où, pour la première fois, elle peut exister pleinement. Elle se prend au jeu avec une intensité inattendue, jusqu’à transformer ce petit rôle en véritable combat personnel. Prête à tout pour lui donner du sens et en préserver l’intégrité artistique, elle n’hésite pas à tenir tête à un metteur en scène autoritaire. À mesure qu’elle s’affirme, elle trouve peu à peu sa place dans le monde - et se révèle à elle-même.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1866031",
+      "type": "movie",
+      "name": "Tous en scène : Le concours de danse",
+      "poster": "https://image.tmdb.org/t/p/w500/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5tjugOHNlHX3JHew207GG044nsJ.jpg",
+      "description": "Dans ce joyeux court-métrage d'animation qui réunit les personnages des films à succès \"Tous en scène\", un jeune Buster Moon enflamme la piste pour célébrer les fêtes.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:922508",
+      "type": "movie",
+      "name": "Captain Callum: Fallen Universe",
+      "poster": "https://image.tmdb.org/t/p/w500/n1TVnpjkThUC8lXCT2j1jTGFYV4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/79XkQmZWbMvPNLZfRcwwssXGwRj.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1519780",
       "type": "movie",
       "name": "Journal d’un dégonflé Noël : Sauve qui peut !",
       "poster": "https://image.tmdb.org/t/p/w500/dyDgYGS6phGuJvqeJbSnaWu3iDc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg",
       "description": "Alors que le stress des fêtes approche à grands pas, la famille Heffley – au grand dam de Greg – prend une décision de dernière minute : s'envoler vers un complexe hôtelier « tout compris » sur une île, en quête d'un repos et d'une détente bien mérités. Mais, au fil de péripéties hilarantes, les Heffley découvrent bien vite que le paradis n'est peut-être pas tout à fait ce qu'on leur avait promis.",
       "releaseInfo": "2026"
     },
@@ -36,6 +140,23 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1818957",
+      "type": "movie",
+      "name": "Gianmarco Soresi: God Forbid",
+      "poster": "https://image.tmdb.org/t/p/w500/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zpbDxSp80rM8gx1tUIiC5xshyLq.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1801852",
+      "type": "movie",
+      "name": "Fraggle Rock : un cadeau pour les Fêtes",
+      "poster": "https://image.tmdb.org/t/p/w500/dSHsdPFpJHjRc4VBETjvNqtDRNp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/72GEYmf40psyPIQIRkjQKkv3900.jpg",
+      "description": "C’est la période des fêtes à Fraggle Rock, et Wembley n’a qu’une hâte : répandre la bonne humeur en tant que Capitaine de l'âme de la fête. Quand l’esprit des fêtes s’évanouit, il se met en tête de découvrir ce qui rend cette période si magique.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1629109",
       "type": "movie",
       "name": "Unholy Night",
@@ -44,136 +165,12 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1588626",
+      "id": "tmdb:1408207",
       "type": "movie",
-      "name": "Un Noël sans fin",
-      "poster": "https://image.tmdb.org/t/p/w500/5lRUZrPVTwKEfoNmRg5eltL6NQ3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-      "description": "Après avoir commis une énorme bourde sentimentale, une vingtenaire paumée se retrouve prisonnière d'un Noël éternel. Forcée de revivre en boucle le même réveillon dans le chalet familial, elle devra découvrir ce qui la rend vraiment heureuse.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1452168",
-      "type": "movie",
-      "name": "Behemoth!",
-      "poster": "https://image.tmdb.org/t/p/w500/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-      "description": "Violoncelliste de talent, Alex Serian rentre chez lui à Los Angeles après vingt ans de tournée. La musique, fil conducteur et passion dévorante de son existence, entraîne alors Alex dans une aventure qui le transformera à jamais.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1137888",
-      "type": "movie",
-      "name": "L'Homme à la hotte",
-      "poster": "https://image.tmdb.org/t/p/w500/uUiuSLdVS6gLohVdQbdJaUGsmuT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-      "description": "Lorsqu'une elfe rancunière vole la hotte magique du Père Noël à l'approche du réveillon, Noël est menacé. Pour la récupérer sans enfreindre ses propres règles, le Père Noël fait appel à Vance, un voleur figurant sur sa « liste des vilains ». Vance réunit une équipe de marginaux et sa fille pour monter un braquage afin de sauver les fêtes.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1078446",
-      "type": "movie",
-      "name": "Violent Night 2",
-      "poster": "https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
-      "description": "Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un père Noël toujours aussi blasé et bagarreur (David Harbour) doit défendre les commerçants terrorisés par un chef de gang (Jared Harris) et ses hommes. Privé de sa magie après avoir perdu l'esprit de Noël, il devra retrouver foi en la bonté humaine et appeler en renfort ultime la redoutable Mère Noël (Kristen Bell).",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:940009",
-      "type": "movie",
-      "name": "Ray Gunn",
-      "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-      "description": "Dans le futur, les humains cohabitent avec les extraterrestres. Le dernier détective privé humain est engagé pour enquêter sur la fidélité d'une célèbre pop star.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1827764",
-      "type": "movie",
-      "name": "Family Guy Le Peter Noël",
-      "poster": "https://image.tmdb.org/t/p/w500/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/m3x3TS4Oe2Q6lw9Fgyg4fY7ueex.jpg",
-      "description": "Peter et ses amis s'affrontent pour devenir le Père Noël officiel de Quahog. Lorsque Peter perd la compétition, il décide de créer un spectacle mémorable au lieu de l'accepter avec maturité.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1741419",
-      "type": "movie",
-      "name": "WWE Survivor Series: WarGames 2026",
-      "poster": "https://image.tmdb.org/t/p/w500/bd0RIvxejjzn3aaromB6MXNDmVP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gr4teF7IqC2HWuoEzo8OtdDIaW5.jpg",
-      "description": "Survivor Series: WarGames 2026 était un événement de catch professionnel diffusé en direct, produit par la WWE. Il s'agissait de la 40e édition annuelle des Survivor Series — la cinquième sous l'appellation « WarGames » — qui s'est tenue durant le week-end de Thanksgiving, le samedi 28 novembre 2026, au Daikin Park de Houston, au Texas. C'était la deuxième fois que les Survivor Series avaient lieu à Houston, après l'édition de 2017. L'événement marquait également le 30e anniversaire des débuts de Dwayne « The Rock » Johnson, survenus lors des Survivor Series 1996.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1594516",
-      "type": "movie",
-      "name": "Il était une fois Disney World : Le vœu magique de Noël",
-      "poster": "https://image.tmdb.org/t/p/w500/bPBuJHRoQVEB3u7gbmQTNEO1HDI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
-      "description": "Lindsey et sa famille se rendent à Walt Disney World pour passer un Noël magique. Mais leurs espoirs de vacances sont vite anéantis lorsque Lindsey découvre que sa chambre est juste à côté de celle de Philip, un garçon avec qui elle a eu récemment un premier rendez-vous catastrophique, et qui est lui aussi en voyage en famille. Au fil de leur séjour, leurs chemins se croisent et la glace se dissipe lorsqu'ils réalisent qu'ils ne sont finalement pas si différents. Grâce à la magie de Walt Disney World, le vœu que Lindsey a fait au Puits aux Souhaits de Cendrillon pourrait bien transformer leur rivalité en romance.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1824693",
-      "type": "movie",
-      "name": "Bobby Lee: Finally",
-      "poster": "https://image.tmdb.org/t/p/w500/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/z9xWewzdJmH2ewuFcBkLywzAGyL.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1817736",
-      "type": "movie",
-      "name": "Tornade et l'étoile polaire",
-      "poster": "https://image.tmdb.org/t/p/w500/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
-      "description": "Tornade et l'étoile polaire est un programme spécial des fêtes de Disney Junior qui raconte l'origine des rennes du père Noël. On y suit Tornade, une courageuse petite biche qui s'échappe d'un cirque ambulant, vient en aide au traîneau du père Noël et finit par rejoindre son attelage de rennes.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1732479",
-      "type": "movie",
-      "name": "Le 14e",
-      "poster": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg",
-      "description": "Ce documentaire d'Ava DuVernay, nommée aux Oscars, retrace la bataille autour du 14e amendement de la Constitution américaine et s'interroge sur l'appartenance et la citoyenneté.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1814949",
-      "type": "movie",
-      "name": "The Pond",
-      "poster": "https://image.tmdb.org/t/p/w500/dC0QxWSFS03iCXPHe42Kqom7MlC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tEYYUC45t7nWITVt2PUZjh9foPE.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1773727",
-      "type": "movie",
-      "name": "The JLO Show",
-      "poster": "https://image.tmdb.org/t/p/w500/6uc4X6ytnytrZ9cWP9NI6mihqdb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qBSWU70e99BH6t06DsNjzQovyyK.jpg",
-      "description": "Retraçant son parcours, du Bronx au statut d’icône mondiale, Jennifer Lopez propose un spectacle à la fois intime et spectaculaire, accompagnée d’un orchestre complet, d’un ensemble vocal et de 16 danseurs. Le spectacle mêle ses plus grands succès à des récits personnels, mettant à l’honneur les artistes et les chansons qui l’ont influencée. Le résultat est un spectacle à la fois moderne, nostalgique et intemporel.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1723884",
-      "type": "movie",
-      "name": "Joyeux Noël, Plankton",
-      "poster": "https://image.tmdb.org/t/p/w500/x0aKCcBg68QE7iPIarMT6916zel.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qsMSEZu00dtDPSylOPh2Bs7kZE9.jpg",
-      "description": "Quand Plankton prend le contrôle du pôle Nord, Bob l'éponge, Monsieur Krabs et d'autres compagnons s'unissent pour sauver Noël.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1715686",
-      "type": "movie",
-      "name": "Mickey, Noël seul à la maison",
-      "poster": "https://image.tmdb.org/t/p/w500/yHuELTZ89w4zeBK56KHCazb9xuz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
-      "description": "Mickey se réjouissait de passer Noël à la maison, mais ses plans changent lorsque Minnie lui fait, à lui et à sa bande, la surprise de billets pour passer les fêtes dans un célèbre palais de glace. Dans la cohue du matin pour sortir à temps, Mickey et Pluto sont laissés derrière et se retrouvent seuls à la maison. Ils doivent alors protéger leur domicile de deux vilains coriaces, un raton laveur et une belette, qui en veulent à leur souper de Noël, pendant que Minnie et la bande tentent désespérément de rentrer chez eux.",
+      "name": "Année Zéro",
+      "poster": "https://image.tmdb.org/t/p/w500/tZcXKzlSzpZxqPu2iEg8h9Lrmr5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+      "description": "Un empire qui vacille. Un souverain rongé par la peur. Une étoile qui se lève au-dessus de Bethléem. À la naissance du Christ, la terreur d’Hérode conduit au massacre des innocents.  Pour sauver son enfant, Marie doit fuir et protéger celui que les prophéties annoncent comme le Sauveur du monde. Alors que la violence se propage et que l’espoir s’éteint, la véritable bataille commence - non pour la conquête d’un trône, mais pour sauver l’âme de l’humanité.",
       "releaseInfo": "2026"
     }
   ]

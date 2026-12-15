@@ -1,21 +1,12 @@
 {
   "metas": [
     {
-      "id": "tmdb:2912",
+      "id": "tmdb:2051",
       "type": "series",
-      "name": "Jeopardy!",
-      "poster": "https://image.tmdb.org/t/p/w500/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
-      "releaseInfo": "1984"
-    },
-    {
-      "id": "tmdb:2778",
-      "type": "series",
-      "name": "Wheel of Fortune",
-      "poster": "https://image.tmdb.org/t/p/w500/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
-      "description": "Ce jeu télévisé voit les concurrents résoudre des énigmes de mots, similaires à celles utilisées dans Hangman, pour gagner de l'argent et des prix déterminés en faisant tourner une roue de carnaval géante.",
-      "releaseInfo": "1983"
+      "name": "The Price Is Right",
+      "poster": "https://image.tmdb.org/t/p/w500/7MSqORrf1RZsmLUTQ2XoEJEtzt5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
+      "releaseInfo": "1972"
     },
     {
       "id": "tmdb:113890",
@@ -32,6 +23,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/onHYUGm8Cj31ZSN8DIJP7xMIFuC.jpg",
       "background": "https://image.tmdb.org/t/p/w780/w9VkmK2gX1QGjRmswVkN5MSk6Nr.jpg",
       "releaseInfo": "2002"
+    },
+    {
+      "id": "tmdb:258321",
+      "type": "series",
+      "name": "Jet Lag: The Game",
+      "poster": "https://image.tmdb.org/t/p/w500/9XhuLVDsLfNV6DUQXQhgf8uRWAD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pz1pXAwnI3SUIHcL8YRCwjzncAE.jpg",
+      "releaseInfo": "2022"
     }
   ]
 }

@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Cocotte",
       "poster": "https://image.tmdb.org/t/p/w500/5EZ8GvrxXG3Y8pQBUIP8XFiL6Ux.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ii2Ox8CZeZ4yifffFLsR9Rp0kfR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3sTjEnQE2KuJjgXc6pR4OPJS8NC.jpg",
       "description": "À grand pouvoir, grandes responsabilités - mais si l’héroïne était une poule ? Échappée d’un élevage industriel, elle trouve refuge dans la cour d’un restaurant en ruine. Là, elle découvre l’amour, défie la loi du bec et se bat pour protéger ses œufs. Sa quête, tendre et ironique, résonne avec les combats silencieux et petits arrangements de la vie humaine.",
       "releaseInfo": "2026"
     },
@@ -161,14 +161,6 @@
       "background": "https://image.tmdb.org/t/p/w780/42Ww1gJyaULIVWnUnUDMOmXnqKu.jpg",
       "description": "Sous le soleil brûlant d’une île grecque, les animateurs d’un hôtel all-inclusive menés par la charismatique Kalia se préparent pour la saison. Décors en carton-pâte, costumes pailletés et spectacles de danse envahissent la scène. À mesure que l’été avance, la pression augmente, les nuits s’enchaînent, et les démons de Kalia se réveillent. Lorsque les projecteurs s’allument, the show must go on… mais cela a-t-il toujours un sens pour elle ?",
       "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:1210881",
-      "type": "movie",
-      "name": "Κουραμπιέδες από Χιόνι",
-      "poster": "https://image.tmdb.org/t/p/w500/qhjonkT8IER4rwKgjatF5EH0XOA.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jJl4bpqED5B8MPCjSl9isD84b7J.jpg",
-      "releaseInfo": "2023"
     }
   ]
 }

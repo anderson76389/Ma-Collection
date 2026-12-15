@@ -3,9 +3,10 @@
     {
       "id": "tmdb:328128",
       "type": "series",
-      "name": "Seveso: il disastro della diossina",
+      "name": "Seveso: The Dioxin Disaster",
       "poster": "https://image.tmdb.org/t/p/w500/t6CYs25xbCJrBjzaSUhB6bnltDJ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/jsxGF4pamTv3OeNtzB2TCZrlphz.jpg",
+      "description": "L'histoire vraie et terrifiante de la pire catastrophe environnementale d'Italie et l'une des plus graves au monde, au cours de laquelle un accident industriel survenu dans une usine chimique près de Milan en juillet 1976 a entraîné le rejet de dioxine dans l'air.",
       "releaseInfo": "2026"
     },
     {
@@ -32,6 +33,15 @@
       "name": "Expediente Linares",
       "poster": "https://image.tmdb.org/t/p/w500/6DbOH4vYYeVHs810TAuAcT92Duv.jpg",
       "background": "https://image.tmdb.org/t/p/w780/fK0n4zYn5PDFSuQjJX41hfmF0Dx.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:341960",
+      "type": "series",
+      "name": "Le zoo maudit",
+      "poster": "https://image.tmdb.org/t/p/w500/9ncTYz8H8LaqkClfiXMuNq3vlPe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hkrTeXUz5AFg0i1tOwag5XKffMa.jpg",
+      "description": "En 2007, un petit zoo ouvre ses portes dans la ville danoise de Næstved. Quatre ans plus tard, trois personnes trouvent la mort.",
       "releaseInfo": "2026"
     },
     {
@@ -101,7 +111,7 @@
       "id": "tmdb:339697",
       "type": "series",
       "name": "Melania Rea",
-      "poster": "https://image.tmdb.org/t/p/w500/ygSSmy0cyhscPppiFmZcZzDl19C.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/yK9Q4ORFEHEaqFRthTlC9jdU0Ac.jpg",
       "background": "https://image.tmdb.org/t/p/w780/faXrlRw7jWiYGubfkFXzYW9S29A.jpg",
       "description": "Melania, une jeune mère de vingt-neuf ans, est retrouvée morte poignardée dans une forêt après avoir mystérieusement disparu lors d'une sortie familiale en Italie. L'enquête policière se concentre rapidement sur son mari, Salvatore, un caporal-chef de l'armée dont la double vie sentimentale et les mensonges finissent par être exposés au grand jour.",
       "releaseInfo": "2026"
@@ -167,15 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/aSD3YkLuTBnoYgyTCXtZRAxezNP.jpg",
       "background": "https://image.tmdb.org/t/p/w780/Ag8tSoa5uLQ6W9m3YR1qS0FAUyh.jpg",
       "description": "Lorsqu'un policier de la Nouvelle-Orléans tente d'élucider le meurtre du propriétaire d'un cimetière pour animaux, il découvre un sombre passé.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:337700",
-      "type": "series",
-      "name": "Unies face au tueur",
-      "poster": "https://image.tmdb.org/t/p/w500/h914qBPBiP7LIklrCdll2a4IXRE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6GYk6Fw9Biyfk39D70Y4oz2LgHL.jpg",
-      "description": "La série enquête sur le tueur en série Richard « Marc » Evonitz, qui a kidnappé, agressé et assassiné plusieurs jeunes filles (dont Sofia Marlene Silva, Kristin Michelle Lisk et Kathryn Nicole Lisk).",
       "releaseInfo": "2026"
     }
   ]

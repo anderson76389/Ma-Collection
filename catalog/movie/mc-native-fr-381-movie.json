@@ -95,6 +95,13 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1872501",
+      "type": "movie",
+      "name": "Objectif Brennus : Toulouse seul au monde",
+      "description": "La phase finale du Top 14 2026 vécue de l'intérieur, au plus près des joueurs des six équipes lancées à la conquête du Bouclier de Brennus.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1724264",
       "type": "movie",
       "name": "Premier Feu",
@@ -158,21 +165,11 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1716208",
+      "id": "tmdb:1718395",
       "type": "movie",
-      "name": "C'est pas grave d'aimer l'Argentine",
-      "poster": "https://image.tmdb.org/t/p/w500/mvKgwIdk3l1f3VqlI7ywVXY7NEU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6klEloHoC84rc2DWPGNnTZzy0j.jpg",
-      "description": "À la veille de la Coupe du monde 2026, Hervé Mathoux s'est rendu en Argentine pour comprendre la rivalité singulière qui s'est dessinée entre la France et l'Argentine.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1748089",
-      "type": "movie",
-      "name": "Champs célestes",
-      "poster": "https://image.tmdb.org/t/p/w500/iZiqyKyO2puMBbKej6EQjgdUNjq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ArKHOpI7d5tI6z5g3Wu8ziySQ2.jpg",
-      "description": "Une petite ferme en permaculture tenue par un couple de jeunes quarantenaires. Les limaces viennent d’envahir le champ. La vente du tracteur pour éponger leurs dettes est un coup dur pour le père qui, à bout, décide de remettre en cause toute la philosophie de la ferme et de partir acheter de l’anti-limaces chimique...",
+      "name": "Stars 80 : l’histoire d'un phénomène culte",
+      "poster": "https://image.tmdb.org/t/p/w500/wfCrzqSmlJRMhM4bHTcaooS8kkV.jpg",
+      "description": "En 2006, une idée audacieuse voit le jour : réunir les stars des années 80 dans une même tournée pour célébrer leurs plus grands succès. Personne n'imagine alors l'ampleur que prendra l'aventure. Stars 80 devient rapidement un immense succès populaire.  Sur scène, les icônes d'une décennie entière partagent l'affiche. Des artistes qui dominaient autrefois les classements, chacun de leur côté, se retrouvent réunis dans une même aventure. Au fil des années, ils sont devenus une véritable troupe, des amis et compagnons de route embarqués dans une aventure collective hors norme.",
       "releaseInfo": "2026"
     }
   ]

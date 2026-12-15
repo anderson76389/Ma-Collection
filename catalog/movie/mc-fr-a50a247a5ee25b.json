@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:1742441",
+      "type": "movie",
+      "name": "V/H/S/MIXTAPE",
+      "poster": "https://image.tmdb.org/t/p/w500/uS8yoiA6NfsuYeOTbVfpem8Ib9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yIDZiYea2Bah1yLYz14jlC89WJ5.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1447853",
       "type": "movie",
       "name": "Oasis: Don't Look Back in Anger",
@@ -169,15 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/xogqelBdvmQP3VdE1MDNKvVjdzo.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ajYw16ISz3qsdYTg4zy5rob1iAQ.jpg",
       "description": "Les Jonas Brothers peinent à rentrer chez eux à temps pour fêter Noël avec leurs familles.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1262815",
-      "type": "movie",
-      "name": "The Choral",
-      "poster": "https://image.tmdb.org/t/p/w500/3nzTWhdOrB2TjuxOTPam8CL0nni.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4zyeIE8ceP95gehaPsgqamEYRuy.jpg",
-      "description": "1916. La chorale de Ramsden, dans le Yorkshire, peine à remplacer ses chanteurs partis au combat, alors que la guerre fait rage sur le front de l'Ouest. Les ambitieux dirigeants de la chorale doivent recruter de jeunes hommes de la région et engager un nouveau chef de chœur. Malgré leurs soupçons sur son patriotisme, leur choix se porte le Dr Henry Guthrie (Ralph Fiennes), un homme motivé, intransigeant et fraîchement revenu d'Allemagne. Alors que les papiers de conscription commencent à arriver, toute la communauté découvre que la meilleure réponse au chaos qui ravage leurs vies est de faire de la musique ensemble.",
       "releaseInfo": "2025"
     }
   ]

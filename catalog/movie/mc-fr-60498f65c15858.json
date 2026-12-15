@@ -4,7 +4,7 @@
       "id": "tmdb:1499546",
       "type": "movie",
       "name": "Les Cœurs affamés",
-      "poster": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tcUCp52WlG8afDIMf8lPp5DvZWh.jpg",
       "background": "https://image.tmdb.org/t/p/w780/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
       "description": "À Oslo, Thea et Matteo attendent la naissance de leur bébé. Pendant ce temps, à Mumbai, Carlo demande Greta en mariage en public. Sept ans plus tard, à Rome, Matteo joue au tennis lorsque Greta arrive pour un match, vêtue en mariée. Pour lui, c'est le coup de foudre, mais elle vient de se marier. La vie continue et Matteo ne peut pas oublier Greta. Sept ans plus tard, ils se rencontrent à nouveau par hasard. Ils sont tous deux mariés et ont des enfants d'unions précédentes. L'amour les réunit toujours au pire moment. Librement inspiré du recueil de nouvelles \"Legami\" d'Eshkol Nevo.",
       "releaseInfo": "2026"
@@ -141,6 +141,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1723662",
+      "type": "movie",
+      "name": "Dov’è la fiesta?",
+      "poster": "https://image.tmdb.org/t/p/w500/gtTw3Pbf0jj69Xq1nnHDXRztpEb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ehzfjmfO5BD0ZOsTJ8p8qCLdul.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1597199",
       "type": "movie",
       "name": "Ritorno a Buenos Aires",
@@ -154,14 +162,6 @@
       "name": "Serpenti",
       "poster": "https://image.tmdb.org/t/p/w500/xHDfVddxKnvEaWeEEnr3T4Yemgc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/paupTWTQvr3Lsn0HcdoaQD02Aka.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1708043",
-      "type": "movie",
-      "name": "Election Day",
-      "poster": "https://image.tmdb.org/t/p/w500/lYndI3wlV6QD1HGuEVUihAUkBsi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fLCqYQi6n0gtJHED6pUmGv1pJs4.jpg",
       "releaseInfo": "2026"
     }
   ]

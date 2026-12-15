@@ -5,8 +5,17 @@
       "type": "series",
       "name": "Westend Girl",
       "poster": "https://image.tmdb.org/t/p/w500/hIcXmSejGRDJa4542kVSi0YWXOX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mvjLfuC7Jb1QQ93OlRxoJOX5OME.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/Ah25xbaLLM1AFXBRpLB3cpn1od4.jpg",
       "description": "Le monde de Ronja s’effondre lorsque ses parents sont arrêtés pour trafic de drogue. Jusqu’où ira-t-elle pour les faire libérer ? Inspirée d’une histoire vraie, la série “Westend Girl”  est un mélange décoiffant de thriller et de récit d’apprentissage.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:300923",
+      "type": "series",
+      "name": "Nourrices",
+      "poster": "https://image.tmdb.org/t/p/w500/vE9ZOCi4EHk4oihqaCa225N1AvG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bIZOuY10NVRM08Zr4CoKxm9EdcB.jpg",
+      "description": "Paris, 1889. Pour offrir un avenir meilleur à son bébé, Rose quitte son Morvan natal et devient nourrice au service d’une grande famille bourgeoise. Mais derrière l’élégance des salons, elle découvre une ville aussi fascinante que dangereuse. Lorsqu’une collègue disparaît sans laisser de trace, Rose se retrouve entraînée malgré elle dans un monde de secrets et de menaces, où chaque pas peut la faire basculer. Pour survivre, elle s’allie à Odette, une sage-femme audacieuse prête à braver les interdits. Ensemble, dans une atmosphère de plus en plus oppressante, elles devront affronter les puissants de la capitale… avant que le piège ne se referme sur elles.",
       "releaseInfo": "2026"
     },
     {
@@ -165,15 +174,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/hYevUT2EfhMaSayHenGRaiBU5i2.jpg",
       "background": "https://image.tmdb.org/t/p/w780/hNXEnTA4a0WeqhoahaBhJRB2G06.jpg",
       "description": "Les dinosaures sont de retour, et cinq adolescents sont les seuls à pouvoir créer un lien avec eux. C'est à ces héros de revêtir leurs armures et de piloter leurs dinosaures pour combattre le mal et sauver le monde.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:258004",
-      "type": "series",
-      "name": "Bistronomia",
-      "poster": "https://image.tmdb.org/t/p/w500/jIkEeXlW95uHQQogNiyLFfr2fwY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/q2HbbI6GSck5K326gI1h1E4QKVE.jpg",
-      "description": "Paris, octobre 2005. Johanna, Amandine et Vivian, trois amis vingtenaires, gravitent dans le milieu de la restauration. Ils veulent être chefs ou critiques, vivre de leur passion pour la gastronomie. Mais ils étouffent dans cet environnement feutré, où règne la violence patriarcale et l’esprit élitiste de la course aux étoiles. Ils rêvent d’une nouvelle gastronomie démocratique, plus accessible, libérée de l’académisme. Ensemble, ils vont jeter les premières bases d’une révolution des fourneaux.",
       "releaseInfo": "2025"
     }
   ]

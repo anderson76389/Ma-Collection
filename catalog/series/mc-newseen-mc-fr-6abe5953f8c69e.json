@@ -1,30 +1,29 @@
 {
   "metas": [
     {
-      "id": "tmdb:97872",
+      "id": "tmdb:61868",
       "type": "series",
-      "name": "Below Deck : Sailing Yacht",
-      "poster": "https://image.tmdb.org/t/p/w500/xRYK5NhY15uKaJ4a97xmWyHxSCi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/AvP61xO5RmBid6384PutKnbePsI.jpg",
-      "description": "Le capitaine Glenn Shephard et son équipage ont mis les voiles dans un yacht à voile de luxe pour explorer les eaux bleues cristallines de la mer Ionienne. La physionomie de travailler sur un voilier apporte de nouveaux défis à ces jeunes…",
-      "releaseInfo": "2020"
+      "name": "The Real Housewives of Cheshire",
+      "poster": "https://image.tmdb.org/t/p/w500/2yHVYahwgA0bkSkKZAbWgd3M9Mm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2SN6iG4ID0HLZQ7Ja8LC6aSvdQj.jpg",
+      "description": "Les vraies femmes au foyer du Cheshire marchent à l'intérieur de la vie de champagne d'un groupe de femmes résidant dans l'une des zones les plus riches du Royaume-Uni. Dans le monde extrême des résidents riches et célèbres du Cheshire, la vie bouge vite et chaque jour a ses drames, garantissant que chaque épisode sera bourré d'action et divertissant. Tous avec la magnifique toile de fond des maisons somptueuses et des emplacements exclusifs dans lesquels ces femmes vivent.",
+      "releaseInfo": "2015"
     },
     {
-      "id": "tmdb:247758",
+      "id": "tmdb:66009",
       "type": "series",
-      "name": "The Valley",
-      "poster": "https://image.tmdb.org/t/p/w500/iHlns2igeXlt2Gmz3cubTUOIQfa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nGBWSonchWojfZMV1eLOYoaq2R3.jpg",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:39283",
-      "type": "series",
-      "name": "Les Real Housewives de Dallas",
-      "poster": "https://image.tmdb.org/t/p/w500/6liq1qoLQu4siW3kVisSRAfkxiu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2LEWLQ61ERXRffIhFrWfOxFFyil.jpg",
-      "description": "Bienvenue à Dallas ! Loin de chômer, les femmes au foyer les plus glamours du Texas ont des journées aussi remplies que leurs comptes en banque… Entre soirées, amitiés, vie de famille mouvementée et scandales en tout genre, pour les Real Housewives à l’ego sans limites et au caractère bien trempé, tous les coups sont permis pour briller et grimper les échelons de la société !",
+      "name": "Little Women: Atlanta",
+      "poster": "https://image.tmdb.org/t/p/w500/yqVuZi5po92ud74wFbIn5QvLe2E.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yxHceS8jMfB5UhSwuIjdBL3mnKc.jpg",
       "releaseInfo": "2016"
+    },
+    {
+      "id": "tmdb:13050",
+      "type": "series",
+      "name": "Flipping Out",
+      "poster": "https://image.tmdb.org/t/p/w500/lk9XTcvn4oymQxgtdi3ktKmPXmE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wmCMYSR2xc7YCERO8AH1s2w2ynp.jpg",
+      "releaseInfo": "2007"
     }
   ]
 }

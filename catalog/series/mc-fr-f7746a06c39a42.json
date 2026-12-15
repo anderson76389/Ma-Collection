@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:270596",
+      "type": "series",
+      "name": "Le Meurtre de JonBenét Ramsey",
+      "poster": "https://image.tmdb.org/t/p/w500/6Vq0ZFj9lOE8EbUGbhgpTDgKwQI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+      "description": "Après le meurtre de leur fille, Patsy et John Ramsey affrontent le deuil et l'opinion publique, tandis qu'une enquête mal menée s'enlise entre tensions et frénésie médiatique.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:294607",
       "type": "series",
       "name": "Trinity",
@@ -25,6 +34,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
       "background": "https://image.tmdb.org/t/p/w780/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg",
       "description": "Jeunes, idéalistes et soudain milliardaires, ils voulaient faire le bien... avant de se pousser au pire. Un amour toxique sur fond d'escroquerie réelle.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:287296",
+      "type": "series",
+      "name": "Honey",
+      "poster": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
+      "description": "En 1982, Marta, agent secret du MI6, doit échapper à la détection de Friedrich Bauman, le nouveau chef du contre-espionnage de la Stasi, alors qu'elle opérait en territoire hostile pendant la guerre froide.",
       "releaseInfo": "2026"
     },
     {
@@ -158,23 +176,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/zXMkaqWinyCbkMSNwhi7htRV0e9.jpg",
       "background": "https://image.tmdb.org/t/p/w780/kgaQnDdDaPqvGN7i8LLz1aWJdjP.jpg",
       "description": "La vie de l'inspecteur de police Ian Ridley s'est effondrée 11 ans auparavant lorsque sa jeune fille, Maggie, a disparu sans aucune trace. Désormais affecté au service d'appels d'urgences, il ne tient que grâce à son refus inébranlable d'accepter qu'elle est perdue à jamais. Un jour qu'il reçoit un appel de détresse d'une adolescente, il est convaincu qu'il s'agit de Maggie, et met dès lors tout en oeuvre pour la retrouver et réunir sa famille, quoi qu'il en coûte.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:283319",
-      "type": "series",
-      "name": "Marble Hall Murders",
-      "poster": "https://image.tmdb.org/t/p/w500/3WfgRJBIaOTsiu2bQO23xWb08ro.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/woa9xtYfw1dib4JLnvQdLSZK0D2.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:331616",
-      "type": "series",
-      "name": "La Mort de la femme du pasteur",
-      "poster": "https://image.tmdb.org/t/p/w500/HOyi8J3YkslMjpVZzYD0ZOlS1c.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gXX5VDz1jh0Adqo8a8QPHJthiEl.jpg",
-      "description": "Qu'est-il arrivé à Mica Miller ? Cette série documentaire revient sur sa vie prometteuse, son mariage toxique et les circonstances mystérieuses qui ont entouré sa mort.",
       "releaseInfo": "2026"
     }
   ]

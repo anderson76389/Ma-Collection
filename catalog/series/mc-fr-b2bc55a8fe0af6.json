@@ -34,6 +34,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:337277",
+      "type": "series",
+      "name": "魔法少女育成計画restart",
+      "poster": "https://image.tmdb.org/t/p/w500/s7WJ5gQSLwk5vVxwhzJDx94mMf6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a5ibYt8Ri2w74TR99lbP2aHyFMY.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:334319",
       "type": "series",
       "name": "妻を引退します",
@@ -157,14 +165,6 @@
       "name": "わたしの相殺日記",
       "poster": "https://image.tmdb.org/t/p/w500/2baGMDyau3zyiO2DiQxn3FUymgT.jpg",
       "background": "https://image.tmdb.org/t/p/w780/vLuymWAdMlwGnhUAZv2dFj82DWz.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:315757",
-      "type": "series",
-      "name": "刑事、ふりだしに戻る",
-      "poster": "https://image.tmdb.org/t/p/w500/fTrHzCSQ2ONX6BrXUBNQpoRmJk6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ijJWPy6NUp5lRR0Gz2o16w028vE.jpg",
       "releaseInfo": "2026"
     }
   ]

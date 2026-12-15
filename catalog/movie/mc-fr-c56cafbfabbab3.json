@@ -19,10 +19,18 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1532997",
+      "type": "movie",
+      "name": "Dead Howling",
+      "poster": "https://image.tmdb.org/t/p/w500/i1vpLPnHVAZq1CyJlpVS8YI7a93.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bL2mZNrVdeNNOICyuFfPJq7YA4s.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1496696",
       "type": "movie",
       "name": "Breeder",
-      "poster": "https://image.tmdb.org/t/p/w500/1ru0fNB2dy6cjVXwGnzd8jgMQEn.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
       "background": "https://image.tmdb.org/t/p/w780/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
       "description": "Une éleveuse de caniches excentrique attire un étudiant fauché dans son ranch isolé en lui promettant de financer ses recherches. Mais, comme il s'en rend vite compte, il y a un hic.",
       "releaseInfo": "2026"
@@ -32,16 +40,8 @@
       "type": "movie",
       "name": "Clayface",
       "poster": "https://image.tmdb.org/t/p/w500/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "description": "L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant plus rien à perdre, Matt se tourne vers un traitement expérimental qui lui rend miraculeusement son apparence... mais altère profondément sa perception de la réalité. Il sombre alors dans une spirale destructrice, consumé par un irrépressible désir de vengeance.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1796809",
-      "type": "movie",
-      "name": "Remain Calm",
-      "poster": "https://image.tmdb.org/t/p/w500/mwS8LsBd7FWp0XomfzVpynrGhHR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mJ7zo8mMjXtvgf70EMiiT9aiola.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -62,6 +62,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1547905",
+      "type": "movie",
+      "name": "The Night Driver",
+      "poster": "https://image.tmdb.org/t/p/w500/56zHwAljfyon2gQk2q1Ha3p8LsT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cKlniV5CSZ5K25PSbyL6RStYGzH.jpg",
+      "description": "Un représentant pharmaceutique, Hurdis Jones, cherche désespérément à rentrer chez lui auprès de sa femme Cheryl et de sa famille après avoir survécu à une rencontre avec un tueur psychopathe. Cependant, il se retrouve traqué sans relâche à travers le pays par ce dernier, qui le fait accuser de plusieurs meurtres en cours de route.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1788735",
       "type": "movie",
       "name": "Family Guy Happy Hell-o-ween",
@@ -74,8 +83,16 @@
       "type": "movie",
       "name": "Infirmary",
       "poster": "https://image.tmdb.org/t/p/w500/n9MospSE1BoXx2gNJdR6gnWbEzd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qkxk9URcK33HK54YSXFPQO8aqJH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/A6AjbZs37ZcglsEl5R2Y1Mzmg4p.jpg",
       "description": "Un gardien a disparu lors de sa première nuit dans un ancien hôpital psychiatrique en 2023. Les images de sa caméra montrent des incidents inexplicables qui continuent de déconcerter les enquêteurs.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1786738",
+      "type": "movie",
+      "name": "Stream of Terror",
+      "poster": "https://image.tmdb.org/t/p/w500/7FMnlbVQ3aSCPQq4CW27xY5X22R.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/AnQT4b4GVupQ8D7frNORto12qLR.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -154,24 +171,6 @@
       "name": "Resident Dead",
       "poster": "https://image.tmdb.org/t/p/w500/qKhMVWwFikSUzOpkhOl35GBLkGH.jpg",
       "background": "https://image.tmdb.org/t/p/w780/yKx5gYrYgakKZuUWAsuFDStBroy.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1284046",
-      "type": "movie",
-      "name": "Onslaught",
-      "poster": "https://image.tmdb.org/t/p/w500/92SC3guG88KQmZ8GQBKNIxz5OrB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
-      "description": "Lorsqu’une escouade de supersoldats génétiquement modifiés s’évade dans le désert, une redoutable tireuse d’élite de l’armée doit livrer une guerre sans merci pour sauver sa fille.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1514026",
-      "type": "movie",
-      "name": "Buddy",
-      "poster": "https://image.tmdb.org/t/p/w500/lfdInOrdyTGXOuFBOLefamy6AgI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg",
-      "description": "Des enfants piégés dans une émission de télévision en apparence joyeuse doivent trouver un moyen d'échapper à l'emprise sinistre de Buddy, la peluche adorée mais malveillante qui anime l'émission.",
       "releaseInfo": "2026"
     }
   ]

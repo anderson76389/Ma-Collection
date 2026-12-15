@@ -1,12 +1,37 @@
 {
   "metas": [
     {
+      "id": "tmdb:1584720",
+      "type": "movie",
+      "name": "Recep İvedik 8 - Bölüm 1: Veresiye",
+      "poster": "https://image.tmdb.org/t/p/w500/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1301248",
+      "type": "movie",
+      "name": "2 Aile Arasında",
+      "poster": "https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+      "description": "Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1561834",
       "type": "movie",
       "name": "Avec toi pour toujours",
       "poster": "https://image.tmdb.org/t/p/w500/xisz1kj0k9o4nYYKZAfmii9dvDo.jpg",
       "background": "https://image.tmdb.org/t/p/w780/u3riq0UYL2aowB6u1xScMfDUFmr.jpg",
       "description": "Bekir est en mission d'infiltration, et lors de sa fuite, son chemin croise celui d'une jeune pianiste, Sebahat. C'est le début d'événements qui vont lier le destin du duo. Des années plus tard, Sebahat invite ses quatre voisines à dîner. Là, ses invitées écoutent l'histoire d'amour épique de Sebahat, et le passé douloureux de Bekir et Sebahat refait surface. Une histoire d'amour qui défie la vie.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1658555",
+      "type": "movie",
+      "name": "حدوتة",
+      "poster": "https://image.tmdb.org/t/p/w500/i54jDaO9aFr7eAVMv02lnaPXvN4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/x4wQePzvBw1eJjWHOk6PUZBch7N.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -43,6 +68,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/cj3uvHPlfEmdy8veYczXs7ibHah.jpg",
       "background": "https://image.tmdb.org/t/p/w780/u017fKh6C7nhOyBeYdRPY8EdhMv.jpg",
       "description": "Lorsque Jawad, le meilleur ami de Haya, se fiance, son univers de célibataire invétérée s'écroule — car qui aurait pu imaginer que le grand amour se cachait dans la « friend zone » ?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1358036",
+      "type": "movie",
+      "name": "صقر وكناريا",
+      "poster": "https://image.tmdb.org/t/p/w500/2V2CvncmHamx9cvYnXSWFzY1kqb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qegYXWKjk9v74EYrHsjU5TpeHQz.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -140,41 +173,6 @@
       "background": "https://image.tmdb.org/t/p/w780/uiSaYXR0jLLWma0EPA1tcBhX6wT.jpg",
       "description": "Coincées sous terre pendant une tempête, trois élèves d'une école pour filles doivent surmonter leurs conflits personnels pour survivre.",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1555331",
-      "type": "movie",
-      "name": "D.I.S.C.O.",
-      "poster": "https://image.tmdb.org/t/p/w500/zNjm76IFBxiXMZ7ldWrVSudWeqo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/l437c1NjyPl6jL1qZla7WeUlxFi.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1193128",
-      "type": "movie",
-      "name": "Le Passage",
-      "poster": "https://image.tmdb.org/t/p/w500/vTQH4zvEx5F09vx4UeBbjjZIHrg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yTYbKHC3f32iCNvdfvGblnPvJ6U.jpg",
-      "description": "Amira travaille dans un grand hôpital à Chicago. Un message d'anniversaire fait vibrer son téléphone et le passé refait surface. Des années plus tôt, le soir de ses 40 ans, une bombe pulvérise son appartement à Alep. Amira n'a alors qu'un réflexe : saisir sa fille et fuir. Sur le chemin de l'exil, elle découvre que l'espoir a parfois le visage d'un inconnu, la force d'un geste simple et le pouvoir immense de changer une vie. Jusqu'où iriez-vous pour sauver ceux que vous aimez ?",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:972445",
-      "type": "movie",
-      "name": "CMXXIV",
-      "poster": "https://image.tmdb.org/t/p/w500/zN25h6zhlYLEnrCv1Zv3MWjtLoy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cbmeaWZtTA40He88eI8ua7kttJE.jpg",
-      "description": "Dans ce spectacle d'humour, Cem Yılmaz, star turque de la comédie, revient sur sa carrière et sa vie d'homme divorcé d'une cinquantaine d'années, abordant des sujets aussi variés que la culture de l'annulation et les tatouages ​​qu'il regrette.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1580353",
-      "type": "movie",
-      "name": "Kidnapping maison",
-      "poster": "https://image.tmdb.org/t/p/w500/eU1iuYCeba88kNYv9KxOFqBE3io.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/Ae00E0rpUIihDrJ1C0HvhufYa5d.jpg",
-      "description": "Entrepreneur raté et père fauché, Sattam se lance dans un plan complètement fou : rembourser ses dettes en enlevant son propre père.",
-      "releaseInfo": "2025"
     }
   ]
 }

@@ -4,24 +4,32 @@
       "id": "tmdb:248172",
       "type": "series",
       "name": "Baywatch",
-      "poster": "https://image.tmdb.org/t/p/w500/rZl6qtrjklEOhT5XmyxQFKhFEcZ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xScACnOUTiIpkKfQzwz0gjjejLP.jpg",
       "background": "https://image.tmdb.org/t/p/w780/eluOJSTid4jF0euYK9AErDw8kLY.jpg",
       "description": "Des sauvetages en mer audacieux, des plages immaculées et les emblématiques maillots de bain rouges sont de retour, accompagnés d’une toute nouvelle génération de sauveteurs de « Baywatch ». Ces derniers doivent jongler avec des vies personnelles complexes et chaotiques dans ce reboot riche en action, qui illustre bien qu’il existe deux types de famille : celle dans laquelle on naît et celle que l’on se choisit.",
       "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:345397",
+      "type": "series",
+      "name": "Un equipo llamado España: Campeones del mundo 2026",
+      "poster": "https://image.tmdb.org/t/p/w500/ya84NwhfY3kwSgxnCc10BENBhcz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zDLKDTG6ZW5QB5sLFkeSqjATuxc.jpg",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:258862",
       "type": "series",
       "name": "Le Joyau sacré",
       "poster": "https://image.tmdb.org/t/p/w500/wCWuMmKvCZVn5x18ax1e5ovXlvV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
       "description": "En 1258, alors que la défaite semble inévitable après trois décennies de guerre contre les Mongols, l'empereur de Goryeo ordonne que soit récupéré le joyau sacré d'Avalokiteshvara. Des guerriers d'élite Yabyeolcho quittent Gangdo en quête de ce dernier espoir. Ils devront traverser un royaume dévasté, franchir la chaîne de montagnes Baekdu-daegan et échapper aux redoutables forces mongoles.",
       "releaseInfo": "2026"
     },
     {
       "id": "tmdb:344635",
       "type": "series",
-      "name": "Hurdadan Altina-Gizli Garajlar",
+      "name": "Hurdadan Altına: Gizli Garajlar",
       "poster": "https://image.tmdb.org/t/p/w500/iTZRI9BBFPVCXYI2KmhnK79HCDi.jpg",
       "background": "https://image.tmdb.org/t/p/w780/nqMabgHOofJv9Ev801Is7c06Hl0.jpg",
       "releaseInfo": "2026"
@@ -162,15 +170,6 @@
       "name": "Hometown Giants",
       "poster": "https://image.tmdb.org/t/p/w500/3aFyknHefFWZmV4tDUGgGYExHIG.jpg",
       "background": "https://image.tmdb.org/t/p/w780/4FNexVx1UJTBEqanRHQnaQkk3bB.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:298550",
-      "type": "series",
-      "name": "Friends Sex and Games",
-      "poster": "https://image.tmdb.org/t/p/w500/zijeb3WqqTIYJm3mmp1sb0uNGUj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/geSUajSeWBu14vLk0NyuR1OnrX7.jpg",
-      "description": "Quatre couples. Un jeu sexy. Le premier amour d'Anna est de retour. Lors d'une soirée de retrouvailles, le groupe ose le jeu des clés : qui en pioche une passe la nuit avec son propriétaire. Sans conditions. Sans sentiments. Confiance, jalousie, désirs inavoués, moments hilarants et sexe torride. Le jeu va au-delà de ce que chacun imaginait, avec cette question : qu'est-ce qui me rend heureux ?",
       "releaseInfo": "2026"
     }
   ]

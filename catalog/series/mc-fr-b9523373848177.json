@@ -10,6 +10,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:287296",
+      "type": "series",
+      "name": "Honey",
+      "poster": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
+      "description": "En 1982, Marta, agent secret du MI6, doit échapper à la détection de Friedrich Bauman, le nouveau chef du contre-espionnage de la Stasi, alors qu'elle opérait en territoire hostile pendant la guerre froide.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:335981",
       "type": "series",
       "name": "Le Cinéma selon Cunk",
@@ -25,6 +34,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/iTVhDUbzUFUJ18jrcYM4rw7qGk.jpg",
       "background": "https://image.tmdb.org/t/p/w780/tJSM9kwCWHXgoYbrfmJ2vwiizWq.jpg",
       "description": "Des ados tentent de gérer une petite pizzeria en jonglant entre le lycée, une boss survoltée et un salaire minimum. Une série inspirée de vidéos populaires sur les réseaux sociaux.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:334470",
+      "type": "series",
+      "name": "It Gets Worse",
+      "poster": "https://image.tmdb.org/t/p/w500/xm3NMFDjgPRjgCmH5uo3LuVZYBX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/c5nYh3atmgiUCpvVnS28lYxDopL.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -49,7 +66,7 @@
       "id": "tmdb:313630",
       "type": "series",
       "name": "Eternally Yours",
-      "poster": "https://image.tmdb.org/t/p/w500/gMKJJtwOnTkhkbdQabyo7OKTosb.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tzwHkyX36oOYThWaBtUa0yYc5l0.jpg",
       "background": "https://image.tmdb.org/t/p/w780/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
       "releaseInfo": "2026"
     },
@@ -157,23 +174,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/hWGnBQ4k9Fj3dqvWnBsSYQy5tFx.jpg",
       "background": "https://image.tmdb.org/t/p/w780/jwCXxvbLno5GrGDA9KvQ22uLziM.jpg",
       "description": "Debbie et Judith, deux meilleures amies, sont forcées de fuir quand Debbie découvre que Judith n'est pas expert-comptable judiciaire, mais tueuse à gages internationale ! Avec un mystérieux individu à leurs trousses et alors que le mari de Debbie trempe dans une affaire de corruption, c'est une course contre la montre à travers l'Europe qui les attend pour découvrir la vérité et rester en vie.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:328337",
-      "type": "series",
-      "name": "Bluey Compilations",
-      "poster": "https://image.tmdb.org/t/p/w500/gt5MDinPvpqLcMf6EjYLyUxyXfI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9odRU37ksPlXjRzVpQUAbgvSob5.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:254420",
-      "type": "series",
-      "name": "Elle",
-      "poster": "https://image.tmdb.org/t/p/w500/cpdy7BM2vvGTriPHSKl3K7jBR4C.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/truh4rtTUdRVYGeT0n17dxvdv41.jpg",
-      "description": "Avant qu'Elle Woods ne se retrouve comme un poisson hors de l'eau à Harvard, nous la découvrons en 1995, nageant dans les eaux tumultueuses du lycée où elle est confrontée à des amitiés compliquées, un amour interdit et des choix vestimentaires discutables. Ce récit inattendu de son adolescence nous montre les expériences qui ont fait d'elle la jeune femme emblématique que le public aime tant.",
       "releaseInfo": "2026"
     }
   ]

@@ -36,6 +36,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1462861",
+      "type": "movie",
+      "name": "Spider Island",
+      "poster": "https://image.tmdb.org/t/p/w500/eKw6aF7oNEaTnVvN396Q1is9R1n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gZt1KXQRawEg3CTqzTamXYkniT4.jpg",
+      "description": "Des influenceurs très en vogue se rendent sur une île tropicale isolée pour faire la fête dans un nouvel hôtel de luxe, mais se retrouvent bientôt à lutter pour leur survie contre une horde d'araignées mortelles qui tentent de prendre le contrôle de ce complexe hôtelier exotique",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:980431",
       "type": "movie",
       "name": "‎Avatar Aang, le dernier maître de l'air",
@@ -166,15 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/ensF9RUz3RZbLuFNuLVNwv5y6U5.jpg",
       "background": "https://image.tmdb.org/t/p/w780/rSRA1p4e3laAAJflzdgtqNlx27Y.jpg",
       "description": "Quand une de ses informatrices est tuée lors d'un raid qui a mal tourné, Russell Hatch, un agent d'Interpol, devient le protecteur de son fils Jayden. Des années plus tard, alors que la guerre des gangs fait rage, Jayden et son oncle sont sous la menace d'un gang sans pitié en pleine guerre de territoires. Hatch ne va reculer devant rien pour remplir son devoir et combattre tous ceux, ennemis ou prétendus alliés, qui se mettent en travers de son chemin.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1354518",
-      "type": "movie",
-      "name": "Les 100 nuits de Héro",
-      "poster": "https://image.tmdb.org/t/p/w500/rKfNT2iIQIWUE9FhBmtwEqwb9qE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/skmFqH67nh8zJacf7WcR204Kgvl.jpg",
-      "description": "Manfred parie avec son ami Jérôme qu'il peut séduire sa femme, Cherry, en 100 nuits. S'il gagne, il obtiendra le château de Jérôme et toutes ses richesses, tandis que Cherry sera exécutée.",
       "releaseInfo": "2025"
     }
   ]

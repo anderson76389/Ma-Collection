@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:822653",
+      "type": "movie",
+      "name": "Puella Magi Madoka Magica Le Film - La Nuit de Walpurgis : Ressuscitée",
+      "poster": "https://image.tmdb.org/t/p/w500/tc7wW6whJSvxM9f5RdqmQVpdl6n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
+      "description": "Devil Homura a réécrit la réalité pour offrir à Madoka et à ses amies une vie paisible. Des anomalies viennent toutefois perturber ce monde apparemment parfait : deux nouvelles Magical Girls surgissent à la recherche de la Loi des Cycles, tandis que la sorcière Walpurgisnacht réapparaît.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1679730",
       "type": "movie",
       "name": "L'Héroïne au ruban",
@@ -94,7 +103,7 @@
       "type": "movie",
       "name": "Gintama : Yoshiwara en flammes",
       "poster": "https://image.tmdb.org/t/p/w500/5F7YrauGDP2tbzz84KKwji2MB3e.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8qSFFK9AcMl2Ecp249f5J3Nr8MK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sS8kgDkLWAi0Mx57DauMI5ZIZuu.jpg",
       "description": "Dans le quartier dissimulé de Yoshiwara, Gintoki et ses amis affrontent un redoutable ennemi pour libérer les opprimés et aider un jeune garçon à retrouver sa mère disparue.",
       "releaseInfo": "2026"
     },
@@ -102,7 +111,7 @@
       "id": "tmdb:1363979",
       "type": "movie",
       "name": "The Dangers in my Heart : The Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/m0SmTFThfKTMZMKxUsxc7vFUla.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5zbqjyeofPymUEWk4qI9gd7t5eB.jpg",
       "background": "https://image.tmdb.org/t/p/w780/yfVKbukGYadDHbHIZCqSovyAtDC.jpg",
       "description": "Persuadé d’incarner le héros tourmenté d’un thriller psychologique, Kyôtarô Ichikawa s’imagine qu’Anna Yamada, l’idole incontestée de sa classe, est destinée à devenir sa proie. Toutefois, derrière ce fantasme macabre se dissimule un collégien chétif et réservé, qui croise régulièrement la jeune fille à la bibliothèque. À force d’échanges et de rencontres, les masques tombent et une complicité, aussi surprenante que touchante, commence à éclore entre ces deux adolescents que tout semblait opposer.",
       "releaseInfo": "2026"
@@ -139,7 +148,7 @@
       "type": "movie",
       "name": "ALL YOU NEED IS KILL",
       "poster": "https://image.tmdb.org/t/p/w500/xrFvl82TgWYnQ7T0ZA52RLeZS1N.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/c2UTBDLSIFgxlz4XdjSooNGrMXb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yFDR62ZwlorTho3p9ZgAco5seI8.jpg",
       "description": "Lorsqu’une gigantesque fleur extraterrestre appelée « Darol » éclate de manière inattendue, provoquant une catastrophe mortelle et libérant des créatures monstrueuses qui déciment la population japonaise, Rita est prise dans la tourmente… et trouve la mort. Mais elle se réveille. Et encore. Prise dans une boucle temporelle sans fin, Rita doit faire face au traumatisme et à la répétition de la mort jusqu’à ce qu’elle croise le chemin de Keiji, un jeune homme timide piégé dans le même cycle. Ensemble, ils se battent pour briser cette boucle et trouver un sens au chaos qui les entoure.",
       "releaseInfo": "2026"
     },
@@ -168,15 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/wmsBwd3dtd9i1Pl6nDZyd0WlTeO.jpg",
       "background": "https://image.tmdb.org/t/p/w780/zVBaDSCDFCebkjqghnh4B4ZZ4fo.jpg",
       "description": "Désignées ambassadrices pour la Saga Expo, les Franchouchou doivent faire face à une invasion extraterrestre.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1294972",
-      "type": "movie",
-      "name": "Le Dernier Souffle d'un Yakuza",
-      "poster": "https://image.tmdb.org/t/p/w500/w7UflIbTtaBxlJezrQ1tF98owDZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/q9BznLtUUuHfHzyT3NOKzqM6oxz.jpg",
-      "description": "Automne 2023. Akutsu, un détenu âgé purgeant une peine de réclusion à perpétuité, est sur le point de mourir seul dans sa cellule. Une fleur dotée de parole lui assène: \"Quelle vie pourrie tu as eue. » Au fil de leur conversation, Akutsu commence à replonger dans son passé.  Été 1986. Akutsu vit avec Nana, une femme six ans plus jeune, et son fils, Kensuke, dans un appartement délabré. Leur quotidien est marqué par la précarité, mais aussi par des instants de bonheur. Cependant, hanté par ses propres démons et accablé par un passé trouble, Akutsu lutte pour trouver un sens à son existence. Alors que les jours passent, des tensions émergent, révélant des fissures profondes dans leur fragile équilibre. Jusqu'au jour où un événement irréversible vient bouleverser leur destin.",
       "releaseInfo": "2025"
     }
   ]

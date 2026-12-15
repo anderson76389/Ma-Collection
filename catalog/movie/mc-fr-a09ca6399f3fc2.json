@@ -10,6 +10,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1050981",
+      "type": "movie",
+      "name": "Being Heumann",
+      "poster": "https://image.tmdb.org/t/p/w500/9Wi0fxpo1e7Wn2cGVNu7niwdEP2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
+      "description": "Débrouillarde, défiant l'autorité et fatiguée d'être traitée comme un fardeau, Judy Heumann transforme son indignation en révolution. En 1977, cette dernière et plus de 100 manifestants luttant pour les droits des personnes handicapées envoient un message très clair : le système est défaillant, pas nous.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1288069",
       "type": "movie",
       "name": "Tenzing : à la conquête de l’Everest",
@@ -52,6 +61,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/6CdoTKnRQHJkjRGxTefFGkPQplB.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mj3RFamNUleZB94zMWgGnJkQCAH.jpg",
       "description": "Biopic sur George Washington, l'un des Pères fondateurs des États-Unis par les Américains.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1437696",
+      "type": "movie",
+      "name": "Fatherland",
+      "poster": "https://image.tmdb.org/t/p/w500/z8qlHO94lYIsZ7EKS4FVe6TwsGo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+      "description": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines, coupée en deux par la guerre froide.",
       "releaseInfo": "2026"
     },
     {
@@ -103,7 +121,7 @@
       "type": "movie",
       "name": "Nuremberg",
       "poster": "https://image.tmdb.org/t/p/w500/6iYLH0TjqCyEkCYadpLUMHr9S8J.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mxKVTRDApGP2vtsruji4cNGXioD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bf5TG9RODkPXmtJSgf8Iymof1wl.jpg",
       "description": "Washington, 1945. Hitler s'est suicidé, l'Allemagne a capitulé et les Alliés détiennent 22 officiers nazis, dont Hermann Göring, plus haut gradé du Troisième Reich. Contrairement à ses collègues, qui préconisent leur exécution, Robert H. Jackson, juge à la Cour suprême des États-Unis, obtient que ceux-ci soient traduits devant une cour internationale. Un an avant l'ouverture du procès à Nuremberg, Jackson confie à un psychiatre de l'armée américaine, Douglas Kelley, le mandat d'évaluer les accusés. Secondé par son traducteur, Kelley se met à la tâche, en privilégiant le cas du Reichsmarschall Göring, un pervers narcissique, qui s'engage avec lui dans un jeu du chat et de la souris.",
       "releaseInfo": "2025"
     },
@@ -159,24 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/tHu3sZLLDuNOFo9UjFGl1ejnUJM.jpg",
       "background": "https://image.tmdb.org/t/p/w780/4mKczHAW4XPDXGk7V5k7Ui3dgUk.jpg",
       "description": "Dans les années 1980, John Davidson grandit avec le syndrome de Gilles de la Tourette, une pathologie encore largement méconnue. Entre incompréhension, stigmatisation et détermination, son parcours d’abord semé d'embûches se transforme en combat pour être reconnu tel qu’il est, au-delà des préjugés.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1328803",
-      "type": "movie",
-      "name": "Prisoner of War",
-      "poster": "https://image.tmdb.org/t/p/w500/rAbqDQ5yPkC4C9VBnShcFLNZ8fo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dztZteSrSSt5Po1w1PUdsY8P9yw.jpg",
-      "description": "Philippines, 1942. Envoyé en mission au cœur de la bataille de Bataan, James Wright, pilote britannique, est capturé et envoyé dans un camp de prisonniers japonais. Forcé de combattre chaque jour pour survivre, il découvre que l'armée japonaise prépare la redoutable « marche de la mort ». Face à cette menace, il élabore un plan d'évasion pour prévenir les forces alliées…",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1265344",
-      "type": "movie",
-      "name": "Swipe",
-      "poster": "https://image.tmdb.org/t/p/w500/caNahrFGWoIvDLzLsLaHf2TXHpM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ehX2ljRmDLyKS44rZz2kt4BkwkJ.jpg",
-      "description": "Récemment diplômée de l'université, Whitney Wolfe fait preuve d'une détermination et d'une ingéniosité sans égales pour percer dans le secteur de la tech largement dominé par les hommes. Son instinct et son talent seront à l’origine d’une application de rencontres innovante et mondialement reconnue (deux, en fait), lui ouvrant ainsi la voie vers le titre de « plus jeune femme milliardaire autodidacte ».",
       "releaseInfo": "2025"
     }
   ]

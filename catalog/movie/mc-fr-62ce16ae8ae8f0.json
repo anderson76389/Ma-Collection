@@ -23,7 +23,7 @@
       "type": "movie",
       "name": "Godzilla Minus Zero",
       "poster": "https://image.tmdb.org/t/p/w500/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
       "description": "Japon après la Seconde Guerre mondiale, Shikishima Koichi, un ancien pilote kamikaze survit à une rencontre avec Godzilla et souffre de symptômes de stress post-traumatique. Lorsque la créature réapparaît des années plus tard, un groupe de soldats et de vétérans doit s'unir pour vaincre le monstre avant qu'il ne puisse détruire le Japon.",
       "releaseInfo": "2026"
     },
@@ -55,14 +55,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1418428",
-      "type": "movie",
-      "name": "암살자(들)",
-      "poster": "https://image.tmdb.org/t/p/w500/c55ijsOdntj6P25vDwHLdgsBpmV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mCUZLymzVjfYJXEON4wg8ilx2H8.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:607833",
       "type": "movie",
       "name": "인턴",
@@ -80,6 +72,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:822653",
+      "type": "movie",
+      "name": "Puella Magi Madoka Magica Le Film - La Nuit de Walpurgis : Ressuscitée",
+      "poster": "https://image.tmdb.org/t/p/w500/tc7wW6whJSvxM9f5RdqmQVpdl6n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
+      "description": "Devil Homura a réécrit la réalité pour offrir à Madoka et à ses amies une vie paisible. Des anomalies viennent toutefois perturber ce monde apparemment parfait : deux nouvelles Magical Girls surgissent à la recherche de la Loi des Cycles, tandis que la sorcière Walpurgisnacht réapparaît.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1235769",
       "type": "movie",
       "name": "경주기행",
@@ -93,14 +94,6 @@
       "name": "空枪",
       "poster": "https://image.tmdb.org/t/p/w500/rNqQQ3hFknhKpy8OTyGfzk7FY20.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mm8VecTY7YxWevgS8F2ygqLMAiv.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1307247",
-      "type": "movie",
-      "name": "오케이 마담 2",
-      "poster": "https://image.tmdb.org/t/p/w500/xDbrWXB9yb5aEdt4peVy8OWNP2Y.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ddrLCUT8hqSlEICTTbdlFYB5q4a.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -168,6 +161,14 @@
       "name": "Kung Fu Soccer",
       "poster": "https://image.tmdb.org/t/p/w500/jc1SybJxwSqZMATFghslCk011Wp.jpg",
       "background": "https://image.tmdb.org/t/p/w780/J1UgJwRxDQS92kw75KgeVFZMHf.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1633056",
+      "type": "movie",
+      "name": "八仙！",
+      "poster": "https://image.tmdb.org/t/p/w500/a5jFcSRxnZoibVbHsO8okpTtcvK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aazqIVNIqgRp3YwUNv5nEhdJE0T.jpg",
       "releaseInfo": "2026"
     }
   ]
