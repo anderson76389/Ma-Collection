@@ -3,6 +3,7 @@ export const ART_HOSTS=Object.freeze([
   'https://ma-art-images-static.mailpromahe.workers.dev/',
   'https://ma-art.mailpromahe.workers.dev/'
 ]);
+export const SECOND_STATIC='https://ma-art-images-static-2.mailpromahe.workers.dev/';
 const kinds=new Set(['cover','backdrop','logo','animation']);
 const pathPattern=/^media\/[a-z0-9.-]+\/[a-f0-9]{24}\.(?:png|jpe?g|webp|avif|gif|gifv|mp4|webm|svg)$/i;
 export const artKey=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
@@ -78,7 +79,7 @@ export function archivedChoices(inventory,folder,baseline={},kind='cover'){
   const paths=new Set();
   for(const val of [...Object.values(folder?.artwork||{}),...Object.values(baseline?.artwork||{}),...Object.values(baseline||{}),folder?.cover,folder?.coverImageUrl]){
     if(typeof val!=='string')continue;
-    try{const u=new URL(val);const p=u.pathname.replace(/^\/+/,'');if(ART_HOSTS.some(h=>u.origin===new URL(h).origin)&&pathPattern.test(p))paths.add(p);}catch{}
+    try{const u=new URL(val);const p=u.pathname.replace(/^\/+/,'');if([...ART_HOSTS,SECOND_STATIC].some(h=>u.origin===new URL(h).origin)&&pathPattern.test(p))paths.add(p);}catch{}
   }
   for(const path of paths){
     const item=lookup.byPath.get(path);
@@ -89,7 +90,8 @@ export function archivedChoices(inventory,folder,baseline={},kind='cover'){
   return [...matches.values()].sort((a,b)=>a.label.localeCompare(b.label,'fr')||a.path.localeCompare(b.path));
 }
 export function archivedUrl(path,host=0){
-  return pathPattern.test(path)&&ART_HOSTS[host]?ART_HOSTS[host]+path:'';
+  if(!pathPattern.test(path)||!ART_HOSTS[host])return '';
+  return (path.startsWith('media/ma-art-02/')?SECOND_STATIC:ART_HOSTS[host])+path;
 }
 export function isArchivedSelection(url,path){
   return ART_HOSTS.some((_,i)=>archivedUrl(path,i)===url);

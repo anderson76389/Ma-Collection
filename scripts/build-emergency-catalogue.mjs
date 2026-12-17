@@ -77,6 +77,7 @@ export function emergencyRecovery(collections,archiveMap,status){
       original_list_id:id,
       original_order_preserved:true,
       source_sha256:snapshot.sha256,
+      ...(snapshot.local_fallback?{local_fallback:true,upstream_count:snapshot.upstream_count}:{}),
       media_count:snapshot.items.length,
       uses:usages,
       // Ces IDs existent déjà dans les fichiers du dépôt, ici regroupés pour
@@ -137,7 +138,7 @@ async function main(){
     coverage:document.coverage,blockers:document.tmdb_blockers,
     trakt_archived:false,addons_self_hosted:false,output:path
   }));
-  if(document.tmdb_blockers.length!==1)throw Error('Couverture TMDB changée : vérifier le rapport');
+  if(document.tmdb_blockers.length!==0 || document.tmdb_lists.length!==document.coverage.tmdb_unique)throw Error('Couverture TMDB changée : vérifier le rapport');
 }
 
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)){

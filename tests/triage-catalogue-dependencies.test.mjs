@@ -32,6 +32,14 @@ test('l’inventaire complet recense 100 % des dépendances réelles du dépôt'
   assert.equal(report.counts.trakt_tiers,p.trakt.references);
   assert.equal(report.counts.addon_tiers,p.addons.references);
   assert.equal(report.issues.filter(x=>x.type==='tmdb_absente').length,p.tmdb.missing.length);
-  assert(report.issues.some(x=>x.id==='8690687'));
+  assert.deepEqual(report.issues.filter(x=>x.type==='tmdb_absente').map(x=>Number(x.id)).sort(),[...p.tmdb.missing].sort());
+  const {readFile}=await import('node:fs/promises');
+  const row=JSON.parse(await readFile(new URL('../data/catalogue-archives/tmdb/8690687.json',import.meta.url)));
+  assert.equal(row.original_list_id,8690687);
+  assert(!p.tmdb.invalid.includes(row.original_list_id));
+  if(row.local_fallback){
+    assert.equal(row.upstream_count,9);
+    assert.deepEqual(row.items.map(x=>x.media_id),[603,9303,604,83542,605,7459,624860,76757]);
+  }
   assert.equal(report.autoMigration,false);
 });
