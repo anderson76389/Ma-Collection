@@ -138,7 +138,7 @@ async function main(){
     coverage:document.coverage,blockers:document.tmdb_blockers,
     trakt_archived:false,addons_self_hosted:false,output:path
   }));
-  if(document.tmdb_blockers.length!==1)throw Error('Couverture TMDB changée : vérifier le rapport');
+  if(document.tmdb_blockers.length!==0 || document.tmdb_lists.length!==document.coverage.tmdb_unique)throw Error('Couverture TMDB changée : vérifier le rapport');
 }
 
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)){
