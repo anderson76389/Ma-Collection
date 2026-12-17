@@ -1,0 +1,89 @@
+name: Batterie complète Ma Collection - tous les tests et contrôle public
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/audit-complet-ma-collection.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  all-unit-tests:
+    name: Exécuter tous les tests Node et Python du dépôt
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Vérifier aussi les suites spécialisées absentes de la QA principale
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --test --test-concurrency=1 tests/*.test.mjs tests/*.test.cjs | tee /tmp/ma-collection-full-node.tap
+          python3 -m unittest discover -s tests -p 'test_*.py' -v 2>&1 | tee /tmp/ma-collection-full-python.log
+      - name: Conserver les résultats sans données privées
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ma-collection-batterie-complete
+          path: |
+            /tmp/ma-collection-full-node.tap
+            /tmp/ma-collection-full-python.log
+          if-no-files-found: warn
+          retention-days: 30
+  public-readonly:
+    name: Contrôler le site et le Worker publics sans compte ni écriture
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Contrôle limité des archives et routes publiques
+        run: node scripts/monitor-ma-collection.mjs --quick
+      - name: Vérifier les fichiers réellement servis par GitHub Pages
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json,re,urllib.request
+          base='https://anderson76389.github.io/Ma-Collection/'
+          def get(path):
+              req=urllib.request.Request(base+path,headers={'User-Agent':'Ma-Collection-Audit','Cache-Control':'no-cache'})
+              with urllib.request.urlopen(req,timeout=25) as r:
+                  assert r.status==200
+                  return r.read()
+          html=get('').decode()
+          assert 'id="account-cloud-login"' in html
+          assert 'id="account-cloud-signup"' not in html
+          asset=re.search(r'src="(kovelyx-cloud-push\.js\?v=[^"]+)"',html)
+          assert asset, 'Version du script Cloud introuvable'
+          js=get(asset[1]).decode()
+          assert 'function reorderSelected(' in js, 'Le correctif d’ordre publié manque'
+          data=json.loads(get('export/nuvio-collection-fr.json'))
+          assert isinstance(data,list) and data
+          categories=set()
+          folders=0
+          sources=0
+          for c in data:
+              assert c['id'] not in categories
+              categories.add(c['id'])
+              ids=set()
+              for f in c.get('folders',[]):
+                  assert f['id'] not in ids, 'Dossier en double'
+                  ids.add(f['id'])
+                  folders+=1
+                  sources+=len(f.get('sources',[]) or f.get('catalogSources',[]))
+          assert folders>0 and sources>0
+          print(f'PASS : site publié, connexion privée, JS Cloud actuel et export JSON ; {len(categories)} catégories, {folders} dossiers, {sources} sources.')
+          PY
