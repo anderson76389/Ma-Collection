@@ -7,7 +7,7 @@ import { webcrypto } from "node:crypto";
 const source = readFileSync(new URL("../kovelyx-cloud-push.js", import.meta.url), "utf8");
 const read = path => readFileSync(new URL("../"+path, import.meta.url), "utf8");
 
-function harness({readyStatus=200,collectionLayoutSchema=false,metadataLanguageSchema=false,ready=true, cloudError=null, readbackCorrupt=false, readbackUnavailable=false, chunkErrorStatus=null, manifestErrorStatus=null, posterErrorStatus=null, confirmReplace=true}={}) {
+function harness({tmdbStatus=200,access=null,readyStatus=200,collectionLayoutSchema=false,metadataLanguageSchema=false,ready=true, cloudError=null, readbackCorrupt=false, readbackUnavailable=false, chunkErrorStatus=null, manifestErrorStatus=null, posterErrorStatus=null, confirmReplace=true}={}) {
   const elements = new Map();
   const downloads = [], blobs = new Map();
   class Element {
@@ -28,7 +28,7 @@ function harness({readyStatus=200,collectionLayoutSchema=false,metadataLanguageS
       return child;
     }
   }
-  const ids=[
+  const ids=["mc-tmdb-key","mc-tmdb-check","mc-tmdb-share","mc-tmdb-result",
     "mc-kovelyx-cloud-account","mc-kovelyx-cloud-login","mc-kovelyx-cloud-reload",
     "mc-kovelyx-cloud-profile","mc-kovelyx-cloud-mode","mc-kovelyx-cloud-status",
     "mc-kovelyx-cloud-cancel","mc-kovelyx-cloud-send",
@@ -63,6 +63,7 @@ function harness({readyStatus=200,collectionLayoutSchema=false,metadataLanguageS
     status:()=>({cloudSignedIn:true,cloudEmail:"test@example.test"}),
     async cloudFetch(path,options={}){
       calls.push({path,options});
+      if(path.startsWith("/v1/catalogue-access")) return access(path,options);
       if(cloudError && path==="/v1/catalogue-manifest") throw new Error(cloudError);
       if(path==="/v1/profiles")
         return new Response(JSON.stringify({profiles:[{id:profile,displayName:"Principal"}]}),{status:200});
@@ -113,10 +114,12 @@ function harness({readyStatus=200,collectionLayoutSchema=false,metadataLanguageS
     confirm:()=>confirmReplace,
   };
   const context={
-    window,document,crypto:webcrypto,Blob,
+    window,document,crypto:webcrypto,Blob,AbortSignal,
     URL:{createObjectURL:blob=>{blobs.set("blob:test",blob);return "blob:test";},revokeObjectURL:()=>{}},
     TextEncoder,structuredClone,Response,
     fetch:async url=>{
+      if(url.startsWith("https://api.themoviedb.org/3/movie/550?api_key="))
+        return Response.json({id:550},{status:tmdbStatus});
       assert.equal(url,"https://worker.example/ready");
       if(readyStatus!==200)return new Response("{}",{status:readyStatus});
       return new Response(JSON.stringify({status:"ok",catalogueSnapshotSchema:ready?1:undefined,metadataLanguageSchema:metadataLanguageSchema?1:undefined,collectionLayoutSchema:collectionLayoutSchema?1:undefined}),{status:200});
@@ -605,4 +608,43 @@ test("une limite de disponibilité suspend les nouvelles publications sans accus
   await h.api.publish();
   assert.match(status.textContent,/Réessayez dans \d+ s/);
   assert.equal(h.published.length,0);
+});
+
+test("TMDB vérifié séparément, Trakt conservé et partage sans doublon",async()=>{
+  let state={schema:1,revision:3,present:true,tmdbKey:"",traktClientId:"b".repeat(64)};
+  const h=harness({access:(path,{body})=>{
+    if(body) {
+      assert.equal(path,"/v1/catalogue-access");
+      assert.equal(body.profileId,h.profile);
+      assert.equal(body.consent,true);
+      assert.equal(body.revision,3);
+      assert.equal(body.traktClientId,state.traktClientId);
+      state={...state,revision:4,tmdbKey:body.tmdbKey};
+    } else assert.equal(path,"/v1/catalogue-access?profileId="+h.profile);
+    return Response.json(state);
+  }});
+  await h.api.open();
+  const el=id=>h.elements.get("mc-tmdb-"+id);
+  await el("check").listeners.click();
+  assert.match(el("result").textContent,/Aucun accès/);
+  for(let i=0;i<2;i++){
+    el("key").value="a".repeat(32);
+    await el("share").listeners.click();
+    assert.match(el("result").textContent,/vérifié/);
+    assert.equal(el("key").value,"");
+  }
+  assert.equal(h.calls.filter(c=>c.options.method==="POST").length,1);
+  assert.throws(()=>h.api.validateContent([{tmdbKey:state.tmdbKey}]),/secret/);
+});
+test("TMDB refusé, annulation et conflit ne valident jamais un partage",async()=>{
+  for(const mode of ["refus","annulation","conflit","relecture"]){
+    const h=harness({confirmReplace:mode!=="annulation",tmdbStatus:mode==="refus"?401:200,
+      access:(_,o)=>o.body ? Response.json({revision:1},{status:mode==="conflit"?409:200}) :
+        Response.json({schema:1,revision:0,present:false})});
+    await h.api.open();
+    h.elements.get("mc-tmdb-key").value="c".repeat(32);
+    await h.elements.get("mc-tmdb-share").listeners.click();
+    assert.equal(h.calls.filter(c=>c.options.method==="POST").length,["conflit","relecture"].includes(mode)?1:0);
+    assert.doesNotMatch(h.elements.get("mc-tmdb-result").textContent,/vérifié|c{32}/);
+  }
 });

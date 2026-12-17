@@ -5,7 +5,7 @@
   const MAX_PARTS = 700;
   const CHUNK_CHARS = 6000;
   const uuidPattern = /^[a-f0-9]{8}-[a-f0-9]{4}-[1-8][a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i;
-  const sensitiveKey = /^(api[_-]?key|access[_-]?token|refresh[_-]?token|password|client[_-]?secret|private[_-]?key)$/i;
+  const sensitiveKey = /^(tmdb[_-]?key|trakt[_-]?client[_-]?id|api[_-]?key|access[_-]?token|refresh[_-]?token|password|client[_-]?secret|private[_-]?key)$/i;
   const $ = id => document.getElementById(id);
   const view = document.createElement("div");
   view.id = "mc-kovelyx-cloud";
@@ -35,6 +35,13 @@
     '</select>',
     '<label for="mc-kovelyx-cloud-language">Langue des métadonnées et des catégories</label>',
     '<select id="mc-kovelyx-cloud-language"><option value="fr">Français</option><option value="en">Anglais</option><option value="keep">Conserver le réglage du profil</option></select>',
+    '<details class="mc-cloud-muted"><summary>Accès TMDB sur mes appareils</summary>',
+    '<p>La publication des listes ne partage pas votre clé. Vérifiez la clé du profil auprès de TMDB ou ajoutez une clé API v3. Kovelyx la chiffre dans sa base pour ce profil uniquement.</p>',
+    '<button type="button" class="quick-push-btn-secondary" id="mc-tmdb-check">Vérifier l’accès TMDB</button>',
+    '<label for="mc-tmdb-key">Nouvelle clé API TMDB v3</label>',
+    '<input type="password" id="mc-tmdb-key" autocomplete="off" spellcheck="false" autocapitalize="none" style="width:100%;box-sizing:border-box;padding:10px;margin:6px 0;background:#191628;color:white;border:1px solid #8b5cf6;border-radius:9px">',
+    '<button type="button" class="quick-push-btn-secondary" id="mc-tmdb-share">Valider et partager sur ce profil</button>',
+    '<p role="status" aria-live="polite" id="mc-tmdb-result"></p></details>',
     '<fieldset id="mc-cloud-art" style="border:0;margin:6px 0"></fieldset>',
     '<p class="mc-cloud-muted">Les titres, l’ordre et la visibilité des collections choisies suivent ce profil sur PC, téléphone, tablette et TV. Les autres profils ne changent pas.</p></section>',
     '<section class="mc-cloud-card"><h3>3. Affiches des films et séries</h3>',
@@ -64,7 +71,7 @@
     '</div>',
     '</section><section class="mc-cloud-card mc-cloud-summary"><h3>4. Récapitulatif</h3>',
     '<p id="mc-kovelyx-cloud-sources"></p>',
-    '<details><summary>Informations sur la synchronisation</summary><p>TMDB, Trakt et les extensions chargent les œuvres sur chaque appareil. Aucune clé privée n’est envoyée. Les GIF des dossiers sont conservés lorsqu’ils sont activés.</p></details></section></div>',
+    '<details><summary>Informations sur la synchronisation</summary><p>TMDB, Trakt et les extensions chargent les œuvres sur chaque appareil. Les exports de collections ne contiennent aucune clé privée. Les GIF des dossiers sont conservés lorsqu’ils sont activés.</p></details></section></div>',
     '<footer class="mc-cloud-footer"><progress id="mc-kovelyx-cloud-progress" max="100" value="0" hidden aria-label="Progression du transfert"></progress>',
     '<p id="mc-kovelyx-cloud-status" role="status" aria-live="polite"></p>',
     '<div id="mc-kovelyx-cloud-launch" hidden>',
@@ -130,12 +137,12 @@
     busy = value;
     if ($("mc-cloud-art")) $("mc-cloud-art").disabled=value;
     if (!value && $("mc-kovelyx-cloud-progress")) $("mc-kovelyx-cloud-progress").hidden=true;
-    for (const id of ["mc-kovelyx-cloud-backup", "mc-kovelyx-cloud-compare"])
+    for (const id of ["mc-kovelyx-cloud-backup", "mc-kovelyx-cloud-compare", "mc-tmdb-check", "mc-tmdb-key", "mc-tmdb-share"])
       if ($(id)) $(id).disabled = value;
     for (const id of ["mc-kovelyx-cloud-reload", "mc-kovelyx-cloud-send", "mc-kovelyx-cloud-profile", "mc-kovelyx-cloud-mode", "mc-kovelyx-cloud-poster-provider", "mc-kovelyx-cloud-bttr-source", "mc-kovelyx-cloud-bttr-lang", "mc-kovelyx-cloud-bttr-genre", "mc-kovelyx-cloud-bttr-rating", "mc-kovelyx-cloud-bttr-quality", "mc-kovelyx-cloud-bttr-age", "mc-kovelyx-cloud-language", "mc-kovelyx-cloud-login", "mc-kovelyx-cloud-cancel"])
       if ($(id)) $(id).disabled = value;
   }
-  function close() { if (!busy) view.hidden = true; }
+  function close() { if (!busy) { clearTmdb(); view.hidden = true; } }
 
   // Identique au motif validé par DesktopCollectionImportBridge.posterPattern.
   // Seul le motif PUBLIC est synchronisé ; aucune clé API dans profile_settings.
@@ -622,10 +629,85 @@
     return "Ordre et visibilité des collections enregistrés et relus dans le Cloud.";
   }
 
+  function clearTmdb() {
+    const input = $("mc-tmdb-key");
+    if (input) input.value = "";
+    if ($("mc-tmdb-result")) $("mc-tmdb-result").textContent = "";
+  }
+
+  async function checkTmdbKey(key) {
+    if (!/^[a-f0-9]{32}$/i.test(key)) throw Error("Utilisez une clé API TMDB v3 de 32 caractères.");
+    const response = await fetch("https://api.themoviedb.org/3/movie/550?api_key=" + encodeURIComponent(key), {
+      credentials:"omit", cache:"no-store", referrerPolicy:"no-referrer", redirect:"error",
+      signal:AbortSignal.timeout(12000)
+    });
+    if (response.status === 401 || response.status === 403) throw Error("TMDB refuse cette clé. Vérifiez la clé API v3.");
+    if (response.status === 429) throw Error("Limite temporaire de TMDB. Réessayez plus tard.");
+    if (!response.ok || (await response.json()).id !== 550) throw Error("Réponse TMDB indisponible.");
+  }
+
+  async function tmdbAccess(save) {
+    if (busy) return;
+    const output = $("mc-tmdb-result");
+    const input = $("mc-tmdb-key");
+    let attempted = false;
+    setBusy(true);
+    try {
+      const profileId = chosenProfile();
+      const server = window.MaCollectionBackendConfig.current().url;
+      const owner = account().status().cloudEmail;
+      const current = () => chosenProfile() === profileId && account().status().cloudEmail === owner &&
+        window.MaCollectionBackendConfig.current().url === server;
+      const key = input.value.trim();
+      input.value = "";
+      if (save && !window.confirm("Partager la clé TMDB avec les appareils du profil « " +
+          (profiles.find(p => p.id === profileId).displayName || profileId) + " » via " + server +
+          " ? Elle remplacera la clé TMDB de ce profil après validation.")) return;
+      output.textContent = "Vérification de l’accès du profil…";
+      const route = "/v1/catalogue-access?profileId=" + profileId;
+      const previous = await cloud(route);
+      if (previous.schema !== 1 || typeof previous.present !== "boolean" ||
+          !Number.isSafeInteger(previous.revision) || previous.revision < 0 ||
+          (previous.present && (typeof previous.traktClientId !== "string" ||
+          !/^(?:[a-f0-9]{64})?$/i.test(previous.traktClientId)))) throw Error("Accès du profil illisible.");
+      if (!current()) throw Error("Profil modifié.");
+      if (!save && !previous.tmdbKey) {
+        output.textContent = "Aucun accès TMDB partagé. Ajoutez votre clé v3 ici ou configurez TMDB sur chaque appareil.";
+        return;
+      }
+      try { await checkTmdbKey(save ? key : previous.tmdbKey); }
+      catch (error) {
+        output.textContent = (/^(Utilisez |TMDB refuse |Limite temporaire de TMDB)/.test(error.message) ?
+          error.message : "Impossible de joindre TMDB. Réessayez plus tard.") + " Aucun changement.";
+        return;
+      }
+      if (!current()) throw Error("Profil modifié.");
+      if (save && previous.tmdbKey !== key) {
+        attempted = true;
+        const traktClientId = previous.traktClientId || "";
+        const written = await cloud("/v1/catalogue-access", {method:"POST", body:{
+          profileId, consent:true, revision:previous.revision, tmdbKey:key, traktClientId
+        }});
+        const confirmed = await cloud(route);
+        if (!current() || !confirmed.present || confirmed.revision !== previous.revision + 1 ||
+            confirmed.revision !== written.revision || confirmed.tmdbKey !== key ||
+            confirmed.traktClientId !== traktClientId) throw Error("Relecture impossible.");
+      }
+      output.textContent = "Accès TMDB vérifié pour ce profil. Les appareils le récupèrent à la prochaine synchronisation.";
+    } catch {
+      output.textContent = attempted ? "Partage non confirmé. Vérifiez à nouveau le profil avant de réessayer." :
+        "Accès indisponible. Vérifiez la connexion au compte et le profil sélectionné.";
+    } finally { setBusy(false); }
+  }
+  $("mc-tmdb-check")?.addEventListener("click", () => tmdbAccess(false));
+  $("mc-tmdb-share")?.addEventListener("click", () => tmdbAccess(true));
+  $("mc-kovelyx-cloud-profile").addEventListener("change", clearTmdb);
+
   async function loadProfiles() {
     if (busy) return;
     setBusy(true);
     try {
+      clearTmdb();
       const result = await cloud("/v1/profiles");
       profiles = (result.profiles || []).filter(row => uuid(row.id));
       const list = $("mc-kovelyx-cloud-profile");
@@ -667,6 +749,7 @@
 
   async function open() {
     if (busy) return;
+    clearTmdb();
     view.hidden = false;
     clearComparison();
     window.ExpressArt?.follow($("mc-kovelyx-cloud-language")?.value);
@@ -805,6 +888,7 @@
     if (!accountUi?.openModal) return status("Le dialogue de connexion est indisponible.", true);
     // Garder les sélections et l'état du formulaire en mémoire ; ne pas relancer
     // l'assistant, même si la connexion est annulée ou le mot de passe refusé.
+    clearTmdb();
     view.hidden = true;
     if (accountUi.openModal("cloud", {onClose: () => open()}) === false) {
       view.hidden = false;
