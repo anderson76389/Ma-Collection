@@ -1,0 +1,25 @@
+name: Vérifier les identifiants publics des Wachowski
+on:
+  push:
+    branches: ['maintenance/public-list-8690687']
+    paths: ['.github/workflows/check-8690687.yml']
+permissions: {}
+jobs:
+  public:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          TOKEN: ${{ secrets.TMDB_V4_USER_ACCESS_TOKEN }}
+        run: |
+          node --input-type=module <<'JS'
+          for(const version of ['4','3']){
+            for(const query of ['sort_by=original_order.asc','language=en-US&include_adult=true','language=fr-FR&sort_by=original_order.desc']){
+              const r=await fetch('https://api.themoviedb.org/'+version+'/list/8690687?'+query,{redirect:'error',headers:{Authorization:'Bearer '+process.env.TOKEN}});
+              console.log(version,query,r.status);
+              if(!r.ok)continue;
+              const d=await r.json();
+              if(version==='4' && !d.public)throw Error('Liste non publique');
+              console.log(JSON.stringify({total:d.total_results??d.item_count,ids:(d.results||d.items).map(x=>[x.media_type,x.id]),ordering:Object.keys(d.object_ids||{})}));
+            }
+          }
+          JS
