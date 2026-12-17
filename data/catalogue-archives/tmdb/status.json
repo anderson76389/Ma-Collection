@@ -3,20 +3,25 @@
   "checked_at": "2026-12-14T21:25:01.438Z",
   "expected": 262,
   "verified_current": 261,
-  "verified_retained": 261,
+  "verified_retained": 262,
   "failures": [
     {
       "list_id": 8690687,
       "reason": "Contenu tronqué : instantané refusé"
     }
   ],
-  "missing": [
+  "missing": [],
+  "retained_after_failure": [
+    8690687
+  ],
+  "changed": 16,
+  "limitation": "Les archives publiques déjà validées restent utilisables en cas de panne ou disparition amont. Fraîcheur et disponibilité locale sont distinctes ; listes Trakt et collections actives inchangées.",
+  "local_fallbacks": [
     {
       "list_id": 8690687,
-      "reason": "Contenu tronqué : instantané refusé"
+      "observed": 8,
+      "reported": 9,
+      "checked_on": "2026-12-17"
     }
-  ],
-  "retained_after_failure": [],
-  "changed": 16,
-  "limitation": "Les archives publiques déjà validées restent utilisables en cas de panne ou disparition amont. Fraîcheur et disponibilité locale sont distinctes ; listes Trakt et collections actives inchangées."
+  ]
 }

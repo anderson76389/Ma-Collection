@@ -146,6 +146,7 @@ export default {
         schema:1,service:'ma-collection-offline-tmdb-recovery',
         available:manifest.lists.length,expected:manifest.coverage.tmdb_unique,
         complete:manifest.missing.length===0,
+        local_fallbacks:manifest.lists.filter(x=>x.local_fallback).map(x=>x.list_id),
         read_rate_limit_bound:typeof env.CATALOGUE_READ_LIMIT?.limit==='function',
         missing:manifest.missing.map(x=>x.list_id).sort((a,b)=>a-b),
         network_required:false,artwork_available:false,
@@ -185,6 +186,7 @@ export default {
     const filtered=type?snapshot.items.filter(x=>x.media_type===type):snapshot.items;
     return respond(request,200,{
       schema:1,list_id:id,source_sha256:entry.sha256,
+      ...(entry.local_fallback?{local_fallback:true,upstream_count:entry.upstream_count}:{}),
       original_order_preserved:true,filter:type||null,
       total:filtered.length,offset,limit,
       next_offset:offset+limit<filtered.length?offset+limit:null,

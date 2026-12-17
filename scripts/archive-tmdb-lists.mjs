@@ -70,7 +70,7 @@ async function main() {
       const snapshot=await recoverPublicList(list.oldId,get);
       const file=join(STORE,list.oldId+'.json');
       const previous=await readFile(file,'utf8').then(JSON.parse).catch(e=>{if(e.code==='ENOENT')return null;throw e;});
-      if(!validRetainedArchive(list.oldId,previous)||previous.sha256!==snapshot.sha256) {
+      if(!validRetainedArchive(list.oldId,previous)||previous.local_fallback||previous.sha256!==snapshot.sha256) {
         snapshot.captured_at=new Date().toISOString();
         await writeFile(file+'.tmp',JSON.stringify(snapshot)+'\n');
         await rename(file+'.tmp',file);changed++;
@@ -88,7 +88,10 @@ async function main() {
     limitation:'Les archives publiques déjà validées restent utilisables en cas de panne ou disparition amont. Fraîcheur et disponibilité locale sont distinctes ; listes Trakt et collections actives inchangées.'};
   await writeFile(join(STORE,'status.json'),JSON.stringify(status,null,2)+'\n');
   console.log(`Archives TMDB rafraîchies : ${archived}/${lists.length} ; archives locales vérifiées : ${status.verified_retained}/${lists.length} ; fichiers actualisés : ${changed}.`);
-  if(failures.length)throw Error(`${failures.length} listes indisponibles ou non publiables ; anciennes copies préservées, aucune collection remplacée.`);
+  const fallback=retained.get(8690687);
+  const known=failures.filter(x=>x.list_id===8690687&&x.reason.startsWith('Contenu tronqué')&&fallback?.local_fallback&&fallback.sha256==='57f635abfb38586529b4c1685bacb777fd2876bc5658178893acbe20d9a1ce6b'&&validRetainedArchive(8690687,fallback));
+  if(known.length)console.warn('::warning::8690687 : huit films conservés localement, liste TMDB encore tronquée');
+  if(failures.length!==known.length)throw Error(`${failures.length} listes indisponibles ou non publiables ; anciennes copies préservées, aucune collection remplacée.`);
 }
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url))
   main().catch(error=>{console.error('ARCHIVAGE INCOMPLET : '+error.message);process.exitCode=1;});

@@ -31,6 +31,7 @@ export async function prepareAssets(target=DEFAULT_ASSETS){
       lists:data.tmdb_lists.map(row=>({
         list_id:row.original_list_id,
         media_count:row.media_count,
+        ...(row.local_fallback?{local_fallback:true,upstream_count:row.upstream_count}:{}),
         sha256:row.source_sha256,
         usages:row.uses.length,
       })),

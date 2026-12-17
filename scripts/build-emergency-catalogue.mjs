@@ -77,6 +77,7 @@ export function emergencyRecovery(collections,archiveMap,status){
       original_list_id:id,
       original_order_preserved:true,
       source_sha256:snapshot.sha256,
+      ...(snapshot.local_fallback?{local_fallback:true,upstream_count:snapshot.upstream_count}:{}),
       media_count:snapshot.items.length,
       uses:usages,
       // Ces IDs existent déjà dans les fichiers du dépôt, ici regroupés pour
