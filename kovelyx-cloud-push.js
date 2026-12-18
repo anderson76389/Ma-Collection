@@ -18,15 +18,17 @@
     '<div class="quick-push-panel mc-cloud-panel">',
     '<header class="mc-cloud-head"><img src="assets/kovelyx-logo.svg" alt="" width="44" height="44"><div><h2 id="mc-kovelyx-cloud-title">Kovelyx Cloud</h2><p>Synchroniser mes catalogues</p></div></header>',
     '<div class="mc-cloud-body">',
-    '<section class="mc-cloud-card"><h3>1. Compte et profil</h3>',
+    '<section class="mc-cloud-card"><h3>1. Compte et profils</h3>',
     '<p id="mc-kovelyx-cloud-account" class="mc-cloud-account"></p>',
     '<div class="quick-push-actions"><button type="button" class="quick-push-btn-secondary" id="mc-kovelyx-cloud-login">Compte Kovelyx</button>',
     '<button type="button" class="quick-push-btn-secondary" id="mc-kovelyx-cloud-reload">Charger les profils</button></div>',
-    '<label for="mc-kovelyx-cloud-profile">Profil de destination</label>',
+    '<label for="mc-kovelyx-cloud-profile">Profil principal de destination</label>',
     '<select id="mc-kovelyx-cloud-profile" style="width:100%;padding:12px;margin:7px 0 14px;background:#191628;color:white;border-radius:9px;border:1px solid #8b5cf6"></select>',
     '<div class="quick-push-actions"><button type="button" class="quick-push-btn-secondary" id="mc-kovelyx-cloud-backup">Sauvegarder ce profil (.json)</button>',
     '<button type="button" class="quick-push-btn-secondary" id="mc-kovelyx-cloud-compare">Comparer avant publication</button></div>',
     '<p id="mc-kovelyx-cloud-comparison" role="status" aria-live="polite"></p></section>',
+    '<section class="mc-cloud-card" id="mc-extra-card" hidden><fieldset id="mc-extra-profiles" style="border:0;padding:0;min-width:0;margin:0"></fieldset>',
+    '<p class="mc-cloud-muted">Chaque profil reçoit la sélection et les réglages choisis. Comparer et sauvegarder concernent uniquement le profil principal. Les historiques et les clés déjà partagées restent séparés.</p></section>',
     '<section class="mc-cloud-card"><h3>2. Collections et langue</h3>',
     '<label for="mc-kovelyx-cloud-mode">Comment publier ?</label>',
     '<select id="mc-kovelyx-cloud-mode" style="width:100%;padding:12px;margin:7px 0 14px;background:#191628;color:white;border-radius:9px;border:1px solid #8b5cf6">',
@@ -43,7 +45,7 @@
     '<button type="button" class="quick-push-btn-secondary" id="mc-tmdb-share">Valider et partager sur ce profil</button>',
     '<p role="status" aria-live="polite" id="mc-tmdb-result"></p></details>',
     '<fieldset id="mc-cloud-art" style="border:0;margin:6px 0"></fieldset>',
-    '<p class="mc-cloud-muted">Les titres, l’ordre et la visibilité des collections choisies suivent ce profil sur PC, téléphone, tablette et TV. Les autres profils ne changent pas.</p></section>',
+    '<p class="mc-cloud-muted">Les titres, l’ordre et la visibilité des collections choisies suivent les profils sélectionnés sur PC, téléphone, tablette et TV. Seuls les profils sélectionnés changent.</p></section>',
     '<section class="mc-cloud-card"><h3>3. Affiches des films et séries</h3>',
     '<label for="mc-kovelyx-cloud-poster-provider">Affiches des œuvres sur ce profil</label>',
     '<select id="mc-kovelyx-cloud-poster-provider" style="width:100%;padding:12px;margin:7px 0 14px;background:#191628;color:white;border-radius:9px;border:1px solid #8b5cf6">',
@@ -108,6 +110,11 @@
     #mc-kovelyx-cloud-bttr-preview{width:78px!important;height:117px!important}
     .mc-cloud-muted,.mc-cloud-summary details{color:var(--text-muted,#b0adbf);font-size:.82rem}
     .mc-cloud-summary summary{cursor:pointer;margin-top:8px}
+    #mc-extra-card[hidden]{display:none}
+    #mc-extra-profiles label{display:flex;align-items:center;gap:12px;cursor:pointer;padding:10px;border-radius:10px;background:#8882;margin-top:6px;overflow-wrap:anywhere}
+    #mc-extra-profiles label:has(:checked){background:#8955fb33;box-shadow:inset 0 0 0 1px #a986ff}
+    #mc-extra-profiles input{width:20px;height:20px;flex-shrink:0;accent-color:#925ffa}
+    #mc-kovelyx-cloud-status{white-space:pre-line;overflow-wrap:anywhere}
     #mc-kovelyx-cloud-launch:not([hidden]){display:grid;gap:8px;margin:10px 0}
     #mc-kovelyx-cloud-launch a{display:inline-flex;align-items:center;justify-content:center;justify-self:start;box-sizing:border-box;line-height:1.35}
     #mc-kovelyx-cloud-launch p{margin:0;font-size:.84rem;line-height:1.45}
@@ -124,6 +131,11 @@
   const account = () => window.MaCollectionAccount;
   const uuid = value => uuidPattern.test(String(value || ""));
   function status(message, error = false) {
+    if (batch) {
+      batch.detail = message;
+      batch.error = error;
+      message = batch.label + " · " + message;
+    }
     const el = $("mc-kovelyx-cloud-status");
     if (el) { el.textContent = message; el.dataset.error = String(error); }
     const bar = $("mc-kovelyx-cloud-progress");
@@ -135,6 +147,7 @@
   }
   function setBusy(value) {
     busy = value;
+    if ($("mc-extra-profiles")) $("mc-extra-profiles").disabled = value;
     if ($("mc-cloud-art")) $("mc-cloud-art").disabled=value;
     if (!value && $("mc-kovelyx-cloud-progress")) $("mc-kovelyx-cloud-progress").hidden=true;
     for (const id of ["mc-kovelyx-cloud-backup", "mc-kovelyx-cloud-compare", "mc-tmdb-check", "mc-tmdb-key", "mc-tmdb-share"])
@@ -510,6 +523,7 @@
   }
 
   async function cloud(path, options) {
+    if (batch && !batch.current()) throw Error("Compte ou serveur modifié. Rechargez les profils.");
     const client = account();
     if (!client?.cloudFetch) throw new Error("Compte Kovelyx Cloudflare indisponible. Rechargez la page.");
     const response = await client.cloudFetch(path, options);
@@ -664,6 +678,7 @@
       const current = () => chosenProfile() === profileId && account().status().cloudEmail === owner &&
         window.MaCollectionBackendConfig.current().url === server;
       const typed = input.value.trim();
+      const offered = batch?.typed || "";
       input.value = "";
       output.textContent = "Vérification de l’accès du profil…";
       const route = "/v1/catalogue-access?profileId=" + profileId;
@@ -675,13 +690,13 @@
       if (!current()) throw Error("Profil modifié.");
       // Un profil déjà configuré reste prioritaire sauf remplacement explicite.
       if (syncing) save = !!typed || !previous.tmdbKey;
-      const key = save ? (typed || localTmdbKey()) : previous.tmdbKey;
+      const key = save ? (typed || offered || localTmdbKey()) : previous.tmdbKey;
       if (!key) {
         output.textContent = "Aucun accès TMDB partagé. Saisissez une clé API TMDB v3 pour synchroniser ce profil.";
         return;
       }
       if (save && previous.tmdbKey !== key && !window.confirm(
-        "Valider la clé TMDB " + (typed ? "saisie" : "de Ma-Collection") +
+        "Valider la clé TMDB " + (typed || offered ? "saisie" : "de Ma-Collection") +
         " et la partager avec les appareils du profil « " +
         (profiles.find(p => p.id === profileId).displayName || profileId) + " » via " + server +
         " ? Seule la clé TMDB de ce profil sera remplacée.")) {
@@ -717,6 +732,43 @@
   $("mc-tmdb-share")?.addEventListener("click", () => tmdbAccess(true));
   $("mc-kovelyx-cloud-profile").addEventListener("change", clearTmdb);
 
+  let batch = null;
+  let additional = [];
+  function renderDestinations() {
+    const box = $("mc-extra-profiles");
+    if (!box) return;
+    box.replaceChildren();
+    additional = [];
+    const primary = $("mc-kovelyx-cloud-profile").value;
+    const card = $("mc-extra-card");
+    card.hidden = profiles.length < 2;
+    const title = document.createElement("legend");
+    title.textContent = "Synchroniser aussi avec";
+    box.appendChild(title);
+    for (const profile of profiles) {
+      if (profile.id === primary) continue;
+      const label = document.createElement("label");
+      const check = document.createElement("input");
+      check.type = "checkbox";
+      check.value = profile.id;
+      check.addEventListener("change", updateCount);
+      const caption = document.createElement("span");
+      caption.textContent = profile.displayName || "Profil Kovelyx";
+      label.appendChild(check);
+      label.appendChild(caption);
+      box.appendChild(label);
+      additional.push(check);
+    }
+    updateCount();
+  }
+  function updateCount() {
+    const count = 1 + additional.filter(el=>el.checked).length;
+    $("mc-kovelyx-cloud-send").textContent = count === 1 ?
+      "Synchroniser ce profil sur mes appareils" : "Synchroniser les " + count + " profils";
+    $("mc-kovelyx-cloud-launch").hidden = true;
+  }
+  $("mc-kovelyx-cloud-profile").addEventListener("change", renderDestinations);
+
   async function loadProfiles() {
     if (busy) return;
     setBusy(true);
@@ -734,12 +786,14 @@
         list.appendChild(option);
       }
       if (profiles.some(row => row.id === previous)) list.value = previous;
+      renderDestinations();
       const s = account().status();
       $("mc-kovelyx-cloud-account").textContent = "Compte connecté : " + (s.cloudEmail || "Kovelyx");
       status(profiles.length ? "Choisissez le profil à synchroniser." : "Aucun profil. Créez-le dans Kovelyx, puis actualisez.");
     } catch (error) {
       profiles = [];
       $("mc-kovelyx-cloud-profile").replaceChildren();
+      renderDestinations();
       status(error.message || "Connexion impossible.", true);
     } finally { setBusy(false); }
   }
@@ -776,6 +830,7 @@
     else {
       profiles = [];
       $("mc-kovelyx-cloud-profile").replaceChildren();
+      renderDestinations();
     }
     updatePosterPreview();
     const info = $("mc-kovelyx-cloud-sources");
@@ -802,11 +857,54 @@
   // L'API de transfert de catalogues reste utilisable pour les sauvegardes sans accès privé.
   async function publish({syncDevices = false} = {}) {
     if (busy) return;
+    const extras = additional.filter(el=>el.checked);
+    if (!syncDevices || !extras.length) return publishOne(syncDevices);
+    const select = $("mc-kovelyx-cloud-profile");
+    const primary = chosenProfile();
+    const ids = [...new Set([primary,...extras.map(el=>el.value)])];
+    const targets = ids.map(id=>profiles.find(p=>p.id===id));
+    if (targets.some(p=>!p)) return status("Rechargez les profils avant l’envoi.",true);
+    const names = targets.map(p=>p.displayName || p.id);
+    const action = $("mc-kovelyx-cloud-mode").value === "replace"
+      ? "Remplacer toutes les collections des profils suivants" : "Fusionner les collections avec celles des profils suivants";
+    if (!window.confirm(action + " ?\\n" + names.join("\\n"))) return;
+    const server = window.MaCollectionBackendConfig.current().url;
+    const owner = account().status().cloudEmail;
+    const current = () => account().status().cloudSignedIn && account().status().cloudEmail === owner &&
+      server === window.MaCollectionBackendConfig.current().url;
+    const results = [];
+    let complete = 0;
+    setBusy(true);
+    try {
+      batch = {current,typed:$("mc-tmdb-key").value.trim(),label:"Préparation"};
+      batch.payload = await window.MaCollectionKovelyx.buildExport();
+      for (const [index, profile] of targets.entries()) {
+        if (!current()) { results.push("Compte ou serveur modifié. Envoi interrompu."); break; }
+        select.value = profile.id;
+        batch.label = (index+1) + "/" + ids.length + " · " + names[index];
+        batch.error = true;
+        await publishOne(true);
+        if (!batch.error) complete++;
+        results.push(names[index] + " — " + (batch.error ? batch.detail : "Synchronisé et vérifié"));
+      }
+    } catch (error) {
+      results.push(error.message || "Synchronisation interrompue.");
+    } finally {
+      batch = null;
+      select.value = primary;
+      clearTmdb();
+      setBusy(false);
+      $("mc-kovelyx-cloud-launch").hidden = complete === 0;
+      status(complete + "/" + ids.length + " profils synchronisés\\n" + results.join("\\n"), complete !== ids.length);
+    }
+  }
+
+  async function publishOne(syncDevices) {
     const profileId = $("mc-kovelyx-cloud-profile").value;
     if (!uuid(profileId) || !profiles.some(p => p.id === profileId))
       return status("Choisissez un profil Kovelyx valide.", true);
     const mode = $("mc-kovelyx-cloud-mode").value;
-    if (mode === "replace" && !window.confirm("Remplacer toutes les collections de ce profil sur vos appareils ? Les autres profils ne seront pas touchés."))
+    if (!batch && mode === "replace" && !window.confirm("Remplacer toutes les collections de ce profil sur vos appareils ? Les autres profils ne seront pas touchés."))
       return;
     $("mc-kovelyx-cloud-launch").hidden = true;
     setBusy(true);
@@ -827,7 +925,7 @@
       status("Préparation des catalogues sans identifiants privés…");
       const exporter = window.MaCollectionKovelyx;
       if (!exporter?.buildExport) throw new Error("L'export Kovelyx est indisponible.");
-      const incoming = JSON.parse(await exporter.buildExport());
+      const incoming = JSON.parse(batch ? batch.payload : await exporter.buildExport());
       if (!Array.isArray(incoming) || !incoming.length) throw new Error("Sélectionnez des catalogues avant l'envoi.");
       const inventory = sourceSummary(incoming);
       if (!inventory.folders || inventory.missing)
@@ -904,7 +1002,7 @@
       await finishPosterPreference(profileId, "Catalogues publiés et relus intégralement sur ce profil Kovelyx. Les appareils connectés au même compte et profil récupèrent cette configuration à leur prochaine synchronisation.", ready.metadataLanguageSchema === 1, ready.collectionLayoutSchema === 1, merged, incoming.map(c=>c.id), hash);
     } catch (error) {
       status(error.message || "Publication impossible ; les catalogues existants sont conservés.",true);
-    } finally { setBusy(false); }
+    } finally { if (!batch) setBusy(false); }
   }
 
   $("mc-kovelyx-cloud-poster-provider")?.addEventListener("change", updatePosterPreview);
