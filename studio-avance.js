@@ -1172,7 +1172,10 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     const currentTheme=window.MaCollectionTheme?.current?.() || 'dark';
     const themeOption=(key,label)=>'<button type="button" data-action="studio-theme" data-theme-value="'+key+
       '" aria-pressed="'+(key===currentTheme?'true':'false')+'">'+label+'</button>';
-    return '<div class="mc-studio-preference-layout">'+
+    return '<div class="mc-studio-column"><label for="mc-settings-query"><strong>Recherche dans les paramètres et le Studio</strong></label>'+
+      '<input type="search" id="mc-settings-query" autocomplete="off" placeholder="Thème, profils, TMDB, affiches…" style="width:100%;box-sizing:border-box;padding:12px;border-radius:12px">'+
+      '<div data-settings-results class="mc-studio-choice-bar" aria-live="polite"></div></div>'+
+      '<div class="mc-studio-preference-layout">'+
       '<section class="mc-studio-column"><h3>Apparence du site</h3>'+
       '<p class="mc-studio-hint">Les réglages sont appliqués immédiatement dans ton navigateur, sans Kaptain ni serveur distant.</p>'+
       '<strong>Thème de Ma-Collection</strong>'+
@@ -1209,7 +1212,7 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
       '<p class="mc-studio-hint">Le partage par URL publique et le partage familial distant ne sont pas annoncés comme opérationnels tant que le service de droits d’accès n’est pas implémenté.</p></section>'+
       '</div>';
   }
-  function renderHub(){
+  function studioDestinations(){
     // Le rangement privilégie les mêmes parcours de travail que le site de
     // référence, sans afficher de boutons fictifs pour les réglages lecteur
     // qui n'ont pas encore de synchronisation Kovelyx.
@@ -1235,6 +1238,10 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
       ['copy','','Copier un profil','Ouvrir le compte et copier un profil Kovelyx avec sauvegarde.','cloud-picker'],
       ['partage','','Partager et transférer','Télécharger le JSON et retrouver les options de partage.']
     ];
+    return tiles;
+  }
+  function renderHub(){
+    const tiles=studioDestinations();
     // Des rubriques explicites dans l'ordre de travail, pas un tri CSS
     // qui rendrait l'ordre clavier différent de l'ordre visuel.
     const groups=[
@@ -1887,6 +1894,26 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
       dragging=null;
     });
     root.addEventListener('dragend',()=>{dragging=null;});
+    root.addEventListener('input',event=>{
+      if(event.target.id!=='mc-settings-query')return;
+      const normalize=value=>value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+      const query=normalize(event.target.value);
+      const results=root.querySelector('[data-settings-results]');
+      results.replaceChildren();
+      if(!query)return;
+      const aliases={parametres:'sombre clair contraste couleur tv mobile',copy:'connexion compte synchroniser synchronisation cloud profils',partage:'tmdb cle api synchroniser export',tuneFilters:'region langue filtres'};
+      for(const [key,,title,description,action] of studioDestinations()){
+        const index=normalize(title+' '+description+' '+(aliases[key]||''));
+        if(!query.split(' ').every(word=>index.includes(word)))continue;
+        const item=document.createElement('button');
+        item.type='button';
+        item.textContent=title;
+        if(action)item.dataset.action=action;
+        else item.dataset.hubTab=key;
+        results.appendChild(item);
+      }
+      if(!results.childElementCount)results.textContent='Aucun réglage trouvé. Essayez un autre mot.';
+    });
     const searchSelector='[data-search],[data-global-search],[data-workshop-search],[data-library-search],[data-logo-search],[data-art-search],[data-archive-query]';
     root.addEventListener('change',e=>{if(!e.target.matches(searchSelector))change(e);});
     root.addEventListener('input',e=>{if(!e.isComposing&&e.target.matches(searchSelector))change(e);});

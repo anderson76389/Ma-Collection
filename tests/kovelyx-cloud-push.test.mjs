@@ -7,7 +7,7 @@ import { webcrypto } from "node:crypto";
 const source = readFileSync(new URL("../kovelyx-cloud-push.js", import.meta.url), "utf8");
 const read = path => readFileSync(new URL("../"+path, import.meta.url), "utf8");
 
-function harness({tmdbStatus=200,access=null,readyStatus=200,collectionLayoutSchema=false,metadataLanguageSchema=false,ready=true, cloudError=null, readbackCorrupt=false, readbackUnavailable=false, chunkErrorStatus=null, manifestErrorStatus=null, posterErrorStatus=null, confirmReplace=true}={}) {
+function harness({others=[],tmdbStatus=200,access=null,readyStatus=200,collectionLayoutSchema=false,metadataLanguageSchema=false,ready=true, cloudError=null, readbackCorrupt=false, readbackUnavailable=false, chunkErrorStatus=null, manifestErrorStatus=null, posterErrorStatus=null, confirmReplace=true}={}) {
   const elements = new Map();
   const downloads = [], blobs = new Map();
   class Element {
@@ -28,7 +28,7 @@ function harness({tmdbStatus=200,access=null,readyStatus=200,collectionLayoutSch
       return child;
     }
   }
-  const ids=["mc-tmdb-key","mc-tmdb-check","mc-tmdb-share","mc-tmdb-result",
+  const ids=["mc-extra-card","mc-extra-profiles","mc-tmdb-key","mc-tmdb-check","mc-tmdb-share","mc-tmdb-result",
     "mc-kovelyx-cloud-account","mc-kovelyx-cloud-login","mc-kovelyx-cloud-reload",
     "mc-kovelyx-cloud-profile","mc-kovelyx-cloud-mode","mc-kovelyx-cloud-status",
     "mc-kovelyx-cloud-cancel","mc-kovelyx-cloud-send",
@@ -66,7 +66,7 @@ function harness({tmdbStatus=200,access=null,readyStatus=200,collectionLayoutSch
       if(path.startsWith("/v1/catalogue-access")) return access(path,options);
       if(cloudError && path==="/v1/catalogue-manifest") throw new Error(cloudError);
       if(path==="/v1/profiles")
-        return new Response(JSON.stringify({profiles:[{id:profile,displayName:"Principal"}]}),{status:200});
+        return new Response(JSON.stringify({profiles:[{id:profile,displayName:"Principal"},...others]}),{status:200});
       if(path==="/v1/sync" && options.method==="POST") {
         if(posterErrorStatus) return new Response(JSON.stringify({error:"Préférence refusée"}),{status:posterErrorStatus});
         preferenceRows.set(options.body.itemKey,{category:"profile_settings",itemKey:options.body.itemKey,deleted:false,revision:1,payload:options.body.payload});
@@ -687,4 +687,50 @@ test("les extensions seules restent synchronisables sans TMDB",async()=>{
   await h.elements.get("mc-kovelyx-cloud-send").listeners.click();
   assert.equal(h.published.length,1);
   assert.ok(!h.calls.some(c=>c.path.startsWith("/v1/catalogue-access")));
+});
+
+const otherProfiles=["Deux","Trois"].map((displayName,i)=>({displayName,id:(i+2)+"1111111-1111-4111-8111-111111111111"}));
+test("plusieurs profils : seules les destinations cochées reçoivent les listes", async()=>{
+  const h=harness({others:otherProfiles,collectionLayoutSchema:true});
+  const accounts=[h,...otherProfiles.map(()=>harness({collectionLayoutSchema:true}))];
+  const routes=accounts.map(a=>a.window.MaCollectionAccount.cloudFetch);
+  const ids=[h.profile,...otherProfiles.map(p=>p.id)];
+  h.window.MaCollectionAccount.cloudFetch=(path,o={})=>{
+    if(path==="/v1/profiles")return routes[0](path,o);
+    const id=o.body?.profileId || new URL("https://worker.example"+path).searchParams.get("profileId");
+    const i=ids.indexOf(id);
+    assert.ok(i>=0);
+    if(path.startsWith("/v1/catalogue-access"))return Response.json({schema:1,revision:1,present:true,tmdbKey:"a".repeat(32),traktClientId:""});
+    return routes[i](path,o);
+  };
+  await h.api.open();
+  const box=h.elements.get("mc-extra-profiles");
+  box.children[1].children[0].checked=true;
+  await h.elements.get("mc-kovelyx-cloud-send").listeners.click();
+  assert.match(h.elements.get("mc-kovelyx-cloud-status").textContent,/2\/2 profils/);
+  assert.equal(h.elements.get("mc-kovelyx-cloud-profile").value,h.profile);
+  assert.deepEqual(accounts.map(a=>a.published[0]?.profileId),[ids[0],ids[1],undefined]);
+});
+test("annuler le remplacement groupé ne produit aucune écriture",async()=>{
+  const h=harness({others:otherProfiles,confirmReplace:false});
+  await h.api.open();
+  h.elements.get("mc-extra-profiles").children[1].children[0].checked=true;
+  h.elements.get("mc-kovelyx-cloud-mode").value="replace";
+  await h.elements.get("mc-kovelyx-cloud-send").listeners.click();
+  assert.equal(h.calls.filter(c=>c.options.method==="POST").length,0);
+});
+
+test("échec du premier profil : le suivant reste synchronisable, le résumé distingue les deux",async()=>{
+  const h=harness({others:otherProfiles,collectionLayoutSchema:true,access:path=>{
+    if(path.includes(h.profile))throw Error("Accès refusé");
+    return Response.json({schema:1,revision:1,present:true,tmdbKey:"a".repeat(32),traktClientId:""});
+  }});
+  await h.api.open();
+  h.elements.get("mc-extra-profiles").children[1].children[0].checked=true;
+  await h.elements.get("mc-kovelyx-cloud-send").listeners.click();
+  const result=h.elements.get("mc-kovelyx-cloud-status");
+  assert.match(result.textContent,/1\/2 profils/);
+  assert.match(result.textContent,/Deux — Synchronisé/);
+  assert.equal(result.dataset.error,"true");
+  assert.equal(h.published[0].profileId,otherProfiles[0].id);
 });
