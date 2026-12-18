@@ -1744,6 +1744,12 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     else if(a==='delete')remove();
     else if(a==='reset')reset();
     else if(a==='cloud-picker'){window.MaCollectionProfileEditor?.open({account:true});}
+    else if(a==='tmdb-lock'){
+      close();
+      await window.MaCollectionCloudPush.open();
+      const panel=document.getElementById('mc-tmdb-panel');
+      if(panel){panel.open=true;panel.scrollIntoView({block:'center'});}
+    }
     else if(a==='profile-history'){close();window.MaCollectionProfileHistory?.open();}
     else if(a==='studio-menu'||a==='studio-hub-menu'){setNavigation(!navigationOpen);if(navigationOpen)root.querySelector('.mc-studio-tabs [data-tab].active')?.focus();}
     else if(a==='studio-go-collection'){close();window.hideTitleScreen?.();}
@@ -1902,7 +1908,11 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
       results.replaceChildren();
       if(!query)return;
       const aliases={parametres:'sombre clair contraste couleur tv mobile',copy:'connexion compte synchroniser synchronisation cloud profils',partage:'tmdb cle api synchroniser export',tuneFilters:'region langue filtres'};
-      for(const [key,,title,description,action] of studioDestinations()){
+      const destinations=[['tmdbLock','','Clé TMDB et synchronisation des profils',
+        'Verrouiller la clé API TMDB et synchroniser les catalogues sur mes appareils.','tmdb-lock'],...studioDestinations()];
+      aliases.tmdbLock='verrouillage verrouiller lock cloud profil synchro sync appareils';
+      aliases.historyExport='progression lecture reprise historique vus favoris';
+      for(const [key,,title,description,action] of destinations){
         const index=normalize(title+' '+description+' '+(aliases[key]||''));
         if(!query.split(' ').every(word=>index.includes(word)))continue;
         const item=document.createElement('button');

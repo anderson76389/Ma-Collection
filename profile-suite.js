@@ -922,6 +922,8 @@ import {normalizeKovelyxProfiles,makeKovelyxLocalCopy,accountDisplayName} from '
   window.MaCollectionProfileSuite=Object.freeze({
     open,close,isOpen:()=>!!root&&!root.hidden,
     stats:()=>draft?profileSuiteStats(draft):null,
+    activeCloudId:()=>draft?.id?.startsWith('mcps-cloud-') && sessionOwner(window.MaCollectionAccount?.status?.())===avatarOwner &&
+      cloudProfiles.some(p=>'mcps-cloud-'+p.id===draft.id) ? draft.id.slice('mcps-cloud-'.length) : null,
     saved:()=>saved?copy(saved):null
   });
 })();

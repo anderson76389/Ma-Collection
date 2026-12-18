@@ -28,7 +28,7 @@ function harness({others=[],tmdbStatus=200,access=null,readyStatus=200,collectio
       return child;
     }
   }
-  const ids=["mc-extra-card","mc-extra-profiles","mc-tmdb-key","mc-tmdb-check","mc-tmdb-share","mc-tmdb-result",
+  const ids=["mc-tmdb-lock","mc-extra-card","mc-extra-profiles","mc-tmdb-key","mc-tmdb-check","mc-tmdb-share","mc-tmdb-result",
     "mc-kovelyx-cloud-account","mc-kovelyx-cloud-login","mc-kovelyx-cloud-reload",
     "mc-kovelyx-cloud-profile","mc-kovelyx-cloud-mode","mc-kovelyx-cloud-status",
     "mc-kovelyx-cloud-cancel","mc-kovelyx-cloud-send",
@@ -733,4 +733,65 @@ test("échec du premier profil : le suivant reste synchronisable, le résumé di
   assert.match(result.textContent,/Deux — Synchronisé/);
   assert.equal(result.dataset.error,"true");
   assert.equal(h.published[0].profileId,otherProfiles[0].id);
+});
+test("verrouillage TMDB groupé : profils choisis, Trakt distinct, relecture et aucun export",async()=>{
+  const keys=new Map(), key="d".repeat(32);
+  const h=harness({others:otherProfiles,access:(path,o)=>{
+    const id=o.body?.profileId || new URL("https://worker.example"+path).searchParams.get("profileId");
+    const previous=keys.get(id) || {schema:1,revision:1,present:true,tmdbKey:"a".repeat(32),traktClientId:id[0].repeat(64)};
+    if(o.body){
+      assert.equal(o.body.lockTmdb,true);
+      assert.equal(o.body.traktClientId,previous.traktClientId);
+      assert.equal(o.body.revision,previous.revision);
+      keys.set(id,{...previous,revision:previous.revision+1,tmdbLocked:true,tmdbKey:o.body.tmdbKey});
+    }
+    return Response.json(keys.get(id)||previous);
+  }});
+  await h.api.open();
+  const el=id=>h.elements.get("mc-tmdb-"+id);
+  h.elements.get("mc-extra-profiles").children[1].children[0].checked=true;
+  for(let i=0;i<2;i++){
+    el("key").value=key;
+    await el("lock").listeners.click();
+    assert.equal(el("key").value,"");
+    assert.match(el("result").textContent,/2\/2 profils verrouillés/);
+  }
+  assert.deepEqual([...keys.keys()],[h.profile,otherProfiles[0].id]);
+  assert.equal(h.calls.filter(c=>c.options.method==="POST").length,2);
+  assert.equal(h.published.length,0);
+  assert.equal(await h.api.previewAccessKey(),"");
+  h.window.MaCollectionProfileSuite={activeCloudId:()=>h.profile};
+  assert.equal(await h.api.previewAccessKey(),key);
+  h.window.MaCollectionProfileSuite.activeCloudId=()=>otherProfiles[1].id;
+  assert.equal(await h.api.previewAccessKey(),"");
+  el("key").value="f".repeat(32);
+  await el("share").listeners.click();
+  assert.match(el("result").textContent,/verrouillée/);
+  assert.equal(keys.get(h.profile).tmdbKey,key);
+});
+
+test("une clé saisie par erreur ne remplace jamais celle du premier profil en synchro",async()=>{
+  const h=harness({access:()=>Response.json({schema:1,present:true,tmdbLocked:true,revision:4,
+    tmdbKey:"b".repeat(32),traktClientId:""})});
+  await h.api.open();
+  h.elements.get("mc-tmdb-key").value="e".repeat(32);
+  await h.elements.get("mc-kovelyx-cloud-send").listeners.click();
+  assert.equal(h.calls.filter(c=>c.path==="/v1/catalogue-access"&&c.options.method==="POST").length,0);
+  assert.equal(h.published.length,1);
+});
+
+test("le verrou refuse les conflits, les annulations et les changements de session",async()=>{
+  for(const mode of ["session","annulation","conflit","lecture"]){
+    let writes=0;
+    const h=harness({confirmReplace:mode!=="annulation",access:(_,o)=>{
+      if(mode==="session")h.window.MaCollectionAccount.status=()=>({cloudEmail:"test@example.test",cloudSignedIn:true,cloudSessionEpoch:2});
+      if(o.body){ writes++;return Response.json({revision:1},{status:mode==="conflit"?409:200}); }
+      return Response.json({schema:1,present:false,revision:0});
+    }});
+    await h.api.open();
+    h.elements.get("mc-tmdb-key").value="f".repeat(32);
+    await h.elements.get("mc-tmdb-lock").listeners.click();
+    assert.equal(writes,["session","annulation"].includes(mode)?0:1);
+    assert.doesNotMatch(h.elements.get("mc-tmdb-result").textContent,/1\/1|f{32}/);
+  }
 });
