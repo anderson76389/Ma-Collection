@@ -43,6 +43,8 @@
     '<label for="mc-tmdb-key">Nouvelle clé API TMDB v3</label>',
     '<input type="password" id="mc-tmdb-key" autocomplete="off" spellcheck="false" autocapitalize="none" style="width:100%;box-sizing:border-box;padding:10px;margin:6px 0;background:#191628;color:white;border:1px solid #8b5cf6;border-radius:9px">',
     '<button type="button" class="quick-push-btn-secondary" id="mc-tmdb-share">Valider et partager sur ce profil</button>',
+    '<button type="button" class="quick-push-btn-secondary" id="mc-tmdb-lock">Verrouiller TMDB sur les profils sélectionnés</button>',
+    '<p>La clé saisie ou celle du Studio sera vérifiée puis protégée contre les remplacements automatiques. Pour la changer, saisissez la nouvelle clé et verrouillez-la à nouveau. Les historiques restent séparés.</p>',
     '<p role="status" aria-live="polite" id="mc-tmdb-result"></p></details>',
     '<fieldset id="mc-cloud-art" style="border:0;margin:6px 0"></fieldset>',
     '<p class="mc-cloud-muted">Les titres, l’ordre et la visibilité des collections choisies suivent les profils sélectionnés sur PC, téléphone, tablette et TV. Seuls les profils sélectionnés changent.</p></section>',
@@ -150,7 +152,7 @@
     if ($("mc-extra-profiles")) $("mc-extra-profiles").disabled = value;
     if ($("mc-cloud-art")) $("mc-cloud-art").disabled=value;
     if (!value && $("mc-kovelyx-cloud-progress")) $("mc-kovelyx-cloud-progress").hidden=true;
-    for (const id of ["mc-kovelyx-cloud-backup", "mc-kovelyx-cloud-compare", "mc-tmdb-check", "mc-tmdb-key", "mc-tmdb-share"])
+    for (const id of ["mc-kovelyx-cloud-backup", "mc-kovelyx-cloud-compare", "mc-tmdb-check", "mc-tmdb-key", "mc-tmdb-share", "mc-tmdb-lock"])
       if ($(id)) $(id).disabled = value;
     for (const id of ["mc-kovelyx-cloud-reload", "mc-kovelyx-cloud-send", "mc-kovelyx-cloud-profile", "mc-kovelyx-cloud-mode", "mc-kovelyx-cloud-poster-provider", "mc-kovelyx-cloud-bttr-source", "mc-kovelyx-cloud-bttr-lang", "mc-kovelyx-cloud-bttr-genre", "mc-kovelyx-cloud-bttr-rating", "mc-kovelyx-cloud-bttr-quality", "mc-kovelyx-cloud-bttr-age", "mc-kovelyx-cloud-language", "mc-kovelyx-cloud-login", "mc-kovelyx-cloud-cancel"])
       if ($(id)) $(id).disabled = value;
@@ -689,11 +691,15 @@
           !/^(?:[a-f0-9]{64})?$/i.test(previous.traktClientId)))) throw Error("Accès du profil illisible.");
       if (!current()) throw Error("Profil modifié.");
       // Un profil déjà configuré reste prioritaire sauf remplacement explicite.
-      if (syncing) save = !!typed || !previous.tmdbKey;
+      if (syncing) save = !previous.tmdbKey;
       const key = save ? (typed || offered || localTmdbKey()) : previous.tmdbKey;
       if (!key) {
         output.textContent = "Aucun accès TMDB partagé. Saisissez une clé API TMDB v3 pour synchroniser ce profil.";
         return;
+      }
+      if (save && previous.tmdbLocked && previous.tmdbKey !== key) {
+        output.textContent = "Cette clé est verrouillée. Pour la remplacer, utilisez le bouton Verrouiller TMDB.";
+        return false;
       }
       if (save && previous.tmdbKey !== key && !window.confirm(
         "Valider la clé TMDB " + (typed || offered ? "saisie" : "de Ma-Collection") +
@@ -721,13 +727,92 @@
             confirmed.revision !== written.revision || confirmed.tmdbKey !== key ||
             confirmed.traktClientId !== traktClientId) throw Error("Relecture impossible.");
       }
-      output.textContent = "Accès TMDB vérifié pour ce profil. Les appareils le récupèrent à la prochaine synchronisation.";
+      output.textContent = previous.tmdbLocked ? "Accès TMDB vérifié et verrouillé pour ce profil." :
+        "Accès TMDB vérifié pour ce profil. Les appareils le récupèrent à la prochaine synchronisation.";
       return true;
     } catch {
       output.textContent = attempted ? "Partage non confirmé. Vérifiez à nouveau le profil avant de réessayer." :
         "Accès indisponible. Vérifiez la connexion au compte et le profil sélectionné.";
     } finally { if (!syncing) setBusy(false); }
   }
+  // Private to the signed-in session. Never add the cloud key to the Studio
+  // defaults, which could offer it for sharing on a different profile.
+  let previewAccess;
+  function previewScope() {
+    const id = window.MaCollectionProfileSuite?.activeCloudId?.();
+    const session = account()?.status?.();
+    if (!uuid(id) || !session?.cloudSignedIn) return "";
+    return JSON.stringify([id,session.cloudUserId || session.cloudEmail,session.cloudSessionEpoch,
+      window.MaCollectionBackendConfig.current().url]);
+  }
+  async function previewAccessKey() {
+    const scope = previewScope();
+    if (!scope) { previewAccess = null; return ""; }
+    if (previewAccess?.scope !== scope || previewAccess.until <= Date.now()) {
+      const result = cloud("/v1/catalogue-access?profileId="+JSON.parse(scope)[0]).then(row =>
+        row.schema===1 && row.present===true && row.tmdbLocked===true &&
+        /^[a-f0-9]{32}$/i.test(row.tmdbKey) ? row.tmdbKey : "").catch(()=>"");
+      previewAccess = {scope,until:Date.now()+60000,result};
+    }
+    const selected = previewAccess;
+    const value = await selected.result;
+    return previewAccess===selected && previewScope()===scope ? value : "";
+  }
+
+  async function lockTmdb() {
+    if (busy) return;
+    const input = $("mc-tmdb-key"), output = $("mc-tmdb-result");
+    setBusy(true);
+    try {
+      const primary = chosenProfile();
+      const ids = [...new Set([primary,...additional.filter(el=>el.checked).map(el=>el.value)])];
+      const targets = ids.map(id=>profiles.find(p=>p.id===id));
+      const key = input.value.trim() || localTmdbKey();
+      input.value = "";
+      const server = window.MaCollectionBackendConfig.current().url;
+      const owner = account().status().cloudEmail;
+      const epoch = account().status().cloudSessionEpoch;
+      const current = () => epoch===account().status().cloudSessionEpoch && owner && account().status().cloudSignedIn &&
+        owner===account().status().cloudEmail && server===window.MaCollectionBackendConfig.current().url &&
+        primary===chosenProfile();
+      if (!current() || targets.some(p=>!p)) throw Error();
+      if (!key) { output.textContent = "Saisissez une clé TMDB v3 ou configurez celle du Studio."; return; }
+      if (!window.confirm("Valider et verrouiller la même clé TMDB sur "+server+
+        " ? Les clés TMDB existantes seront remplacées uniquement sur ces profils :\n"+
+        targets.map(p=>p.displayName || p.id).join("\n"))) {
+        output.textContent = "Verrouillage annulé."; return;
+      }
+      output.textContent = "Validation auprès de TMDB…";
+      try { await checkTmdbKey(key); }
+      catch { output.textContent = "Clé non validée par TMDB. Aucun changement."; return; }
+      const failed = [];
+      for (const profile of targets) {
+        try {
+          if (!current()) throw Error();
+          const profileId = profile.id;
+          const path = "/v1/catalogue-access?profileId="+profileId;
+          const old = await cloud(path);
+          if (!current() || old.schema!==1 || typeof old.present!=="boolean" ||
+              !Number.isSafeInteger(old.revision) || old.revision<0 ||
+              (old.present && (typeof old.traktClientId!=="string" ||
+               !/^(?:[a-f0-9]{64})?$/i.test(old.traktClientId)))) throw Error();
+          if (old.present && old.tmdbLocked===true && old.tmdbKey===key) continue;
+          const traktClientId = old.present ? old.traktClientId : "";
+          const saved = await cloud("/v1/catalogue-access",{method:"POST",body:{
+            profileId, consent:true, revision:old.revision, tmdbKey:key, traktClientId, lockTmdb:true
+          }});
+          if (!current() || saved.revision!==old.revision+1) throw Error();
+          const result = await cloud(path);
+          if (!current() || result.schema!==1 || result.present!==true || result.tmdbLocked!==true ||
+              result.revision!==saved.revision || result.tmdbKey!==key || result.traktClientId!==traktClientId) throw Error();
+        } catch { failed.push(profile.displayName || profile.id); }
+      }
+      output.textContent = (targets.length-failed.length)+"/"+targets.length+" profils verrouillés et vérifiés."+
+        (failed.length ? " À vérifier : "+failed.join(", ") : " Accès disponible à la prochaine synchronisation.");
+    } catch { output.textContent = "Vérifiez votre compte et rechargez les profils."; }
+    finally { previewAccess = null; input.value = ""; setBusy(false); }
+  }
+  $("mc-tmdb-lock")?.addEventListener("click", lockTmdb);
   $("mc-tmdb-check")?.addEventListener("click", () => tmdbAccess(false));
   $("mc-tmdb-share")?.addEventListener("click", () => tmdbAccess(true));
   $("mc-kovelyx-cloud-profile").addEventListener("change", clearTmdb);
@@ -1033,5 +1118,5 @@
   $("mc-kovelyx-cloud-send").addEventListener("click", () => publish({syncDevices:true}));
   view.addEventListener("click", event => { if (event.target === view) close(); });
   document.addEventListener("keydown", event => { if (event.key === "Escape" && !view.hidden) close(); });
-  window.MaCollectionCloudPush = Object.freeze({ open, publish, configurePoster, split, mergeCollections, validateContent, bttrPattern, showBttrPreview, bindBttrPreview, sourceSummary, compareCollections, compareProfile, readProfile, writeProfile, backupProfile, layoutForCollections });
+  window.MaCollectionCloudPush = Object.freeze({ open, publish, previewAccessKey, previewScope, configurePoster, split, mergeCollections, validateContent, bttrPattern, showBttrPreview, bindBttrPreview, sourceSummary, compareCollections, compareProfile, readProfile, writeProfile, backupProfile, layoutForCollections });
 })();

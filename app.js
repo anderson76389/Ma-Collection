@@ -2467,7 +2467,10 @@ async function fetchLiveTitles(folder, source) {
   const isLandscape = (folder.tileShape || '').toUpperCase() === 'LANDSCAPE';
   const type = (source.tmdbSourceType || '').toUpperCase();
 
-  const apiKey = previewTmdbKey();
+  const scope = window.MaCollectionCloudPush?.previewScope?.() || "";
+  const locked = await window.MaCollectionCloudPush?.previewAccessKey?.();
+  if (scope !== (window.MaCollectionCloudPush?.previewScope?.() || "")) return null;
+  const apiKey = locked || previewTmdbKey();
   if (!apiKey) return null;
   let url;
   try {
@@ -2496,7 +2499,7 @@ async function fetchLiveTitles(folder, source) {
       return null;
     }
 
-    const res = await fetch(url);
+    const res = await fetch(url, {redirect:"error",cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer"});
     if (!res.ok) return null;
     const data = await res.json();
     const results = data.results || data.items || data.parts || [];
@@ -2526,11 +2529,18 @@ async function fillFauxTiles(folder, source, container) {
 
   let paths = (window.PREVIEW_POSTERS && window.PREVIEW_POSTERS[key]) || null;
   if (!paths) {
-    if (key in livePreviewCache) {
-      paths = livePreviewCache[key];
+    const scope = window.MaCollectionCloudPush?.previewScope?.() || "";
+    const scopedKey = JSON.stringify([scope,key,source]);
+    if (scopedKey in livePreviewCache) {
+      paths = livePreviewCache[scopedKey];
     } else {
       paths = await fetchLiveTitles(folder, source);
-      if (paths) livePreviewCache[key] = paths;
+      if (scope !== (window.MaCollectionCloudPush?.previewScope?.() || "")) return false;
+      if (paths) {
+        const keys = Object.keys(livePreviewCache);
+        if (keys.length >= 100) delete livePreviewCache[keys[0]];
+        livePreviewCache[scopedKey] = paths;
+      }
     }
   }
   if (!paths || !paths.length) return false;
