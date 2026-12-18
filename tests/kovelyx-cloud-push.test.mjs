@@ -648,3 +648,43 @@ test("TMDB refusé, annulation et conflit ne valident jamais un partage",async()
     assert.doesNotMatch(h.elements.get("mc-tmdb-result").textContent,/vérifié|c{32}/);
   }
 });
+
+test("bouton multi-appareils : clé Studio validée une fois puis clé du profil prioritaire",async()=>{
+  let state={schema:1,revision:0,present:false};
+  const key="d".repeat(32);
+  const h=harness({access:(_,o)=>{
+    if(o.body) state={schema:1,revision:1,present:true,tmdbKey:o.body.tmdbKey,traktClientId:""};
+    return Response.json(state);
+  }});
+  h.window.MaCollectionImportStudio={getSettings:()=>({tmdbKey:key})};
+  await h.api.open();
+  const send=h.elements.get("mc-kovelyx-cloud-send").listeners.click;
+  await send();
+  assert.equal(state.tmdbKey,key);
+  assert.equal(h.published.length,1);
+  h.window.MaCollectionImportStudio={getSettings:()=>({tmdbKey:"f".repeat(32)})};
+  await send();
+  assert.equal(h.calls.filter(c=>c.path==="/v1/catalogue-access"&&c.options.method==="POST").length,1);
+  assert.ok(!JSON.stringify(h.calls.filter(c=>!c.path.startsWith("/v1/catalogue-access"))).includes(key));
+});
+test("bouton multi-appareils : aucune publication sans accès TMDB valide",async()=>{
+  for(const mode of ["absent","refus","annulation","indisponible"]){
+    const h=harness({confirmReplace:mode!=="annulation",tmdbStatus:mode==="refus"?401:mode==="indisponible"?503:200,
+      access:()=>Response.json({schema:1,revision:0,present:false})});
+    if(mode!=="absent") h.window.previewTmdbKey=()=>"a".repeat(32);
+    await h.api.open();
+    await h.elements.get("mc-kovelyx-cloud-send").listeners.click();
+    assert.equal(h.calls.some(c=>c.options.method==="POST"),false);
+    assert.match(h.elements.get("mc-kovelyx-cloud-status").textContent,/suspendue/);
+    assert.equal(h.elements.get("mc-kovelyx-cloud-send").disabled,false);
+  }
+});
+
+test("les extensions seules restent synchronisables sans TMDB",async()=>{
+  const h=harness();
+  h.window.MaCollectionKovelyx.buildExport=async()=>JSON.stringify([{id:"a",folders:[{id:"f",sources:[{provider:"addon",addonId:"demo",catalogId:"films",type:"movie"}]}]}]);
+  await h.api.open();
+  await h.elements.get("mc-kovelyx-cloud-send").listeners.click();
+  assert.equal(h.published.length,1);
+  assert.ok(!h.calls.some(c=>c.path.startsWith("/v1/catalogue-access")));
+});
