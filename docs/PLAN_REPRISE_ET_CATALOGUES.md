@@ -1,6 +1,10 @@
 # Plan de reprise indépendant · Ma-Collection / Ma-Art / Kovelyx
 
-## Statut constaté le 12 novembre 2026
+## Point de contrôle du 19 décembre 2026
+
+Le [bilan de validation](./FINALISATION_POINTS_2_A_6.md) distingue les 261 instantanés vérifiés et la sélection locale 8690687. Pour restaurer le service avec deux fichiers, suivre le [guide du serveur autonome](../services/catalogue-recovery/README.md). Pour restaurer les profils et les dossiers personnels, utiliser le [guide du Studio](./STUDIO_SAUVEGARDES.md).
+
+## Inventaire historique du 12 novembre 2026
 
 Ce plan distingue les **fichiers archivés** des **données sauvegardées** et de
 leur **restauration effectivement éprouvée**. Aucune migration de production
@@ -96,8 +100,7 @@ réseau**, ne copie pas de listes Trakt et ne remplace pas les catégories.
 
 **Verrous encore ouverts :**
 
-- TMDB : une liste (ID **8690687**) reste non vérifiée. Les 261 autres
-  archives ne prouvent pas que le compte utilisateur contrôle leurs listes.
+- Le dépôt conserve 261 instantanés TMDB vérifiés. La liste 8690687 dispose d’une sélection locale de huit films sur neuf. La disponibilité des archives ne prouve pas la propriété des listes.
 - L'action de copie TMDB en écriture a échoué avec **HTTP 401 / code 36**.
   Il faut réautoriser le jeton *utilisateur TMDB* avec les permissions
   nécessaires dans son propre compte, sans divulguer le secret, puis valider
@@ -133,8 +136,8 @@ doivent rester disponibles et être régulièrement vérifiés.
 ## Export de secours TMDB regroupé (nouveau)
 
 Le workflow **Audit de provenance des catalogues** génère maintenant aussi
-l'artefact `ma-collection-recovery.json` avec les 261 listes TMDB archivées :
-pour chacune, il contient les IDs TMDB films/séries **dans leur ordre original**,
+l'artefact `ma-collection-recovery.json` avec les 262 listes de secours disponibles.
+Pour chacune, il contient les identifiants TMDB des films et séries dans l’ordre conservé,
 les dossiers et sources qui l'utilisent, et une empreinte SHA-256 vérifiée.
 Il indique explicitement toute archive absente, et conserve un inventaire des
 références Trakt et addons **non archivées**.
@@ -151,16 +154,13 @@ d'origine a disparu. **Il ne remplace pas une API de catalogue** : Kovelyx
 ne doit pas basculer vers cet export avant l'existence d'un service local
 compatible, avec validation du contenu, de l'ordre et des identifiants.
 En particulier, l'export n'inclut pas les contenus des listes Trakt
-ou des addons tiers. Il ne transforme pas 261 copies en 262 copies.
+ou des addons tiers. Le champ `local_fallback` signale la sélection locale de huit films.
 
 ## Serveur HTTP de secours TMDB autonome (lecture seule)
 
 Le répertoire [services/catalogue-recovery](../services/catalogue-recovery/README.md)
 contient maintenant un serveur Node.js sans dépendance npm ni API externe.
-Il ouvre des endpoints HTTP locaux pour les 261 listes TMDB archivées,
-paginées **dans leur ordre d'origine** et revalidées avec SHA-256 à chaque
-démarrage. La liste 8690687 reste annoncée comme manquante (HTTP 503),
-et aucune liste Trakt ou addon n'est présentée comme archivée.
+Il propose 262 listes paginées et vérifie leurs empreintes SHA-256 au démarrage. La réponse de `/health` indique la sélection locale 8690687 dans `local_fallbacks`. La valeur `complete` porte sur le nombre de listes disponibles. Elle ne garantit pas la présence du neuvième film.
 
 Pour démarrer depuis une copie restaurée du ZIP Ma-Collection :
 
@@ -179,7 +179,7 @@ en CI sur chaque modification pertinente.
 
 Le dossier [catalogue-recovery-cloudflare](../services/catalogue-recovery-cloudflare/README.md)
 contient désormais un Worker JavaScript sans D1 ni appels externes. Les
-261 listes sont **embarquées dans un module ESM**, sans Workers Static Assets,
+262 listes sont **embarquées dans un module ESM**, sans Workers Static Assets,
 avec empreintes SHA-256 vérifiées avant de répondre. Le Worker dédié
 `ma-collection` a été réellement déployé et ses 261 listes relues via
 `workers.dev` le 13 novembre 2026.
@@ -193,4 +193,4 @@ une solution de reprise si Cloudflare n'est plus disponible.
 
 Cette API fournit les identifiants et l'ordre des médias, **pas les
 métadonnées, les affiches ou les flux**. Elle n'est pas encore un addon Kovelyx
-ou Stremio. Une liste TMDB manque encore ; Trakt et les addons restent externes.
+ou Stremio. La liste 8690687 reste partielle. Trakt et les extensions restent externes.
