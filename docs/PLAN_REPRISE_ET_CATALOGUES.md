@@ -194,3 +194,16 @@ une solution de reprise si Cloudflare n'est plus disponible.
 Cette API fournit les identifiants et l'ordre des médias, **pas les
 métadonnées, les affiches ou les flux**. Elle n'est pas encore un addon Kovelyx
 ou Stremio. La liste 8690687 reste partielle. Trakt et les extensions restent externes.
+
+## Secours embarqué dans Kovelyx
+
+Pour régénérer les listes sans contacter un fournisseur, depuis la racine de Ma-Collection avec Node 22, lancer ces deux commandes.
+
+```sh
+node --test tests/emergency-catalogue.test.mjs
+node scripts/build-kovelyx-snapshot.mjs > /tmp/BundledTmdb.kt
+```
+
+On peut aussi passer en argument le fichier `ma-collection-recovery.json` de l’audit de provenance. Vérifier la réussite de la commande et comparer le résultat avec `shared/maintenance-ui/kotlin/com/kovelyx/cloud/catalogues/BundledTmdb.kt` dans Kovelyx avant de remplacer le fichier et de reconstruire les applications. Les contrôles portent sur les empreintes, les identifiants, les types, l’ordre et la couverture. Une liste absente bloque la génération. Une sélection locale reste signalée dans le code généré (8 films connus sur 9 pour 8690687).
+
+Le fichier embarque uniquement les références publiques des listes TMDB. La version installée conserve cet instantané jusqu’à la prochaine mise à jour. Les fiches, les images, la lecture, les listes Trakt et les extensions dépendent toujours de leurs fournisseurs. Cet export ne modifie ni les sources actives ni les comptes.
