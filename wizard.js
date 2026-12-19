@@ -2324,7 +2324,7 @@
           ${forYouStepCounterHtml('metadata')}
           <label class="wiz-label" style="margin-bottom:0;">TMDB API Key (Required: AIO Streams hits public-API rate limits fast without your own key)
             <span class="wiz-input-wrap">
-              <input type="text" id="wiz-aio-tmdb-key" class="wiz-input" placeholder="Enter TMDB API Key..." value="${escapeAttr(state.aioTmdbKey || state.tmdbKey || '')}" autocomplete="off">
+              <input type="password" spellcheck="false" autocapitalize="none" id="wiz-aio-tmdb-key" class="wiz-input" placeholder="Enter TMDB API Key..." value="${escapeAttr(state.aioTmdbKey || state.tmdbKey || '')}" autocomplete="off">
               <button type="button" class="wiz-input-toggle" id="wiz-aio-tmdb-test">Test</button>
             </span>
           </label>
@@ -5232,7 +5232,7 @@
           <input type="text" id="wiz-friend-mdblist" class="wiz-input" placeholder="Your MDBList API key" value="${escapeAttr(state.friendMdblistKey || '')}" autocomplete="off" spellcheck="false">
         </label>
         <label class="wiz-label" style="margin-top:14px;">TMDB API key <span style="opacity:0.65;font-weight:500;">(optional, helps metadata resolve faster)</span>
-          <input type="text" id="wiz-friend-tmdb" class="wiz-input" placeholder="Optional TMDB v3 key" value="${escapeAttr(state.tmdbKey || state.aioTmdbKey || '')}" autocomplete="off" spellcheck="false">
+          <input type="password" spellcheck="false" autocapitalize="none" id="wiz-friend-tmdb" class="wiz-input" placeholder="Optional TMDB v3 key" value="${escapeAttr(state.tmdbKey || state.aioTmdbKey || '')}" autocomplete="off" spellcheck="false">
         </label>
         <label class="wiz-label" style="margin-top:14px;">AIO Metadata host
           <select id="wiz-friend-aio-instance" class="wiz-input">

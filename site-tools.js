@@ -113,6 +113,10 @@
  function refresh(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;install();});}
  function route(){
    const key=location.hash.replace(/^#\/?/,'');
+   if(key==='tmdb'){
+     window.MaCollectionCloudPush?.open({tmdbOnly:true});
+     return;
+   }
    if(key.startsWith('suite=')){
      // Un lien de partage ne contient que des préférences non sensibles.
      // Le Studio valide le schéma et demande une sauvegarde explicite.
