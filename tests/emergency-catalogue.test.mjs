@@ -58,3 +58,40 @@ test('le Worker peut être reconstruit après disparition de la liste d’origin
  assert.deepEqual(result.tmdb_lists[0].items,items);
  assert.deepEqual(result.tmdb_blockers.map(x=>x.list_id),[48]);
 });
+
+import {loadEmergencyInputs} from '../scripts/build-emergency-catalogue.mjs';
+import {kotlinSnapshot} from '../scripts/build-kovelyx-snapshot.mjs';
+
+test('export Kotlin sans réseau, sans profil et sans perte de type ou d’ordre',()=>{
+  const rows=new Map([...archives,[48,{...snapshot,original_list_id:48,local_fallback:true,upstream_count:3}]]);
+  const report=emergencyRecovery(collections,rows,archiveRetentionStatus([42,48],rows,[]));
+  const result=kotlinSnapshot(report);
+  assert.match(result,/42 -> "[a-f0-9]{64}000160005j"/);
+  assert.match(result,/48 -> .*Local selection 2\/3/);
+  assert.doesNotMatch(result,/folder-b|addon|trakt|https?:/i);
+  report.tmdb_lists.reverse();
+  assert.equal(kotlinSnapshot(report),result);
+  report.tmdb_lists[0].original_order_preserved=false;
+  assert.throws(()=>kotlinSnapshot(report),/ordre/);
+  report.tmdb_lists[0].items.reverse();
+  assert.throws(()=>kotlinSnapshot(report),/invalide/);
+  assert.throws(()=>kotlinSnapshot(emergencyRecovery(collections,archives,status)),/incomplètes/);
+});
+
+test('export Kotlin des archives du dépôt',async()=>{
+  const input=await loadEmergencyInputs();
+  const report=emergencyRecovery(input.collections,input.archives,input.status);
+  const code=kotlinSnapshot(report);
+  const rows=[...code.matchAll(/^    (\d+) -> "([0-9a-f]{64})((?:[0-9a-z]{5})*)"/gm)];
+  assert.equal(rows.length,report.tmdb_lists.length);
+  for(const [index,[,id,sha,data]] of rows.entries()){
+    const list=report.tmdb_lists[index];
+    assert.equal(Number(id),list.original_list_id);
+    assert.equal(sha,list.source_sha256);
+    const decoded=(data.match(/.{5}/g)||[]).map(chunk=>{
+      const n=parseInt(chunk,36);
+      return {media_type:n%2?'tv':'movie',media_id:Math.floor(n/2)};
+    });
+    assert.deepEqual(decoded,list.items);
+  }
+});
