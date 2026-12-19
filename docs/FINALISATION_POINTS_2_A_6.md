@@ -1,4 +1,4 @@
-# Ma-Collection — finalisation des points 2 à 6 (13 novembre 2026)
+# Ma-Collection — finalisation des points 2 à 6 (19 décembre 2026)
 
 **Périmètre volontairement exclu :** aucune migration des catalogues actifs vers
 les instantanés TMDB (point 1), aucune réécriture des 20 catégories et aucun
@@ -6,8 +6,9 @@ changement du visuel général du site.
 
 ## 2. Dernières dépendances externes
 
-L'audit actuel distingue **262 listes TMDB distinctes (261 instantanés valides,
-ID 8690687 non archivé)**, les **références Trakt** et les **catalogues d'addons**.
+Le [site public](https://anderson76389.github.io/Ma-Collection/) affiche **18 collections et 756 dossiers**. L’inventaire du dépôt comprend aussi les fichiers hors de cette sélection et couvre 20 catégories, 767 dossiers et 3 716 sources.
+
+Le [service de secours](https://ma-collection.mailpromahe.workers.dev/health) répond pour 262 listes TMDB. Il conserve 261 instantanés vérifiés auprès de TMDB et une sélection locale pour la liste 8690687 des Wachowski. Huit films sur les neuf annoncés sont connus. Le neuvième reste à identifier sur une source vérifiable. Les 364 références Trakt et les 13 références à des extensions restent externes.
 Pour chaque source non contrôlée, le rapport mentionne désormais le fichier, la
 catégorie et le dossier concernés, avec un classement par priorité. Le rapport
 est consultable dans l'artefact du workflow
@@ -55,6 +56,12 @@ un essai sur trois appareils physiques avec le même compte, profil et une
 synchronisation activée. Les extensions tierces restent à installer
 indépendamment dans les applications.
 
+### Contrôle de l’historique avec les serveurs précédents
+
+Le [test navigateur](../.github/scripts/qa-profile-editor.mjs) simule deux réponses contenant aussi des paramètres de profil. À 390 px, les pages sont numérotées par décalage. À 1 440 px, le serveur renvoie un curseur. Après une recherche, le test ouvre le fichier téléchargé et vérifie que les trois rubriques sont complètes. Il contrôle aussi l’absence du titre supprimé, des paramètres et de l’adresse de la source.
+
+Pour le dernier essai sur appareils, choisir un profil de test. Ajouter une œuvre à la bibliothèque depuis le PC, commencer sa lecture sur mobile puis reprendre sur TV. Vérifier la progression dans le Studio et dans le fichier JSON. Supprimer l’entrée de test, relancer les appareils puis vérifier qu’elle ne réapparaît pas. Passer sur un autre profil et contrôler que l’historique reste séparé.
+
 ## 5. Studio et rendu mobile
 
 Les tests navigateur déjà existants couvrent le glisser-déposer,
@@ -75,14 +82,13 @@ Le workflow **Surveiller Ma-Collection Cloudflare sans clés ni surcharge** :
 - lundi à samedi : seulement **4 requêtes** HTTP publiques
   (`health`, dépendances, route interne protégée, et un extrait vérifié) ;
 - dimanche : les mêmes contrôles suivis de la vérification **intégrale des
-  261 listes**, leurs hashes et leur ordre ;
+  262 listes**, de leurs empreintes et de leur ordre ;
 - en cas d'échec : GitHub Actions affiche un workflow rouge. Aucun token,
   compte, D1 ou clé privée n'est consulté ou transmis.
 
 Le déploiement Cloudflare depuis GitHub Actions reste **manuel**. Le
 `wrangler.toml` à la racine et celui du service compilent la **même API**
-pour réduire les risques de collision avec Workers Builds. Un déploiement
-n'est pas déclaré réussi sans relecture HTTP de 261 listes.
+pour réduire les risques de collision avec Workers Builds. Le contrôle complet relit les listes et compare leurs identifiants, leurs empreintes et leur ordre avec l’archive locale.
 
 Pour revenir à une version précédente, conserver les archives et les
 révisions Git/Cloudflare ; effectuer une restauration d'abord en environnement

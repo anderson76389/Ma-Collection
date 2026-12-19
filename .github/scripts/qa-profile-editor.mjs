@@ -1,6 +1,7 @@
 /** Offline browser regression for complete profile editing, desktop and mobile. */
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
+import {readFile} from 'node:fs/promises';
 const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
 try {
  for(const width of [1440,390]){
@@ -43,16 +44,33 @@ try {
   const layout=await root.evaluate(el=>({width:el.scrollWidth,view:innerWidth}));
   assert(layout.width<=layout.view+2,'Débordement horizontal du profil à '+width+' px');
   await root.locator('[data-profile-action="close"]').click();
-  await page.evaluate(() => {
+  // Simulate both older servers that return mixed categories. No real account.
+  await page.evaluate(useCursor => {
     window.MaCollectionAccount = {
       status: () => ({cloudSignedIn:true,cloudEmail:'qa@example.invalid'}),
       cloudFetch: async path => {
         if (path === '/v1/profiles') return Response.json({profiles:[{id:'11111111-1111-4111-8111-111111111111',displayName:'Test QA'}]});
         if (!path.startsWith('/v1/sync?profileId=11111111-1111-4111-8111-111111111111&')) throw new Error('Requête inattendue');
-        return Response.json({items:[{category:'watch_progress',deleted:false,itemKey:'serie',payload:{title:'Étoile',lastPositionMs:50,durationMs:100}}],nextOffset:null});
+        const q=new URL(path,location.href).searchParams;
+        const first=q.get('offset')==='0';
+        const expectedCursor=first?'start':useCursor?'6-61':null;
+        if(q.get('profileCursor')!==expectedCursor || q.get('mode')!==(expectedCursor?'history':null))
+          throw Error('Mode ou curseur inattendu');
+        const other=Array.from({length:22},(_,i)=>({
+          category:'profile_settings',deleted:false,itemKey:'cfg'+i,payload:{title:'PRIVATE_SETTING'}
+        }));
+        const items=first?[
+          {category:'library',itemKey:'a',revision:1,deleted:false,payload:{name:'Film à garder'}},
+          ...other,
+          {category:'watch_progress',itemKey:'0',revision:1,deleted:true,payload:{title:'DELETED_TITLE'}},
+          {category:'watch_progress',itemKey:'a',revision:2,deleted:false,
+            payload:{title:'Étoile',lastPositionMs:50,durationMs:100,addonBaseUrl:'PRIVATE_SOURCE'}}
+        ]:[{category:'watched_items',itemKey:'b',revision:1,deleted:false,payload:{title:'Déjà vu'}}];
+        return Response.json({items,nextOffset:first?25:null,
+          ...(useCursor?{nextCursor:first?'6-61':null}:{})});
       }
     };
-  });
+  },width===1440);
   await page.locator('#home-edit-profile').click();
   await root.getByRole('button',{name:'Test QA',exact:true}).waitFor();
   await root.locator('[data-profile-action="close"]').click();
@@ -65,7 +83,17 @@ try {
   assert.match(await history.locator('[data-history="rows"]').innerText(),/Étoile.*50 %/s);
   const backup=page.waitForEvent('download');
   await history.locator('[data-history="export"]').click();
-  assert.equal((await backup).suggestedFilename(),'Kovelyx-bibliotheque-historique.json');
+  const historyDownload=await backup;
+  assert.equal(historyDownload.suggestedFilename(),'Kovelyx-bibliotheque-historique.json');
+  const rawHistory=await readFile(await historyDownload.path(),'utf8');
+  assert.doesNotMatch(rawHistory,/PRIVATE_SETTING|PRIVATE_SOURCE|DELETED_TITLE/);
+  const exported=JSON.parse(rawHistory);
+  assert.deepEqual(Object.keys(exported).sort(),['library','progress','schema','watched']);
+  assert.equal(exported.schema,1);
+  assert.deepEqual(exported.library.map(x=>x.title),['Film à garder']);
+  assert.deepEqual(exported.progress.map(x=>[x.title,x.positionMs,x.durationMs]),[['Étoile',50,100]]);
+  assert.deepEqual(exported.watched.map(x=>x.title),['Déjà vu']);
+  console.log('HISTORY_EXPORT_OK',width,width===1440?'cursor':'offset');
   await page.evaluate(async()=>{
     const api=window.MaCollectionAccount;
     const original=api.cloudFetch;
@@ -137,7 +165,6 @@ try {
   assert.equal(copyReport.id,'22222222-2222-4222-8222-222222222222');
   assert.equal(copyReport.head.revision,4);
   assert.equal(copyReport.collections.length>0,true);
-  const {readFile}=await import('node:fs/promises');
   const backupData=JSON.parse(await readFile(await downloaded.path(),'utf8'));
   assert.equal(backupData[0].id,'ancienne');
   await root.locator('[data-profile-action="close"]').click();
