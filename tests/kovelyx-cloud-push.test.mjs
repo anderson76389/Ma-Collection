@@ -28,7 +28,7 @@ function harness({others=[],tmdbStatus=200,access=null,readyStatus=200,collectio
       return child;
     }
   }
-  const ids=["mc-tmdb-lock","mc-extra-card","mc-extra-profiles","mc-tmdb-key","mc-tmdb-check","mc-tmdb-share","mc-tmdb-result",
+  const ids=["mc-tmdb-panel","mc-cloud-subtitle","mc-tmdb-lock","mc-extra-card","mc-extra-profiles","mc-tmdb-key","mc-tmdb-check","mc-tmdb-share","mc-tmdb-result",
     "mc-kovelyx-cloud-account","mc-kovelyx-cloud-login","mc-kovelyx-cloud-reload",
     "mc-kovelyx-cloud-profile","mc-kovelyx-cloud-mode","mc-kovelyx-cloud-status",
     "mc-kovelyx-cloud-cancel","mc-kovelyx-cloud-send",
@@ -794,4 +794,37 @@ test("le verrou refuse les conflits, les annulations et les changements de sessi
     assert.equal(writes,["session","annulation"].includes(mode)?0:1);
     assert.doesNotMatch(h.elements.get("mc-tmdb-result").textContent,/1\/1|f{32}/);
   }
+});
+
+test("le lien TMDB revient après connexion sans ouvrir ni envoyer un export", async()=>{
+  const h=harness();
+  let signed=false, back;
+  h.window.MaCollectionAccount.status=()=>({cloudSignedIn:signed,cloudEmail:signed?"test@example.test":null});
+  h.window.MaCollectionAccountUi={openModal:(_,options)=>{back=options.onClose;}};
+  let exports=0;
+  h.window.MaCollectionKovelyx.buildExport=async()=>{exports++;return h.exportText;};
+  await h.api.open({tmdbOnly:true});
+  assert.equal(h.elements.get("mc-tmdb-panel").hidden,true);
+  h.elements.get("mc-kovelyx-cloud-login").listeners.click();
+  signed=true;
+  await back();
+  assert.equal(h.elements.get("mc-tmdb-panel").open,true);
+  assert.equal(h.elements.get("mc-tmdb-panel").hidden,false);
+  await h.elements.get("mc-kovelyx-cloud-send").listeners.click();
+  assert.equal(exports,0);
+  assert.deepEqual(h.calls.map(c=>c.path),["/v1/profiles"]);
+  await h.api.open();
+  assert.equal(exports,1);
+});
+
+test("une reconnexion au même compte invalide le partage TMDB en cours",async()=>{
+  const h=harness({access:()=>{
+    h.window.MaCollectionAccount.status=()=>({cloudSignedIn:true,cloudEmail:"test@example.test",cloudSessionEpoch:2});
+    return Response.json({schema:1,revision:0,present:false});
+  }});
+  await h.api.open();
+  h.elements.get("mc-tmdb-key").value="a".repeat(32);
+  await h.elements.get("mc-tmdb-share").listeners.click();
+  assert.equal(h.calls.some(c=>c.options.method==="POST"),false);
+  assert.equal(h.elements.get("mc-tmdb-key").value,"");
 });
