@@ -404,3 +404,14 @@ test('Packs FR : dossier absent ignoré, et GIF inchangé si non fourni',()=>{
   assert.equal(draft.sections[0].folders[0].artwork.focusGifUrl,original.artwork.focusGifUrl);
   assert.equal(draft.sections[0].folders[0].shape,original.shape);
 });
+
+test('la recherche distingue le verrou, la publication des catalogues et la consultation des titres',async()=>{
+  const {searchSettings}=await import('../studio-settings-search.mjs');
+  const actions=q=>searchSettings(q,[['historyExport','','Bibliothèque et historique','','profile-history']]).map(row=>row[4]);
+  assert.deepEqual(actions('lock clé tdmb'),['tmdb-lock']);
+  assert.deepEqual(actions('SYNCRO des catalogues'),['catalogue-sync']);
+  assert.deepEqual(actions('synchro de mes historiques'),['profile-history']);
+  assert.deepEqual(actions('reprise de lecture'),['profile-history']);
+  assert.deepEqual(actions('clé verrouillée sur les profils'),['tmdb-lock']);
+  assert.deepEqual(actions('   '),[]);
+});

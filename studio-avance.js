@@ -1,3 +1,4 @@
+import {searchSettings} from './studio-settings-search.mjs';
 import {createSearchRender,captureView,animateScreen,renderView} from './site-ui-motion.mjs?v=3';
 import {ART_STYLES,makeFolderArt} from './studio-art-generator.mjs';
 import {renderStudioCanvas} from './studio-cinema-canvas.mjs?v=3';
@@ -1744,9 +1745,9 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     else if(a==='delete')remove();
     else if(a==='reset')reset();
     else if(a==='cloud-picker'){window.MaCollectionProfileEditor?.open({account:true});}
-    else if(a==='tmdb-lock'){
+    else if(a==='tmdb-lock'||a==='catalogue-sync'){
       close();
-      await window.MaCollectionCloudPush.open({tmdbOnly:true});
+      await window.MaCollectionCloudPush.open({tmdbOnly:a==='tmdb-lock'});
     }
     else if(a==='profile-history'){close();window.MaCollectionProfileHistory?.open();}
     else if(a==='studio-menu'||a==='studio-hub-menu'){setNavigation(!navigationOpen);if(navigationOpen)root.querySelector('.mc-studio-tabs [data-tab].active')?.focus();}
@@ -1900,19 +1901,11 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     root.addEventListener('dragend',()=>{dragging=null;});
     root.addEventListener('input',event=>{
       if(event.target.id!=='mc-settings-query')return;
-      const normalize=value=>value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
-      const query=normalize(event.target.value);
+      const query=event.target.value.trim();
       const results=root.querySelector('[data-settings-results]');
       results.replaceChildren();
       if(!query)return;
-      const aliases={parametres:'sombre clair contraste couleur tv mobile',copy:'connexion compte synchroniser synchronisation cloud profils',partage:'tmdb cle api synchroniser export',tuneFilters:'region langue filtres'};
-      const destinations=[['tmdbLock','','Clé TMDB et synchronisation des profils',
-        'Verrouiller la clé API TMDB et synchroniser les catalogues sur mes appareils.','tmdb-lock'],...studioDestinations()];
-      aliases.tmdbLock='verrouillage verrouiller verrouillée lock tdmb clef cloud profil synchro synchronisation appareils kovelyx';
-      aliases.historyExport='progression lecture reprise historique historiques de visionnage vus favoris';
-      for(const [key,,title,description,action] of destinations){
-        const index=normalize(title+' '+description+' '+(aliases[key]||''));
-        if(!query.split(' ').every(word=>index.includes(word)))continue;
+      for(const [key,,title,,action] of searchSettings(query,studioDestinations())){
         const item=document.createElement('button');
         item.type='button';
         item.textContent=title;

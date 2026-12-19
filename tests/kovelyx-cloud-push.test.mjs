@@ -828,3 +828,33 @@ test("une reconnexion au même compte invalide le partage TMDB en cours",async()
   assert.equal(h.calls.some(c=>c.options.method==="POST"),false);
   assert.equal(h.elements.get("mc-tmdb-key").value,"");
 });
+
+test("le contrôle groupé du verrou ne publie rien et ne révèle aucune clé",async()=>{
+  const h=harness({others:otherProfiles,access:path=>Response.json(path.endsWith(h.profile)?
+    {schema:1,present:true,revision:2,tmdbKey:"a".repeat(32),tmdbLocked:true}:
+    {schema:1,present:false,revision:0})});
+  await h.api.open({tmdbOnly:true});
+  h.elements.get("mc-extra-profiles").children[1].children[0].checked=true;
+  const input=h.elements.get("mc-tmdb-key");
+  input.value="b".repeat(32);
+  await h.elements.get("mc-tmdb-check").listeners.click();
+  const report=h.elements.get("mc-tmdb-result").textContent;
+  assert.match(report,/Principal — Verrouillée · clé valide/);
+  assert.match(report,/Deux — Aucune clé TMDB/);
+  assert.doesNotMatch(report,/[a-f0-9]{32}/);
+  assert.equal(input.value,"b".repeat(32));
+  assert.equal(h.calls.length,3);
+  assert.ok(h.calls.every(call=>!call.options.method || call.options.method==="GET"));
+});
+
+test("une reconnexion interrompt le contrôle groupé du verrou",async()=>{
+  const h=harness({others:otherProfiles,access:()=>{
+    h.window.MaCollectionAccount.status=()=>({cloudEmail:"test@example.test",cloudSignedIn:true,cloudSessionEpoch:2});
+    return Response.json({schema:1,present:false,revision:0});
+  }});
+  await h.api.open({tmdbOnly:true});
+  h.elements.get("mc-extra-profiles").children[1].children[0].checked=true;
+  await h.elements.get("mc-tmdb-check").listeners.click();
+  assert.match(h.elements.get("mc-tmdb-result").textContent,/Session modifiée/);
+  assert.equal(h.calls.length,2);
+});

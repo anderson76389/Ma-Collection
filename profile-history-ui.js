@@ -1,4 +1,4 @@
-import {readProfiles, readProfileHistory} from './profile-history.mjs';
+import {readProfiles, readProfileHistory} from './profile-history.mjs?v=2';
 
 const views = {library:'Bibliothèque', progress:'Progression', watched:'Titres vus'};
 const dateFormat = new Intl.DateTimeFormat('fr-FR', {dateStyle:'medium'});
@@ -74,11 +74,24 @@ function sessionFetch(ticket) {
   const account = api();
   const session = account?.status();
   if (!session?.cloudSignedIn) throw new Error('Connecte-toi à Kovelyx pour consulter tes profils.');
-  return async path => {
+  const server = () => window.MaCollectionBackendConfig.current().url;
+  const origin = server();
+  function check() {
     const current = account.status();
-    if (ticket !== generation || !dialog.open || !current.cloudSignedIn ||
-        current.cloudEmail !== session.cloudEmail) throw new Error('Lecture annulée.');
-    return account.cloudFetch(path);
+    if (ticket !== generation || !dialog.open || !current.cloudSignedIn || api() !== account ||
+        current.cloudEmail !== session.cloudEmail || current.cloudUserId !== session.cloudUserId ||
+        current.cloudSessionEpoch !== session.cloudSessionEpoch || server() !== origin)
+      throw new Error('Session modifiée. Actualise les profils.');
+  }
+  return async path => {
+    check();
+    const response = await account.cloudFetch(path);
+    check();
+    return {ok:response.ok, async json() {
+      const data = await response.json();
+      check();
+      return data;
+    }};
   };
 }
 
