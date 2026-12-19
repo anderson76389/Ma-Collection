@@ -1,4 +1,4 @@
-import {readProfiles, readProfileHistory} from './profile-history.mjs?v=2';
+import {readProfiles, readProfileHistory} from './profile-history.mjs?v=3';
 
 const views = {library:'Bibliothèque', progress:'Progression', watched:'Titres vus'};
 const dateFormat = new Intl.DateTimeFormat('fr-FR', {dateStyle:'medium'});
@@ -10,9 +10,39 @@ const notice = message => { el('status').textContent = message; };
 const formatSearch = value => value.toLocaleLowerCase('fr').normalize('NFD').replace(/\p{M}/gu, '');
 const formatDate = value => value > 0 && value <= 8.64e15 ? dateFormat.format(value) : '';
 const pageSize = 50;
+let controller, sameSession, filtered;
+let titles = new WeakMap();
+
+function nextRequest() {
+  controller?.abort();
+  controller = new AbortController();
+  return ++generation;
+}
+
+function invalidateSession() {
+  if (!dialog?.open) return;
+  generation++;
+  controller?.abort();
+  sameSession = null;
+  clearLists();
+  profiles = [];
+  el('profile').length = 1;
+  el('profile').disabled = true;
+  notice('Session modifiée. Actualise les profils.');
+}
+
+function canDisplay() {
+  if (dialog.open && sameSession?.()) return true;
+  invalidateSession();
+  return false;
+}
+
+window.addEventListener('mc-cloud-session-changed', invalidateSession);
 
 function clearLists() {
   lists = null;
+  filtered = null;
+  titles = new WeakMap();
   displayed = pageSize;
   el('search').value = '';
   for (const key of ['search','view','export']) el(key).disabled = true;
@@ -54,14 +84,16 @@ function mount() {
   el('account').onclick = () => { dialog.close(); window.MaCollectionAccountUi?.openModal('cloud'); };
   el('profiles').onclick = loadProfiles;
   el('profile').onchange = loadHistory;
-  el('view').onchange = () => { activeView = el('view').value; displayed = pageSize; renderRows(); };
-  el('search').oninput = () => { displayed = pageSize; renderRows(); };
-  el('more').onclick = () => { displayed += pageSize; renderRows(); };
+  el('view').onchange = () => { activeView = el('view').value; renderRows(); };
+  el('search').oninput = () => renderRows();
+  el('more').onclick = () => { renderRows(true); };
   el('export').onclick = exportHistory;
   dialog.addEventListener('close', () => {
     // A close notification can arrive after a new opening.
     if (dialog.open) return;
     generation++;
+    controller?.abort();
+    sameSession = null;
     clearLists();
     profiles = [];
     el('profile').length = 1;
@@ -70,22 +102,29 @@ function mount() {
   });
 }
 
-function sessionFetch(ticket) {
+function bindSession() {
   const account = api();
   const session = account?.status();
   if (!session?.cloudSignedIn) throw new Error('Connecte-toi à Kovelyx pour consulter tes profils.');
   const server = () => window.MaCollectionBackendConfig.current().url;
   const origin = server();
-  function check() {
+  return () => {
     const current = account.status();
-    if (ticket !== generation || !dialog.open || !current.cloudSignedIn || api() !== account ||
-        current.cloudEmail !== session.cloudEmail || current.cloudUserId !== session.cloudUserId ||
-        current.cloudSessionEpoch !== session.cloudSessionEpoch || server() !== origin)
+    return api() === account && current.cloudSignedIn && current.cloudEmail === session.cloudEmail &&
+      current.cloudUserId === session.cloudUserId && current.cloudSessionEpoch === session.cloudSessionEpoch &&
+      server() === origin;
+  };
+}
+
+function sessionFetch(ticket) {
+  const {signal} = controller;
+  function check() {
+    if (ticket !== generation || signal.aborted || !canDisplay())
       throw new Error('Session modifiée. Actualise les profils.');
   }
   return async path => {
     check();
-    const response = await account.cloudFetch(path);
+    const response = await api().cloudFetch(path,{signal});
     check();
     return {ok:response.ok, async json() {
       const data = await response.json();
@@ -96,15 +135,16 @@ function sessionFetch(ticket) {
 }
 
 async function loadProfiles() {
-  const ticket = ++generation;
+  const ticket = nextRequest();
   clearLists();
   profiles = [];
   el('profile').length = 1;
   el('profile').disabled = true;
   notice('Chargement des profils…');
   try {
+    sameSession = bindSession();
     const result = await readProfiles(sessionFetch(ticket));
-    if (ticket !== generation || !dialog.open) return;
+    if (ticket !== generation || !canDisplay()) return;
     profiles = result;
     for (const {id,name} of profiles) el('profile').add(new Option(name,id));
     el('profile').disabled = !profiles.length;
@@ -115,14 +155,14 @@ async function loadProfiles() {
 }
 
 async function loadHistory() {
-  const ticket = ++generation;
+  const ticket = nextRequest();
   clearLists();
   const profile = profiles.find(p => p.id === el('profile').value);
   if (!profile) { notice('Choisis un profil pour afficher ses données.'); return; }
   notice('Lecture du profil…');
   try {
     const result = await readProfileHistory(sessionFetch(ticket),profile.id);
-    if (ticket !== generation || !dialog.open) return;
+    if (ticket !== generation || !canDisplay()) return;
     lists = result;
     for (const key of ['search','view','export']) el(key).disabled = false;
     activeView = el('view').value;
@@ -132,12 +172,20 @@ async function loadHistory() {
   }
 }
 
-function renderRows() {
-  if (!lists) return;
-  const search = formatSearch(el('search').value.trim());
-  const filtered = lists[activeView].filter(row => formatSearch(row.title).includes(search));
+function renderRows(append = false) {
+  if (!lists || !canDisplay()) return;
+  const start = append ? displayed : 0;
+  if (!append) {
+    const search = formatSearch(el('search').value.trim());
+    const rows = lists[activeView];
+    filtered = !search ? rows : rows.filter(row => {
+      if (!titles.has(row)) titles.set(row, formatSearch(row.title));
+      return titles.get(row).includes(search);
+    });
+  }
+  displayed = start + pageSize;
   const fragment = document.createDocumentFragment();
-  for (const item of filtered.slice(0, displayed)) {
+  for (const item of filtered.slice(start, displayed)) {
     const li = document.createElement('li');
     const title = document.createElement('strong');
     title.textContent = item.title;
@@ -149,13 +197,14 @@ function renderRows() {
     li.append(title, detail);
     fragment.append(li);
   }
-  el('rows').replaceChildren(fragment);
+  if (append) el('rows').append(fragment);
+  else el('rows').replaceChildren(fragment);
   el('more').hidden = filtered.length <= displayed;
-  notice(filtered.length ? views[activeView] + ' · ' + filtered.length + (filtered.length === 1 ? ' titre' : ' titres') : (search ? 'Aucun titre ne correspond à cette recherche.' : 'Aucun titre synchronisé dans cette rubrique.'));
+  notice(filtered.length ? views[activeView] + ' · ' + filtered.length + (filtered.length === 1 ? ' titre' : ' titres') : (el('search').value.trim() ? 'Aucun titre ne correspond à cette recherche.' : 'Aucun titre synchronisé dans cette rubrique.'));
 }
 
 function exportHistory() {
-  if (!lists) return;
+  if (!lists || !canDisplay()) return;
   const file = new Blob([JSON.stringify({schema:1, ...lists},null,2)],{type:'application/json'});
   const url = URL.createObjectURL(file);
   const a = document.createElement('a');

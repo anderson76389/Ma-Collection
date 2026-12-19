@@ -90,7 +90,7 @@ test('les inventaires falsifiés, IDs répétés et SHA-256 erronés sont refus�
   assert.throws(()=>buildIndex(fake),/Couverture/);
 });
 
-test('vraie archive versionnée: les 261 listes et leurs empreintes sont disponibles hors réseau',async()=>{
+test('vraie archive versionnée: les listes conservées et leurs empreintes sont disponibles hors réseau',async()=>{
   const index=await loadRepositoryIndex();
   assert.equal(index.entries.size,retained);
   assert.equal(index.recovery.coverage.tmdb_unique,262);
@@ -120,4 +120,52 @@ test('chaque catégorie contient des sources et les listes archivées répondent
     }
   }
   assert.equal(snapshots.size,retained);
+});
+
+test('serveur et export seuls, contrôle de toutes les pages et signalement des listes locales',async()=>{
+  const {mkdtemp,copyFile,writeFile,rm}=await import('node:fs/promises');
+  const {tmpdir}=await import('node:os');
+  const {join}=await import('node:path');
+  const {pathToFileURL}=await import('node:url');
+  const dir=await mkdtemp(join(tmpdir(),'mc-offline-'));
+  try{
+    const code=join(dir,'server.mjs'),file=join(dir,'catalogues.json');
+    await copyFile(new URL('../services/catalogue-recovery/server.mjs',import.meta.url),code);
+    const {loadArchiveIndex,createHandler}=await import(pathToFileURL(code).href);
+    const {recovery}=await loadRepositoryIndex();
+    await writeFile(file,JSON.stringify(recovery));
+    const local=await loadArchiveIndex(file);
+    const server=createServer(createHandler(local));
+    await new Promise(ok=>server.listen(0,'127.0.0.1',ok));
+    try{
+      const get=async path=>{
+        const response=await fetch('http://127.0.0.1:'+server.address().port+path);
+        assert.equal(response.status,200);
+        return response.json();
+      };
+      const health=await get('/health');
+      assert.deepEqual(health.local_fallbacks,recovery.tmdb_lists.filter(x=>x.local_fallback).map(x=>x.original_list_id));
+      for(const row of recovery.tmdb_lists){
+        let offset=0;
+        const actual=[];
+        do{
+          const page=await get('/v1/tmdb/lists/'+row.original_list_id+'?offset='+offset+'&limit=100');
+          assert.equal(page.local_fallback,row.local_fallback);
+          assert.equal(page.upstream_count,row.upstream_count);
+          assert.equal(page.source_sha256,row.source_sha256);
+          assert.ok(page.next_offset===null||page.next_offset===offset+100);
+          actual.push(...page.items);
+          assert.ok(actual.length<=row.media_count);
+          offset=page.next_offset;
+        }while(offset!==null);
+        assert.deepEqual(actual,row.items);
+      }
+    }finally{await new Promise(ok=>server.close(ok));}
+    recovery.coverage.tmdb_references++;
+    await writeFile(file,JSON.stringify(recovery));
+    await assert.rejects(loadArchiveIndex(file),/Inventaire/);
+    recovery.tmdb_lists[0].items.pop();
+    await writeFile(file,JSON.stringify(recovery));
+    await assert.rejects(loadArchiveIndex(file),/invalide/);
+  }finally{await rm(dir,{recursive:true,force:true});}
 });

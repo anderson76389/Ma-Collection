@@ -54,6 +54,11 @@ export function validateRecoveryPackage(input,catalogue,validateFolder=null) {
   if(!THEMES.has(input.theme))throw Error('Thème de sauvegarde invalide');
   return buildRecoveryPackage(input,catalogue,input.createdAt,validateFolder);
 }
+// Validation refreshes updatedAt. Re-importing the same archive must stay idempotent.
+export function sameRecoveryProfile(left,right) {
+  return JSON.stringify({...left,updatedAt:undefined})===JSON.stringify({...right,updatedAt:undefined});
+}
+
 export function planRecoveryMerge(existing,incoming,max=STUDIO_LIMIT) {
   if(!Array.isArray(existing)||!Array.isArray(incoming))throw Error('Profils manquants');
   const kept=[...existing],ids=new Set(kept.map(x=>x.id));
@@ -62,7 +67,7 @@ export function planRecoveryMerge(existing,incoming,max=STUDIO_LIMIT) {
     const originalId=profile.id;
     if(ids.has(originalId)){
       const old=kept.find(x=>x.id===originalId);
-      if(JSON.stringify(old)===JSON.stringify(profile))continue;
+      if(sameRecoveryProfile(old,profile))continue;
     }
     if(kept.length+additional.length>=max)throw Error('Capacité atteinte : exporte ou retire un profil avant import, aucune donnée modifiée');
     const fresh={...profile,id:ids.has(originalId)?uid():originalId,

@@ -48,7 +48,7 @@ export async function readProfileHistory(fetchCloud, profileId) {
   for (let offset = 0; offset <= MAX_OFFSET; offset += LIMIT) {
     const data = await readJson(fetchCloud, '/v1/sync?' + new URLSearchParams({
       profileId, offset: String(offset), limit: String(LIMIT),
-      ...(cursor ? {profileCursor:cursor} : {})
+      ...(cursor ? {profileCursor:cursor,mode:'history'} : {})
     }));
     if (!Array.isArray(data?.items) || data.items.length > LIMIT ||
         (data.nextOffset !== null && (data.nextOffset !== offset + LIMIT || data.items.length !== LIMIT))) {

@@ -66,6 +66,33 @@ try {
   const backup=page.waitForEvent('download');
   await history.locator('[data-history="export"]').click();
   assert.equal((await backup).suggestedFilename(),'Kovelyx-bibliotheque-historique.json');
+  await page.evaluate(async()=>{
+    const api=window.MaCollectionAccount;
+    const original=api.cloudFetch;
+    api.cloudFetch=async(path,{signal}={})=>{
+      if(!path.startsWith('/v1/sync?'))return original(path);
+      if(!new URL(path,location.href).searchParams.has('profileCursor'))throw Error('Curseur manquant');
+      window.__historySignal=signal;
+      const offset=Number(new URL(path,location.href).searchParams.get('offset'));
+      const items=Array.from({length:25},(_,i)=>({category:'watch_progress',deleted:false,
+        itemKey:'titre'+(i+offset),payload:{title:'Étoile '+(i+offset)}}));
+      return Response.json({items,nextOffset:offset===75?null:offset+25,
+        nextCursor:offset===75?null:'6-'+String(offset+25)});
+    };
+    const select=document.querySelector('[data-history=profile]');
+    select.dispatchEvent(new Event('change'));
+  });
+  await history.locator('[data-history=more]').waitFor();
+  const stable=await history.locator('[data-history=rows] li').first().elementHandle();
+  await history.locator('[data-history=more]').click();
+  assert.equal(await history.locator('[data-history=rows] li').count(),100);
+  assert.equal(await stable.evaluate(node=>node.isConnected),true);
+  await history.locator('[data-history=search]').fill('etoile 99');
+  assert.equal(await history.locator('[data-history=rows] li').count(),1);
+  await page.evaluate(()=>window.dispatchEvent(new Event('mc-cloud-session-changed')));
+  assert.equal(await history.locator('[data-history=rows] li').count(),0);
+  assert.equal(await history.locator('[data-history=export]').isDisabled(),true);
+  assert.equal(await page.evaluate(()=>window.__historySignal.aborted),true);
   await page.keyboard.press('Escape');
   assert.equal(await history.isVisible(),false);
   // Copie de profil : le compte source reste intact, une sauvegarde du

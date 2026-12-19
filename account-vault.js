@@ -146,6 +146,7 @@
       method: options.method || "GET",
       mode: "cors", cache: "no-store", credentials: "omit",
       headers: cloudHeaders(options.token),
+      signal: options.signal,
       ...(options.body === undefined ? {} : { body: JSON.stringify(options.body) })
     });
     if (response.status === 429) {
@@ -188,14 +189,19 @@
     };
     persistAuthSession();
     cloudSessionEpoch++;
+    window.dispatchEvent?.(new Event("mc-cloud-session-changed"));
     return authSession;
   }
 
   async function cloudLogin(email, password) {
+    const server = cfg().cloudUrl;
+    const epoch = cloudSessionEpoch;
     const response = await apiRequest("/api/auth/sign-in/email", {
       method: "POST", body: { email: email.trim(), password }
     });
     const data = await response.json().catch(() => ({}));
+    if (server !== cfg().cloudUrl || epoch !== cloudSessionEpoch)
+      throw new Error("Compte ou serveur modifié pendant la connexion.");
     const token = response.headers.get("set-auth-token") || data.token;
     return storeSession(data, email, token);
   }
@@ -258,11 +264,15 @@
     if (typeof path !== "string" || !path.startsWith("/v1/") || path.includes("://"))
       throw new Error("Route Kovelyx non autorisée.");
     const before = await freshSession();
+    if (authSession !== before || before.server !== cfg().cloudUrl)
+      throw new Error("Compte ou serveur modifié pendant la validation.");
     const response = await apiRequest(path, {
+      signal: options.signal,
       method: options.method || "GET", body: options.body,
       token: before.access_token, acceptError: options.acceptError === true
     });
-    if (authSession !== before) throw new Error("Compte modifié pendant l'envoi.");
+    if (authSession !== before || before.server !== cfg().cloudUrl)
+      throw new Error("Compte modifié pendant l'envoi.");
     return response;
   }
 
@@ -418,6 +428,7 @@
     lastSyncError = null;
     authSession = null;
     cloudSessionEpoch++;
+    window.dispatchEvent?.(new Event("mc-cloud-session-changed"));
     persistAuthSession();
   }
 
