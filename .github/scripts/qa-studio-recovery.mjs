@@ -43,6 +43,32 @@ try{
   assert(!binary.toString('utf8').includes('NEVER_IN_BACKUP_1234'));
   await first.close();
 
+  // Force a quota failure after the profile write, before the folder write.
+  // Both the pending IDB transaction and localStorage must be rolled back.
+  const interrupted=await browser.newContext();
+  const failing=await interrupted.newPage();
+  await ready(failing);
+  const keys=['ma_collection_studio_profiles_v1','ma_collection_custom_folders_v1','ma_collection_affiches_fr_pack_v1'];
+  const original=await failing.evaluate(keys=>{
+    const write=Storage.prototype.setItem;
+    Storage.prototype.setItem=function(key,value){
+      if(key===keys[1])throw new DOMException('Quota de test','QuotaExceededError');
+      return write.call(this,key,value);
+    };
+    return keys.map(k=>localStorage.getItem(k));
+  },keys);
+  failing.once('dialog',dialog=>dialog.accept());
+  await failing.locator('[data-recovery-file]').setInputFiles({
+    name:'interruption.json',mimeType:'application/json',buffer:binary
+  });
+  await failing.getByText(/Import annulé/).first().waitFor();
+  assert.deepEqual(await failing.evaluate(keys=>keys.map(k=>localStorage.getItem(k)),keys),original);
+  assert.equal(await failing.evaluate(async()=>{
+    const {createStudioBackupStore}=await import('./studio-backups.mjs?v=2');
+    return (await createStudioBackupStore().list()).length;
+  }),0);
+  await interrupted.close();
+
   const restored=await browser.newContext({acceptDownloads:true});
   const p2=await restored.newPage();
   await ready(p2);
@@ -68,6 +94,13 @@ try{
   assert.equal(verify.profiles.length,1);
   assert.equal(verify.backups.length,1);
   assert.equal(verify.customFolders.length,1);
+  p2.once('dialog',dialog=>dialog.accept());
+  await p2.locator('[data-recovery-file]').setInputFiles({
+    name:'seconde-lecture.json',mimeType:'application/json',buffer:binary
+  });
+  await p2.getByText(/Archive locale restaurée.*0 profils/).first().waitFor();
+  assert.equal(await p2.locator('.mc-studio-profile-card').count(),1);
+  assert.equal(await p2.locator('.mc-studio-backup-item').count(),1);
   await restored.close();
   console.log('STUDIO_REPRISE_COMPLETE_OK profils=1 historique=1 dossiersPersonnels=1 secretsExclus=true');
 }finally{await browser.close();}

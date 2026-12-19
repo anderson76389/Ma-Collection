@@ -1,3 +1,4 @@
+import {searchSettings} from './studio-settings-search.mjs';
 import {createSearchRender,captureView,animateScreen,renderView} from './site-ui-motion.mjs?v=3';
 import {ART_STYLES,makeFolderArt} from './studio-art-generator.mjs';
 import {renderStudioCanvas} from './studio-cinema-canvas.mjs?v=3';
@@ -11,14 +12,14 @@ import {
   originalsFor, decorateExport, previewLayout, searchDraft,
   captureStudioUndo, restoreStudioUndo, compareStudioDrafts, uid
 } from './studio-avance-core.mjs?v=3';
-import {createStudioBackupStore,makeStudioBackup} from './studio-backups.mjs';
+import {createStudioBackupStore,makeStudioBackup} from './studio-backups.mjs?v=2';
 import {studioFolderKey,studioTidy,studioApplyBatch} from './studio-workshop-core.mjs';
 import {ARTWORK_KINDS,listStudioArtworks,searchStudioArtworks,useStudioArtwork} from './studio-art-library.mjs?v=2';
 import {archivedChoices,archivedUrl,isArchivedSelection,isMotionVideo,VAULT_STYLES,vaultStyle,vaultShape,filterVault,vaultMotion,vaultGroupLabel,readArtFavorites,writeArtFavorites,vaultArtLanguage} from './studio-archived-art.mjs?v=11';
 import {artInventory,loadArtIndex,artIndexState,artPreviewUrl,rememberArt,folderArtChoices,matchingStyle,prepareArtPack,applyArtPack} from './studio-art-provider.mjs?v=10';
 import {enrichMaArtLogos,searchMaArtLogos,applyMaArtLogo,mergeMaArtLogoInventory} from './studio-ma-art-logos.mjs?v=5';
 import {frenchPackTemplate,validateFrenchPack,planFrenchPack,applyFrenchPack} from './studio-fr-art.mjs';
-import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './studio-recovery-core.mjs';
+import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge,sameRecoveryProfile} from './studio-recovery-core.mjs?v=2';
 
 /* Atelier indépendant : thème existant conservé, aucune connexion à Kaptain. */
 (() => {
@@ -250,11 +251,16 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     }catch(error){message='Archive locale impossible : '+error.message;}
     draw();
   }
+  let restoring=false;
   async function importAllRecovery(file){
-    if(!file)return;
+    if(!file||restoring)return;
+    restoring=true;
     try{
       if(file.size>24*1024*1024)throw Error('Archive trop volumineuse (24 Mo maximum).');
       const parsed=JSON.parse(await file.text());
+      const CUSTOM_KEY='ma_collection_custom_folders_v1';
+      const keys=[STORE,CUSTOM_KEY,FR_STORE];
+      const previous=keys.map(key=>localStorage.getItem(key));
       const custom=window.MaCollectionCustomFolders;
       if(!custom?.readRecords||!custom?.validateRecord||!custom?.createFolder||!custom?.insertSavedFolders)
         throw Error('Module de dossiers personnels indisponible. Recharge la page.');
@@ -271,6 +277,10 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
         if(!cat.folders.some(f=>f.id===row.id))cat.folders.push(custom.createFolder(row));
       }
       const safe=validateRecoveryPackage(parsed,staged,custom.validateRecord);
+      const stored=JSON.parse(previous[0]||'[]');
+      if(!Array.isArray(stored)||stored.length!==profiles.length||
+          stored.some((row,i)=>!sameRecoveryProfile(validateDraft(row,staged),profiles[i])))
+        throw Error('Les profils enregistrés ont changé. Recharge le Studio avant de réessayer.');
       const plan=planRecoveryMerge(profiles,safe.profiles);
       const existingCustom=custom.readRecords();
       const idMap=new Map(existingCustom.map(row=>[row.id,row]));
@@ -285,29 +295,49 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
       }
       if(idMap.size>100)throw Error('Limite de 100 dossiers personnels dépassée : aucune donnée modifiée.');
       const oldBackups=await backupStore.list();
-      const known=new Set(oldBackups.map(x=>x.id));
-      const nextBackups=safe.backups.filter(x=>!known.has(x.id));
+      const known=new Map(oldBackups.map(x=>[x.id,x]));
+      const nextBackups=safe.backups.filter(entry=>{
+        const prior=known.get(entry.id);
+        if(!prior)return true;
+        if(prior.createdAt!==entry.createdAt||prior.kind!==entry.kind||
+            !sameRecoveryProfile(validateDraft(prior.profile,staged),entry.profile))
+          throw Error('Deux sauvegardes différentes portent le même identifiant. Aucune modification.');
+        return false;
+      });
       if(oldBackups.length+nextBackups.length>8)
         throw Error('Historique plein : exporte ou supprime des sauvegardes existantes avant import. Rien ne change.');
       if(!window.confirm('Importer '+plan.added+' profil(s), '+nextBackups.length+
           ' sauvegarde(s), '+newCustom.length+' dossier(s) personnel(s) et charger le brouillon ?'+
           ' Les éléments existants ne seront pas écrasés.'))return;
-      const CUSTOM_KEY='ma_collection_custom_folders_v1';
-      const keys=[STORE,CUSTOM_KEY,FR_STORE];
-      const previous=keys.map(key=>localStorage.getItem(key));
+      const next=[plan.added?JSON.stringify([...stored,...plan.profiles.slice(stored.length)]):previous[0],
+        newCustom.length?JSON.stringify([...existingCustom,...newCustom]):previous[1],
+        safe.frPack?JSON.stringify(safe.frPack):previous[2]];
+      const written=[];
       try{
-        localStorage.setItem(STORE,JSON.stringify(plan.profiles));
-        localStorage.setItem(CUSTOM_KEY,JSON.stringify([...existingCustom,...newCustom]));
-        if(safe.frPack)localStorage.setItem(FR_STORE,JSON.stringify(safe.frPack));
+        await backupStore.restore(nextBackups,()=>{
+          if(keys.some((key,i)=>localStorage.getItem(key)!==previous[i]))
+            throw Error('Les profils ont changé pendant la restauration. Recharge le Studio.');
+          for(const [i,key] of keys.entries()){
+            if(next[i]===previous[i])continue;
+            localStorage.setItem(key,next[i]);
+            written.push(i);
+          }
+        });
       }catch(error){
-        keys.forEach((key,i)=>{try{
-          if(previous[i]===null)localStorage.removeItem(key);
-          else localStorage.setItem(key,previous[i]);
-        }catch{}});
-        throw Error('Stockage local inaccessible : restauration annulée');
+        // localStorage cannot join the IndexedDB transaction. Undo only our
+        // own writes, leaving any subsequent edits in another tab intact.
+        let restored=true;
+        for(const i of written.reverse()){
+          try{
+            if(localStorage.getItem(keys[i])!==next[i]){restored=false;continue;}
+            if(previous[i]===null)localStorage.removeItem(keys[i]);
+            else localStorage.setItem(keys[i],previous[i]);
+          }catch{restored=false;}
+        }
+        if(!restored)throw Error('Retour incomplet. Vérifie les profils locaux avant de réessayer.');
+        throw Error('Import annulé. '+error.message);
       }
       profiles=plan.profiles;
-      for(const entry of nextBackups)await backupStore.save(entry);
       if(safe.frPack){frPack=safe.frPack;frStyle=frPack.styles[0]?.id||'';}
       custom.insertSavedFolders();
       draft=safe.draft;pickSection();tab='profils';
@@ -316,6 +346,7 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
       message='Archive locale restaurée : '+plan.added+' profils, '+nextBackups.length+
         ' sauvegardes et '+newCustom.length+' dossiers personnels. Aucun changement appliqué aux catalogues.';
     }catch(error){message='Restauration refusée : '+error.message;}
+    finally{restoring=false;}
     draw();
   }
   async function inspectBackup(file){
@@ -1744,9 +1775,9 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     else if(a==='delete')remove();
     else if(a==='reset')reset();
     else if(a==='cloud-picker'){window.MaCollectionProfileEditor?.open({account:true});}
-    else if(a==='tmdb-lock'){
+    else if(a==='tmdb-lock'||a==='catalogue-sync'){
       close();
-      await window.MaCollectionCloudPush.open({tmdbOnly:true});
+      await window.MaCollectionCloudPush.open({tmdbOnly:a==='tmdb-lock'});
     }
     else if(a==='profile-history'){close();window.MaCollectionProfileHistory?.open();}
     else if(a==='studio-menu'||a==='studio-hub-menu'){setNavigation(!navigationOpen);if(navigationOpen)root.querySelector('.mc-studio-tabs [data-tab].active')?.focus();}
@@ -1900,19 +1931,11 @@ import {buildRecoveryPackage,validateRecoveryPackage,planRecoveryMerge} from './
     root.addEventListener('dragend',()=>{dragging=null;});
     root.addEventListener('input',event=>{
       if(event.target.id!=='mc-settings-query')return;
-      const normalize=value=>value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
-      const query=normalize(event.target.value);
+      const query=event.target.value.trim();
       const results=root.querySelector('[data-settings-results]');
       results.replaceChildren();
       if(!query)return;
-      const aliases={parametres:'sombre clair contraste couleur tv mobile',copy:'connexion compte synchroniser synchronisation cloud profils',partage:'tmdb cle api synchroniser export',tuneFilters:'region langue filtres'};
-      const destinations=[['tmdbLock','','Clé TMDB et synchronisation des profils',
-        'Verrouiller la clé API TMDB et synchroniser les catalogues sur mes appareils.','tmdb-lock'],...studioDestinations()];
-      aliases.tmdbLock='verrouillage verrouiller verrouillée lock tdmb clef cloud profil synchro synchronisation appareils kovelyx';
-      aliases.historyExport='progression lecture reprise historique historiques de visionnage vus favoris';
-      for(const [key,,title,description,action] of destinations){
-        const index=normalize(title+' '+description+' '+(aliases[key]||''));
-        if(!query.split(' ').every(word=>index.includes(word)))continue;
+      for(const [key,,title,,action] of searchSettings(query,studioDestinations())){
         const item=document.createElement('button');
         item.type='button';
         item.textContent=title;

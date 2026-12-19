@@ -40,12 +40,16 @@
     save(url) {
       const cloudUrl = normalize(url);
       localStorage.setItem(STORAGE_KEY, JSON.stringify({ cloudUrl }));
-      window.MA_COLLECTION_ACCOUNT.cloudUrl = cloudUrl;
+      if (cloudUrl !== window.MA_COLLECTION_ACCOUNT.cloudUrl) {
+        window.MA_COLLECTION_ACCOUNT.cloudUrl = cloudUrl;
+        window.dispatchEvent?.(new Event("mc-cloud-session-changed"));
+      }
       return { cloudUrl };
     },
     clear() {
       localStorage.setItem(STORAGE_KEY, JSON.stringify({ cloudUrl: "" }));
       window.MA_COLLECTION_ACCOUNT.cloudUrl = "";
+      window.dispatchEvent?.(new Event("mc-cloud-session-changed"));
     }
   });
 })();

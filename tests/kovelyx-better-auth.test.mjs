@@ -86,3 +86,23 @@ test("HTTP 429 respecte Retry-After sans relance automatique ni déconnexion",as
   assert.ok((await api.cloudFetch("/v1/profiles")).ok);
   assert.equal(attempts,2);
 });
+
+test('une connexion en attente est annulée après déconnexion ou changement de serveur',async()=>{
+  for (const change of ['logout','server']) {
+    const window={location:{search:''},MA_COLLECTION_ACCOUNT:{cloudUrl:'https://test.example',enabled:true}};
+    const sessionStorage=store();
+    let reply;
+    const fetch=()=>new Promise(resolve=>{reply=resolve;});
+    const context={window,fetch,localStorage:store(),sessionStorage,URL,URLSearchParams,Response,TextEncoder,TextDecoder,crypto:webcrypto,console};
+    vm.runInNewContext(src('account-config.js'),context);
+    vm.runInNewContext(src('account-vault.js'),context);
+    const api=window.MaCollectionAccount;
+    const pending=api.cloudLogin('person@example.invalid','test-uniquement');
+    if(change==='logout')api.signOutCloud();
+    else window.MaCollectionBackendConfig.save('https://backup.example');
+    reply(Response.json({user:{id:'fixture'},token:'test-only-not-a-real-session'}));
+    await assert.rejects(pending,/modifié/);
+    assert.equal(api.status().cloudSignedIn,false);
+    assert.equal(sessionStorage.getItem('ma_collection_account_auth'),null);
+  }
+});

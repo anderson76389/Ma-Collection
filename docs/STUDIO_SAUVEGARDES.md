@@ -28,3 +28,21 @@ Aucun identifiant de compte, mot de passe, jeton de connexion ou clé API ne doi
 - Les paramètres du lecteur, l'authentification Nuvio, et les clés privées ne sont pas sauvegardés ici.
 
 Pour les fichiers d'images, privilégiez votre propre hébergement Ma-Art. La sauvegarde d'une URL ne préserve pas le fichier source si l'hébergeur est supprimé.
+
+## Restauration d’une archive complète
+
+Les instantanés importés partagent une transaction IndexedDB. Deux versions différentes portant le même identifiant de sauvegarde interrompent l’import. Une nouvelle validation du même profil avec une date différente ne crée pas de copie supplémentaire.
+
+Les profils, dossiers et préférences utilisent aussi localStorage. En cas d’erreur d’écriture, le Studio tente de rétablir les valeurs précédentes et signale tout retour incomplet. Les deux stockages ne partagent pas de transaction commune. Conservez l’archive JSON et évitez de modifier les profils depuis un second onglet pendant la restauration.
+
+## Exercice de reprise avec KOVELYX
+
+Avec les deux dépôts côte à côte, installer les dépendances du serveur portable KOVELYX et disposer de Python 3, Node 22 ou plus récent, Playwright et Chromium. Depuis Ma-Collection, lancer le scénario de trente minutes.
+
+```bash
+node .github/scripts/qa-kovelyx-portable.mjs ../Kovelyx 1800
+```
+
+Le test crée un compte fictif et une base SQLite temporaire sur la boucle locale. Il vérifie la publication par blocs, le refus des conflits, le redémarrage du serveur, la relecture et la déconnexion. Il alterne les largeurs de 390 et 1440 pixels dans Chromium et répète la recherche dans un historique de 249 titres. Les mesures de durée incluent les interactions automatisées et les lectures du serveur local. Ce scénario ne mesure ni les performances vidéo ni celles d’un appareil physique.
+
+Le premier paramètre désigne le dépôt KOVELYX local et le second la durée en secondes. Une exécution sans durée explicite utilise 30 secondes. Aucun accès aux comptes de production n’est requis.

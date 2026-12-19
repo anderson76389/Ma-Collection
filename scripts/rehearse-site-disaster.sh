@@ -13,6 +13,10 @@ python3 scripts/portable_backup.py create --project Ma-Collection --output "$roo
 python3 scripts/portable_backup.py verify --project Ma-Collection --archive "$root/ma-collection.zip"
 python3 scripts/portable_backup.py restore --project Ma-Collection --archive "$root/ma-collection.zip" --dest "$root/restore"
 test -s "$root/restore/collections/database.js"
+# Prove that the restored archive can boot the recovery API with only two files.
+node "$root/restore/scripts/build-emergency-catalogue.mjs" --output="$root/catalogues.json"
+cp "$root/restore/services/catalogue-recovery/server.mjs" "$root/server.mjs"
+node "$root/server.mjs" --archive="$root/catalogues.json" --check
 python3 -m http.server 8899 --bind 127.0.0.1 --directory "$root/restore" >"$root/http.log" 2>&1 &
 server_pid="$!"
 for i in $(seq 1 40); do

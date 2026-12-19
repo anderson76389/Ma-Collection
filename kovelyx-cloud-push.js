@@ -781,6 +781,43 @@
     return previewAccess===selected && previewScope()===scope ? value : "";
   }
 
+  // Read only the chosen profiles. Never copy a key into the form or the report.
+  async function verifySelectedLocks() {
+    if (busy) return;
+    const output = $("mc-tmdb-result");
+    setBusy(true);
+    try {
+      const session = sessionScope();
+      const primary = chosenProfile();
+      const current = () => session && sessionScope() === session && primary === chosenProfile();
+      const ids = new Set([primary,...additional.filter(el=>el.checked).map(el=>el.value)]);
+      const checked = new Map(), report = [];
+      output.textContent = "Vérification des profils sélectionnés…";
+      for (const id of ids) {
+        const profile = profiles.find(p=>p.id === id);
+        if (!profile || !current()) throw Error();
+        let label = "Vérification impossible";
+        try {
+          const row = await cloud("/v1/catalogue-access?profileId="+id);
+          if (!current() || row.schema !== 1 || typeof row.present !== "boolean") throw Error();
+          if (!row.present || row.tmdbKey === "") label = "Aucune clé TMDB";
+          else {
+            if (typeof row.tmdbKey !== "string" || !/^[a-f0-9]{32}$/i.test(row.tmdbKey)) throw Error();
+            if (!checked.has(row.tmdbKey)) {
+              checked.set(row.tmdbKey, await checkTmdbKey(row.tmdbKey).then(()=>true,()=>false));
+            }
+            const lock = row.tmdbLocked === true ? "Verrouillée" : "Non verrouillée";
+            label = lock + (checked.get(row.tmdbKey) ? " · clé valide" : " · validation TMDB impossible");
+          }
+        } catch { /* Do not display server errors or URLs containing credentials. */ }
+        if (!current()) throw Error();
+        report.push((profile.displayName || id)+" — "+label);
+      }
+      output.textContent = report.join("\n");
+    } catch { output.textContent = "Session modifiée. Rechargez les profils."; }
+    finally { setBusy(false); }
+  }
+
   async function lockTmdb() {
     if (busy) return;
     const input = $("mc-tmdb-key"), output = $("mc-tmdb-result");
@@ -841,7 +878,8 @@
     finally { previewAccess = null; input.value = ""; setBusy(false); }
   }
   $("mc-tmdb-lock")?.addEventListener("click", lockTmdb);
-  $("mc-tmdb-check")?.addEventListener("click", () => tmdbAccess(false));
+  $("mc-tmdb-check")?.addEventListener("click", () =>
+    view.dataset.purpose === "tmdb" ? verifySelectedLocks() : tmdbAccess(false));
   $("mc-tmdb-share")?.addEventListener("click", () => tmdbAccess(true));
   $("mc-kovelyx-cloud-profile").addEventListener("change", clearTmdb);
 
@@ -937,6 +975,7 @@
 
   async function open({tmdbOnly = false} = {}) {
     if (busy) return;
+    $("mc-tmdb-check").textContent = tmdbOnly ? "Vérifier les profils sélectionnés" : "Vérifier l’accès TMDB";
     view.dataset.purpose = tmdbOnly ? "tmdb" : "catalogues";
     view.dataset.profiles = "empty";
     const subtitle = $("mc-cloud-subtitle");

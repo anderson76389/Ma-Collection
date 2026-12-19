@@ -1,7 +1,7 @@
 # Service de secours autonome des listes TMDB — Ma-Collection
 
 Ce mini-serveur **lecture seule**, sans dépendance npm, permet de récupérer
-les identifiants de films et séries des **261 listes TMDB archivées**,
+les identifiants de films et séries des listes TMDB disponibles dans l’archive,
 dans l'ordre original. Il n'appelle ni Kaptain, ni TMDB, ni Trakt, ni Cloudflare.
 
 ## Démarrage local (PC, Windows, VPS)
@@ -34,11 +34,27 @@ identifiants de médias de listes publiques, aucun profil personnel ni secret.
   avec chaque application sera nécessaire avant de modifier les sources actives.
 - Les instantanés ne contiennent **ni titres, ni affiches, ni résumés, ni flux**.
   Le serveur ne fabrique pas de métadonnées, il restitue les IDs existants.
-- La liste TMDB 8690687, référencée deux fois, reste non archivée ;
-  elle est déclarée indisponible sans remplacement approximatif.
+- Au 17 décembre 2026, 261 listes ont été vérifiées auprès de TMDB. La 262e,
+  8690687, est une sélection locale de huit films sur neuf annoncés.
+  Le champ `complete` indique la disponibilité des archives. Consulter
+  `local_fallbacks` pour voir les listes de secours et `upstream_count`
+  pour le total annoncé par la source.
 - Les 153 listes Trakt et les addons externes restent sous contrôle de tiers.
 - Les listes sont des instantanés : elles ne se mettent pas automatiquement
   à jour selon le propriétaire historique.
+
+## Reprise avec deux fichiers hors ligne
+
+Depuis la racine du dépôt, sur un poste équipé de Node.js 22 ou plus récent, produire un nouvel export dans un dossier de sauvegarde personnel.
+
+    node scripts/build-emergency-catalogue.mjs --output=../secours/catalogues.json
+
+Copier `services/catalogue-recovery/server.mjs` dans ce même dossier. Conserver ces deux fichiers ensemble sur un autre support. Depuis ce dossier, le contrôle et le démarrage fonctionnent sans Git, npm, compte ou accès Internet.
+
+    node server.mjs --archive=catalogues.json --check
+    node server.mjs --archive=catalogues.json
+
+Le contrôle compare les identifiants, les inventaires et les empreintes des listes au contenu fourni. Utiliser uniquement une copie de confiance. La commande refuse un export incohérent et ne revient pas automatiquement aux sources distantes. Aucun réglage des applications ou du site ne change.
 
 ## Tests sans serveur distant ni jeton
 

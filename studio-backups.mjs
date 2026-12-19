@@ -48,7 +48,7 @@ export function createStudioBackupStore(factory=globalThis.indexedDB){
       request.onblocked=()=>reject(Error('Stockage verrouillé dans un autre onglet.'));
     });
     return new Promise((resolve,reject)=>{
-      let result,ended=false;
+      let result,ended=false,failure;
       const end=(error,value)=>{
         if(ended)return;ended=true;db.close();
         if(error)reject(error);else resolve(value);
@@ -57,9 +57,13 @@ export function createStudioBackupStore(factory=globalThis.indexedDB){
       try{
         tx=db.transaction(STORE,mode);
         tx.oncomplete=()=>end(null,result);
-        tx.onerror=()=>end(tx.error||Error('Stockage inaccessible.'));
-        tx.onabort=()=>end(tx.error||Error('Opération annulée.'));
-        operation(tx.objectStore(STORE),value=>{result=value;});
+        // An error bubbles before the transaction has rolled back.
+        tx.onerror=event=>{failure ||= event.target.error;};
+        tx.onabort=()=>end(failure||tx.error||Error('Opération annulée.'));
+        operation(tx.objectStore(STORE),value=>{result=value;},error=>{
+          failure=error;
+          tx.abort();
+        });
       }catch(error){end(error);}
     });
   }
@@ -88,6 +92,29 @@ export function createStudioBackupStore(factory=globalThis.indexedDB){
         };
       });
       return entry.id;
+    },
+    // Import all snapshots in one transaction. Quota errors and ID conflicts
+    // must not evict older user backups or commit only a prefix of the archive.
+    async restore(entries,writeSettings){
+      if(!entries.length){writeSettings();return;}
+      await transaction('readwrite',(store,set,abort)=>{
+        const count=store.count();
+        count.onsuccess=()=>{
+          try{
+            if(count.result+entries.length>BACKUP_LIMIT)
+              throw Error('Historique plein. Actualise les sauvegardes avant de réessayer.');
+            let remaining=entries.length;
+            for(const entry of entries){
+              const insert=store.add(entry);
+              insert.onsuccess=()=>{
+                if(--remaining===0){
+                  try{writeSettings();}catch(error){abort(error);}
+                }
+              };
+            }
+          }catch(error){abort(error);}
+        };
+      });
     },
     async remove(id){
       if(typeof id!=='string'||!id.startsWith('backup-mc-'))throw Error('Identifiant de sauvegarde invalide.');

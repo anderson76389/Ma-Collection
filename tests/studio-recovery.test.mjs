@@ -62,3 +62,12 @@ test('Historique en double et champs de récupération invalides refusés',()=>{
   assert.throws(()=>buildRecoveryPackage({draft:draft(),backups:[row,row]},catalogue),/double/);
   assert.throws(()=>buildRecoveryPackage({draft:draft(),backups:[{...row,createdAt:'never'}]},catalogue),/Date/);
 });
+
+test('réimporter un profil déjà validé ne crée pas de doublon après changement de date',()=>{
+  const existing=draft();
+  const incoming={...existing,updatedAt:'2026-01-01T10:00:00.000Z'};
+  const plan=planRecoveryMerge([existing],[incoming],1);
+  assert.equal(plan.added,0);
+  assert.deepEqual(plan.profiles,[existing]);
+  assert.throws(()=>planRecoveryMerge([existing],[{...incoming,name:'Autre'}],1),/Capacité/);
+});

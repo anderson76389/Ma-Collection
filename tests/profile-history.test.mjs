@@ -45,3 +45,50 @@ test('rejects a malformed cursor and a refused profile without returning partial
   await assert.rejects(readProfileHistory(async()=>new Response(null,{status:404}),id),/pas pu lire/);
   await assert.rejects(readProfileHistory(async()=>assert.fail('unexpected request'),'wrong'),/profil Kovelyx valide/);
 });
+
+test('une nouvelle révision ou une suppression entre deux pages prime sur la première lecture',async()=>{
+  for (const cursors of [true,false]) {
+    const page = [row('library','a',{name:'À retirer'}),row('watch_progress','b',{title:'Ancien'}),
+      ...Array.from({length:23},(_,i)=>row('profile_settings',String(i),{}))];
+    const result = await readProfileHistory(async path=>{
+      const query = new URL(path,'https://example.invalid').searchParams;
+      const start = query.get('offset')==='0';
+      assert.equal(query.get('mode'),start||cursors?'history':null);
+      assert.equal(query.get('profileCursor'),start?'start':cursors?'6-62':null);
+      return Response.json(start ? {items:page,nextOffset:25,...(cursors?{nextCursor:'6-62'}:{})} :
+        {items:[{...row('library','a',{},true),revision:2},{...row('watch_progress','b',{title:'Reprise'}),revision:4},
+          {...row('watch_progress','b',{},true),revision:3}],nextOffset:null,...(cursors?{nextCursor:null}:{})});
+    },id);
+    assert.deepEqual(result.library,[]);
+    assert.deepEqual(result.progress.map(item=>item.title),['Reprise']);
+  }
+});
+
+test('un curseur de profil bloqué ne produit pas un historique partiel',async()=>{
+  let count=0;
+  await assert.rejects(readProfileHistory(async()=>Response.json({items:Array(25).fill(null),
+    nextOffset:25*++count,nextCursor:'6-61'}),id),/Curseur/);
+  assert.equal(count,2);
+});
+
+test('4 000 entrées sur 160 pages, suppressions et relectures sans doublon',async()=>{
+  let requests=0;
+  const lists=await readProfileHistory(async path=>{
+    const params=new URL(path,'https://example.invalid').searchParams;
+    const offset=Number(params.get('offset'));
+    assert.equal(params.get('mode'),'history');
+    assert.equal(offset,25*requests++);
+    const items=Array.from({length:25},(_,i)=>{
+      const n=offset+i;
+      return {...row('library','item-'+(n%2000),{name:'Titre '+n,savedAtEpochMs:n},n>=2000&&n%2===0),
+        revision:n<2000?1:2};
+    });
+    const done=offset===3975;
+    return Response.json({items,nextOffset:done?null:offset+25,
+      nextCursor:done?null:'2-'+Buffer.from(String(offset+24).padStart(4,'0')).toString('hex')});
+  },id);
+  assert.equal(requests,160);
+  assert.equal(lists.library.length,1000);
+  assert.equal(lists.library[0].title,'Titre 3999');
+  assert.equal(lists.library.at(-1).title,'Titre 2001');
+});
