@@ -84,3 +84,21 @@ test("le format GIFV historique Ma-Art est un GIF et non une vidéo",async()=>{
  assert.equal(isMotionVideo('media/64.media.tumblr.com/d599011a75789ff2cdf903ff.gifv'),false);
  assert.equal(isMotionVideo('media/archive.example/0123456789abcdef01234567.mp4'),true);
 });
+
+test('une image statique déguisée en GIF ne remplace jamais une animation personnelle',async()=>{
+ const {prepareArtPack,applyArtPack,animatedBytes}=await import('../studio-art-provider.mjs');
+ const jpeg=Uint8Array.of(255,216,255,219,0,0);
+ assert.equal(animatedBytes(jpeg),false);
+ const single=Buffer.from('R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==','base64');
+ assert.equal(animatedBytes(single),false);
+ const multi=Buffer.concat([single.subarray(0,-1),single.subarray(19)]);
+ assert.equal(animatedBytes(multi),true);
+ const folder={artwork:{focusGifUrl:'previous.gif'},focusGifEnabled:true};
+ const verify=async url=>animatedBytes(jpeg)?url:'';
+ const result=await prepareArtPack(b,inventory,{probe:async()=>true,verify});
+ applyArtPack(folder,result);
+ assert.equal(folder.artwork.focusGifUrl,'previous.gif');
+ const animated=await prepareArtPack(b,inventory,{probe:async()=>true,verify:async url=>animatedBytes(multi)?url:''});
+ applyArtPack(folder,animated);
+ assert.equal(folder.artwork.focusGifUrl,archivedUrl(c.path));
+});
