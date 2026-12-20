@@ -53,27 +53,36 @@ try {
  site=spawn('python3',['-m','http.server',String(sitePort),'--bind','127.0.0.1','--directory',root],{stdio:'ignore'});
  await start();
  browser=await chromium.launch({executablePath:process.env.CHROME_PATH,headless:true});
- const page=await browser.newPage({viewport:{width:1280,height:840}});
- const errors=[];page.on('pageerror',e=>errors.push(e.name));
- // Same origin in the browser. Serve assets from the local checkout only.
- // Prevent requests to third parties, including remote poster services.
- await page.route('**/*',async r=>{
-  const u=new URL(r.request().url());
-  if(u.origin!==base)return r.abort();
-  if(/^\/(api|v1)\//.test(u.pathname)||u.pathname==='/ready')return r.continue();
-  return r.fulfill({response:await r.fetch({url:origin+u.pathname+u.search})});
- });
- await page.goto(base+'/',{waitUntil:'domcontentloaded'});
- await page.waitForFunction(()=>window.MaCollectionCloudPush?.writeProfile&&window.MaCollectionProfileHistory?.open);
- const profile=await page.evaluate(async({base,pass})=>{
-  window.MaCollectionBackendConfig.save(base);
+ const errors=[];
+ const pass='Test-'+randomUUID();
+ async function openClient(width,register){
+  const page=await browser.newPage({viewport:{width,height:840}});
+  page.on('pageerror',e=>errors.push(e.name));
+  // Same origin in the browser. Serve assets from the local checkout only.
+  // Prevent requests to third parties, including remote poster services.
+  await page.route('**/*',async r=>{
+   const u=new URL(r.request().url());
+   if(u.origin!==base)return r.abort();
+   if(/^\/(api|v1)\//.test(u.pathname)||u.pathname==='/ready')return r.continue();
+   return r.fulfill({response:await r.fetch({url:origin+u.pathname+u.search})});
+  });
+  await page.goto(base+'/',{waitUntil:'domcontentloaded'});
+  await page.waitForFunction(()=>window.MaCollectionCloudPush?.writeProfile&&window.MaCollectionProfileHistory?.open);
+  await page.evaluate(async({base,pass,register})=>{
+   window.MaCollectionBackendConfig.save(base);
+   const api=window.MaCollectionAccount;
+   const email='person@example.test';
+   if(register)await api.cloudSignup(email,pass);
+   await api.cloudLogin(email,pass);
+  },{base,pass,register});
+  return page;
+ }
+ const page=await openClient(1280,true);
+ const profile=await page.evaluate(async()=>{
   const api=window.MaCollectionAccount;
-  const email='person@example.test';
-  await api.cloudSignup(email,pass);
-  await api.cloudLogin(email,pass);
   const {profile}=await (await api.cloudFetch('/v1/profiles',{method:'POST',body:{displayName:'Test local'}})).json();
   return profile.id;
- },{base,pass:'Test-'+randomUUID()});
+ });
  console.log('Profil temporaire créé.');
  const results=await page.evaluate(async profileId=>{
    const cloud=window.MaCollectionCloudPush;
@@ -87,6 +96,44 @@ try {
  assert.equal(results.count,110);
  assert.ok(results.parts>1&&results.conflict);
  assert.match(results.layout,/enregistrés et relus/);
+ // Deux contextes isolés partent de la même révision. Le second finit ses
+ // blocs, puis le premier publie avant que le serveur reçoive le manifeste du second.
+ const other=await openClient(390,false);
+ const read=client=>client.evaluate(id=>window.MaCollectionCloudPush.readProfile(id),profile);
+ const publish=(client,snapshot)=>client.evaluate(({profileId,collections,head})=>
+   window.MaCollectionCloudPush.writeProfile(profileId,collections,head),snapshot);
+ const [first,second]=await Promise.all([read(page),read(other)]);
+ assert.deepEqual(first,second);
+ first.collections[0].title='Cinéma ordinateur';
+ second.collections[0].title='Cinéma mobile';
+ second.collections[0].folders[0].title='Série mobile';
+ let winner,publicationError;
+ const manifest=base+'/v1/catalogue-manifest';
+ await other.route(manifest,async route=>{
+   try{
+     winner=await publish(page,first);
+   }catch(error){
+     publicationError=error;
+     return route.abort();
+   }
+   await route.continue();
+ },{times:1});
+ const statuses=[];
+ const onManifest=response=>{
+   if(response.url()===manifest&&response.request().method()==='POST')statuses.push(response.status());
+ };
+ other.on('response',onManifest);
+ const outcome=await publish(other,second).then(()=>null,error=>error.message);
+ other.off('response',onManifest);
+ if(publicationError)throw publicationError;
+ assert.deepEqual(statuses,[409]);
+ assert.match(outcome,/conflit de révision/i);
+ assert.deepEqual(winner.collections,first.collections);
+ assert.equal(winner.head.revision,first.head.revision+1);
+ assert.match(winner.layoutStatus,/enregistrés et relus/);
+ const confirmed=await read(other);
+ assert.deepEqual(confirmed.collections,winner.collections);
+ assert.deepEqual(confirmed.head,winner.head);
  await page.evaluate(async profileId=>{
    const api=window.MaCollectionAccount;
    for(let p=0;p<10;p++){
@@ -99,8 +146,21 @@ try {
  const failed=await page.evaluate(async id=>{try{await window.MaCollectionCloudPush.readProfile(id);return false}catch{return true}},profile);
  assert.ok(failed);
  await start();
- const folders=await page.evaluate(async id=>(await window.MaCollectionCloudPush.readProfile(id)).collections[0].folders.length,profile);
- assert.equal(folders,110);
+ const recovered=await Promise.all([read(page),read(other)]);
+ for(const snapshot of recovered)assert.deepEqual(snapshot,confirmed);
+ assert.equal(confirmed.collections[0].folders.length,110);
+ // Après relecture, le mobile réapplique uniquement sa modification de dossier.
+ // Le titre publié sur ordinateur et tous les autres dossiers doivent rester intacts.
+ const edited=structuredClone(recovered[1]);
+ edited.collections[0].folders[0].title=second.collections[0].folders[0].title;
+ const retry=await publish(other,edited);
+ assert.equal(retry.head.revision,confirmed.head.revision+1);
+ assert.match(retry.layoutStatus,/enregistrés et relus/);
+ const expected={profileId:profile,head:retry.head,collections:edited.collections};
+ for(const snapshot of await Promise.all([read(page),read(other)]))assert.deepEqual(snapshot,expected);
+ await other.evaluate(()=>window.MaCollectionAccount.cloudLogout());
+ await other.close();
+ console.log('Deux sessions indépendantes, conflit HTTP 409, reprise après redémarrage et modifications conservées.');
  const begin=performance.now();
  const samples=[];
  do{
