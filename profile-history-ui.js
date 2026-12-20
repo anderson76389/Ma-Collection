@@ -1,4 +1,4 @@
-import {readProfiles, readProfileHistory} from './profile-history.mjs?v=3';
+import {readProfiles, readProfileHistory, readHistoryFile} from './profile-history.mjs?v=4';
 
 const views = {library:'Bibliothèque', progress:'Progression', watched:'Titres vus'};
 const dateFormat = new Intl.DateTimeFormat('fr-FR', {dateStyle:'medium'});
@@ -12,7 +12,7 @@ const formatDate = value => value > 0 && value <= 8.64e15 ? dateFormat.format(va
 const pageSize = 50;
 let controller, sameSession, filtered;
 let titles = new WeakMap();
-let previousRows, previousSearch;
+let previousRows, previousSearch, localFile = false;
 
 function nextRequest() {
   controller?.abort();
@@ -33,7 +33,7 @@ function invalidateSession() {
 }
 
 function canDisplay() {
-  if (dialog.open && sameSession?.()) return true;
+  if (dialog.open && (localFile || sameSession?.())) return true;
   invalidateSession();
   return false;
 }
@@ -41,7 +41,9 @@ function canDisplay() {
 window.addEventListener('mc-cloud-session-changed', invalidateSession);
 
 function clearLists() {
+  localFile = false;
   lists = null;
+  el('profile').options[0].textContent = 'Choisir un profil';
   filtered = previousRows = previousSearch = null;
   titles = new WeakMap();
   displayed = pageSize;
@@ -64,6 +66,8 @@ function mount() {
   <div class="mc-profile-toolbar">
     <button type="button" data-history="account">Compte Kovelyx</button>
     <button type="button" data-history="profiles">Actualiser les profils</button>
+    <button type="button" data-history="open-file">Ouvrir un historique local (.json)</button>
+    <input type="file" data-history="file" accept=".json,application/json" hidden>
   </div>
   <div class="mc-profile-fields">
     <label>Profil <select data-history="profile" disabled><option value="">Choisir un profil</option></select></label>
@@ -84,6 +88,12 @@ function mount() {
   el('close').onclick = () => dialog.close();
   el('account').onclick = () => { dialog.close(); window.MaCollectionAccountUi?.openModal('cloud'); };
   el('profiles').onclick = loadProfiles;
+  el('open-file').onclick = () => el('file').click();
+  el('file').onchange = () => {
+    const file = el('file').files[0];
+    el('file').value = '';
+    if (file) void openLocal(file);
+  };
   el('profile').onchange = loadHistory;
   el('view').onchange = () => { activeView = el('view').value; renderRows(); };
   el('search').oninput = () => renderRows();
@@ -164,12 +174,37 @@ async function loadHistory() {
   try {
     const result = await readProfileHistory(sessionFetch(ticket),profile.id);
     if (ticket !== generation || !canDisplay()) return;
-    lists = result;
-    for (const key of ['search','view','export']) el(key).disabled = false;
-    activeView = el('view').value;
-    renderRows();
+    displayHistory(result);
   } catch (error) {
     if (ticket === generation && dialog.open) notice(error.message || 'Impossible de lire ce profil.');
+  }
+}
+
+function displayHistory(result) {
+  lists = result;
+  for (const key of ['search','view','export']) el(key).disabled = false;
+  activeView = el('view').value;
+  renderRows();
+}
+
+async function openLocal(file) {
+  const ticket = nextRequest();
+  sameSession = null;
+  clearLists();
+  profiles = [];
+  el('profile').length = 1;
+  el('profile').disabled = true;
+  notice('Lecture du fichier sur cet appareil…');
+  try {
+    const result = await readHistoryFile(file, controller.signal);
+    if (ticket !== generation || !dialog.open) return;
+    localFile = true;
+    el('profile').options[0].textContent = 'Fichier local · lecture seule';
+    if (!result[el('view').value].length)
+      el('view').value = Object.keys(views).find(key => result[key].length) || 'library';
+    displayHistory(result);
+  } catch (error) {
+    if (ticket === generation && dialog.open) notice(error.message || 'Historique illisible.');
   }
 }
 
@@ -208,7 +243,7 @@ function renderRows(append = false) {
   if (append) el('rows').append(fragment);
   else el('rows').replaceChildren(fragment);
   el('more').hidden = filtered.length <= displayed;
-  notice(filtered.length ? views[activeView] + ' · ' + filtered.length + (filtered.length === 1 ? ' titre' : ' titres') : (el('search').value.trim() ? 'Aucun titre ne correspond à cette recherche.' : 'Aucun titre synchronisé dans cette rubrique.'));
+  notice(filtered.length ? views[activeView] + ' · ' + filtered.length + (filtered.length === 1 ? ' titre' : ' titres') : (el('search').value.trim() ? 'Aucun titre ne correspond à cette recherche.' : 'Aucun titre dans cette rubrique.'));
 }
 
 function exportHistory() {

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readProfiles, readProfileHistory} from '../profile-history.mjs';
+import {readProfiles, readProfileHistory, readHistoryFile} from '../profile-history.mjs';
 
 const id = '11111111-1111-4111-8111-111111111111';
 const row = (category,itemKey,payload,deleted=false) => ({category,itemKey,payload,deleted});
@@ -91,4 +91,23 @@ test('4 000 entrées sur 160 pages, suppressions et relectures sans doublon',asy
   assert.equal(lists.library.length,1000);
   assert.equal(lists.library[0].title,'Titre 3999');
   assert.equal(lists.library.at(-1).title,'Titre 2001');
+});
+
+test('lecture locale sans connexion, ordre et progression conservés sans champs privés',async()=>{
+  const data = {schema:1,library:[{title:'Film',privateField:'secret'}],watched:[],progress:[
+    {title:'Série',id:'tt1',type:'series',episode:2,season:1,updatedAt:123,positionMs:50,durationMs:100,completed:false}
+  ]};
+  const result = await readHistoryFile(new Blob([JSON.stringify(data)]));
+  assert.deepEqual(result.progress,data.progress);
+  assert.equal(result.library[0].title,'Film');
+  assert.doesNotMatch(JSON.stringify(result),/secret|privateField/);
+});
+
+test('export illisible, tronqué, trop volumineux ou annulé ne fournit aucune donnée partielle',async()=>{
+  for (const value of ['{', {schema:1,library:[]}, {schema:1,library:[{title:'A'},{title:'B',episode:-1}],progress:[],watched:[]}]) {
+    await assert.rejects(readHistoryFile(new Blob([JSON.stringify(value)])),/export JSON/);
+  }
+  await assert.rejects(readHistoryFile({size:33554433,text:()=>assert.fail()}),/32 Mo/);
+  const c=new AbortController();
+  await assert.rejects(readHistoryFile({size:42,text:async()=>{c.abort();return '{}';}},c.signal),{name:'AbortError'});
 });
