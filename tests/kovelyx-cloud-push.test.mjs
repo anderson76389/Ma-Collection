@@ -858,3 +858,66 @@ test("une reconnexion interrompt le contrôle groupé du verrou",async()=>{
   assert.match(h.elements.get("mc-tmdb-result").textContent,/Session modifiée/);
   assert.equal(h.calls.length,2);
 });
+
+test("le Studio interrompt les blocs après un changement de session ou de serveur", async () => {
+  for (const change of ["session", "serveur"]) {
+    const h = harness();
+    const client = h.window.MaCollectionAccount;
+    const send = client.cloudFetch.bind(client);
+    client.cloudFetch = async (path, options) => {
+      const result = await send(path, options);
+      if (path === "/v1/catalogue-chunk") {
+        if (change === "session")
+          client.status = () => ({cloudSignedIn:true, cloudEmail:"test@example.test", cloudSessionEpoch:2});
+        else h.window.MaCollectionBackendConfig.current = () => ({url:"https://other.example"});
+      }
+      return result;
+    };
+    const rows = JSON.parse(h.exportText);
+    rows[0].title = "É".repeat(15000);
+    await assert.rejects(h.api.writeProfile(h.profile, rows, null), /Session ou serveur modifié/);
+    assert.equal(h.calls.filter(c => c.path === "/v1/catalogue-chunk").length, 1);
+    assert.equal(h.published.length, 0);
+  }
+});
+
+test("une session remplacée pendant la lecture ne peut pas renvoyer le profil précédent", async () => {
+  const h = harness();
+  const client = h.window.MaCollectionAccount;
+  const send = client.cloudFetch.bind(client);
+  client.cloudFetch = async (...args) => {
+    const response = await send(...args);
+    client.status = () => ({cloudSignedIn:false});
+    return response;
+  };
+  await assert.rejects(h.api.readProfile(h.profile), /Session ou serveur modifié/);
+});
+
+test("la relecture refuse une page contenant plus de blocs que le manifeste", async () => {
+  const h = harness();
+  const client = h.window.MaCollectionAccount;
+  const send = client.cloudFetch.bind(client);
+  client.cloudFetch = async (path, options) => {
+    const response = await send(path, options);
+    if (!path.includes("snapshotKind=collections")) return response;
+    const page = await response.json();
+    page.items.push(page.items[0]);
+    return Response.json(page);
+  };
+  await assert.rejects(h.api.writeProfile(h.profile, JSON.parse(h.exportText), null), /nombre de blocs annoncé/);
+  assert.deepEqual(h.published.map(item => item.kind), ["collections"]);
+});
+
+test("une session remplacée en cours de disposition ne peut pas valider le second manifeste", async () => {
+  const h = harness({collectionLayoutSchema:true});
+  const client = h.window.MaCollectionAccount;
+  const send = client.cloudFetch.bind(client);
+  client.cloudFetch = async (path, options) => {
+    const response = await send(path, options);
+    if (options?.body?.itemKey?.startsWith("snapshot:layout:"))
+      client.status = () => ({cloudSignedIn:false});
+    return response;
+  };
+  await assert.rejects(h.api.writeProfile(h.profile, JSON.parse(h.exportText), null), /Session ou serveur modifié/);
+  assert.deepEqual(h.published.map(item => item.kind), ["collections"]);
+});

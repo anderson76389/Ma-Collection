@@ -37,7 +37,7 @@
     li.append(row.title,meter,String(meter.value));stats.querySelector('ul').append(li);
   }
   document.body.append(stats);stats.addEventListener('close',()=>stats.remove(),{once:true});stats.showModal();
-  import('./catalogue-rescue.mjs?v=1').then(module=>{if(stats.open)module.mount(stats);}).catch(()=>{const p=document.createElement('p');p.textContent='Diagnostic de secours indisponible.';stats.append(p);});
+  import('./catalogue-rescue.mjs?v=2').then(module=>{if(stats.open)module.mount(stats);}).catch(()=>{const p=document.createElement('p');p.textContent='Diagnostic de secours indisponible.';stats.append(p);});
  }
  function close(){
   if(!modal||modal.hidden)return;

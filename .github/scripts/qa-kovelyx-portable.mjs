@@ -178,6 +178,18 @@ try {
    assert.equal(await page.locator('[data-history=rows] li').count(),0);
    await page.locator('[data-history=search]').fill('episode 240');
    assert.equal(await page.locator('[data-history=rows] li').count(),1);
+   if(!samples.length){
+     const search=page.locator('[data-history=search]');
+     await search.fill('épisode 24');
+     const matches=await page.locator('[data-history=rows] li').count();
+     assert.ok(matches>1);
+     await search.fill('episode 240');
+     assert.equal(await page.locator('[data-history=rows] li').count(),1);
+     await search.fill('episode 24');
+     assert.equal(await page.locator('[data-history=rows] li').count(),matches);
+     await search.fill('');
+     assert.equal(await page.locator('[data-history=rows] li').count(),50);
+   }
    const elapsed=Math.round(performance.now()-start);
    assert.deepEqual(errors,[]);
    samples.push(elapsed);

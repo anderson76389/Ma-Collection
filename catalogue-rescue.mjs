@@ -112,16 +112,28 @@ export function mount(dialog){
     const guard=()=>{if(scope()!==owner)controller.abort();signal.throwIfAborted();};
     try{
       const selected=structuredClone(assembleFilteredDatabase());
-      const rows=await applyLocaleToCollection(selected);
+      let rows=selected;
+      try{rows=await applyLocaleToCollection(structuredClone(selected));}catch{guard();}
       guard();
       if(!sources(rows).length){status.textContent='Sélectionne d’abord des dossiers dans la collection.';return;}
+      // Keep the original usable while network diagnostics run or fail.
+      // No automatic download, no replacement of the user's profile.
+      window.MaCollectionCloudPush.validateContent(rows);
+      output=rows;
+      save.textContent='Télécharger la sélection originale (JSON)';
+      save.hidden=false;
       let message='Serveur de secours inaccessible. Les sources sont conservées.',missing=[];
       try{
         const report=coverage(rows,await get(archive+'/v1/tmdb/lists',signal));
         missing=report.missing;
         message=(report.total-missing.length)+' / '+report.total+' listes TMDB couvertes par les archives.';
       }catch{guard();}
-      const map=await get(new URL('trakt_to_tmdb_map.json',document.baseURI),signal);
+      guard();
+      let map={};
+      if(sources(rows).some(s=>s.provider==='trakt')){
+        try{map=await get(new URL('trakt_to_tmdb_map.json',document.baseURI),signal);}
+        catch{guard();message+=' Variantes indisponibles. Sources Trakt conservées.';}
+      }
       const matches=candidates(rows,map);
       guard();
       const key=matches.size ? await window.MaCollectionCloudPush?.previewAccessKey?.()||previewTmdbKey() : '';
@@ -147,13 +159,18 @@ export function mount(dialog){
       }
       details.hidden=problems.size===0;
       status.textContent=message+(replaced?' Copie proposée · ':' Sélection · ')+replaced+' sources converties, '+remaining+' références Trakt et '+extensions+' sources d’extensions conservées. Ton profil reste inchangé.';
-      if(replaced){output=copy;save.hidden=false;}
+      if(replaced){
+        window.MaCollectionCloudPush.validateContent(copy);
+        output=copy;
+        save.textContent='Télécharger la copie avec variantes (JSON)';
+      }
     }catch{
+      if(signal.aborted){output=null;save.hidden=true;}
       status.textContent=signal.aborted?'Profil modifié. Rouvre les statistiques.':'Contrôle impossible. Ta sélection reste intacte.';
     }finally{check.disabled=signal.aborted;}
   };
   save.onclick=()=>{
-    if(!output||scope()!==owner){
+    if(signal.aborted||!output||scope()!==owner){
       save.hidden=true;output=null;status.textContent='Profil modifié. Relance le contrôle.';return;
     }
     const a=document.createElement('a');
