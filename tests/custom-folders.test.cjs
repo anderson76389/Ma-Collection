@@ -74,3 +74,26 @@ test('les dossiers personnalisés acceptent le CDN statique et migrent les ancie
   assert.equal(s.api.validateRecord(record({coverImageUrl:url})).coverImageUrl,url);
   assert.equal(s.api.validateRecord(record({coverImageUrl:'https://ma-art.mailpromahe.workers.dev/'+path})).coverImageUrl,url);
 });
+
+test('annuler retrouve la position, les choix et le dossier original',()=>{
+  const item=record(), s=session([item,record({id:'folder-personal-6543210',title:'Suite'})]);
+  s.run();
+  s.selectedMap[item.id]={Films:false};
+  const before=s.data[0].folders[1];
+  assert.ok(s.api.deleteRecord(item.id));
+  assert.equal(s.selectedMap[item.id],undefined);
+  assert.ok(s.api.restoreRecord());
+  assert.equal(s.data[0].folders[1],before);
+  assert.equal(s.api.readRecords()[0].id,item.id);
+  assert.equal(s.selectedMap[item.id].Films,false);
+  assert.equal(s.api.restoreRecord(),false);
+});
+
+test('une nouvelle création du même nom bloque la restauration',()=>{
+  const item=record(),s=session([item]);
+  s.run();
+  assert.ok(s.api.deleteRecord(item.id));
+  assert.ok(s.api.createRecord(item).ok);
+  assert.equal(s.api.restoreRecord(),false);
+  assert.equal(s.api.readRecords().length,1);
+});
