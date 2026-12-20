@@ -55,3 +55,37 @@ test('refuse une seconde page tronquée ou dupliquée',async()=>{
     assert.equal(result.verified.size,accepted);
   }
 });
+
+test('la copie locale reste disponible sans réseau et disparaît au changement de profil', async t=>{
+  const {mount}=await import('../catalogue-rescue.mjs');
+  const check={},save={},status={},details={querySelector:()=>({replaceChildren(){},append(){}})};
+  const area={querySelectorAll:()=>[check,save],querySelector:q=>q==='details'?details:status,append(){}};
+  const dialog={querySelector:()=>({after(){}}),addEventListener(){}};
+  let profile='a',checked,download;
+  const globals={
+    window:{MaCollectionCloudPush:{previewScope:()=>profile,validateContent:data=>{checked=data;}}},
+    document:{baseURI:'https://local.example/',createElement:tag=>tag==='section'?area:
+      {click(){download=this.href;},remove(){}}},
+    fetch:async()=>{throw Error('offline');},
+    assembleFilteredDatabase:()=>rows,
+    applyLocaleToCollection:async()=>{throw Error('offline');}
+  };
+  for(const [name,value] of Object.entries(globals)){
+    const old=Object.getOwnPropertyDescriptor(globalThis,name);
+    t.after(()=>{if(old)Object.defineProperty(globalThis,name,old);else delete globalThis[name];});
+    globalThis[name]=value;
+  }
+  mount(dialog);
+  await check.onclick();
+  assert.equal(save.hidden,false);
+  assert.deepEqual(checked,rows);
+  assert.notEqual(checked,rows);
+  save.onclick();
+  const blob=await import('node:buffer').then(m=>m.resolveObjectURL(download));
+  assert.deepEqual(JSON.parse(await blob.text()),rows);
+  profile='b';
+  download=null;
+  save.onclick();
+  assert.equal(save.hidden,true);
+  assert.equal(download,null);
+});

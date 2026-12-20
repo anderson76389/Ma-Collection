@@ -12,6 +12,7 @@ const formatDate = value => value > 0 && value <= 8.64e15 ? dateFormat.format(va
 const pageSize = 50;
 let controller, sameSession, filtered;
 let titles = new WeakMap();
+let previousRows, previousSearch;
 
 function nextRequest() {
   controller?.abort();
@@ -41,7 +42,7 @@ window.addEventListener('mc-cloud-session-changed', invalidateSession);
 
 function clearLists() {
   lists = null;
-  filtered = null;
+  filtered = previousRows = previousSearch = null;
   titles = new WeakMap();
   displayed = pageSize;
   el('search').value = '';
@@ -178,7 +179,14 @@ function renderRows(append = false) {
   if (!append) {
     const search = formatSearch(el('search').value.trim());
     const rows = lists[activeView];
-    filtered = !search ? rows : rows.filter(row => {
+    // Keep search synchronous for keyboard navigation. Extending a query can
+    // only remove matches. Backspace and view changes start from the full list.
+    const narrow = rows === previousRows && search.startsWith(previousSearch);
+    if (narrow && search === previousSearch && displayed === pageSize) return;
+    const source = narrow ? filtered : rows;
+    previousRows = rows;
+    previousSearch = search;
+    filtered = !search ? rows : source.filter(row => {
       if (!titles.has(row)) titles.set(row, formatSearch(row.title));
       return titles.get(row).includes(search);
     });

@@ -444,10 +444,31 @@
     if (!uuid(id) || !profiles.some(p => p.id === id)) throw new Error("Choisissez un profil Kovelyx valide.");
     return id;
   }
+  function profileTransport() {
+    const client = account();
+    const scope = sessionScope();
+    function check() {
+      if (!scope || client !== account() || scope !== sessionScope())
+        throw Error("Session ou serveur modifié. Rechargez les profils avant de continuer.");
+    }
+    async function request(path, options) {
+      check();
+      const result = await cloud(path, options);
+      check();
+      return result;
+    }
+    return {request, check};
+  }
+
   async function readProfile(profileId) {
+    return readBoundProfile(profileId, profileTransport());
+  }
+
+  async function readBoundProfile(profileId, transport) {
     if (!uuid(profileId)) throw new Error("Profil invalide.");
-    const head = await existingHead(profileId);
-    const collections = head ? await readCurrent(profileId, head) : [];
+    const head = await existingHead(profileId, "collections", transport.request);
+    const collections = head ? await readCurrent(profileId, head, "collections", transport.request) : [];
+    transport.check();
     validateContent(collections);
     compareCollections(collections, collections);
     return {profileId, head, collections};
@@ -455,7 +476,8 @@
   async function writeProfile(profileId, collections, expectedHead) {
     if (!uuid(profileId) || !Array.isArray(collections)) throw new Error("Profil ou collection invalide.");
     validateContent(collections);
-    const current = await existingHead(profileId);
+    const transport = profileTransport();
+    const current = await existingHead(profileId, "collections", transport.request);
     if ((current?.revision || 0) !== (expectedHead?.revision || 0) ||
         (current?.sha256 || "") !== (expectedHead?.sha256 || ""))
       throw new Error("Ce profil a changé sur un autre appareil. Rechargez-le avant de publier ; le brouillon est conservé.");
@@ -463,27 +485,29 @@
     if (!bytes.length || bytes.length>MAX_BYTES) throw new Error("Profil supérieur à 4 Mo : utilisez le fichier JSON local.");
     const hash=await sha256(bytes), parts=split(text);
     if (hash!==current?.sha256) {
-      for(let i=0;i<parts.length;i++) await cloud("/v1/catalogue-chunk", {method:"POST",body:{
+      for(let i=0;i<parts.length;i++) await transport.request("/v1/catalogue-chunk", {method:"POST",body:{
         profileId,category:"catalogues",itemKey:"snapshot:collections:"+hash+":"+String(i).padStart(6,"0"),
         revision:0,deleted:false,payload:{index:i,text:parts[i]}
       }});
-      await cloud("/v1/catalogue-manifest",{method:"POST",body:{profileId,kind:"collections",sha256:hash,
+      await transport.request("/v1/catalogue-manifest",{method:"POST",body:{profileId,kind:"collections",sha256:hash,
         parts:parts.length,utf8Bytes:bytes.length,revision:current?.revision||0}});
     }
-    const verified=await readProfile(profileId);
+    const verified=await readBoundProfile(profileId, transport);
     if (verified.head?.sha256!==hash || JSON.stringify(verified.collections)!==text)
       throw new Error("Publication acceptée, mais relecture non confirmée. Vérifiez la synchronisation avant de réessayer.");
     // Le Studio de profil utilise le même contrat que l’assistant de publication.
     // Ne jamais annoncer une synchronisation complète en cas de publication partielle.
     let layoutStatus;
     try {
+      transport.check();
       const server=window.MaCollectionBackendConfig.current().url;
       const response=await fetch(server+"/ready",{mode:"cors",cache:"no-store",credentials:"omit"});
       const ready=await response.json();
-      layoutStatus=await synchronizeLayout(profileId,verified.collections,verified.collections.map(c=>c.id),hash,response.ok&&ready.collectionLayoutSchema===1);
+      layoutStatus=await synchronizeLayout(profileId,verified.collections,verified.collections.map(c=>c.id),hash,response.ok&&ready.collectionLayoutSchema===1,transport.request);
     } catch(error) {
       layoutStatus="Ordre et visibilité non synchronisés : "+(error.message||"erreur inconnue")+".";
     }
+    transport.check();
     return {...verified,layoutStatus};
   }
   async function compareProfile() {
@@ -562,14 +586,16 @@
     }
     return response.json();
   }
-  async function pagedSync(profileId, kind, hash) {
+  async function pagedSync(profileId, kind, hash, request = cloud, maxRows = 100000) {
     const rows = [];
     for (let offset = 0; offset <= 100000; offset += 25) {
       let path = "/v1/sync?profileId=" + encodeURIComponent(profileId) + "&offset=" + offset + "&limit=25";
       if (kind) path += "&snapshotKind=" + kind + "&snapshotHash=" + hash;
       else path += "&mode=collection-settings";
-      const page = await cloud(path);
+      const page = await request(path);
       if (!Array.isArray(page.items)) throw new Error("Réponse de synchronisation invalide.");
+      if (page.items.length > 25 || rows.length + page.items.length > maxRows)
+        throw new Error("Pagination du catalogue incompatible avec le nombre de blocs annoncé.");
       rows.push(...page.items);
       if (page.nextOffset == null) return rows;
       if (page.nextOffset !== offset + 25 || page.items.length !== 25)
@@ -578,9 +604,9 @@
     throw new Error("Trop de données à synchroniser.");
   }
 
-  async function existingHead(profileId, kind = "collections") {
+  async function existingHead(profileId, kind = "collections", request = cloud) {
     if (!["collections","layout"].includes(kind)) throw new Error("Type de catalogue invalide.");
-    const rows = await pagedSync(profileId);
+    const rows = await pagedSync(profileId, undefined, undefined, request);
     const row = rows.find(x => x.category === "preferences" && x.itemKey === "catalogue_" + kind && !x.deleted);
     if (!row) return null;
     const head = row.payload || {};
@@ -592,8 +618,8 @@
     return { ...head, revision: row.revision };
   }
 
-  async function readCurrent(profileId, head, kind = "collections") {
-    const rows = await pagedSync(profileId, kind, head.sha256);
+  async function readCurrent(profileId, head, kind = "collections", request = cloud) {
+    const rows = await pagedSync(profileId, kind, head.sha256, request, head.parts);
     const chunks = rows.map(row => row.payload).sort((a,b) => a.index - b.index);
     if (chunks.length !== head.parts || chunks.some((chunk,i) => chunk.index !== i || typeof chunk.text !== "string"))
       throw new Error("Catalogue distant incomplet : publication annulée.");
@@ -638,32 +664,32 @@
     return {...previous, items:output.map((row,order)=>({...row,order}))};
   }
 
-  async function synchronizeLayout(profileId, collections, selectedIds, expectedHash, supported) {
+  async function synchronizeLayout(profileId, collections, selectedIds, expectedHash, supported, request = cloud) {
     if (!supported) return "L’ordre et la visibilité de l’accueil ne sont pas encore confirmés : le Worker doit prendre en charge la disposition Cloud.";
     // CAS sur les deux manifestes : si la collection a changé entre-temps,
     // ne pas imposer une ancienne disposition. Aucun historique n'est consulté.
-    const head = await existingHead(profileId,"layout");
-    const previous = head ? await readCurrent(profileId,head,"layout") :
+    const head = await existingHead(profileId,"layout",request);
+    const previous = head ? await readCurrent(profileId,head,"layout",request) :
       {show_catalog_type:true,hide_unreleased_content:false,items:[]};
     const next = layoutForCollections(previous,collections,selectedIds);
-    if ((await existingHead(profileId))?.sha256 !== expectedHash)
+    if ((await existingHead(profileId,"collections",request))?.sha256 !== expectedHash)
       throw new Error("Le profil a changé sur un autre appareil. Rechargez sa configuration.");
     if (!head || canonical(next)!==canonical(previous)) {
       validateContent(next);
       const text=JSON.stringify(next),bytes=new TextEncoder().encode(text),hash=await sha256(bytes),parts=split(text);
       if (bytes.length>MAX_BYTES) throw new Error("Disposition trop volumineuse.");
-      for (let i=0;i<parts.length;i++) await cloud("/v1/catalogue-chunk",{method:"POST",body:{
+      for (let i=0;i<parts.length;i++) await request("/v1/catalogue-chunk",{method:"POST",body:{
         profileId,category:"catalogues",itemKey:"snapshot:layout:"+hash+":"+String(i).padStart(6,"0"),
         revision:0,deleted:false,payload:{index:i,text:parts[i]}
       }});
-      await cloud("/v1/catalogue-manifest",{method:"POST",body:{
+      await request("/v1/catalogue-manifest",{method:"POST",body:{
         profileId,kind:"layout",sha256:hash,parts:parts.length,utf8Bytes:bytes.length,revision:head?.revision||0
       }});
-      const saved=await existingHead(profileId,"layout");
-      if (saved?.sha256!==hash || canonical(await readCurrent(profileId,saved,"layout"))!==canonical(next))
+      const saved=await existingHead(profileId,"layout",request);
+      if (saved?.sha256!==hash || canonical(await readCurrent(profileId,saved,"layout",request))!==canonical(next))
         throw new Error("Relecture de la disposition non confirmée.");
     }
-    if ((await existingHead(profileId))?.sha256!==expectedHash)
+    if ((await existingHead(profileId,"collections",request))?.sha256!==expectedHash)
       throw new Error("Une autre modification du profil est intervenue pendant la publication.");
     return "Ordre et visibilité des collections enregistrés et relus dans le Cloud.";
   }
