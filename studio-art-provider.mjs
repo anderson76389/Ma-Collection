@@ -144,18 +144,72 @@ export function pairedAnimation(cover,inventory){
   const media=vaultMotion(cover,inventory);
   return media && !/\.jpe?g$/i.test(media.path) ? media : null;
 }
-export async function prepareArtPack(cover,inventory,{probe=probeMedia,motion=true}={}){
+// Some historical GIF paths actually contain JPEGs. Never replace an existing
+// animation automatically until the paired file has a verified motion format.
+export function animatedBytes(b){
+  const at=(i,text)=>[...text].every((letter,n)=>b[i+n]===letter.charCodeAt(0));
+  const size=(i,le=false)=>new DataView(b.buffer,b.byteOffset,b.byteLength).getUint32(i,le);
+  if(at(0,'RIFF')&&at(8,'WEBP')&&at(12,'VP8X'))return !!(b[20]&2);
+  if(b[0]===137&&at(1,'PNG')){
+    for(let i=8;i+12<=b.length;i+=12+size(i)){
+      if(at(i+4,'IDAT'))break;
+      if(at(i+4,'acTL'))return size(i)===8&&size(i+8)>1;
+    }
+  }
+  if(!at(0,'GIF89a')&&!at(0,'GIF87a'))return false;
+  const table=flags=>(flags&128)?3*(2<<(flags&7)):0;
+  let i=13+table(b[10]),frames=0;
+  while(i<b.length){
+    const tag=b[i++];
+    if(tag===0x2c){
+      if(i+10>b.length)return false;
+      i+=10+table(b[i+8]); // descriptor, optional palette, LZW code size
+      if(++frames===2)return true;
+    }else if(tag===0x21)i++;
+    else return false;
+    while(i<b.length&&b[i])i+=1+b[i];
+    i++;
+  }
+  return false;
+}
+
+const motionCache=new Map();
+async function verifiedMotion(url){
+  if(!url||isMotionVideo(url))return url;
+  if(motionCache.has(url))return motionCache.get(url);
+  try{
+    const response=await fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',
+      signal:AbortSignal.timeout(8000),headers:{Range:'bytes=0-524287'}});
+    if(!response.ok||!response.body)return '';
+    const reader=response.body.getReader(),buffer=new Uint8Array(524288);
+    let used=0;
+    try{
+      while(used<buffer.length){
+        const {done,value}=await reader.read();
+        if(done)break;
+        const chunk=value.subarray(0,buffer.length-used);
+        buffer.set(chunk,used);used+=chunk.length;
+        if(used>=3&&buffer[0]===255&&buffer[1]===216)break;
+      }
+    }finally{await reader.cancel();}
+    const result=animatedBytes(buffer.subarray(0,used))?url:'';
+    if(motionCache.size>=256)motionCache.delete(motionCache.keys().next().value);
+    motionCache.set(url,result);
+    return result;
+  }catch{return '';}
+}
+export async function prepareArtPack(cover,inventory,{probe=probeMedia,motion=true,verify=verifiedMotion}={}){
   if(cover?.kind!=='cover')return null;
   const url=await resolveArt(cover,probe);
   if(!url)return null;
   const [animation,backdrop,logo]=await Promise.all([
-    motion?resolveArt(pairedAnimation(cover,inventory),probe):Promise.resolve(''),
+    motion?resolveArt(pairedAnimation(cover,inventory),probe).then(verify):Promise.resolve(''),
     resolveArt(relatedArt(cover,inventory,'backdrop'),probe),
     resolveArt(relatedArt(cover,inventory,'logo'),probe)
   ]);
   return {coverImageUrl:url,focusGifUrl:animation,heroBackdropUrl:backdrop,titleLogoUrl:logo,
     shape:vaultShape(cover)==='poster'?'POSTER':vaultShape(cover)==='landscape'?'LANDSCAPE':'',
-    ...(motion && !animation && vaultArtLanguage(cover)==='fr' ? {keepExistingAnimation:true} : {}),
+    ...(motion && !animation ? {keepExistingAnimation:true} : {}),
     hideTitle:!logo,focusGifEnabled:!!animation};
 }
 export function applyArtPack(folder,pack){

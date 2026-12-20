@@ -17,6 +17,28 @@
     STREAMING: {label:'Service de streaming',mediaType:'MOVIE'}
   });
   let panel = null;
+  const removed = [];
+  function recent() {
+    while(removed.length && Date.now()-removed.at(-1).time>=600000)removed.pop();
+    return removed.at(-1);
+  }
+  function restoreRecord(expected) {
+    const row=recent();
+    if(!row || (expected && row!==expected))return false;
+    const records=readRecords();
+    const category=dataset().find(c=>c.id===row.item.categoryId);
+    if(!Array.isArray(category?.folders)||records.length>=MAX||
+      records.some(r=>r.id===row.item.id)||
+      dataset().some(c=>c.folders?.some(f=>f.id===row.item.id))||
+      category.folders.some(f=>String(f.title||'').toLowerCase()===row.item.title.toLowerCase()))return false;
+    records.splice(row.index,0,row.item);
+    if(!writeRecords(records))return false;
+    category.folders.splice(row.position,0,row.folder || createFolder(row.item));
+    if(typeof selectedMap!=='undefined' && row.selection) selectedMap[row.item.id]=row.selection;
+    removed.pop();
+    refresh();
+    return true;
+  }
 
   function validateArtwork(value) {
     if (!value) return true;
@@ -158,13 +180,20 @@
   }
   function deleteRecord(id) {
     const records=readRecords();
-    if (!records.some(r=>r.id===id)) return false;
+    const index=records.findIndex(r=>r.id===id);
+    if(index<0)return false;
+    const item=records[index],category=dataset().find(c=>c.id===item.categoryId);
+    const position=category?.folders?.findIndex(f=>f.id===id)??-1;
+    const entry={time:Date.now(),item,index,position:position<0?Number.MAX_SAFE_INTEGER:position,
+      folder:category?.folders?.[position],selection:typeof selectedMap!=='undefined'?selectedMap[id]:null};
     if (!writeRecords(records.filter(r=>r.id!==id))) return false;
     for (const c of dataset()) {
       if (!Array.isArray(c.folders)) continue;
       const i=c.folders.findIndex(f=>f.id===id);
       if (i>=0) c.folders.splice(i,1);
     }
+    removed.push(entry);
+    if(removed.length>20)removed.shift();
     if (typeof selectedMap!=='undefined') delete selectedMap[id];
     refresh();
     return true;
@@ -248,6 +277,18 @@
     function renderExisting(){
       const list=root.querySelector('.mc-folder-items');
       list.replaceChildren();
+      const last=recent();
+      if(last){
+        const undo=document.createElement('button');
+        undo.type='button';
+        undo.className='mc-folder-create';
+        undo.textContent='Annuler la suppression de « '+last.item.title+' » (10 min)';
+        undo.addEventListener('click',()=>{
+          status.textContent=restoreRecord(last)?'Dossier restauré.':'Restauration impossible. Vérifie le délai, le nom et le stockage local.';
+          renderExisting();
+        });
+        list.appendChild(undo);
+      }
       const records=readRecords();
       if(!records.length){
         const p=document.createElement('p');p.textContent='Aucun dossier créé pour le moment.';list.appendChild(p);return;
@@ -311,6 +352,6 @@
     };
   }
   window.MaCollectionCustomFolders={
-    validateRecord,createSource,createFolder,createRecord,deleteRecord,readRecords,insertSavedFolders,open
+    validateRecord,createSource,createFolder,createRecord,deleteRecord,restoreRecord,readRecords,insertSavedFolders,open
   };
 })();
