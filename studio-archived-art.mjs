@@ -3,6 +3,7 @@ export const ART_HOSTS=Object.freeze([
   'https://ma-art-images-static.mailpromahe.workers.dev/',
   'https://ma-art.mailpromahe.workers.dev/'
 ]);
+export const ORBITE_BASE='https://anderson76389.github.io/Ma-Collection/';
 export const SECOND_STATIC='https://ma-art-images-static-2.mailpromahe.workers.dev/';
 const kinds=new Set(['cover','backdrop','logo','animation']);
 const pathPattern=/^media\/[a-z0-9.-]+\/[a-f0-9]{24}\.(?:png|jpe?g|webp|avif|gif|gifv|mp4|webm|svg)$/i;
@@ -26,6 +27,7 @@ export function canonicalArtKey(entry){
   return match?artKey(match[1]):String(entry.key);
 }
 export const VAULT_GROUP_LABELS=Object.freeze({
+  spotlight:'Pleins feux','for-you':'Pour vous',trending:'Tendances et nouveautés',
   actors:'Acteurs',directors:'Réalisateurs',networks:'Chaînes',archive:'Archives',genres:'Genres',
   anime:'Anime','kids-and-family':'Enfants et famille',assets:'Ressources','film-collections':'Sagas et collections',
   documentaries:'Documentaires',international:'Cinéma international',discover:'Découverte',misc:'Autres',
@@ -79,7 +81,7 @@ export function archivedChoices(inventory,folder,baseline={},kind='cover'){
   const paths=new Set();
   for(const val of [...Object.values(folder?.artwork||{}),...Object.values(baseline?.artwork||{}),...Object.values(baseline||{}),folder?.cover,folder?.coverImageUrl]){
     if(typeof val!=='string')continue;
-    try{const u=new URL(val);const p=u.pathname.replace(/^\/+/,'');if([...ART_HOSTS,SECOND_STATIC].some(h=>u.origin===new URL(h).origin)&&pathPattern.test(p))paths.add(p);}catch{}
+    try{const u=new URL(val);if(u.href.startsWith(ORBITE_BASE+'media/orbite-fr/')){const own=u.href.slice(ORBITE_BASE.length);if(archivedUrl(own)===u.href)paths.add(own);continue;}const p=u.pathname.replace(/^\/+/,'');if([...ART_HOSTS,SECOND_STATIC].some(h=>u.origin===new URL(h).origin)&&pathPattern.test(p))paths.add(p);}catch{}
   }
   for(const path of paths){
     const item=lookup.byPath.get(path);
@@ -91,6 +93,7 @@ export function archivedChoices(inventory,folder,baseline={},kind='cover'){
 }
 export function archivedUrl(path,host=0){
   if(!pathPattern.test(path)||!ART_HOSTS[host])return '';
+  if(path.startsWith('media/orbite-fr/'))return ORBITE_BASE+path;
   return (path.startsWith('media/ma-art-02/')?SECOND_STATIC:ART_HOSTS[host])+path;
 }
 export function isArchivedSelection(url,path){
@@ -105,13 +108,14 @@ export function isMotionVideo(path){
 // Les noms et l'ordre correspondent à la bibliothèque de référence.
 // Aucun nombre fictif : seules les entrées du manifeste courant sont comptées.
 export const VAULT_STYLES=Object.freeze([
- ['all','Tous les styles'],['kaptain','Lueur V2'],['kaptain_v1','Classique V1'],
+ ['all','Tous les styles'],['orbite','Orbite · FR'],['kaptain','Lueur V2'],['kaptain_v1','Classique V1'],
  ['ghost-v2','Ghost'],['echo','Echo'],['cinema','Cinema'],['aurora','Aurora'],
  ['nocturne','Nocturne'],['obsidian-v2','Obsidian'],['concrete','Concrete'],
  ['tonal','Tonal'],['ivory','Ivory'],['silver','Silver'],['titanium','Titanium'],['alabaster','Alabaster'],['v1','V1 moderne'],['glass','Glass'],['prism','Prism'],['legacy','Archives'],['live','Visuels dynamiques'],['poster-hd','Poster HD'],['studio','Thèmes Studio']
 ]);
 export function vaultStyle(entry){
  const s=artKey(entry?.style||entry?.styleId||entry?.label);
+ if(s==='orbite')return 'orbite';
  if(s==='v1'&&vaultArtLanguage(entry)==='fr')return 'v1';
  if(/(?:^| )ghost(?: |$)/.test(s))return 'ghost-v2';
  if(/(?:^| )obsidian(?: |$)/.test(s))return 'obsidian-v2';

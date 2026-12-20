@@ -1,3 +1,4 @@
+import {ORBITE} from './collections/orbite-fr.mjs';
 // Catalogue partagé par les deux éditeurs. Aucun appel vers le site source.
 import {ART_HOSTS,archivedUrl,isArchivedSelection,isMotionVideo,archivedChoices,vaultStyle,vaultShape,vaultMotion,vaultRelated,canonicalArtKey,vaultArtLanguage} from './studio-archived-art.mjs?v=11';
 const KINDS=new Set(['cover','animation','logo','backdrop']);
@@ -25,8 +26,11 @@ let cache=null,cachePublished=null,cacheLocal=null;
 export function artInventory(){
   const local=typeof window!=='undefined'?window.MA_ART_VARIANTS||emptyLocal:emptyLocal;
   if(cache&&cachePublished===published&&cacheLocal===local)return cache;
-  const seen=new Set(published.map(x=>x.path));
-  cache=published.concat(normalizeArtIndex(local).filter(x=>!seen.has(x.path)));
+  const originals=normalizeArtIndex(ORBITE);
+  const seen=new Set(originals.map(x=>x.path));
+  const source=published.filter(x=>!seen.has(x.path));
+  for(const entry of source)seen.add(entry.path);
+  cache=originals.concat(source,normalizeArtIndex(local).filter(x=>!seen.has(x.path)));
   cachePublished=published;cacheLocal=local;
   return cache;
 }

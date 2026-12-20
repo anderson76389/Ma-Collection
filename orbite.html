@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbite · Les affiches animées de Ma-Art</title>
+<meta name="description" content="20 affiches originales et leurs GIF animés pour Ma-Collection.">
+<link rel="stylesheet" href="fonts/interface.css">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f9f6ff;background:#0d0b18;font:16px/1.5 Outfit,system-ui,sans-serif}
+main{width:min(1360px,91vw);margin:auto;padding:28px 0 62px}nav,header,footer,.actions{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}nav{padding-bottom:25px;border-bottom:1px solid #383346}nav strong{font-size:21px;letter-spacing:-.7px}nav strong span{color:#c299fc}
+header{margin:36px 0 24px}h1{font-size:clamp(46px,6vw,82px);letter-spacing:-.052em;line-height:1;margin:0}p{color:#bdb6d2;margin:14px 0 0;max-width:620px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(204px,43%),1fr));gap:26px 18px}
+button,input{font:inherit;color:inherit;background:#211b35;border:1px solid #3c3553;border-radius:12px;padding:12px 16px;max-width:100%}
+button{cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #d5b3ff;outline-offset:3px}
+.poster{position:relative;display:block;width:100%;padding:0;overflow:hidden;text-align:left;background:#18152a;border:1px solid #312948;transition:transform .18s ease,border-color .18s ease}
+.poster:hover{border-color:#d4a9ff;transform:translateY(-3px)}
+img{display:block;width:100%;aspect-ratio:2/3;object-fit:contain}
+.badge{position:absolute;bottom:10px;right:10px;border-radius:20px;padding:5px 9px;background:#1f193bf5;border:1px solid #9c87d480;color:#f2e4ff;font-size:12px}
+.actions{justify-content:center;gap:10px;margin:9px 0 0}.actions a{padding:7px 12px;border-radius:9px;color:#ded6f5;background:#211c32;font-size:14px}
+.actions a:hover{background:#3e325b}footer{margin-top:42px;border-top:1px solid #383346;padding-top:20px;color:#c5bbda}
+#total{margin:12px 0 18px;font-size:14px;color:#b9acca}input{width:min(270px,100%)}.tools{display:flex;flex-direction:column;gap:8px;max-width:100%}
+@media(max-width:600px){#grid{gap:16px 10px}.actions{gap:5px}.actions a{padding:8px;font-size:13px}.tools,input{width:100%}.badge{bottom:6px;right:6px;padding:3px 6px}}
+@media(prefers-reduced-motion:reduce){.poster:hover{transform:none}.poster{transition:none}}
+</style>
+</head>
+<body><main>
+<nav><strong>Ma<span>-Art</span></strong><a href="./">Retour à Ma-Collection</a></nav>
+<header><div><h1>Orbite</h1>
+<p>Choisis une affiche pour lancer son animation. Dans Ma-Collection, retrouve ces duos dans la galerie d’affiches avec le filtre <b>Orbite · FR</b>.</p></div>
+<div class="tools"><input type="search" aria-label="Rechercher une catégorie" placeholder="Rechercher une catégorie…"></div></header>
+<div id="total" role="status"></div>
+<section id="grid" aria-label="Affiches et animations françaises"></section>
+<footer><span>Affiches WebP · 800 × 1 200 px</span><span>GIF · 320 × 480 px · 2,4 s en boucle</span></footer>
+</main>
+<script type="module">
+import {ORBITE} from './collections/orbite-fr.mjs';
+const grid=document.querySelector('#grid'),input=document.querySelector('input');
+const fold=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+let playing=null;
+function pause(){
+ if(!playing)return;
+ playing.img.src=playing.cover.path;
+ playing.button.setAttribute('aria-pressed','false');
+ playing.badge.textContent='Lire le GIF';
+ playing=null;
+}
+const cards=[];
+for(const cover of ORBITE.filter(x=>x.kind==='cover')){
+ const gif=ORBITE.find(x=>x.kind==='animation'&&x.pair===cover.pair);
+ if(!gif)continue;
+ const article=document.createElement('article');
+ const button=document.createElement('button'),badge=document.createElement('span'),img=document.createElement('img');
+ button.className='poster';button.type='button';button.setAttribute('aria-pressed','false');
+ button.setAttribute('aria-label','Animer · '+cover.key);
+ img.src=cover.path;img.alt=cover.key;img.loading='lazy';
+ badge.className='badge';badge.textContent='Lire le GIF';
+ button.append(img,badge);
+ button.onclick=()=>{
+  const replay=playing?.button!==button;
+  pause();
+  if(replay){playing={img,button,cover,badge};img.src=gif.path;button.setAttribute('aria-pressed','true');badge.textContent='Pause';}
+ };
+ const links=document.createElement('div');links.className='actions';
+ for(const [item,label] of [[cover,'Affiche'],[gif,'GIF']]){
+  const a=document.createElement('a');a.textContent=label;a.href=item.path;
+  a.download='Ma-Art-'+cover.group+'.'+item.path.split('.').pop();
+  a.setAttribute('aria-label','Télécharger · '+cover.key+' · '+label);links.append(a);
+ }
+ article.append(button,links);grid.append(article);cards.push({article,text:fold(cover.key)});
+}
+function filter(){
+ pause();let shown=0;const words=fold(input.value).trim().split(/\s+/);
+ for(const card of cards){card.article.hidden=!words.every(w=>card.text.includes(w));if(!card.article.hidden)shown++;}
+ document.querySelector('#total').textContent=shown+' / '+cards.length+' catégories';
+}
+input.oninput=filter;filter();
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')pause();});
+</script>
+</body></html>
