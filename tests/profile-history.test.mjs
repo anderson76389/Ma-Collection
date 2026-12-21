@@ -129,3 +129,21 @@ test('la copie autonome conserve les titres comme texte et exclut les données d
   assert.deepEqual(JSON.parse(json),{library:[{title}],progress:[],watched:[]});
   assert.match(html,/value="progress" selected/);
 });
+
+test('une copie HTML se rouvre comme données locales sans interpréter le document',async()=>{
+  const title='Étoile </script><img src=x>';
+  const html=portableHistory({library:[{title}],progress:[{title:'Série',completed:false,positionMs:5,durationMs:10}],watched:[]},'library');
+  const copy=html.replace('</body>','<script>throw Error("Interdit")</script></body>');
+  const lists=await readHistoryFile(new Blob([copy]));
+  assert.equal(lists.library[0].title,title);
+  assert.equal(lists.progress[0].positionMs,5);
+  assert.equal(lists.progress[0].completed,false);
+  const marker='<script type="application/json" id="data">';
+  for (const broken of [html.slice(0,-12),html.replace(marker,marker+marker),html.replace(marker,marker+'<b>'),html.replace(marker,marker+'null</script>')])
+    await assert.rejects(readHistoryFile(new Blob([broken])),/export JSON/);
+});
+
+test('refuse une fin de lecture contradictoire du profil',async()=>{
+  for (const flags of [{offset:25},{partial:true},{partial:'false'}])
+    await assert.rejects(readProfileHistory(async()=>Response.json({items:[],nextOffset:null,...flags}),id),/invalide/);
+});

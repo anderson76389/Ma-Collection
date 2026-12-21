@@ -1,4 +1,4 @@
-import {readProfiles, readProfileHistory, readHistoryFile, bindHistory, portableHistory} from './profile-history.mjs?v=5';
+import {readProfiles, readProfileHistory, readHistoryFile, bindHistory, portableHistory} from './profile-history.mjs?v=6';
 
 let dialog, profiles, lists, generation = 0, opener;
 const api = () => window.MaCollectionAccount;
@@ -56,8 +56,8 @@ function mount() {
   <div class="mc-profile-toolbar">
     <button type="button" data-history="account">Compte Kovelyx</button>
     <button type="button" data-history="profiles">Actualiser les profils</button>
-    <button type="button" data-history="open-file">Ouvrir un historique local (.json)</button>
-    <input type="file" data-history="file" accept=".json,application/json" hidden>
+    <button type="button" data-history="open-file">Ouvrir un historique local (.json ou .html)</button>
+    <input type="file" data-history="file" accept=".json,.html,application/json,text/html" hidden>
   </div>
   <div class="mc-profile-fields">
     <label>Profil <select data-history="profile" disabled><option value="">Choisir un profil</option></select></label>

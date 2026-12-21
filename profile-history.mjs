@@ -51,6 +51,8 @@ export async function readProfileHistory(fetchCloud, profileId) {
       ...(cursor ? {profileCursor:cursor,mode:'history'} : {})
     }));
     if (!Array.isArray(data?.items) || data.items.length > LIMIT ||
+        (data.offset !== undefined && data.offset !== offset) ||
+        (data.partial !== undefined && data.partial !== (data.nextOffset !== null)) ||
         (data.nextOffset !== null && (data.nextOffset !== offset + LIMIT || data.items.length !== LIMIT))) {
       throw new Error('Le serveur a renvoyé une page de synchronisation invalide.');
     }
@@ -90,23 +92,36 @@ export async function readProfileHistory(fetchCloud, profileId) {
 // Only the fields emitted by exportHistory are displayed or exported again.
 // The file is never sent to the server or saved to browser storage.
 export async function readHistoryFile(file, signal) {
-  const invalid = () => new Error('Choisis un export JSON de la bibliothèque et de l’historique Kovelyx.');
+  const invalid = () => new Error('Choisis un export JSON ou une copie HTML de l’historique Kovelyx.');
   if (!file || !Number.isSafeInteger(file.size) || file.size < 1) throw invalid();
   if (file.size > 32 * 1024 * 1024) throw new Error('Historique trop volumineux (32 Mo maximum).');
   signal?.throwIfAborted();
   const raw = await file.text();
   signal?.throwIfAborted();
+  // Read only the inert JSON from a portable copy. Never insert an imported
+  // document into the DOM, execute scripts, or load its referenced URLs.
+  const portable = raw.startsWith('<!doctype html>');
+  let json = raw;
+  if (portable) {
+    const marker = '<script type="application/json" id="data">';
+    const start = raw.indexOf(marker);
+    const end = raw.indexOf('</script>', start + marker.length);
+    if (start < 0 || end < 0 || start !== raw.lastIndexOf(marker) ||
+        !raw.trimEnd().endsWith('</html>')) throw invalid();
+    json = raw.slice(start + marker.length, end);
+    if (json.includes('<')) throw invalid();
+  }
   let input;
-  try { input = JSON.parse(raw); } catch { throw invalid(); }
-  if (input?.schema !== 1) throw invalid();
+  try { input = JSON.parse(json); } catch { throw invalid(); }
+  if (!portable && input?.schema !== 1) throw invalid();
   const lists = {library:[],progress:[],watched:[]};
   let count = 0;
   for (const group of Object.keys(lists)) {
-    const rows = input[group];
+    const rows = input?.[group];
     if (!Array.isArray(rows) || count + rows.length > MAX_OFFSET + LIMIT) throw invalid();
     for (const row of rows) {
       if (!text(row?.title) || typeof row.title !== 'string') throw invalid();
-      const item = {title:text(row.title), id:text(row.id), type:text(row.type)};
+      const item = {title:text(row.title), id:portable ? '' : text(row.id), type:portable ? '' : text(row.type)};
       const fields = ['season','episode','updatedAt'];
       if (group === 'progress') {
         fields.push('positionMs','durationMs');
@@ -139,30 +154,47 @@ export function bindHistory(root, lists, canDisplay = () => true) {
   const formatSearch = value => value.toLocaleLowerCase('fr').normalize('NFD').replace(/\p{M}/gu, '');
   const pageSize = 50;
   const titles = new WeakMap();
-  let filtered, previousRows, previousSearch, displayed = 0;
-  el('view').onchange = () => renderRows();
-  el('search').oninput = () => renderRows();
-  el('more').onclick = () => renderRows(true);
+  let filtered, previousRows, previousSearch, displayed = 0, generation = 0;
+  const refresh = () => renderRows();
+  el('view').onchange = refresh;
+  el('search').oninput = refresh;
+  el('more').onclick = () => { if (!el('more').hidden) renderRows(true); };
   renderRows();
 
-  function renderRows(append = false) {
+  async function renderRows(append = false) {
     if (!canDisplay()) return;
+    const ticket = ++generation;
     const activeView = el('view').value;
     const start = append ? displayed : 0;
     if (!append) {
       const search = formatSearch(el('search').value.trim());
       const rows = lists[activeView];
-      // Keep search synchronous for keyboard navigation. Extending a query can
-      // only remove matches. Backspace and view changes start from the full list.
       const narrow = rows === previousRows && search.startsWith(previousSearch);
-      if (narrow && search === previousSearch && displayed === pageSize) return;
       const source = narrow ? filtered : rows;
+      const matches = search ? [] : rows;
+      if (search) {
+        // Publish only complete results. Yield while indexing large libraries
+        // and abandon work on a new query, profile switch or closed dialog.
+        const large = source.length > 2000;
+        if (large) {
+          el('more').hidden = true;
+          notice('Recherche en cours…');
+        }
+        let sliceStart = performance.now();
+        for (let i = 0; i < source.length; i++) {
+          const row = source[i];
+          if (!titles.has(row)) titles.set(row, formatSearch(row.title));
+          if (titles.get(row).includes(search)) matches.push(row);
+          if (large && (i + 1) % 256 === 0 && performance.now() - sliceStart >= 5) {
+            await new Promise(resolve => setTimeout(resolve, 0));
+            if (ticket !== generation || el('search').oninput !== refresh || !canDisplay()) return;
+            sliceStart = performance.now();
+          }
+        }
+      }
       previousRows = rows;
       previousSearch = search;
-      filtered = !search ? rows : source.filter(row => {
-        if (!titles.has(row)) titles.set(row, formatSearch(row.title));
-        return titles.get(row).includes(search);
-      });
+      filtered = matches;
     }
     displayed = start + pageSize;
     const fragment = document.createDocumentFragment();

@@ -921,3 +921,16 @@ test("une session remplacée en cours de disposition ne peut pas valider le seco
   await assert.rejects(h.api.writeProfile(h.profile, JSON.parse(h.exportText), null), /Session ou serveur modifié/);
   assert.deepEqual(h.published.map(item => item.kind), ["collections"]);
 });
+
+test("une page sans fin explicite ou avec des indicateurs contradictoires bloque toute publication", async () => {
+  for (const page of [{items:[]},{items:[],nextOffset:null,partial:true},{items:[],nextOffset:null,offset:25}]) {
+    const h = harness();
+    const calls = [];
+    h.window.MaCollectionAccount.cloudFetch = async (path,options) => {
+      calls.push(options?.method || 'GET');
+      return Response.json(page);
+    };
+    await assert.rejects(h.api.writeProfile(h.profile, JSON.parse(h.exportText), null), /synchronisation invalide/);
+    assert.deepEqual(calls, ['GET']);
+  }
+});

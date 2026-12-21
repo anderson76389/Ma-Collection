@@ -593,11 +593,14 @@
       if (kind) path += "&snapshotKind=" + kind + "&snapshotHash=" + hash;
       else path += "&mode=collection-settings";
       const page = await request(path);
-      if (!Array.isArray(page.items)) throw new Error("Réponse de synchronisation invalide.");
+      if (!Array.isArray(page?.items) || page.nextOffset === undefined ||
+          (page.offset !== undefined && page.offset !== offset) ||
+          (page.partial !== undefined && page.partial !== (page.nextOffset !== null)))
+        throw new Error("Réponse de synchronisation invalide.");
       if (page.items.length > 25 || rows.length + page.items.length > maxRows)
         throw new Error("Pagination du catalogue incompatible avec le nombre de blocs annoncé.");
       rows.push(...page.items);
-      if (page.nextOffset == null) return rows;
+      if (page.nextOffset === null) return rows;
       if (page.nextOffset !== offset + 25 || page.items.length !== 25)
         throw new Error("Pagination Cloudflare invalide.");
     }
