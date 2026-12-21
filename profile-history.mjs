@@ -43,7 +43,7 @@ export async function readProfiles(fetchCloud) {
 export async function readProfileHistory(fetchCloud, profileId) {
   if (!profileIdPattern.test(profileId)) throw new Error('Choisis un profil Kovelyx valide.');
   const lists = {library: [], progress: [], watched: []};
-  const latest = new Map();
+  const latest = new Map([...types.keys()].map(category => [category, new Map()]));
   let cursor = 'start';
   for (let offset = 0; offset <= MAX_OFFSET; offset += LIMIT) {
     const data = await readJson(fetchCloud, '/v1/sync?' + new URLSearchParams({
@@ -66,20 +66,63 @@ export async function readProfileHistory(fetchCloud, profileId) {
     cursor = data.nextCursor ?? '';
     for (const row of data.items) {
       if (!types.has(row?.category) || !text(row.itemKey)) continue;
-      const key = JSON.stringify([row.category, row.itemKey]);
-      const previous = latest.get(key);
+      const bucket = latest.get(row.category);
+      const previous = bucket.get(row.itemKey);
       const revision = number(row.revision) ?? 0;
       if (previous && (previous.revision > revision ||
           (previous.revision === revision && !row.deleted))) continue;
       // Preserve a deletion marker across overlapping pages without retaining raw payloads.
       const result = normalize(row);
-      if (result || row.deleted === true) latest.set(key,{revision,result});
+      if (result || row.deleted === true) bucket.set(row.itemKey,{revision,result});
     }
     if (data.nextOffset === null) {
-      for (const {result} of latest.values()) if (result) lists[result.group].push(result.item);
+      for (const bucket of latest.values()) {
+        for (const {result} of bucket.values()) if (result) lists[result.group].push(result.item);
+      }
       for (const items of Object.values(lists)) items.sort((a,b) => (b.updatedAt ?? 0)-(a.updatedAt ?? 0));
       return lists;
     }
   }
   throw new Error('La bibliothèque dépasse la limite de lecture du Studio.');
+}
+
+// Only the fields emitted by exportHistory are displayed or exported again.
+// The file is never sent to the server or saved to browser storage.
+export async function readHistoryFile(file, signal) {
+  const invalid = () => new Error('Choisis un export JSON de la bibliothèque et de l’historique Kovelyx.');
+  if (!file || !Number.isSafeInteger(file.size) || file.size < 1) throw invalid();
+  if (file.size > 32 * 1024 * 1024) throw new Error('Historique trop volumineux (32 Mo maximum).');
+  signal?.throwIfAborted();
+  const raw = await file.text();
+  signal?.throwIfAborted();
+  let input;
+  try { input = JSON.parse(raw); } catch { throw invalid(); }
+  if (input?.schema !== 1) throw invalid();
+  const lists = {library:[],progress:[],watched:[]};
+  let count = 0;
+  for (const group of Object.keys(lists)) {
+    const rows = input[group];
+    if (!Array.isArray(rows) || count + rows.length > MAX_OFFSET + LIMIT) throw invalid();
+    for (const row of rows) {
+      if (!text(row?.title) || typeof row.title !== 'string') throw invalid();
+      const item = {title:text(row.title), id:text(row.id), type:text(row.type)};
+      const fields = ['season','episode','updatedAt'];
+      if (group === 'progress') {
+        fields.push('positionMs','durationMs');
+        if (typeof row.completed !== 'boolean') throw invalid();
+        item.completed = row.completed;
+      }
+      for (const field of fields) {
+        const value = row[field];
+        if (value != null && number(value) === null) throw invalid();
+        item[field] = number(value);
+      }
+      lists[group].push(item);
+      if (++count % 2000 === 0) {
+        await new Promise(resolve => setTimeout(resolve, 0));
+        signal?.throwIfAborted();
+      }
+    }
+  }
+  return lists;
 }

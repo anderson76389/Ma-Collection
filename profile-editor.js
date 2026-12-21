@@ -7,6 +7,16 @@ const catalogue=()=>window.collectionData||[];
 let root,editor=new ProfileEditor(),sectionId='',folderId='',query='',notice='',snapshot=null,profiles=[],busy=false,updatePlan=null;
 let returnFocus=null,initialized=false,accountOpen=false,updateOpen=false,refreshSources=false,copyTargetId='';
 let suiteReview=null;
+let sessionRevision=0;
+window.addEventListener('mc-cloud-session-changed',()=>{
+ sessionRevision++;
+ // Keep local edits, detach remote destinations and revision numbers.
+ profiles=[];copyTargetId='';snapshot=null;suiteReview=null;
+ if(root&&!root.hidden){
+   notice='Session modifiée. Brouillon local conservé. Recharge les profils avant toute publication.';
+   draw();
+ }
+});
 let canvasOpen=false,canvasDrag=null;const canvasExpanded=new Set();
 const current=()=>editor.section(sectionId),folder=()=>editor.folder(sectionId,folderId);
 function download(name,value){const url=URL.createObjectURL(new Blob([JSON.stringify(value,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
@@ -135,6 +145,8 @@ function mount(){
  document.addEventListener('keydown',event=>{if(!root.hidden&&event.key==='Escape'){event.preventDefault();close();}});
 }
 async function handle(button){
+ const revision=sessionRevision;
+ const checkSession=()=>{if(revision!==sessionRevision)throw Error('Session modifiée. Recharge les profils.');};
  if(busy)return;const action=button.dataset.profileAction,id=button.dataset.id;
  try{
   if(action==='close'){close();return;}
@@ -142,8 +154,8 @@ async function handle(button){
   if(action==='account'){close();window.MaCollectionAccountUi?.openModal('cloud');return;}
   if(action==='selection'){if(checkDiscard()){const rows=await window.MaCollectionKovelyx.buildExport();notice='Sélection chargée dans le brouillon.';replace(JSON.parse(rows));}return;}
   if(action==='restore'){if(!checkDiscard())return;const draft=JSON.parse(localStorage.getItem('ma_collection_profile_draft_v1')||'null');if(draft?.schema!==1)throw Error('Aucun brouillon local.');notice='Brouillon local restauré. Recharge le profil distant avant de le republier.';replace(draft.rows);return;}
-  if(action==='profiles'){profiles=[];busy=true;const response=await window.MaCollectionAccount.cloudFetch('/v1/profiles');if(!response.ok)throw Error('Connexion au compte nécessaire.');const data=await response.json();profiles=data.profiles||[];copyTargetId='';notice=profiles.length?'Choisis le profil à organiser.':'Aucun profil disponible.';return;}
-  if(action==='load'){if(!checkDiscard())return;const profileId=id;if(!profiles.some(p=>p.id===profileId))throw Error('Choisis un profil.');busy=true;const result=await window.MaCollectionCloudPush.readProfile(profileId);notice='Profil chargé et empreinte vérifiée. Les changements restent dans le brouillon.';replace(result.collections,result);return;}
+  if(action==='profiles'){profiles=[];busy=true;const response=await window.MaCollectionAccount.cloudFetch('/v1/profiles');if(!response.ok)throw Error('Connexion au compte nécessaire.');const data=await response.json();checkSession();profiles=data.profiles||[];copyTargetId='';notice=profiles.length?'Choisis le profil à organiser.':'Aucun profil disponible.';return;}
+  if(action==='load'){if(!checkDiscard())return;const profileId=id;if(!profiles.some(p=>p.id===profileId))throw Error('Choisis un profil.');busy=true;const result=await window.MaCollectionCloudPush.readProfile(profileId);checkSession();notice='Profil chargé et empreinte vérifiée. Les changements restent dans le brouillon.';replace(result.collections,result);return;}
   if(action==='backup-original'){if(!snapshot)throw Error('Aucune sauvegarde distante disponible.');download('Ma-Collection-Sauvegarde-'+snapshot.profileId+'.json',snapshot.collections);notice='Sauvegarde originale téléchargée.';return;}
   if(action==='publish'){
     if(!snapshot)throw Error('Charge d’abord le profil distant.');
@@ -152,7 +164,7 @@ async function handle(button){
     download('Ma-Collection-Sauvegarde-Avant-Publication-'+profileId+'.json',snapshot.collections);
     if(!window.confirm('La sauvegarde originale a été proposée au téléchargement. Publier le brouillon uniquement sur « '+name+' » ? Les dossiers exclus seront retirés de ce profil ; les autres profils restent intacts.')){notice='Publication annulée. Brouillon et sauvegarde conservés.';return;}
     busy=true;draw();
-    const result=await window.MaCollectionCloudPush.writeProfile(profileId,rows,snapshot.head);
+    const result=await window.MaCollectionCloudPush.writeProfile(profileId,rows,snapshot.head);checkSession();
     notice='Collections du profil publiées et relues. '+(result.layoutStatus||'Ordre non confirmé.')+' Ouvre ce même profil dans Kovelyx pour synchroniser.';
     replace(result.collections,result);return;
   }
@@ -163,11 +175,11 @@ async function handle(button){
     if(!chosen)throw Error('Sélectionne un autre profil destinataire.');
     const data=editor.export();
     busy=true;draw();
-    const target=await window.MaCollectionCloudPush.readProfile(chosen.id);
+    const target=await window.MaCollectionCloudPush.readProfile(chosen.id);checkSession();
     // La sauvegarde précède impérativement la moindre mutation distante.
     download('Ma-Collection-Sauvegarde-Avant-Copie-'+chosen.id+'.json',target.collections);
     if(!window.confirm('Une sauvegarde des collections du profil '+(chosen.displayName||chosen.name||'cible')+' vient d’être téléchargée. Remplacer SES collections par le brouillon actuel ? Le profil source ne changera pas.')){notice='Copie annulée : sauvegarde du profil cible téléchargée.';return;}
-    const result=await window.MaCollectionCloudPush.writeProfile(chosen.id,data,target.head);
+    const result=await window.MaCollectionCloudPush.writeProfile(chosen.id,data,target.head);checkSession();
     notice='Copie confirmée et relue sur le profil '+(chosen.displayName||chosen.name||'cible')+'. '+(result.layoutStatus||'Ordre non confirmé.')+' Le profil source est conservé.';
     return;
   }

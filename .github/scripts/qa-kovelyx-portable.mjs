@@ -201,9 +201,26 @@ try {
    await page.locator('[data-history=close]').click();
    await page.waitForFunction(()=>!document.querySelector('[data-history=rows] li'));
  }while(true);
+ const [download]=await Promise.all([
+   page.waitForEvent('download'),page.locator('[data-history=export]').click()
+ ]);
+ const historyPath=await download.path();
  await page.evaluate(()=>window.MaCollectionAccount.cloudLogout());
  assert.equal(await page.locator('[data-history=rows] li').count(),0);
  assert.ok(await page.locator('[data-history=export]').isDisabled());
+ await page.context().setOffline(true);
+ await page.locator('[data-history=file]').setInputFiles(historyPath);
+ await page.locator('[data-history=view]:enabled').waitFor();
+ await page.locator('[data-history=view]').selectOption('progress');
+ assert.match(await page.locator('[data-history=status]').innerText(),/249 titres/);
+ assert.equal(await page.locator('[data-history=profile]').isDisabled(),true);
+ await page.locator('[data-history=search]').fill('episode 240');
+ assert.equal(await page.locator('[data-history=rows] li').count(),1);
+ await page.evaluate(()=>window.dispatchEvent(new Event('mc-cloud-session-changed')));
+ assert.equal(await page.locator('[data-history=rows] li').count(),0);
+ assert.ok(await page.locator('[data-history=export]').isDisabled());
+ console.log('Historique local vérifié hors connexion après déconnexion.');
+
  assert.deepEqual(errors,[]);
  samples.sort((a,b)=>a-b);
  console.log('KOVELYX_PORTABLE_OK',JSON.stringify({dossiers:results.count,blocs:results.parts,

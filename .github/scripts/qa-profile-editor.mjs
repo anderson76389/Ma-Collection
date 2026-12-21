@@ -167,6 +167,10 @@ try {
   assert.equal(copyReport.collections.length>0,true);
   const backupData=JSON.parse(await readFile(await downloaded.path(),'utf8'));
   assert.equal(backupData[0].id,'ancienne');
+  await page.evaluate(()=>window.dispatchEvent(new Event('mc-cloud-session-changed')));
+  assert.ok(await root.locator('[data-profile-action="publish"]').isDisabled());
+  assert.equal(await root.locator('[data-profile-action="load"]').count(),0);
+  assert.equal(await page.evaluate(()=>window.__qaCloudCopyCalls.length),1);
   await root.locator('[data-profile-action="close"]').click();
   await page.evaluate(()=>{window.MaCollectionCloudPush=window.__qaCloudPushOriginal;});
   assert.deepEqual(errors,[]);
