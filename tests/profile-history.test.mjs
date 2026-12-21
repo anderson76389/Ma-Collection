@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readProfiles, readProfileHistory, readHistoryFile} from '../profile-history.mjs';
+import {readProfiles, readProfileHistory, readHistoryFile, portableHistory} from '../profile-history.mjs';
 
 const id = '11111111-1111-4111-8111-111111111111';
 const row = (category,itemKey,payload,deleted=false) => ({category,itemKey,payload,deleted});
@@ -110,4 +110,22 @@ test('export illisible, tronqué, trop volumineux ou annulé ne fournit aucune d
   await assert.rejects(readHistoryFile({size:33554433,text:()=>assert.fail()}),/32 Mo/);
   const c=new AbortController();
   await assert.rejects(readHistoryFile({size:42,text:async()=>{c.abort();return '{}';}},c.signal),{name:'AbortError'});
+});
+
+test('un serveur à pagination classique ne peut pas commencer à fournir des curseurs à mi-parcours',async()=>{
+  let n=0;
+  await assert.rejects(readProfileHistory(async()=>Response.json({items:Array(25).fill(null),
+    nextOffset:25*++n,...(n===1?{}:{nextCursor:'6-62'})}),id),/Curseur/);
+  assert.equal(n,2);
+});
+
+test('la copie autonome conserve les titres comme texte et exclut les données de compte',()=>{
+  const title='</ScRiPt><img src="https://invalid.test" onerror="alert(1)"> & É';
+  const lists={library:[{title, id:'secretID',privateField:'secretTag'}],progress:[],watched:[],token:'secretToken'};
+  const html=portableHistory(lists,'progress');
+  assert.match(html,/default-src 'none'/);
+  assert.doesNotMatch(html,/<img|secret|unsafe-inline/i);
+  const json=html.match(/<script type="application\/json" id="data">([^<]+)<\/script>/)[1];
+  assert.deepEqual(JSON.parse(json),{library:[{title}],progress:[],watched:[]});
+  assert.match(html,/value="progress" selected/);
 });

@@ -1,18 +1,10 @@
-import {readProfiles, readProfileHistory, readHistoryFile} from './profile-history.mjs?v=4';
+import {readProfiles, readProfileHistory, readHistoryFile, bindHistory, portableHistory} from './profile-history.mjs?v=5';
 
-const views = {library:'Bibliothèque', progress:'Progression', watched:'Titres vus'};
-const dateFormat = new Intl.DateTimeFormat('fr-FR', {dateStyle:'medium'});
-let dialog, profiles, lists, activeView, generation = 0, displayed = 0, opener;
-
+let dialog, profiles, lists, generation = 0, opener;
 const api = () => window.MaCollectionAccount;
 const el = key => dialog.querySelector('[data-history="' + key + '"]');
 const notice = message => { el('status').textContent = message; };
-const formatSearch = value => value.toLocaleLowerCase('fr').normalize('NFD').replace(/\p{M}/gu, '');
-const formatDate = value => value > 0 && value <= 8.64e15 ? dateFormat.format(value) : '';
-const pageSize = 50;
-let controller, sameSession, filtered;
-let titles = new WeakMap();
-let previousRows, previousSearch, localFile = false;
+let controller, sameSession, localFile = false;
 
 function nextRequest() {
   controller?.abort();
@@ -44,11 +36,9 @@ function clearLists() {
   localFile = false;
   lists = null;
   el('profile').options[0].textContent = 'Choisir un profil';
-  filtered = previousRows = previousSearch = null;
-  titles = new WeakMap();
-  displayed = pageSize;
+  el('view').onchange = el('search').oninput = el('more').onclick = null;
   el('search').value = '';
-  for (const key of ['search','view','export']) el(key).disabled = true;
+  for (const key of ['search','view','export','portable']) el(key).disabled = true;
   el('rows').replaceChildren();
   el('more').hidden = true;
 }
@@ -83,7 +73,9 @@ function mount() {
   <div class="mc-profile-toolbar">
     <button type="button" data-history="more" hidden>Afficher plus de titres</button>
     <button type="button" data-history="export" disabled>Télécharger l’historique et la bibliothèque (.json)</button>
-  </div>`;
+    <button type="button" data-history="portable" disabled>Télécharger une copie hors connexion (.html)</button>
+  </div>
+  <p>La copie HTML s’ouvre dans ton navigateur, sans connexion ni compte. Elle contient tout l’historique et la bibliothèque du profil en clair. Garde-la sur un appareil privé.</p>`;
   document.body.append(dialog);
   el('close').onclick = () => dialog.close();
   el('account').onclick = () => { dialog.close(); window.MaCollectionAccountUi?.openModal('cloud'); };
@@ -95,10 +87,8 @@ function mount() {
     if (file) void openLocal(file);
   };
   el('profile').onchange = loadHistory;
-  el('view').onchange = () => { activeView = el('view').value; renderRows(); };
-  el('search').oninput = () => renderRows();
-  el('more').onclick = () => { renderRows(true); };
-  el('export').onclick = exportHistory;
+  el('export').onclick = () => exportHistory(false);
+  el('portable').onclick = () => exportHistory(true);
   dialog.addEventListener('close', () => {
     // A close notification can arrive after a new opening.
     if (dialog.open) return;
@@ -182,9 +172,8 @@ async function loadHistory() {
 
 function displayHistory(result) {
   lists = result;
-  for (const key of ['search','view','export']) el(key).disabled = false;
-  activeView = el('view').value;
-  renderRows();
+  for (const key of ['search','view','export','portable']) el(key).disabled = false;
+  bindHistory(dialog, lists, canDisplay);
 }
 
 async function openLocal(file) {
@@ -201,58 +190,22 @@ async function openLocal(file) {
     localFile = true;
     el('profile').options[0].textContent = 'Fichier local · lecture seule';
     if (!result[el('view').value].length)
-      el('view').value = Object.keys(views).find(key => result[key].length) || 'library';
+      el('view').value = Object.keys(result).find(key => result[key].length) || 'library';
     displayHistory(result);
   } catch (error) {
     if (ticket === generation && dialog.open) notice(error.message || 'Historique illisible.');
   }
 }
 
-function renderRows(append = false) {
+function exportHistory(portable) {
   if (!lists || !canDisplay()) return;
-  const start = append ? displayed : 0;
-  if (!append) {
-    const search = formatSearch(el('search').value.trim());
-    const rows = lists[activeView];
-    // Keep search synchronous for keyboard navigation. Extending a query can
-    // only remove matches. Backspace and view changes start from the full list.
-    const narrow = rows === previousRows && search.startsWith(previousSearch);
-    if (narrow && search === previousSearch && displayed === pageSize) return;
-    const source = narrow ? filtered : rows;
-    previousRows = rows;
-    previousSearch = search;
-    filtered = !search ? rows : source.filter(row => {
-      if (!titles.has(row)) titles.set(row, formatSearch(row.title));
-      return titles.get(row).includes(search);
-    });
-  }
-  displayed = start + pageSize;
-  const fragment = document.createDocumentFragment();
-  for (const item of filtered.slice(start, displayed)) {
-    const li = document.createElement('li');
-    const title = document.createElement('strong');
-    title.textContent = item.title;
-    const content = [item.season != null ? 'Saison ' + item.season : '', item.episode != null ? 'Épisode ' + item.episode : '', formatDate(item.updatedAt)];
-    if (item.completed) content.push('Terminé');
-    else if (item.durationMs > 0 && item.positionMs != null) content.push(Math.min(100,Math.round(item.positionMs/item.durationMs*100)) + ' %');
-    const detail = document.createElement('span');
-    detail.textContent = content.filter(Boolean).join(' · ');
-    li.append(title, detail);
-    fragment.append(li);
-  }
-  if (append) el('rows').append(fragment);
-  else el('rows').replaceChildren(fragment);
-  el('more').hidden = filtered.length <= displayed;
-  notice(filtered.length ? views[activeView] + ' · ' + filtered.length + (filtered.length === 1 ? ' titre' : ' titres') : (el('search').value.trim() ? 'Aucun titre ne correspond à cette recherche.' : 'Aucun titre dans cette rubrique.'));
-}
-
-function exportHistory() {
-  if (!lists || !canDisplay()) return;
-  const file = new Blob([JSON.stringify({schema:1, ...lists},null,2)],{type:'application/json'});
+  const file = portable
+    ? new Blob([portableHistory(lists, el('view').value)], {type:'text/html;charset=utf-8'})
+    : new Blob([JSON.stringify({schema:1, ...lists},null,2)],{type:'application/json'});
   const url = URL.createObjectURL(file);
   const a = document.createElement('a');
   a.href = url;
-  a.download = 'Kovelyx-bibliotheque-historique.json';
+  a.download = 'Kovelyx-bibliotheque-historique.' + (portable ? 'html' : 'json');
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }

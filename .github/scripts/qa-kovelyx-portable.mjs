@@ -5,7 +5,7 @@
  */
 import {tmpdir} from 'node:os';
 import {resolve,join} from 'node:path';
-import {fileURLToPath} from 'node:url';
+import {fileURLToPath,pathToFileURL} from 'node:url';
 import {createServer} from 'node:net';
 import {chromium} from 'playwright';
 import {spawn,execFileSync} from 'node:child_process';
@@ -205,9 +205,15 @@ try {
    page.waitForEvent('download'),page.locator('[data-history=export]').click()
  ]);
  const historyPath=await download.path();
+ const [portable]=await Promise.all([
+   page.waitForEvent('download'),page.locator('[data-history=portable]').click()
+ ]);
+ const copy=join(dir,'historique.html');
+ await portable.saveAs(copy);
  await page.evaluate(()=>window.MaCollectionAccount.cloudLogout());
  assert.equal(await page.locator('[data-history=rows] li').count(),0);
  assert.ok(await page.locator('[data-history=export]').isDisabled());
+ assert.ok(await page.locator('[data-history=portable]').isDisabled());
  await page.context().setOffline(true);
  await page.locator('[data-history=file]').setInputFiles(historyPath);
  await page.locator('[data-history=view]:enabled').waitFor();
@@ -219,7 +225,25 @@ try {
  await page.evaluate(()=>window.dispatchEvent(new Event('mc-cloud-session-changed')));
  assert.equal(await page.locator('[data-history=rows] li').count(),0);
  assert.ok(await page.locator('[data-history=export]').isDisabled());
- console.log('Historique local vérifié hors connexion après déconnexion.');
+ assert.ok(await page.locator('[data-history=portable]').isDisabled());
+ const offline=await browser.newPage({offline:true,viewport:{width:360,height:720}});
+ offline.on('pageerror',e=>errors.push(e.name));
+ const requests=[];
+ offline.on('request',r=>requests.push(r.url()));
+ await offline.goto(pathToFileURL(copy).href);
+ assert.match(await offline.locator('[data-history=status]').innerText(),/249 titres/);
+ assert.equal(await offline.locator('li').count(),50);
+ await offline.locator('[data-history=more]').click();
+ assert.equal(await offline.locator('li').count(),100);
+ await offline.locator('input').fill('episode 240');
+ assert.equal(await offline.locator('li').count(),1);
+ await offline.locator('select').selectOption('watched');
+ await offline.locator('select').selectOption('progress');
+ assert.equal(await offline.locator('li').count(),1);
+ assert.deepEqual(requests,[pathToFileURL(copy).href]);
+ assert.equal(await offline.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+ await offline.close();
+ console.log('Historique JSON et copie HTML autonome vérifiés hors connexion après déconnexion.');
 
  assert.deepEqual(errors,[]);
  samples.sort((a,b)=>a-b);
