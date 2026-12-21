@@ -57,6 +57,7 @@ export async function readProfileHistory(fetchCloud, profileId) {
     // Older Workers use offsets. Once a cursor is supplied it must advance.
     if (data.nextCursor !== undefined || (offset && cursor)) {
       const next = data.nextCursor;
+      if (offset && !cursor && next != null) throw new Error('Curseur de profil inattendu.');
       if (data.nextOffset === null ? next !== null :
           (typeof next !== 'string' || !/^[0-7]-(?:[0-9a-f]{2}){1,800}$/.test(next) ||
            (cursor !== 'start' && next <= cursor))) {
@@ -125,4 +126,96 @@ export async function readHistoryFile(file, signal) {
     }
   }
   return lists;
+}
+
+// Shared by the signed-in dialog and the standalone copy. Keep this function
+// self-contained so a saved copy also works when the site is unavailable.
+export function bindHistory(root, lists, canDisplay = () => true) {
+  const el = key => root.querySelector('[data-history="' + key + '"]');
+  const notice = message => { el('status').textContent = message; };
+  const views = {library:'Bibliothèque', progress:'Progression', watched:'Titres vus'};
+  const dateFormat = new Intl.DateTimeFormat('fr-FR', {dateStyle:'medium'});
+  const formatDate = value => value > 0 && value <= 8.64e15 ? dateFormat.format(value) : '';
+  const formatSearch = value => value.toLocaleLowerCase('fr').normalize('NFD').replace(/\p{M}/gu, '');
+  const pageSize = 50;
+  const titles = new WeakMap();
+  let filtered, previousRows, previousSearch, displayed = 0;
+  el('view').onchange = () => renderRows();
+  el('search').oninput = () => renderRows();
+  el('more').onclick = () => renderRows(true);
+  renderRows();
+
+  function renderRows(append = false) {
+    if (!canDisplay()) return;
+    const activeView = el('view').value;
+    const start = append ? displayed : 0;
+    if (!append) {
+      const search = formatSearch(el('search').value.trim());
+      const rows = lists[activeView];
+      // Keep search synchronous for keyboard navigation. Extending a query can
+      // only remove matches. Backspace and view changes start from the full list.
+      const narrow = rows === previousRows && search.startsWith(previousSearch);
+      if (narrow && search === previousSearch && displayed === pageSize) return;
+      const source = narrow ? filtered : rows;
+      previousRows = rows;
+      previousSearch = search;
+      filtered = !search ? rows : source.filter(row => {
+        if (!titles.has(row)) titles.set(row, formatSearch(row.title));
+        return titles.get(row).includes(search);
+      });
+    }
+    displayed = start + pageSize;
+    const fragment = document.createDocumentFragment();
+    for (const item of filtered.slice(start, displayed)) {
+      const li = document.createElement('li');
+      const title = document.createElement('strong');
+      title.textContent = item.title;
+      const content = [item.season != null ? 'Saison ' + item.season : '', item.episode != null ? 'Épisode ' + item.episode : '', formatDate(item.updatedAt)];
+      if (item.completed) content.push('Terminé');
+      else if (item.durationMs > 0 && item.positionMs != null) content.push(Math.min(100,Math.round(item.positionMs/item.durationMs*100)) + ' %');
+      const detail = document.createElement('span');
+      detail.textContent = content.filter(Boolean).join(' · ');
+      li.append(title, detail);
+      fragment.append(li);
+    }
+    if (append) el('rows').append(fragment);
+    else el('rows').replaceChildren(fragment);
+    el('more').hidden = filtered.length <= displayed;
+    notice(filtered.length ? views[activeView] + ' · ' + filtered.length + (filtered.length === 1 ? ' titre' : ' titres') : (el('search').value.trim() ? 'Aucun titre ne correspond à cette recherche.' : 'Aucun titre dans cette rubrique.'));
+  }
+}
+
+// No profile identifier, account data, URLs or raw sync payloads. Treat
+// even normalized titles as untrusted text, never HTML or executable code.
+export function portableHistory(lists, view) {
+  const nonce = btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(18))));
+  const fields = ['library','progress','watched','title','season','episode','updatedAt','completed','durationMs','positionMs'];
+  const data = JSON.stringify(lists, fields).replaceAll('<', '\\u003c');
+  const selected = key => view === key ? ' selected' : '';
+  return `<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'nonce-${nonce}'; style-src 'nonce-${nonce}'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ma Collection · Historique Kovelyx</title>
+<style nonce="${nonce}">
+  body{color-scheme:dark;background:#10121b;color:#f5f6ff;font:1rem/1.5 system-ui,sans-serif;max-width:48rem;margin:auto;padding:1rem}
+  h1{font-size:1.55rem} p,span{color:#c6cbe2} label,span{display:block}
+  button,input,select{box-sizing:border-box;font:inherit;background:#222638;color:inherit;border:1px solid #737995;border-radius:.5rem;padding:.65rem;margin:.25rem 0 1rem;width:100%}
+  button{cursor:pointer} :focus-visible{outline:3px solid #98d7ff}
+  ul{list-style:none;padding:0} li{border-top:1px solid #393d51;padding:.8rem 0;overflow-wrap:anywhere}
+</style></head><body>
+<h1>Bibliothèque et historique Kovelyx</h1>
+<p>Copie privée du ${new Date().toLocaleDateString('fr-FR')} · Hors connexion · Lecture seule</p>
+<label>Rubrique<select data-history="view">
+<option value="library"${selected('library')}>Bibliothèque</option>
+<option value="progress"${selected('progress')}>Progression</option>
+<option value="watched"${selected('watched')}>Titres vus</option>
+</select></label>
+<label>Rechercher un titre<input data-history="search" type="search" autocomplete="off"></label>
+<p role="status" data-history="status"></p><ul data-history="rows"></ul>
+<button data-history="more" hidden>Afficher plus de titres</button>
+<noscript>Active JavaScript dans ton navigateur pour lire cette copie.</noscript>
+<script type="application/json" id="data">${data}</script>
+<script nonce="${nonce}">(${bindHistory.toString()})(document, JSON.parse(document.getElementById('data').textContent))</script>
+</body></html>`;
 }
