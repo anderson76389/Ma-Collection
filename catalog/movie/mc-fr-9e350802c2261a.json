@@ -13,7 +13,7 @@
       "id": "tmdb:1866031",
       "type": "movie",
       "name": "Tous en scène : Le concours de danse",
-      "poster": "https://image.tmdb.org/t/p/w500/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/5tjugOHNlHX3JHew207GG044nsJ.jpg",
       "description": "Dans ce joyeux court-métrage d'animation qui réunit les personnages des films à succès \"Tous en scène\", un jeune Buster Moon enflamme la piste pour célébrer les fêtes.",
       "releaseInfo": "2026"
@@ -31,9 +31,18 @@
       "id": "tmdb:940009",
       "type": "movie",
       "name": "Ray Gunn",
-      "poster": "https://image.tmdb.org/t/p/w500/9GWsDvRLsva2JlshagTVEs5HgRi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
-      "description": "Dans le futur, les humains cohabitent avec les extraterrestres. Le dernier détective privé humain est engagé pour enquêter sur la fidélité d'une célèbre pop star.",
+      "poster": "https://image.tmdb.org/t/p/w500/6nk2JzxSHj8AsecBcL9wfQHObsX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+      "description": "À Metropia, une ville tentaculaire dans un futur alternatif vu depuis l'année 1939, le détective privé Raymond Gunn est entraîné dans une affaire impliquant des aliens, des meurtriers et une star des médias nommée Venus Nova.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1817736",
+      "type": "movie",
+      "name": "Tornade et l'étoile polaire",
+      "poster": "https://image.tmdb.org/t/p/w500/nniKOAZrLyL17Lvi2i6qOd9cfbW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
+      "description": "Une courageuse petite biche nommée Tornade s'échappe d'un cirque ambulant, vient en aide au traîneau du père Noël et finit par rejoindre son attelage. Ainsi commence l'histoire des rennes du père Noël.",
       "releaseInfo": "2026"
     },
     {
@@ -61,6 +70,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg",
       "background": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "description": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèges…",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1876373",
+      "type": "movie",
+      "name": "Marvel's Doctor Doom vs. Avengers",
+      "poster": "https://image.tmdb.org/t/p/w500/8DBvNEIrieDpRiOJnHD7VIDgHIw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iqEDOvhCJsdfR56UbmonUUsz868.jpg",
+      "description": "Les Avengers (Hulk, Iron Man, Captain America, Thor et Black Panther) affrontent l'un de leurs plus redoutables ennemis : le Docteur Fatalis. Après d'étranges rencontres avec des dinosaures à New York et des Fatalibots dans la tour des Avengers, la Femme invisible des Quatre Fantastiques révèle l'identité du coupable et raconte le passé de Victor von Fatalis. Un combat épique entre super-héros et super-vilain éclate alors en Latvérie. Les Avengers parviendront-ils à vaincre le Docteur Fatalis ou sont-ils promis à une fin… fatale ?",
       "releaseInfo": "2026"
     },
     {
@@ -103,9 +121,9 @@
       "id": "tmdb:1117898",
       "type": "movie",
       "name": "Le Chat Chapeauté",
-      "poster": "https://image.tmdb.org/t/p/w500/jBcFgdERUGw0au9fYZc5X9M8Dfs.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-      "description": "Le Chat se voit confier sa mission la plus difficile jusqu'à présent... aider deux frères et sœurs qui ont du mal à s'installer dans une nouvelle ville.",
+      "poster": "https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+      "description": "Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînant, eux et le public, dans un voyage fantastique à travers un monde encore jamais vu.",
       "releaseInfo": "2026"
     },
     {
@@ -153,29 +171,11 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1477104",
+      "id": "tmdb:1760194",
       "type": "movie",
-      "name": "Shaun le Mouton : La Bêêête d'Halloween",
-      "poster": "https://image.tmdb.org/t/p/w500/xErbSB79RgyH8xCkChItWx2UKdr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
-      "description": "À Halloween, les habitants de la ferme de Mossy Bottom se réjouissent des festivités, jusqu’à ce que le Fermier maladroit saccage les citrouilles bien-aimées du troupeau. Lorsque Shaun se transforme en scientifique fou pour résoudre le problème, les choses dérapent : le Fermier disparaît et une bête sauvage rôde dans les bois.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1465063",
-      "type": "movie",
-      "name": "L'Île des souvenirs",
-      "poster": "https://image.tmdb.org/t/p/w500/txvVTbY1cAsBe5tPX9c5m5SM3ml.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
-      "description": "Pendant qu'elles passent une dernière soirée ensemble avant de s'engager sur des voies différentes, Jo et Raissa, amies depuis toujours, trouvent un portail mystérieux qui les transporte sur Nakali, une île mythique peuplée de créatures magiques dont leurs familles philippines leur ont parlé. Alors qu'elles cherchent à rentrer chez elles, Jo et Raissa découvrent que leurs souvenirs sont en péril. Réussiront-elles à quitter l'île avant de s'oublier l'une l'autre ?",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1572116",
-      "type": "movie",
-      "name": "Monster Mia",
-      "poster": "https://image.tmdb.org/t/p/w500/t6XnZqHGq6dCLixjHTjEb0q73tX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tWUDo5HL2lCKhn3RMBPHBgnrOOA.jpg",
+      "name": "Optimus Prime Awakening",
+      "poster": "https://image.tmdb.org/t/p/w500/9oD6JFK8tiys3nUgN9pHHY5OMcR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xpHOtAIpLw5p2tIqyXjkiPFVrLv.jpg",
       "releaseInfo": "2026"
     }
   ]

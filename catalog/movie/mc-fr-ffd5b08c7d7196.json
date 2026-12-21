@@ -5,7 +5,16 @@
       "type": "movie",
       "name": "Unholy Night",
       "poster": "https://image.tmdb.org/t/p/w500/81ihdQpZDOfsKCQQrsGYLnGMkhu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/n32q6TVuhIBacyCOGwfGULOKG95.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qkgrtXdYIdntZmrhz3JolhahXKF.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1379486",
+      "type": "movie",
+      "name": "Victorian Psycho",
+      "poster": "https://image.tmdb.org/t/p/w500/hNa93P4GP6nxi5LybmIRvo1HMzZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+      "description": "En 1858, la gouvernante Winifred Notty arrive au manoir gothique isolé connu sous le nom d’Ensor House. Chargée de l'apprentissage des bonnes manières et de l'enseignement de l'histoire familiale aux enfants, elle devra y parvenir en dissimulant ses tendances psychopathiques. Alors que Winifred s’adapte à la vie d'Ensor House, des membres du personnel disparaissent mystérieusement; rapidement, les propriétaires du domaine en viennent à soupçonner leur nouvelle gouvernante.",
       "releaseInfo": "2026"
     },
     {
@@ -61,10 +70,19 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1760638",
+      "type": "movie",
+      "name": "You Can't Leave",
+      "poster": "https://image.tmdb.org/t/p/w500/xyaTJOKBA1Npm6NCIgr09vvJn93.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/funjffI3I0TcGLfekaqkYg8ZlMc.jpg",
+      "description": "James est en quête de réponses concernant la mystérieuse disparition de sa sœur. Son parcours le mène, lui et un groupe d’amis, dont Olivia, au cœur d’une forêt reculée où ils se retrouvent piégés dans une prison surnaturelle et se retrouvent traqués par des entités obscures.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1125627",
       "type": "movie",
       "name": "DreamQuil",
-      "poster": "https://image.tmdb.org/t/p/w500/jiTZ0Ti3p7jfI80h6ppGSdqIuBt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/gW1P8hhBisLO1Yy6PpupdQEjYK1.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aRfZdEvvPYAoJNn25qJTTYmcyi2.jpg",
       "releaseInfo": "2026"
     },
@@ -152,24 +170,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/zvDKEHLhr6bk4Gxa9oj0DIkWNJh.jpg",
       "background": "https://image.tmdb.org/t/p/w780/lQNmDca1jbDtjo7WunEiqhWYtFA.jpg",
       "description": "Au cœur de l'Amazonie, une mission médicale se transforme en une lutte pour la survie lorsque Boiúna, un prédateur ancestral colossal, se réveille pour reconquérir son territoire. Dans cette jungle où la nature règne en maître, c'est elle qui décide qui vivra et qui mourra.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1437195",
-      "type": "movie",
-      "name": "Diffusion en direct de l'enfer",
-      "poster": "https://image.tmdb.org/t/p/w500/mY3iQP4LH71TMmtXEg65nAxvYZI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eJ4vMJJlnxnKqdJCBDXvNmE0LVp.jpg",
-      "description": "Kevin Hart collabore avec les créateurs de contenu numérique Kai Cenat et Druski pour une diffusion en direct historique dans sa maison « intelligente », mais les choses dégénèrent dans l'humour et un meurtre se produit devant les caméras, piégeant le trio et leurs invités célèbres dans une comédie d'horreur attirant des millions d'internautes.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1767073",
-      "type": "movie",
-      "name": "The Nice Ones",
-      "poster": "https://image.tmdb.org/t/p/w500/akMSRVUZRBZlR9nzbEhRPoQ4xSu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zQmaXGt8MYNRZaV2YVqkFbCoTWq.jpg",
-      "description": "Lorsque Kate rejoint les amis de son petit ami dans un lieu de retraite isolé à la campagne, de vieilles blessures refont surface alors que d’étranges lumières apparaissent dans le ciel. À mesure que le malaise s’installe, les membres du groupe commencent à changer : ils deviennent d’un calme déconcertant, aimables et « gentils ». Considérée comme instable, Kate lutte pour convaincre les autres que quelque chose ne va pas avant que la force qui est à l’origine de tout cela ne se propage.",
       "releaseInfo": "2026"
     }
   ]

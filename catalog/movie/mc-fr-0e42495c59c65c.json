@@ -45,9 +45,18 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1204680",
+      "type": "movie",
+      "name": "Coyote vs. Acme",
+      "poster": "https://image.tmdb.org/t/p/w500/dFwseuSlDUNiwMuElDb3OAOQ8En.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+      "description": "L'avocat Kevin Avery est engagé par Vil Coyote, un personnage des Looney Tunes qui veut attaquer en justice le conglomérat ACME. D'après lui, l'entreprise fabriquerait des produits défectueux. Kevin va découvrir que son ancien patron, Buddy Crane, est désormais le représentant légal de ladite société...",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:980431",
       "type": "movie",
-      "name": "‎Avatar Aang, le dernier maître de l'air",
+      "name": "Avatar Aang, le dernier maître de l'air",
       "poster": "https://image.tmdb.org/t/p/w500/gBZIjh69mhy0hcmYk4TJ8UcPH3v.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
       "description": "Avatar Aang, le dernier Maître de l'Air, apprend l'existence d'un pouvoir ancestral qui pourrait sauver sa culture. Avec ses amis, il se lance dans une quête mondiale pour le trouver avant qu'il ne tombe entre de mauvaises mains.",
@@ -166,15 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/aNQ0ZaF5g2VIq4CXU1VswPFWsx5.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xXKMcz8m9E3x7fMhKpu9nZYZ1py.jpg",
       "description": "Un collégien fait équipe avec des professeurs et des amis pour contrecarrer une invasion extraterrestre...",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1049574",
-      "type": "movie",
-      "name": "Hatch : Protection rapprochée",
-      "poster": "https://image.tmdb.org/t/p/w500/ensF9RUz3RZbLuFNuLVNwv5y6U5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rSRA1p4e3laAAJflzdgtqNlx27Y.jpg",
-      "description": "Quand une de ses informatrices est tuée lors d'un raid qui a mal tourné, Russell Hatch, un agent d'Interpol, devient le protecteur de son fils Jayden. Des années plus tard, alors que la guerre des gangs fait rage, Jayden et son oncle sont sous la menace d'un gang sans pitié en pleine guerre de territoires. Hatch ne va reculer devant rien pour remplir son devoir et combattre tous ceux, ennemis ou prétendus alliés, qui se mettent en travers de son chemin.",
       "releaseInfo": "2025"
     }
   ]

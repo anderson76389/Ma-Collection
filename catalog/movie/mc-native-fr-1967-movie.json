@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tmdb:1547917",
+      "type": "movie",
+      "name": "Un Noël à couper le souffle",
+      "poster": "https://image.tmdb.org/t/p/w500/10RrWFTCWL01PG2cDOQBEY0GojR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3JfxTr2JW8UOaTHXsyUGKItpt92.jpg",
+      "description": "Quand Holly, une souffleuse de verre, a la chance inespérée d'aider son idole sur un célèbre marché de Noël, elle n'hésite pas. Mais elle doit rapidement faire face à l'attitude glaciale de Jack, le responsable des lieux.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1882841",
+      "type": "movie",
+      "name": "Santa Claus Conquers the Martians",
+      "poster": "https://image.tmdb.org/t/p/w500/xedxA5EewUNImxPXOKQNb9stOiZ.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1386749",
       "type": "movie",
       "name": "L'Amoureux mystère de Noël",
@@ -19,6 +35,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1831191",
+      "type": "movie",
+      "name": "Noir comme neige : Chute libre",
+      "poster": "https://image.tmdb.org/t/p/w500/n5mVrpOEexlHEZF8KyHFkehPtBB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yOG5lAL5eUYAE6FXv2YuwPmf2pg.jpg",
+      "description": "En randonnée en haute montagne, Meyer est témoin d'un accident d'avion de tourisme. Parmi les débris, il trouve le cadavre du pilote et une mallette sécurisée qu’un inconnu cagoulé surgi de nulle part tente de lui arracher. Laissé pour mort, Meyer est sauvé par Constance. Il n'a qu'une idée en tête : utiliser la mallette pour attirer son agresseur et éclaircir l'énigme du crash…",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1719043",
       "type": "movie",
       "name": "Fatol",
@@ -27,18 +52,16 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1801799",
+      "id": "tmdb:1884217",
       "type": "movie",
-      "name": "홈커밍",
+      "name": "超凡战队",
+      "poster": "https://image.tmdb.org/t/p/w500/hilMfTHn1FH7PG8KSX3EI6qX9QF.jpg",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1773195",
+      "id": "tmdb:1801799",
       "type": "movie",
-      "name": "Un strike pour Noël",
-      "poster": "https://image.tmdb.org/t/p/w500/84oHAWdRbaprfAJXcJUUh3s6u2O.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/maXw6aS1ot5SpBFwJIt7HjV9xdp.jpg",
-      "description": "Audrey Bell est une restauratrice éphémère globe-trotteuse qui rentre chez elle pour Thanksgiving en apprenant que le bowling adoré de son défunt grand-père, Wonderlanes, sera vendu. Audrey accepte de rester pour une dernière saison des fêtes à Wonderlanes et décide de relancer son emblématique tournoi de bowling pour jeunes Winter Wonderlanes. Pour faire de la publicité pour l'événement, elle s'associe à contrecœur à Jason Miller , un journaliste local, et à son petit ami de lycée...",
+      "name": "홈커밍",
       "releaseInfo": "2026"
     },
     {
@@ -80,7 +103,7 @@
       "id": "tmdb:1244139",
       "type": "movie",
       "name": "Les démons de l'Aube",
-      "poster": "https://image.tmdb.org/t/p/w500/nSNVD95b3GxI8QuG0wq0gSvxAWN.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/uQoiusxKMtjGWe4r6dEo6z0KcgP.jpg",
       "background": "https://image.tmdb.org/t/p/w780/okBdLQ7Cz0sSJujTKfqNfgQGwGv.jpg",
       "description": "Orlando vit toujours chez ses parents et rêve de devenir danseur professionnel, mais pour l’instant, il travaille comme go-go dancer dans un bar gay populaire pour joindre les deux bouts. Marco est sur le point de finir ses études d’infirmiers. Une étincelle instantanée entre les deux garçons se transforme en une romance passionnée que ni l’un ni l’autre ne sait vraiment gérer. Mais une fois l’obscurité de la nuit dissipée, à travers leurs corps entrelacés et leurs âmes synchronisées, ils tenteront de tracer le chemin de leurs destins partagés.",
       "releaseInfo": "2026"
@@ -139,33 +162,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/g1v1ogfa8PCvcYJ1JSmrqbcHMAP.jpg",
       "background": "https://image.tmdb.org/t/p/w780/w4ssqWwSiSumZve63L1gtXd3bC5.jpg",
       "description": "Un animateur d'une émission de télévision pour enfants, frappé d’amnésie, tente de reconstituer son passé trouble. Mais lorsque ses marionnettes se retournent contre lui, ses souvenirs refont surface sous une forme de plus en plus inquiétante.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1516724",
-      "type": "movie",
-      "name": "Pour le plaisir",
-      "poster": "https://image.tmdb.org/t/p/w500/2cWdr2n7VNrLEAer6hMPASIP7Px.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aS282t7mVVmfykD3SrDHaOS5Q9m.jpg",
-      "description": "Et si on vous racontait l’invention du siècle ?  Un couple, une vérité qui explose. Fanny et Tom sont mariés et heureux depuis 20 ans. Mais un jour un secret éclate : Fanny n’a jamais eu d’orgasme. Tom, ingénieur, décide alors de relever un défi audacieux : créer l’objet qui révolutionnera le plaisir féminin.  Ensemble, ils se lancent dans cette quête aussi déjantée qu’émouvante qui va transformer leur couple. Jusqu’où iront-ils ?  Loin très loin",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1656061",
-      "type": "movie",
-      "name": "Immortal Combat",
-      "poster": "https://image.tmdb.org/t/p/w500/mhRAgvQ04DTE4zQN3OSyc9Lonj3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hwg3vj8MAXM8WISFnvjJsXXLHdw.jpg",
-      "description": "Les plus grands guerriers de l'histoire, dont Gengis Khan et Jeanne d'Arc, sont convoqués par une organisation mystérieuse pour participer à un combat à mort. Mais, à l'insu de leurs ravisseurs, les combattants préparent un plan secret : renverser la situation et détruire l'organisation meurtrière de l'intérieur.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1495041",
-      "type": "movie",
-      "name": "Buffet Infinity",
-      "poster": "https://image.tmdb.org/t/p/w500/m3Cl4Fu2lqCbEE2nEmeXKkDJwsp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/AsnZYgCKfB4OXvzoJrw4Ld7mp89.jpg",
-      "description": "L’ouverture d'un nouveau buffet à volonté dans la petite ville de Westridge coïncide avec l'apparition d'un immense gouffre au cœur du comté. Tandis que les habitants disparaissent un à un, une série de publicités locales devient notre seule fenêtre sur l’émergence d'une force sinistre et incontrôlable.",
       "releaseInfo": "2026"
     }
   ]

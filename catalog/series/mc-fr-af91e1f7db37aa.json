@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:340566",
+      "type": "series",
+      "name": "The Witch Farm",
+      "poster": "https://image.tmdb.org/t/p/w500/2Uusds0fq2tPy3UKG6y7nvU3Rkm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tWOCuHK7sHagj6lR9p6pavApqsT.jpg",
+      "description": "En 1989, dans le sud du Pays de Galles, Bill, Liz et leur fils Jonathan, un adolescent, quittent Londres pour s'installer à Heol Fanog, une ferme moderne isolée située dans les contreforts des Brecon Beacons, bien décidés à prendre un nouveau départ. Au début, l’isolement leur donne un sentiment de liberté. Mais lorsque des événements effrayants et inexplicables commencent à se produire autour de la maison et qu’une silhouette étrange fait son apparition, la famille est de plus en plus terrifiée.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:213562",
       "type": "series",
       "name": "Crystal Lake",
@@ -49,7 +58,7 @@
       "type": "series",
       "name": "Un très mauvais pressentiment",
       "poster": "https://image.tmdb.org/t/p/w500/8UbrsXdkYtJOnHrrqVesQVxFZXW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tsatObfXdVBtYmHkjdBEKzKzyNB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1bdq9FKVyBUpOM9qE09WgG9o8Ek.jpg",
       "description": "Une jeune femme a le pressentiment qu'un terrible événement va se produire lors de son mariage. Et plus la cérémonie approche, plus son malaise grandit.",
       "releaseInfo": "2026"
     },
@@ -96,6 +105,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/iDq3avrUgFsAbTEJhRNtmo5aUWA.jpg",
       "background": "https://image.tmdb.org/t/p/w780/sVxit4vKQZnrHejeQupBYadP22g.jpg",
       "description": "Lorsqu'un mystérieux vaisseau spatial s'écrase sur la Terre, une jeune femme et un groupe hétéroclite de soldats tactiques font une découverte fatidique qui les amène à affronter la plus grande menace que la planète ait connue. Alors que les membres de l'équipe dépêchée pour récupérer l'épave recherchent des survivants, ils rencontrent des formes de vie prédatrices absolument terrifiantes. Face à cette nouvelle menace, l'équipe doit se battre pour survivre et faire des choix qui pourraient changer la Terre à jamais.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:290511",
+      "type": "series",
+      "name": "Hell Motel",
+      "poster": "https://image.tmdb.org/t/p/w500/gRfT9XffHqBxvkrW4izh3gd7L4S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/55FTpT8MrqpPveg5zfO4ZnYG3uQ.jpg",
+      "description": "10 passionnés d'histoires criminelles sont invités pour le week-end de réouverture du Cold River Motel, fraîchement rénové et célèbre pour avoir été le théâtre d'une tuerie de masse satanique 30 ans auparavant. L'histoire se répète quand les invités se retrouvent coincés et disparaissent les uns après les autres, de manière de plus en plus brutale.",
       "releaseInfo": "2025"
     },
     {

@@ -63,15 +63,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1315657",
-      "type": "movie",
-      "name": "Yellow Letters",
-      "poster": "https://image.tmdb.org/t/p/w500/39XGBgqfBCTCWNiUD1TQDkxGRtk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jF0cgfoBkmJyknP2nii2NdhChWs.jpg",
-      "description": "Professeur à la faculté d’Ankara, Aziz reçoit la « lettre jaune » qui lui signifie arbitrairement sa révocation. Quand sa femme Derya, célèbre comédienne au théâtre national, la reçoit à son tour, c’est le coup de grâce pour le couple. L’un et l’autre, condamnés pour leurs idées, sont obligés de se réfugier à Istanbul chez la mère d’Aziz. Le compromis entre cette précarité nouvelle et leur engagement politique va mettre leur mariage à l’épreuve.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1408493",
       "type": "movie",
       "name": "Cam Sehpa",
@@ -173,6 +164,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/s2f1VLaVuWSq6nYELqQhnqiKHKh.jpg",
       "background": "https://image.tmdb.org/t/p/w780/j4oYX4LgNnoRYHnkafGYeyVLULi.jpg",
       "description": "Mümtaz, un homme solitaire dans la quarantaine, fait la rencontre de Derya juste avant qu'ils ne se fassent tous les deux percuter par un camion. Depuis cet accident, il se réveille chaque jour depuis trois ans dans le corps d'une personne différente, qui vit sa dernière journée. Un jour, lors d'une cérémonie de remise de prix, il retrouve Derya sans savoir qu’elle aussi subit ce même étrange phénomène, se réveillant chaque matin dans le corps d’une inconnue, et ce, depuis trois ans.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1422227",
+      "type": "movie",
+      "name": "Aşk Sadece Bir An",
+      "poster": "https://image.tmdb.org/t/p/w500/rwiMs8Lr6FAjvXEiQzTJyxLqZee.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oz4HTAYTtT0p8kdruZOAKV20nh9.jpg",
       "releaseInfo": "2025"
     }
   ]

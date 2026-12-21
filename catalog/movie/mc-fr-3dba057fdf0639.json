@@ -140,6 +140,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tmdb:1318803",
+      "type": "movie",
+      "name": "Alpha.",
+      "poster": "https://image.tmdb.org/t/p/w500/1MmgiTj1ggnYwVLXZCjneZpCPQv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7ti3JrDmnt9D4g2wOEguRTNOgut.jpg",
+      "description": "Après la mort de sa mère, Rein, 31 ans, s'installe dans les Alpes pour trouver la paix et la tranquillité en travaillant comme moniteur de snowboard. Mais sa bulle de calme éclate lorsque son père extraverti, Gijs, âgé de soixante ans, arrive lors d'une randonnée à ski et devient le centre d'attention, courtisant la petite amie de Rein et repoussant son fils. Lorsque Rein perd patience, le conflit sur la montagne s'intensifie. La nature ne tarde pas à se déchaîner, transformant leur petite lutte pour la domination en une véritable quête de survie.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:1276945",
       "type": "movie",
       "name": "Le Mauvais Camp 2",
@@ -164,15 +173,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/guE84GFpIeERXqT73K05gnfJ0cQ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/yXwJzc6beR82pg6R3BMaurH4lwq.jpg",
       "description": "Julie, une star montante du tennis évoluant dans un club prestigieux, consacre toute sa vie à son sport. Lorsque l'entraîneur qui pourrait la propulser vers les sommets est suspendu soudainement et qu'une enquête est ouverte, tous les joueurs du club sont encouragés à partager leur histoire. Mais Julie décide de garder le silence.",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:1248893",
-      "type": "movie",
-      "name": "Break-Up Club",
-      "poster": "https://image.tmdb.org/t/p/w500/5HcWRiLqDAPpeNC5KbiUOw4YwIY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eZ9cDoozzDg4ssjjFgmxrWgKb4.jpg",
-      "description": "Vous souhaitez mettre un terme à votre couple, mais vous n’avez tout simplement pas le courage de le faire vous-même ? La solution existe ! Dylan, un jeune célibataire à qui tout réussi, dirige le BREAK-UP CLUB. Sa société permet de « larguer votre conjoint à votre place » et le concept cartonne ! Tout va bien jusqu’au jour où Dylan est embauché pour se débarrasser de Zoë...",
       "releaseInfo": "2024"
     }
   ]

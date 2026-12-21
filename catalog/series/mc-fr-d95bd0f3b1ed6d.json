@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:296244",
+      "type": "series",
+      "name": "Frisco King",
+      "poster": "https://image.tmdb.org/t/p/w500/yw0ugC2tlhjTZUAYrsF7W0ZcsW4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "description": "Après s'être lié d'amitié avec Dwight Manfredi lors des dix années de détention dans une prison fédérale, Russell Lee Washington Jr est envoyé à Tulsa par la famille mafieuse new-yorkaise Renzetti pour éliminer Dwight une bonne fois pour toutes. Mais une fois sur place, Russell est profondément marqué par ce que Dwight a bâti à Tulsa - un empire criminel atypique, bâti sur des règles de loyauté, de respect, et un certain sens de la justice. Inspiré par cette vision d’un nouveau départ, il décide de tourner le dos à sa mission.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:270596",
       "type": "series",
       "name": "Le Meurtre de JonBenét Ramsey",
@@ -64,6 +73,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:340566",
+      "type": "series",
+      "name": "The Witch Farm",
+      "poster": "https://image.tmdb.org/t/p/w500/2Uusds0fq2tPy3UKG6y7nvU3Rkm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tWOCuHK7sHagj6lR9p6pavApqsT.jpg",
+      "description": "En 1989, dans le sud du Pays de Galles, Bill, Liz et leur fils Jonathan, un adolescent, quittent Londres pour s'installer à Heol Fanog, une ferme moderne isolée située dans les contreforts des Brecon Beacons, bien décidés à prendre un nouveau départ. Au début, l’isolement leur donne un sentiment de liberté. Mais lorsque des événements effrayants et inexplicables commencent à se produire autour de la maison et qu’une silhouette étrange fait son apparition, la famille est de plus en plus terrifiée.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:308007",
       "type": "series",
       "name": "The Altruists",
@@ -118,6 +136,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:306179",
+      "type": "series",
+      "name": "Awkwafina : la cheffe improbable",
+      "poster": "https://image.tmdb.org/t/p/w500/kHkVrRxFtbQFY0b9RWoug5A0S1M.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1csFLrwh28PrWyWyeUXzgyt4930.jpg",
+      "description": "L’actrice hollywoodienne et comédienne Nora Lum (a.k.a. Awkwafina) est descendante de la royauté de la restauration... mais elle ne sait pas cuisiner. Partez avec elle dans ce road trip culinaire inspirant, et dans sa quête de raviver la cuisine chinoise tant affectionnée par sa famille.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:338684",
       "type": "series",
       "name": "Une vie arrachée : Natalee Holloway",
@@ -151,33 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/1BeogORCQmxHp0lc9q5GCojzIkI.jpg",
       "background": "https://image.tmdb.org/t/p/w780/yiElAOM1OD09YCuCUbim4QMyvtJ.jpg",
       "description": "Cofondateur du cartel de Sinaloa, partenaire de longue date d’« El Chapo » et fantôme pour les autorités pendant plus de trois décennies. Le documentaire qui raconte sa chute.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:292741",
-      "type": "series",
-      "name": "Nocturne",
-      "poster": "https://image.tmdb.org/t/p/w500/gwoPlr2g3moHYZH05DyRZVgUf6m.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
-      "description": "Lorsqu’une victime du célèbre tueur en série Jurek Walter refait surface en vie, l’enquêteur Jonah Lynn entame une course contre la montre pour retrouver sa dernière proie encore portée disparue. Sa protégée Saga Bauer travaille sous couverture pour faire parler le tueur.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:333533",
-      "type": "series",
-      "name": "Celui qui s'appelait Matthew Perry",
-      "poster": "https://image.tmdb.org/t/p/w500/vQYMKEQ1mvl7Qx8WRGiKjPMEmKT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3nJL65FgsUpmBEIMXc0kt0h5uay.jpg",
-      "description": "Cette série documentaire retrace le succès hollywoodien, la prise de position ouverte et la mort tragique de la star de \"Friends\", à travers le témoignage de ses proches.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:321221",
-      "type": "series",
-      "name": "Minimum Wage",
-      "poster": "https://image.tmdb.org/t/p/w500/iTVhDUbzUFUJ18jrcYM4rw7qGk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tJSM9kwCWHXgoYbrfmJ2vwiizWq.jpg",
-      "description": "Des ados tentent de gérer une petite pizzeria en jonglant entre le lycée, une boss survoltée et un salaire minimum. Une série inspirée de vidéos populaires sur les réseaux sociaux.",
       "releaseInfo": "2026"
     }
   ]

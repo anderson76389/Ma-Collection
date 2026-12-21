@@ -1,12 +1,29 @@
 {
   "metas": [
     {
+      "id": "tmdb:1092934",
+      "type": "movie",
+      "name": "Il ministero dell’amore",
+      "poster": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/AgoQV31gcHH7GSzCag8OHU6arP4.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1137888",
       "type": "movie",
       "name": "L'Homme à la hotte",
       "poster": "https://image.tmdb.org/t/p/w500/uUiuSLdVS6gLohVdQbdJaUGsmuT.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
       "description": "Lorsqu'une elfe rancunière vole la hotte magique du Père Noël à l'approche du réveillon, Noël est menacé. Pour la récupérer sans enfreindre ses propres règles, le Père Noël fait appel à Vance, un voleur figurant sur sa « liste des vilains ». Vance réunit une équipe de marginaux et sa fille pour monter un braquage afin de sauver les fêtes.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1690098",
+      "type": "movie",
+      "name": "Closer 3 : L'un sans l'autre",
+      "poster": "https://image.tmdb.org/t/p/w500/1qgTCXIJusDDYyTQnZhfQ10KjEZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/504d0Q9TpwPFlCTIa4OY0F2DVX.jpg",
+      "description": "Deux ans après leur rupture, Drayton débarque à New York pour lancer sa carrière de quarterback et reconquérir Dallas. Mais celle-ci a refait sa vie, tandis que Drayton doit composer avec une agente particulièrement envahissante !",
       "releaseInfo": "2026"
     },
     {
@@ -153,24 +170,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/kpp9eauMipD9vFqiMFD97uejRdb.jpg",
       "background": "https://image.tmdb.org/t/p/w780/r5RYEmZzm1Z6imS7XfiKPnMlyc7.jpg",
       "description": "Lorsqu'une attaque mondiale coordonnée plonge la planète dans le chaos, le président américain et son dernier agent des services secrets montent à bord de \"The Beast\", une limousine high-tech militarisée et dotée d'un arsenal défensif impressionnant, pour se lancer dans une course effrénée qui décidera du sort du monde libre.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1381078",
-      "type": "movie",
-      "name": "L'Amour de ta vie",
-      "poster": "https://image.tmdb.org/t/p/w500/1zrnRcJ8JOTXYp0Qizad1rnuIA0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4hneB0UFKOZAGJHqJ3VhDcG72uH.jpg",
-      "description": "Maya dont la rencontre fortuite avec Charlie donne naissance à une histoire d'amour passionnée et à la vie dont elle n'osait pas rêver. Lorsque tout bascule, Maya doit déterminer qui elle est, ce qu'elle veut et comment réapprendre à aimer.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1437195",
-      "type": "movie",
-      "name": "Diffusion en direct de l'enfer",
-      "poster": "https://image.tmdb.org/t/p/w500/mY3iQP4LH71TMmtXEg65nAxvYZI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eJ4vMJJlnxnKqdJCBDXvNmE0LVp.jpg",
-      "description": "Kevin Hart collabore avec les créateurs de contenu numérique Kai Cenat et Druski pour une diffusion en direct historique dans sa maison « intelligente », mais les choses dégénèrent dans l'humour et un meurtre se produit devant les caméras, piégeant le trio et leurs invités célèbres dans une comédie d'horreur attirant des millions d'internautes.",
       "releaseInfo": "2026"
     }
   ]

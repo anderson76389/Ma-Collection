@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:296244",
+      "type": "series",
+      "name": "Frisco King",
+      "poster": "https://image.tmdb.org/t/p/w500/yw0ugC2tlhjTZUAYrsF7W0ZcsW4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "description": "Après s'être lié d'amitié avec Dwight Manfredi lors des dix années de détention dans une prison fédérale, Russell Lee Washington Jr est envoyé à Tulsa par la famille mafieuse new-yorkaise Renzetti pour éliminer Dwight une bonne fois pour toutes. Mais une fois sur place, Russell est profondément marqué par ce que Dwight a bâti à Tulsa - un empire criminel atypique, bâti sur des règles de loyauté, de respect, et un certain sens de la justice. Inspiré par cette vision d’un nouveau départ, il décide de tourner le dos à sa mission.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:331480",
       "type": "series",
       "name": "Mais qui diable est Hamish ?",
@@ -89,6 +98,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:225891",
+      "type": "series",
+      "name": "The Madison",
+      "poster": "https://image.tmdb.org/t/p/w500/6P6As5HNzlvbbAmp6cXunl9aH5C.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lhQQE9vlNCKOYWamaHW8CBiI09B.jpg",
+      "description": "Après une tragédie familiale, Stacy Clyburn prend une décision radicale et décide de s'installer avec toute sa famille dans la vallée de la rivière Madison.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:290856",
       "type": "series",
       "name": "Marshals: A Yellowstone Story",
@@ -158,23 +176,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/zNIANQsAs2kbxbzbTTe5dTBzhKe.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ub0xUWZUBoAwy1eBG1uwi9ikaVg.jpg",
       "description": "Quelques années après leur départ du NCIS, Tony DiNozzo est à la tête de sa propre société de sécurité tandis que Ziva David dirige une école de langues. Séparés, ils vivent désormais à Paris pour élever leur fille Tali et essaient tant bien que mal de se reconstruire. Cet élan va être interrompu par une cyberattaque touchant l’entreprise de Tony et mettant en péril leur vie et celle de leur fille. Une course effrénée s’engage alors à travers l’Europe pour retrouver cet ennemi invisible.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:271823",
-      "type": "series",
-      "name": "Playing Gracie Darling",
-      "poster": "https://image.tmdb.org/t/p/w500/7UWdkbSUd1d1GB28IyIKDbftzhM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/suCtNSA0U8Gtb7JxMJ6IfhHJUwa.jpg",
-      "description": "La disparition d'une adolescente, Gracie Darling, au cours d'une séance de spiritisme, il y a 27 ans, demeure un mystère. De nos jours, des enfants d'une petite ville jouent à un jeu apparemment innocent inspiré de la tragédie, mais lorsqu'une autre fille disparaît, le mystère troublant refait surface. Joni, devenue psychologue pour enfants, retourne dans sa ville natale pour affronter les fantômes de son passé et découvrir la vérité derrière la disparition de sa meilleure amie. En faisant équipe avec le sergent local Jay, Joni doit affronter ses peurs les plus profondes, tandis que la sœur de Gracie, Ruth, revit le traumatisme, lorsque sa propre fille disparaît à son tour dans des circonstances étrangement similaires.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:296658",
-      "type": "series",
-      "name": "The Moors Murders: A Search for Justice",
-      "poster": "https://image.tmdb.org/t/p/w500/lDsMTpo0cfkKLNaN9Tgqeoh3Fl6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cTkwJRTK6ouaYUsumfu2vYtwwT3.jpg",
       "releaseInfo": "2025"
     }
   ]

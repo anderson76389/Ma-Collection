@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1170608",
+      "type": "movie",
+      "name": "Dune : Troisième partie",
+      "poster": "https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "description": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1379537",
       "type": "movie",
       "name": "The Gallerist",
@@ -10,11 +19,20 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1452168",
+      "type": "movie",
+      "name": "Behemoth!",
+      "poster": "https://image.tmdb.org/t/p/w500/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "description": "Violoncelliste de talent, Alex Serian rentre chez lui à Los Angeles après vingt ans de tournée. La musique, fil conducteur et passion dévorante de son existence, entraîne alors Alex dans une aventure qui le transformera à jamais.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1280115",
       "type": "movie",
       "name": "Warrior Kid",
       "poster": "https://image.tmdb.org/t/p/w500/1HG5zdKArZMrfk782vMs39JAnEQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hKw8dqVdqNRIuBJUAjUkyaWEnvs.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
       "description": "Jake, un commando de la Marine blessé en mission, aide son neveu Marc, un ado timide et tourmenté, à devenir un jeune guerrier grâce à des principes militaires.",
       "releaseInfo": "2026"
     },
@@ -31,9 +49,9 @@
       "id": "tmdb:1381273",
       "type": "movie",
       "name": "Paper Tiger",
-      "poster": "https://image.tmdb.org/t/p/w500/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-      "description": "New York, Queens, 1986. Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
+      "description": "New York, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens, avec leurs deux garçons adolescents, Scott et Ben. Un soir, Gary, le frère d'Irwin, réapparaît après une longue absence et lui propose de s'associer.",
       "releaseInfo": "2026"
     },
     {
@@ -59,7 +77,7 @@
       "type": "movie",
       "name": "Club Kid",
       "poster": "https://image.tmdb.org/t/p/w500/lfznSwfaXWLxW5TR09IoNV9OwhM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/megaft44gjiiDm7KD074VsjXY4Q.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
       "description": "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête.",
       "releaseInfo": "2026"
     },
@@ -86,7 +104,7 @@
       "type": "movie",
       "name": "The Mosquito Bowl",
       "poster": "https://image.tmdb.org/t/p/w500/9vqBni5nflDX9CmvftTB08Q9kca.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
       "description": "Après Pearl Harbor, quatre stars de football américain universitaire s'engagent dans les Marines, découvrant la force de la fraternité et le prix de la guerre.",
       "releaseInfo": "2026"
     },
@@ -106,6 +124,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/zJZ1ii7XPAJkdBWKIQN2fyyz5cQ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
       "description": "Klara est une amie artificielle qui ne souhaite qu'une chose: trouver le foyer idéal. Lorsque Klara rencontre Josie, chacune perçoit immédiatement chez l'autre une âme soeur. Josie entretient une relation compliquée avec sa mère et toutes deux ont traversé de lourdes épreuves, mais l'émerveillement sincère de Klara et sa loyauté sans faille commencent peu à peu à apaiser les blessures de cette famille et à apporter de la lumière dans l'univers complexe de Josie.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1458099",
+      "type": "movie",
+      "name": "The Last Pickpocket in New York",
+      "poster": "https://image.tmdb.org/t/p/w500/ijH8eonTPxsdbVEz4ctnt1ZFdRm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+      "description": "Harry Lehman, pickpocket de carrière, survit depuis des décennies en subtilisant portefeuilles et objets de valeur dans les rues de New York. Mais lorsqu'il vole un objet appartenant à la mauvaise personne, il se retrouve pris dans un engrenage qui le dépasse. Forcé de traverser la ville pour réparer son erreur et sauver sa peau, Harry doit affronter son âge, ses regrets et un monde criminel qui a évolué plus vite que lui.",
       "releaseInfo": "2026"
     },
     {
@@ -151,33 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/c3O1ApzLnQ1jUXA60kXDraiPPIv.jpg",
       "background": "https://image.tmdb.org/t/p/w780/nDScZ6YR2nfNCeK5bmJ1ujb355b.jpg",
       "description": "Quand Anika, une jeune mère célibataire qui se bat pour préserver l'unité de sa famille, commence à échanger des lettres avec un détenu, Carousel, une relation improbable se noue à distance et prend bientôt une tournure inattendue. Naît alors une puissante histoire d'amour et de rédemption, portée par l'espoir de pouvoir un jour échapper au poids du passé. Car même les relations les plus inconcevables peuvent changer des vies et offrir une seconde chance d'être heureux.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1248832",
-      "type": "movie",
-      "name": "Digger",
-      "poster": "https://image.tmdb.org/t/p/w500/gPCCGMQCrrMNM3mR3vqIdbdJxJ5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
-      "description": "L’homme le plus puissant du monde se lance dans une mission frénétique pour prouver qu’il est le sauveur de l’humanité avant que le désastre qu’il a déclenché ne détruise tout.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1492640",
-      "type": "movie",
-      "name": "UNABOMBER",
-      "poster": "https://image.tmdb.org/t/p/w500/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fADahnU1BPuErlIcALx65eJdtQo.jpg",
-      "description": "Ted Kaczynski, un jeune prodige qui intègre Harvard à 16 ans avant de basculer dans le terrorisme. Soumis à des expériences psychologiques discutables menées par le docteur Henry Murray, le passé tourmenté de Kaczynski refait surface des décennies plus tard, lorsque la traque d'Unabomber menée par l'agente du FBI Joanne Miller met en lumière les conséquences terrifiantes de l'ambition et de l'isolement.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1437396",
-      "type": "movie",
-      "name": "Your Mother Your Mother Your Mother",
-      "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
-      "description": "À Houston, Latif, tueur à gages musulman et père de trois enfants, perd brutalement sa femme. Lorsque son nouveau-né refuse le lait maternisé, il se lance à la recherche d'Une nourrice, une démarche qui le conduit sur la piste d’un ex-militaire devenu prédicateur radical à la tête d’une milice d’extrême droite. Tandis que son ancien employeur tente de le ramener dans le milieu, Latif est entraîné dans un conflit qui menace sa famille autant que ses convictions.",
       "releaseInfo": "2026"
     }
   ]

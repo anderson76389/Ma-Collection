@@ -19,10 +19,19 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1760638",
+      "type": "movie",
+      "name": "You Can't Leave",
+      "poster": "https://image.tmdb.org/t/p/w500/xyaTJOKBA1Npm6NCIgr09vvJn93.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/funjffI3I0TcGLfekaqkYg8ZlMc.jpg",
+      "description": "James est en quête de réponses concernant la mystérieuse disparition de sa sœur. Son parcours le mène, lui et un groupe d’amis, dont Olivia, au cœur d’une forêt reculée où ils se retrouvent piégés dans une prison surnaturelle et se retrouvent traqués par des entités obscures.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1125627",
       "type": "movie",
       "name": "DreamQuil",
-      "poster": "https://image.tmdb.org/t/p/w500/jiTZ0Ti3p7jfI80h6ppGSdqIuBt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/gW1P8hhBisLO1Yy6PpupdQEjYK1.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aRfZdEvvPYAoJNn25qJTTYmcyi2.jpg",
       "releaseInfo": "2026"
     },
@@ -166,15 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/ay12YxITkgfpY107arfcHfuLnQG.jpg",
       "background": "https://image.tmdb.org/t/p/w780/bVGHSe47W6oCQL1Q88pvRAet51A.jpg",
       "description": "Tova, une veuve âgée, se lie d'une amitié improbable avec Marcellus, une pieuvre géante et pacifique qui vit dans l'aquarium où elle travaille. Sans que Tova le sache, Marcellus s'est donné pour mission de résoudre un mystère qui guérira le cœur de la veuve et la mènera à une découverte qui changera sa vie. Basé sur le livre à succès.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1301421",
-      "type": "movie",
-      "name": "Les Moutons détectives",
-      "poster": "https://image.tmdb.org/t/p/w500/5GjWHaN6XW9RbeUqqYbzfKSThqX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
-      "description": "Lorsque son fermier bien-aimé est retrouvé mort dans des circonstances mystérieuses, un troupeau de moutons conclut qu'il devra résoudre le meurtre lui-même. Cette quête l'oblige à quitter son pâturage pour la première fois et à se confronter à une réalité brutale : le monde des humains est bien plus complexe qu'il y paraît dans les livres.",
       "releaseInfo": "2026"
     }
   ]

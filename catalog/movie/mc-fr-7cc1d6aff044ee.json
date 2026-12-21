@@ -12,7 +12,7 @@
       "id": "tmdb:1753205",
       "type": "movie",
       "name": "Rammstein: Live in Mexico City",
-      "poster": "https://image.tmdb.org/t/p/w500/jWASRyL51gUMeQJuZLdgDC3rTKa.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tEwpgnehlL9prp5ipjntoniCCJH.jpg",
       "background": "https://image.tmdb.org/t/p/w780/3lmCHJoL2qtohUPEZLC5PdwA558.jpg",
       "description": "Live in Mexico City est un film-concert de Rammstein, tourné lors des trois concerts à guichets fermés du groupe au Foro Sol de Mexico, les 1er, 2 et 4 octobre 2022, pendant le Stadium Tour. Ces concerts ont rassemblé près de 200 000 spectateurs au total.  Le film restitue la mise en scène spectaculaire du groupe : scénographie monumentale, pyrotechnie et morceaux issus de plusieurs périodes de sa carrière. La tournée des stades qu’il documente s’est déroulée de 2019 à 2024 et a compté 135 concerts pour environ six millions de spectateurs.",
       "releaseInfo": "2026"
@@ -65,7 +65,7 @@
       "id": "tmdb:1473148",
       "type": "movie",
       "name": "Gentle Monster",
-      "poster": "https://image.tmdb.org/t/p/w500/v7sbP2qv8ezCfo9FOI6DVUXDSaw.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/dF4ksezer1vOR3nsnyR4ZCIZakK.jpg",
       "background": "https://image.tmdb.org/t/p/w780/A8ZP4aE0gq9FrHydF9HU4LCmrtF.jpg",
       "description": "Lucy et Philip sont heureux, ils viennent d’emménager avec leur fils dans une maison de campagne près de Munich. Un matin, leur vie bascule lorsque la police se présente à leur domicile pour arrêter Philip et saisir ses ordinateurs. Bouleversée, Lucy cherche la vérité sur son mari. Qui est-il réellement ? Doit-elle l’éloigner de son fils ?",
       "releaseInfo": "2026"
@@ -103,6 +103,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/sWFzFNvqpas8y0BFSx0o7dURG8H.jpg",
       "background": "https://image.tmdb.org/t/p/w780/oAFBdUTyyJZ7EMImZAdMGuPvt6V.jpg",
       "description": "Pour Olli, une chose est claire : son meilleur ami Matze a manifestement été manipulé par sa nouvelle petite amie Rebecca. Son influence désastreuse compromet non seulement leur amitié, mais surtout le voyage autour du monde qu'Olli et Matze préparent depuis des années dans les moindres détails. Il n'y a donc qu'une seule solution : il faut arrêter Rebecca ! Avec son copain Schmitti, Olli passe à l'offensive. Mais contre toute attente, Rebecca a elle aussi plus d'un tour dans son sac. La bataille commence.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1328335",
+      "type": "movie",
+      "name": "Steckerlfischfiasko",
+      "poster": "https://image.tmdb.org/t/p/w500/uOYnVDF8tfLBmGURJg0j17kgbaI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xUYOpSGPBlD2zJPElfzLdfLlant.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -166,14 +174,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/DFYs7yHURS7v4xUzN8a5kian1s.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7weSO3kEzMpMgdmte4AasS0tbeV.jpg",
       "description": "Après avoir adopté un chien pour redorer son image, une politicienne se rend dans un camp de dressage atypique dans les Alpes… mais c'est bien elle qui a le plus à apprendre.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1437698",
-      "type": "movie",
-      "name": "Horst Schlämmer sucht das Glück",
-      "poster": "https://image.tmdb.org/t/p/w500/lEg0bWvMTZ7s86ZoUp31ppXX3tG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/a7WRBpORY9BIMMWwxwluIfIdyFz.jpg",
       "releaseInfo": "2026"
     }
   ]

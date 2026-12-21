@@ -31,9 +31,18 @@
       "id": "tmdb:280685",
       "type": "series",
       "name": "Ozark Law",
-      "poster": "https://image.tmdb.org/t/p/w500/tmUSbU7Tz8G6OooJoO8V4yqQws1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jdlgqK78rFp2lx54gJDjrSDjPN5.jpg",
       "background": "https://image.tmdb.org/t/p/w780/gJinaXMDVPStjPthSReaMrptbZH.jpg",
       "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:35086",
+      "type": "series",
+      "name": "Alaska State Troopers",
+      "poster": "https://image.tmdb.org/t/p/w500/kJsjrCenmPzhvyRoPuTQi7B98ty.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dGGZY62MaDv6jmYZZEGD7Q2myhn.jpg",
+      "description": "Suivez ces agents de sécurité qui ont pour mission de protéger les vies, les biens et les droits constitutionnels des habitants dans l’un des Etats les plus hostiles : l’Alaska.",
+      "releaseInfo": "2009"
     },
     {
       "id": "tmdb:323133",
@@ -44,28 +53,11 @@
       "releaseInfo": "2025"
     },
     {
-      "id": "tmdb:35086",
-      "type": "series",
-      "name": "Alaska State Troopers",
-      "poster": "https://image.tmdb.org/t/p/w500/iwI0baUzUbT4k0EpZoY245lTk0s.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ifnrPkfLOIu2l2Ym0K11u29Q6ri.jpg",
-      "description": "Suivez ces agents de sécurité qui ont pour mission de protéger les vies, les biens et les droits constitutionnels des habitants dans l’un des Etats les plus hostiles : l’Alaska.",
-      "releaseInfo": "2009"
-    },
-    {
       "id": "tmdb:282474",
       "type": "series",
       "name": "Oceanfront Property Hunt",
-      "poster": "https://image.tmdb.org/t/p/w500/9maz1sWuokDFHN7QFBGj2MMiSu7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8v4OsVt22L0CobdZ72XJh37Bc9Q.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:304172",
-      "type": "series",
-      "name": "Murder on Trial",
-      "poster": "https://image.tmdb.org/t/p/w500/SsUdC6oBlhr1DAlgS6dnxuM1of.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jcrn60BZS9OuULulth6ipXdsJ1D.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/diS4VEtjOqmqz0JEbFONNANH0Dq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dI0qi66V4bK2J0EAS7e02n2UdBq.jpg",
       "releaseInfo": "2025"
     },
     {
@@ -75,6 +67,22 @@
       "poster": "https://image.tmdb.org/t/p/w500/c0zbnGeRiTAnvIXeSkMfvNLKVpX.jpg",
       "background": "https://image.tmdb.org/t/p/w780/nNZcmKcDtR3pexbFIc8jhqoAyHh.jpg",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:314018",
+      "type": "series",
+      "name": "Live PD: Greatest Shifts",
+      "poster": "https://image.tmdb.org/t/p/w500/6bgzhOjXaO2Yhqkd2cNFyMXcXwU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9me5jI3Sxlz3PF1EyU3Fyvsw1X7.jpg",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:304172",
+      "type": "series",
+      "name": "Murder on Trial",
+      "poster": "https://image.tmdb.org/t/p/w500/SsUdC6oBlhr1DAlgS6dnxuM1of.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jcrn60BZS9OuULulth6ipXdsJ1D.jpg",
+      "releaseInfo": "2025"
     }
   ]
 }

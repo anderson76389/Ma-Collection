@@ -1,28 +1,28 @@
 {
   "metas": [
     {
+      "id": "tmdb:1003596",
+      "type": "movie",
+      "name": "Avengers : Doomsday",
+      "poster": "https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "description": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1170608",
       "type": "movie",
       "name": "Dune : Troisième partie",
       "poster": "https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
       "background": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "description": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1003596",
-      "type": "movie",
-      "name": "Avengers : Doomsday",
-      "poster": "https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-      "description": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
+      "description": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
       "releaseInfo": "2026"
     },
     {
       "id": "tmdb:1300968",
       "type": "movie",
       "name": "Hunger Games : Lever de soleil sur la moisson",
-      "poster": "https://image.tmdb.org/t/p/w500/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/lDzaqRQC9IlglkygLxZaJFBm6vB.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "description": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais.",
       "releaseInfo": "2026"
@@ -67,7 +67,7 @@
       "id": "tmdb:1125627",
       "type": "movie",
       "name": "DreamQuil",
-      "poster": "https://image.tmdb.org/t/p/w500/jiTZ0Ti3p7jfI80h6ppGSdqIuBt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/gW1P8hhBisLO1Yy6PpupdQEjYK1.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aRfZdEvvPYAoJNn25qJTTYmcyi2.jpg",
       "releaseInfo": "2026"
     },
@@ -134,6 +134,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1403676",
+      "type": "movie",
+      "name": "April X",
+      "poster": "https://image.tmdb.org/t/p/w500/Aqth7r2pr79YPYj6WPGDs23F4Wb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/e5HtlJjrEJDoRZOkM6UDXbSokH6.jpg",
+      "description": "Lorsque sa sœur jumelle April (Lilly Krug) disparaît, Bax (Connor Storrie) parcourt chaque recoin de leur paysage urbain futuriste et post-soviétique pour la retrouver. Plongé peu à peu dans un monde souterrain criminel et violent, puis dans la folie, Bax est contraint de faire face au prix de l'identité, de l'amour et de la survie.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1384216",
       "type": "movie",
       "name": "The Dog Stars",
@@ -167,15 +176,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/sLFjeadRka39hPaLhia8OjGANlc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
       "description": "Lorsqu’un mystérieux événement cosmique arrache Oak Street à sa paisible banlieue et la transporte vers un lieu inconnu, la famille Platt, désorientée dans ce nouvel environnement hostile, comprend vite qu’il leur faudra rester unis pour survivre.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1323244",
-      "type": "movie",
-      "name": "Rage of Stars",
-      "poster": "https://image.tmdb.org/t/p/w500/oLld47ZT1I3iecM3OWhIphohQUJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/z7lZgL5tzefTfhyRtouThFhsuUS.jpg",
-      "description": "L'histoire d'une femme membre des forces spéciales internationales, qui a une prémonition de la fin imminente de l'humanité.",
       "releaseInfo": "2026"
     }
   ]

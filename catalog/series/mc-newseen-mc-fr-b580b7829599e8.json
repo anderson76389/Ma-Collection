@@ -1,40 +1,40 @@
 {
   "metas": [
     {
-      "id": "tmdb:37606",
+      "id": "tmdb:250307",
       "type": "series",
-      "name": "Le Monde incroyable de Gumball",
-      "poster": "https://image.tmdb.org/t/p/w500/bz5LyjE9Rb8afjMCj5hxg46mm49.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gmO3aezFgDcrhcymhNSJLGZ3CT.jpg",
-      "description": "La série suit le quotidien de Gumball Watterson, un chaton bleu de 12 ans et de nature optimiste, ainsi que son compagnon Darwin, un poisson rouge domestique qui est devenu son frère adoptif après que des bras et des jambes lui aient poussé. Gumball et sa famille vivent à Elmore, ville imaginaire qui semble appartenir au monde réel mais qui est habitée par toutes sortes de créatures animées.",
-      "releaseInfo": "2011"
+      "name": "The Pitt",
+      "poster": "https://image.tmdb.org/t/p/w500/ooDM829kQlPz6czq6Jd7PfwUJ7R.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
+      "description": "Dans l'Amérique d'aujourd'hui, les professionnels de la santé sont confrontés à de nombreux défis au sein d'un hôpital de Pittsburgh, en Pennsylvanie.",
+      "releaseInfo": "2025"
     },
     {
-      "id": "tmdb:100088",
+      "id": "tmdb:2612",
       "type": "series",
-      "name": "The Last of Us",
-      "poster": "https://image.tmdb.org/t/p/w500/4pMd9VAdqm96KA2W4X8yetgc7EF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lY2DhbA7Hy44fAKddr06UrXWWaQ.jpg",
-      "description": "Vingt ans après la destruction de la civilisation moderne, Joel, un survivant endurci, est engagé pour faire sortir Ellie, une jeune fille de 14 ans, d'une zone de quarantaine oppressante. Ce qui n'est au départ qu'un petit travail se transforme rapidement en un voyage brutal et époustouflant, alors que dans ce duo improbable, chacun dépend de l'autre pour sa survie.",
-      "releaseInfo": "2023"
+      "name": "Péril en Haute Mer",
+      "poster": "https://image.tmdb.org/t/p/w500/8gh7igLtJdzcbRGYIjRqTW55Ryc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qdVdWLUAj9Xxrx0OIT76gWVI4fg.jpg",
+      "description": "Si vous avez toujours rêvé d'aller pêcher des crabes en Alaska (c'est tout de même assez peu probable), \"Péril en haute mer\" (Deadliest Catch) devrait vous en décourager... Deadliest Catch est un documentaire diffusé sur Discovery Chanel sur les pêcheurs de crabes (King crab) dans la Mer de Bering en Alaska. Cette pêche ne dure que quelques jours dans des conditions extrêmes : mer déchaînée, icebergs, froid, et erreurs humaines mortelles. Chaque année de nombreux pêcheurs périssent durant cette pêche, y compris durant le tournage...",
+      "releaseInfo": "2005"
     },
     {
-      "id": "tmdb:212989",
+      "id": "tmdb:46648",
       "type": "series",
-      "name": "LEGO Ninjago : Le soulèvement des dragons",
-      "poster": "https://image.tmdb.org/t/p/w500/yJ9VjdlKpSkkBqgQ2kwOcEpMLVj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4vubgrPvqDKNFP1kNvHpd3do9hd.jpg",
-      "description": "Deux adolescents de mondes différents utilisent leurs pouvoirs de ninjas pour défendre des dragons face à des méchants qui veulent utiliser leur force vitale à mauvais escient.",
-      "releaseInfo": "2023"
+      "name": "True Detective",
+      "poster": "https://image.tmdb.org/t/p/w500/v1pOP44wChdvxoGhnjSmhnzyDje.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/v8YFr8BbU9qsO8PYIulzTeM6Qk.jpg",
+      "description": "Série d'anthologie dans laquelle les enquêtes policières mettent au jour les secrets personnels et professionnels des personnes impliquées, tant à l'intérieur qu'à l'extérieur de la loi.",
+      "releaseInfo": "2014"
     },
     {
-      "id": "tmdb:131378",
+      "id": "tmdb:2530",
       "type": "series",
-      "name": "Adventure Time: Fionna and Cake",
-      "poster": "https://image.tmdb.org/t/p/w500/fi1b6U1kp73xheECzqwzMn8u3mX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vRAM2el4bAygzUWfwXdt34E71Ee.jpg",
-      "description": "Fionna et Cake - avec l'aide de l'ancien roi des glaces, Simon Petrikov - se lancent dans une aventure à travers les multivers et un voyage à la découverte de soi. Pendant ce temps, un nouvel antagoniste puissant, déterminé à les traquer et à les effacer de l'existence, se cache dans l'ombre.",
-      "releaseInfo": "2023"
+      "name": "Mr Bean : La série animée",
+      "poster": "https://image.tmdb.org/t/p/w500/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b5c4ZWXOTcXD8RV7OoZb8HjIJ1i.jpg",
+      "description": "Cette série met en scène Mr Bean, un homme simplet et caricatural, se plaçant volontairement ou non dans des situations plus ou moins cocasses. Avec une absence presque totale de dialogue, ses aventures reposent sur ses prouesses comiques.",
+      "releaseInfo": "2002"
     }
   ]
 }

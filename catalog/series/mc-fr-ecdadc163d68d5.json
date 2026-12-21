@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tmdb:286940",
+      "type": "series",
+      "name": "Le Ticket d'or de Willy Wonka",
+      "poster": "https://image.tmdb.org/t/p/w500/5padVOGD7QxyFLlTAWdCFY2FQf1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3BXEJ0qtVPHj1PL0M78xhYOiBkq.jpg",
+      "description": "L'usine de chocolat de Willy Wonka ouvre ses portes à 12 duos afin de passer plusieurs épreuves dans l'espoir de remporter une forte somme d'argent.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:329471",
+      "type": "series",
+      "name": "The Grand Tour",
+      "poster": "https://image.tmdb.org/t/p/w500/kq6XB6xmD86txW4UR32tT2JUiN9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/40Dx3P1mllQq1jhgN3K8dlti6CS.jpg",
+      "description": "Et c'est reparti pour The Grand Tour ! La plus grande émission automobile au monde reprend la route avec de nouveaux présentateurs, Thomas Holland, James Engelsman et Francis Bourgeois, tout en conservant sa formule en dehors des clous mêlant aventures à travers le monde, véhicules incroyables, cascades épiques et opinions tranchées.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:322803",
       "type": "series",
       "name": "Outlast : La jungle",
@@ -68,15 +86,6 @@
       "background": "https://image.tmdb.org/t/p/w780/eRGbL592xuEkp4ZH6gZkJt4R4XN.jpg",
       "description": "Meghan, duchesse de Sussex, invite des amis et des célébrités dans une magnifique propriété californienne, où elle parle cuisine, jardinage et art de recevoir.",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:249522",
-      "type": "series",
-      "name": "Beast Games",
-      "poster": "https://image.tmdb.org/t/p/w500/lRGPSBjAT7piQJj2zKUJbChND34.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
-      "description": "Un millier de concurrents vont s'affronter dans des épreuves physiques et mentales à couper le souffle, pour tenter de gagner la somme de 5 millions de dollars. Chaque semaine, les participants devront faire preuve de force et d'esprit pour rester dans la course et remporter le premier prix.",
-      "releaseInfo": "2024"
     }
   ]
 }

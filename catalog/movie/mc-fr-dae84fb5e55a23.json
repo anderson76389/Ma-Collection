@@ -111,8 +111,17 @@
       "type": "movie",
       "name": "Buddy",
       "poster": "https://image.tmdb.org/t/p/w500/lfdInOrdyTGXOuFBOLefamy6AgI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kghxBvN7f3vUt377yjO4ygbefYN.jpg",
       "description": "Des enfants piégés dans une émission de télévision en apparence joyeuse doivent trouver un moyen d'échapper à l'emprise sinistre de Buddy, la peluche adorée mais malveillante qui anime l'émission.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1462861",
+      "type": "movie",
+      "name": "Spider Island",
+      "poster": "https://image.tmdb.org/t/p/w500/eKw6aF7oNEaTnVvN396Q1is9R1n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gZt1KXQRawEg3CTqzTamXYkniT4.jpg",
+      "description": "Des influenceurs très en vogue se rendent sur une île tropicale isolée pour faire la fête dans un nouvel hôtel de luxe, mais se retrouvent bientôt à lutter pour leur survie contre une horde d'araignées mortelles qui tentent de prendre le contrôle de ce complexe hôtelier exotique",
       "releaseInfo": "2026"
     },
     {
@@ -129,7 +138,7 @@
       "type": "movie",
       "name": "Insidious : L'Invasion du Lointain",
       "poster": "https://image.tmdb.org/t/p/w500/4l9Tb3HgfFONb33IIvJfJ5Zpyp4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3KBNJDhN5SpcQxWCNHcvBS9IeXp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/w2xDGa1252imRPgCbiY48AbkRBn.jpg",
       "description": "Gemma, une jeune mère élève sa fille dans la maison de son enfance. Elle découvre qu'elle peut voyager dans le Lointain, ce royaume purgatoire des âmes perdues au cœur de l'univers d'Insidious. Lorsqu'une entité malveillante s'en prend à elle, Gemma révèle un pouvoir qui change tout : elle ne se contente pas d'entrer dans le Lointain, elle peut ramener dans le monde réel ce qui s'y trouve. Une fois que les démons prennent conscience de son pouvoir, notre monde devient alors leur terrain de jeu.",
       "releaseInfo": "2026"
     },
@@ -155,7 +164,7 @@
       "id": "tmdb:1128204",
       "type": "movie",
       "name": "Feed",
-      "poster": "https://image.tmdb.org/t/p/w500/8AI6GBlESvZ4RWhreSWHfqg03HA.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ma12gevcUAufhvjCyrsLVDvgFmg.jpg",
       "background": "https://image.tmdb.org/t/p/w780/4ZeaWA6DzFVOjWTi70b9ZAaQktf.jpg",
       "releaseInfo": "2026"
     },
@@ -166,15 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/ef4rk6H8TWWf5I7wsSsu4TVncbW.jpg",
       "background": "https://image.tmdb.org/t/p/w780/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
       "description": "Une ville estivale idyllique sombre dans la folie lorsqu'un marchand de glaces sert aux enfants des douceurs sucrées aux conséquences terrifiantes.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1307118",
-      "type": "movie",
-      "name": "Soulm8te",
-      "poster": "https://image.tmdb.org/t/p/w500/aRfFP8stzodl0bo8ywoNZXdaVwo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7t6f6VxA2ZXbbZSVctgt7bZG2DI.jpg",
-      "description": "Un homme acquiert un androïde à intelligence artificielle pour faire face à la perte de sa femme. En essayant de créer un partenaire vraiment sensible, il transforme un \"lovebot\" inoffensif en une compagne dangereuse.",
       "releaseInfo": "2026"
     }
   ]

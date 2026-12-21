@@ -140,15 +140,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1315657",
-      "type": "movie",
-      "name": "Yellow Letters",
-      "poster": "https://image.tmdb.org/t/p/w500/39XGBgqfBCTCWNiUD1TQDkxGRtk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jF0cgfoBkmJyknP2nii2NdhChWs.jpg",
-      "description": "Professeur à la faculté d’Ankara, Aziz reçoit la « lettre jaune » qui lui signifie arbitrairement sa révocation. Quand sa femme Derya, célèbre comédienne au théâtre national, la reçoit à son tour, c’est le coup de grâce pour le couple. L’un et l’autre, condamnés pour leurs idées, sont obligés de se réfugier à Istanbul chez la mère d’Aziz. Le compromis entre cette précarité nouvelle et leur engagement politique va mettre leur mariage à l’épreuve.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1408493",
       "type": "movie",
       "name": "Cam Sehpa",
@@ -172,6 +163,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/3OBRXbnlhZxMPpfLMLzQwF29IMC.jpg",
       "background": "https://image.tmdb.org/t/p/w780/uiSaYXR0jLLWma0EPA1tcBhX6wT.jpg",
       "description": "Coincées sous terre pendant une tempête, trois élèves d'une école pour filles doivent surmonter leurs conflits personnels pour survivre.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1555331",
+      "type": "movie",
+      "name": "D.I.S.C.O.",
+      "poster": "https://image.tmdb.org/t/p/w500/zNjm76IFBxiXMZ7ldWrVSudWeqo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/l437c1NjyPl6jL1qZla7WeUlxFi.jpg",
       "releaseInfo": "2026"
     }
   ]

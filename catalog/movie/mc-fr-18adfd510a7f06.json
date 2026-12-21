@@ -1,11 +1,20 @@
 {
   "metas": [
     {
+      "id": "tmdb:1841136",
+      "type": "movie",
+      "name": "the eternal sunshine tour",
+      "poster": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
+      "description": "Pour son grand retour sur scène, tant attendu, Ariana Grande nous entraîne à travers l’effondrement de sa réalité, une renaissance cosmique, des retrouvailles avec son enfant intérieur et les souvenirs qui ont façonné son parcours. Elle transforme l’« Eternal Sunshine Tour » en une célébration cinématographique placée sous le signe de la guérison, du lien à autrui et de la musique qui a marqué sa vie.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1452168",
       "type": "movie",
       "name": "Behemoth!",
       "poster": "https://image.tmdb.org/t/p/w500/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1ZEuaTo0pwpg3Gnzs52vwq3CeSX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
       "description": "Violoncelliste de talent, Alex Serian rentre chez lui à Los Angeles après vingt ans de tournée. La musique, fil conducteur et passion dévorante de son existence, entraîne alors Alex dans une aventure qui le transformera à jamais.",
       "releaseInfo": "2026"
     },
@@ -156,7 +165,7 @@
       "id": "tmdb:1482168",
       "type": "movie",
       "name": "L'éruption des Red Hot Chili Peppers : Hillel, notre frère",
-      "poster": "https://image.tmdb.org/t/p/w500/y9hHoO3eB7l3ZjYUZoJUJpZW22V.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/lKYNvV3I3V77cdxNwJRU8sWZoX7.jpg",
       "background": "https://image.tmdb.org/t/p/w780/eUDjpW2wQg2fvSFDohhkIZkjnFw.jpg",
       "description": "Explorez les années de formation des Red Hot Chili Peppers et l'influence profonde d'Hillel Slovak, membre fondateur du groupe.",
       "releaseInfo": "2026"
@@ -167,15 +176,6 @@
       "name": "K-Pops!",
       "poster": "https://image.tmdb.org/t/p/w500/72KQHN1xUO6gWHLRRPyJcCQXlve.jpg",
       "background": "https://image.tmdb.org/t/p/w780/rroo5ANTOLr1JY1JArmpJNQfsEV.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1405769",
-      "type": "movie",
-      "name": "La Voix du Pardon 2",
-      "poster": "https://image.tmdb.org/t/p/w500/xu1B6kE637p3QWdp53YEZoAYIT7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qHBnPZA3J6hSl9a3Q1JAQzDeo2L.jpg",
-      "description": "Après le succès retentissant de \"I Can Only Imagine,\" Bart Millard, membre de MercyMe, vit un rêve : des salles combles, une communauté d'admirateurs dévoués et une carrière florissante. Mais son monde bascule sous le poids de défis dévastateurs, dont un diagnostic bouleversant pour son jeune fils, Sam.",
       "releaseInfo": "2026"
     }
   ]

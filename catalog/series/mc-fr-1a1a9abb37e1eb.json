@@ -34,6 +34,23 @@
       "releaseInfo": "1983"
     },
     {
+      "id": "tmdb:114439",
+      "type": "series",
+      "name": "Let's Make a Deal",
+      "poster": "https://image.tmdb.org/t/p/w500/9e2zBDDJNzwKymAWDuLhgViPc06.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ojZdqcOI3PjVfeNAAtLoruT4Fpl.jpg",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tmdb:249522",
+      "type": "series",
+      "name": "Beast Games",
+      "poster": "https://image.tmdb.org/t/p/w500/lRGPSBjAT7piQJj2zKUJbChND34.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
+      "description": "Un millier de concurrents vont s'affronter dans des épreuves physiques et mentales à couper le souffle, pour tenter de gagner la somme de 5 millions de dollars. Chaque semaine, les participants devront faire preuve de force et d'esprit pour rester dans la course et remporter le premier prix.",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tmdb:8425",
       "type": "series",
       "name": "Only Connect",
@@ -42,20 +59,20 @@
       "releaseInfo": "2008"
     },
     {
+      "id": "tmdb:3863",
+      "type": "series",
+      "name": "Countdown",
+      "poster": "https://image.tmdb.org/t/p/w500/dMQxcOLpq0D6TEOZCotxZ3zZv81.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/blrKzHCgz9LItbKGMrlOrSzHFlr.jpg",
+      "releaseInfo": "1982"
+    },
+    {
       "id": "tmdb:113890",
       "type": "series",
       "name": "Michael McIntyre's The Wheel",
       "poster": "https://image.tmdb.org/t/p/w500/i4z94VQOeyXkLfrqA66BBNHKbfD.jpg",
       "background": "https://image.tmdb.org/t/p/w780/cv16LGHXpfgW9TVtNfQC7Kc3hJH.jpg",
       "releaseInfo": "2020"
-    },
-    {
-      "id": "tmdb:30901",
-      "type": "series",
-      "name": "I'm a Celebrity...Get Me Out of Here!",
-      "poster": "https://image.tmdb.org/t/p/w500/onHYUGm8Cj31ZSN8DIJP7xMIFuC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/w9VkmK2gX1QGjRmswVkN5MSk6Nr.jpg",
-      "releaseInfo": "2002"
     },
     {
       "id": "tmdb:258321",
@@ -82,13 +99,20 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:90266",
+      "id": "tmdb:234773",
       "type": "series",
-      "name": "Press Your Luck",
-      "poster": "https://image.tmdb.org/t/p/w500/uXhmdCZvqKPwSeisLDB9D1ayf7b.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9RQjFT67qtQzZMEE5mO2HFlV63B.jpg",
-      "description": "Un jeu télévisé où trois joueurs répondent à des questions-réponses afin d'accumuler des tours sur le tableau des prix du spectacle. Avec chaque rotation périlleuse, tous les gains d'un joueur peuvent disparaître en un éclair s'ils atterrissent sur le \"Whammy\" redouté.",
-      "releaseInfo": "2019"
+      "name": "Alan Carr's Picture Slam",
+      "poster": "https://image.tmdb.org/t/p/w500/gNWqIXaqweQj0aHYwPqfxl4Pn3v.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hJYDQy51Mtn0BdRfzvhdND8xbWI.jpg",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:300062",
+      "type": "series",
+      "name": "Win Win",
+      "poster": "https://image.tmdb.org/t/p/w500/p03gsgFMEoPVfp1Wv0S7Ai4qlZQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/84TmeoKghcb9BtcT0Mixc2NXEb2.jpg",
+      "releaseInfo": "2025"
     }
   ]
 }

@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:296244",
+      "type": "series",
+      "name": "Frisco King",
+      "poster": "https://image.tmdb.org/t/p/w500/yw0ugC2tlhjTZUAYrsF7W0ZcsW4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "description": "Après s'être lié d'amitié avec Dwight Manfredi lors des dix années de détention dans une prison fédérale, Russell Lee Washington Jr est envoyé à Tulsa par la famille mafieuse new-yorkaise Renzetti pour éliminer Dwight une bonne fois pour toutes. Mais une fois sur place, Russell est profondément marqué par ce que Dwight a bâti à Tulsa - un empire criminel atypique, bâti sur des règles de loyauté, de respect, et un certain sens de la justice. Inspiré par cette vision d’un nouveau départ, il décide de tourner le dos à sa mission.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:290826",
       "type": "series",
       "name": "DIG",
@@ -41,7 +50,7 @@
       "type": "series",
       "name": "It Gets Worse",
       "poster": "https://image.tmdb.org/t/p/w500/xm3NMFDjgPRjgCmH5uo3LuVZYBX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/c5nYh3atmgiUCpvVnS28lYxDopL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lwPDW0D2m5GiUSE8MR1sqlIoh4a.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -154,7 +163,7 @@
       "id": "tmdb:292108",
       "type": "series",
       "name": "Ann Droid",
-      "poster": "https://image.tmdb.org/t/p/w500/rgg7vCZ9HIdT4vYGxOvg84L7ngF.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3CmZmxldjnY9TuSPQ0R1TUKJz1f.jpg",
       "background": "https://image.tmdb.org/t/p/w780/deUtNgB5zf7uyAzH7BbkRHF2S80.jpg",
       "releaseInfo": "2026"
     },
@@ -165,15 +174,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/sqe6Xs0UxpaSnJ7zUwzcixSC1OT.jpg",
       "background": "https://image.tmdb.org/t/p/w780/fBVNJL85Q60njpKPD6YaLi6tEsX.jpg",
       "description": "Lonnie Hawkins alias \"The Hawk\", légende du golf en fin de carrière, se lance à la conquête d'un ultime titre majeur, entraînant tous ses proches sur un parcours très chaotique.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:241882",
-      "type": "series",
-      "name": "Ride or Die",
-      "poster": "https://image.tmdb.org/t/p/w500/hWGnBQ4k9Fj3dqvWnBsSYQy5tFx.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jwCXxvbLno5GrGDA9KvQ22uLziM.jpg",
-      "description": "Debbie et Judith, deux meilleures amies, sont forcées de fuir quand Debbie découvre que Judith n'est pas expert-comptable judiciaire, mais tueuse à gages internationale ! Avec un mystérieux individu à leurs trousses et alors que le mari de Debbie trempe dans une affaire de corruption, c'est une course contre la montre à travers l'Europe qui les attend pour découvrir la vérité et rester en vie.",
       "releaseInfo": "2026"
     }
   ]

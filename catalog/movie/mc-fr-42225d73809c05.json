@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tmdb:1417487",
+      "type": "movie",
+      "name": "De haut vol 2",
+      "poster": "https://image.tmdb.org/t/p/w500/6XyqqjgKVB0qLNnQSPqYtTKpkp4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+      "description": "Acculée et en cavale, la voleuse de génie Neha affronte des ennemis vengeurs qui la font chanter pour la forcer à un braquage impossible en croisière : dérober une couronne royale.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1384528",
+      "type": "movie",
+      "name": "O.M: Operation Mole",
+      "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
+      "description": "Inspiré de faits réels, ce thriller haletant suit le combat d’un homme prêt à tout pour sauver 20 bûcherons tamouls injustement arrêtés en Inde. Face à un système impitoyable, il risque sa vie pour faire éclater la vérité.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1402181",
       "type": "movie",
       "name": "Scene",
@@ -14,7 +32,7 @@
       "type": "movie",
       "name": "Ramayana : L'avènement d'une légende",
       "poster": "https://image.tmdb.org/t/p/w500/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
       "description": "Une épopée ancienne suit un jeune prince et une jeune princesse dont le mariage et l'exil qui a suivi marquent le début d'un voyage légendaire. Leur histoire d'amour, de devoir et de destin ouvre la voie à de nouveaux défis.",
       "releaseInfo": "2026"
     },
@@ -34,6 +52,22 @@
       "poster": "https://image.tmdb.org/t/p/w500/1UUwomcPXFMLW3JT9JNFjQAGkKk.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7frUB3WI7VgaYvHIRnJTfhB2FzX.jpg",
       "description": "Situé dans une faculté de médecine d'un village terrorisé, le film explore la science qui sous-tend les superstitions, les superstitions au sein même de la science, et une anomalie que ni l'une ni l'autre ne parvient à expliquer.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1654581",
+      "type": "movie",
+      "name": "नय्यी नवेल्ली",
+      "poster": "https://image.tmdb.org/t/p/w500/aZEKuzGt7ObqoKjTM4kcMd0klYy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vodgHodsVp7tUeoyZMhanADnXUy.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1389379",
+      "type": "movie",
+      "name": "రణబాలి",
+      "poster": "https://image.tmdb.org/t/p/w500/7nSzaAYx3CyqU7TtA2X91AGXTvB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xpImgnsxuqb3VOp0QRtXTS5uBRi.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -104,7 +138,7 @@
     {
       "id": "tmdb:1544847",
       "type": "movie",
-      "name": "初视罪犯",
+      "name": "പ്രഥമ ദൃഷ്ട്യാ കുറ്റക്കാർ",
       "poster": "https://image.tmdb.org/t/p/w500/zrvnu0M5NkO7aniAhfLYi3xGK7E.jpg",
       "background": "https://image.tmdb.org/t/p/w780/zmfUqsFcQs6BjLJStofM5MD2l7L.jpg",
       "releaseInfo": "2026"
@@ -131,40 +165,6 @@
       "name": "मिर्ज़ापुर: द मूवी",
       "poster": "https://image.tmdb.org/t/p/w500/tCyTNhOv8NB1iK3U95spJdCaQED.jpg",
       "background": "https://image.tmdb.org/t/p/w780/nTkQBI8ldvPByIkxsemGxtKlr8E.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1355228",
-      "type": "movie",
-      "name": "Gandhari",
-      "poster": "https://image.tmdb.org/t/p/w500/hCHei97aPYCCsh4vicz9X0wmdFV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sT5WVT8LzvDwIbfy9BGXK0fvf3s.jpg",
-      "description": "Suit la quête incessante d'une mère pour retrouver et sauver sa fille kidnappée, explorant les thèmes de la vengeance et de la rédemption au cours de son voyage éprouvant.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1250502",
-      "type": "movie",
-      "name": "ഐ ആം ഗെയിം",
-      "poster": "https://image.tmdb.org/t/p/w500/pHek88ShMFFkueZ6GsrfsN0sc2L.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qBq5WnciKVDc9gaVyP7pKKNeveY.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1213243",
-      "type": "movie",
-      "name": "Toxic",
-      "poster": "https://image.tmdb.org/t/p/w500/tZ8eSBXbza96vzCYeVTG9RBJ78E.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tBRSSfgqOAq7YlG8udcoJIBm2FG.jpg",
-      "description": "Alors que la domination portugaise s'effondre à Goa, Raya gravit les échelons du monde criminel à travers trahisons et bains de sang pour prendre le contrôle des bas-fonds de la ville, avant de découvrir que le pouvoir exige toujours un lourd sacrifice.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1685882",
-      "type": "movie",
-      "name": "மொத ராத்திரி",
-      "poster": "https://image.tmdb.org/t/p/w500/3VuNFeniljhEe9MDW12MnDbETgH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aT8Uk5uQKBJ3Syt63SNdlPUwqI9.jpg",
       "releaseInfo": "2026"
     }
   ]

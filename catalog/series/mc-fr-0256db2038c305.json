@@ -1,13 +1,20 @@
 {
   "metas": [
     {
-      "id": "tmdb:136275",
+      "id": "tmdb:115351",
       "type": "series",
-      "name": "The Madame Blanc Mysteries",
-      "poster": "https://image.tmdb.org/t/p/w500/xq5fDpCoxvKs5kIfuvUZRYj8Ycs.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/t61baGC7qYl7OYa0YkccaZ7KU7t.jpg",
-      "description": "Jean White est une antiquaire qui dirige une entreprise prospère avec son mari, Rory. Mais lorsqu'il meurt subitement et la laisse presque sans le sou, Jean déménage dans leur seul bien restant - un chalet dans le centre des antiquaires français Saint Victoire - et commence à enquêter sur la mort mystérieuse de Rory.",
-      "releaseInfo": "2021"
+      "name": "The World's Strongest Man",
+      "poster": "https://image.tmdb.org/t/p/w500/tsPIOSrI2xChKYCdNLuh5AGdKiA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uog74Q4GOzpIsU3McmXSAJHPSLL.jpg",
+      "releaseInfo": "1977"
+    },
+    {
+      "id": "tmdb:236572",
+      "type": "series",
+      "name": "The Good Ship Murder",
+      "poster": "https://image.tmdb.org/t/p/w500/4AjntsRc9qJcdK8jt7OCkr8fL0w.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3PO1O0miONTZwjmUJyoyriVC4ww.jpg",
+      "releaseInfo": "2023"
     },
     {
       "id": "tmdb:81440",
@@ -18,45 +25,12 @@
       "releaseInfo": "2016"
     },
     {
-      "id": "tmdb:283630",
-      "type": "series",
-      "name": "Murder: Suspect No.1",
-      "poster": "https://image.tmdb.org/t/p/w500/rnIRHKKeNaQA2ndqR2CXhvNQhlf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zSBrEi7HN9VjrE0Ef4M51u5KQgP.jpg",
-      "description": "À la suite d'une équipe d'homicide britannique de haut niveau qui n'a que 24 heures pour prouver leur suspect coupable. Les détectives doivent affronter le suspect numéro 1, présenter leurs preuves et obtenir les accusations pour coller avant que le suspect ne frappe à nouveau.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:300827",
-      "type": "series",
-      "name": "Traffic Cops: Pursuit Squad One",
-      "poster": "https://image.tmdb.org/t/p/w500/ggh1vAwYfu3bG1htqC4aDar868B.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/r0W1aD1xEpIWTDPq2PhUt3dmYC7.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:342461",
-      "type": "series",
-      "name": "Inside the Bomb Squad: Zero Hour",
-      "poster": "https://image.tmdb.org/t/p/w500/taUcyaCXwzJzIBx6dqKhWrnrGBM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xYrlhXFEi5qcLTRzWn562kp5Mx5.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:252710",
       "type": "series",
       "name": "Reuben Owen: Life in the Dales",
       "poster": "https://image.tmdb.org/t/p/w500/fO70eESHDpwdYeDeOzJwqqGAgfW.jpg",
       "background": "https://image.tmdb.org/t/p/w780/l6swq9FKDoe5T2obcjiJ3SXZMUr.jpg",
       "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:231082",
-      "type": "series",
-      "name": "Surgeons: A Matter of Life or Death",
-      "poster": "https://image.tmdb.org/t/p/w500/5ICIV8gIeZJ10bDvhYGbzpqupqH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rZNPOAJLqFu1VQsQxZOhHc66PzY.jpg",
-      "releaseInfo": "2023"
     }
   ]
 }

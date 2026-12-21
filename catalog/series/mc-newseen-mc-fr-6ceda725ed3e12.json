@@ -1,49 +1,40 @@
 {
   "metas": [
     {
-      "id": "tmdb:46260",
+      "id": "tmdb:337372",
       "type": "series",
-      "name": "Naruto",
-      "poster": "https://image.tmdb.org/t/p/w500/mLoI2Zto2JYUvSB8PpqvZIV7vWj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mpsYIytXhDXjI9yYC1Fp1S3PxsS.jpg",
-      "description": "Dans le village de Konoha vit Naruto, un jeune garçon détesté et craint des villageois du fait qu'il détienne en lui Kyuubi (démon renard à neuf queues) d'une incroyable force, qui a tué un grand nombre de personnes. Le ninja le plus puissant de Konoha à l'époque, le quatrième Hokage, Minato Namikaze, réussit à sceller ce démon dans le corps de Naruto. Malheureusement il y laissa la vie.\n\nC'est ainsi que douze ans plus tard, Naruto rêve de devenir le plus grand Hokage de Konoha afin que tous le reconnaissent à sa juste valeur. Mais la route pour devenir Hokage est très longue et Naruto sera confronté à un bon nombre d'épreuves et devra affronter de nombreux ennemis pour atteindre son but !",
-      "releaseInfo": "2002"
+      "name": "Eşref Tek",
+      "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
+      "description": "Après un drame sanglant à Chypre, Eşref Tek et son ami Kadir gagnent Istanbul. Eşref y ouvre un casino clandestin aux mises les plus élevées de la ville pour acheter une voiture de collection à un million de dollars, seul souvenir de Rüya, son amour d'enfance. Il croise les Orphelins et se heurte à la pègre quand Derin, la fille du baron du jeu Tayfun, tombe amoureuse de lui.",
+      "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:2593",
+      "id": "tmdb:39351",
       "type": "series",
-      "name": "FBI : Portés Disparus",
-      "poster": "https://image.tmdb.org/t/p/w500/nb8Je5893l6SpdRGBn68B2XABol.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9PBVvl5o88WyKoynCYsws9jkGAl.jpg",
-      "description": "Une brigade du FBI s'efforce de réunir témoignages et indices pour retrouver les personnes disparues. Le temps leur est compté car chaque heure qui passe réduit les chances de retrouver la victime.",
-      "releaseInfo": "2002"
+      "name": "Grimm",
+      "poster": "https://image.tmdb.org/t/p/w500/iOptnt1QHi6bIHmOq6adnZTV0bU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oS3nip9GGsx5A7vWp8A1cazqJlF.jpg",
+      "description": "Lorsque Nick Burkhardt, un détective spécialisé dans les homicides, reçoit la visite de sa tante malade, toutes les choses étranges qu'il a vues jusqu'alors prennent sens. En effet, sa tante l'informe que tous deux sont chasseurs de \"Grimms\" et qu'ils sont chargés de protéger l'humanité contre les créatures surnaturelles. Nick fouille dans le passé de sa tante et découvre qu'il a la même responsabilité que ses ancêtres et qu'il est étroitement lié à la mythologie des Frères Grimm. Alors que Burkhardt tente de dissimuler les dangers de sa nouvelle mission à sa fiancée et à son collègue, il s'embourbe dans les vieilles rivalités de l'univers des frères Grimm.",
+      "releaseInfo": "2011"
     },
     {
-      "id": "tmdb:269",
+      "id": "tmdb:1411",
       "type": "series",
-      "name": "Les Frères Scott",
-      "poster": "https://image.tmdb.org/t/p/w500/8EGsUXc3Q2zVkco4dRzWSdY0nym.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uqqResKW5q4m2mqPot8whQZLsru.jpg",
-      "description": "A Tree Hill, petite ville de Caroline du Sud, tout le monde connaît les frères Scott. S'ils portent le même nom, tout les sépare et les rapproche à la fois. L'un, Nathan, arrogant et sûr de lui, vit les rêves que son père Dan n'a pu satisfaire. L'autre, Lucas, calme et posé, cherche à faire honneur à Karen, sa mère célibataire.",
-      "releaseInfo": "2003"
+      "name": "Person of Interest",
+      "poster": "https://image.tmdb.org/t/p/w500/6FuKOyJgViZXgMDOq9djFJLWPqX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/efeMgQn6iRALsOqDa2cqlf6Pw5O.jpg",
+      "description": "Un agent paramilitaire de la CIA, présumé mort, est recruté par un millionnaire reclu pour travailler sur un projet top-secret : prévenir le crime avant qu'il ne se produise ! Un ingénieux programme élaboré par Finch identifie chaque jour des personnes qui vont être impliquées dans un crime. Victime ou coupable ? Reese va devoir mener l'enquête pour découvrir qui est en danger et empêcher qu'un nouveau meurtre soit commis…",
+      "releaseInfo": "2011"
     },
     {
-      "id": "tmdb:42912",
+      "id": "tmdb:40",
       "type": "series",
-      "name": "Inazuma Eleven",
-      "poster": "https://image.tmdb.org/t/p/w500/wGLKyYQfb06AU9vQbdRhBDAgn6t.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zhtEYosjlYtNavbvImxcs36We4i.jpg",
-      "description": "Un jeune gardien de but talentueux tente de redonner vie à l'équipe peu reluisante de son école dans cette série animée basée sur le manga et le jeu vidéo à succès.",
-      "releaseInfo": "2008"
-    },
-    {
-      "id": "tmdb:873",
-      "type": "series",
-      "name": "Columbo",
-      "poster": "https://image.tmdb.org/t/p/w500/90wTu44J7TK8OGLFebswUm402ES.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/d7cH4zt3xoqRQnLqYXMPOrUz5k3.jpg",
-      "description": "Le lieutenant Columbo est le policier le plus célèbre de la police criminelle de Los Angeles.\n\nDans Columbo, les assassins sont des citoyens aisés, voire fortunés. Ils ne sont pas à un assassinat près et n'ont que faire d'un petit fonctionnaire de la police locale qu'ils perçoivent sans grande estime. Un policier qui n' a rien en commun avec ces confrères, il est vêtu d'habits modestes et fatigués, d'un imperméable froissé, roulant dans une vieille Peugeot 403 délabrée. Il ne porte pas d'arme, s'exprime toujours avec une grande courtoisie et prête un grand intérêt aux observations et analyses des moindres détails. Ses assassins se croient à l'abri, dégainant un alibi préparé et assurés d'avoir commis le crime parfait retournent à leur vie quotidienne. Mais Columbo n'a pas son pareil pour harceler d'une dernière question, les pousser à bout pour qu'ils commettent une erreur. Un véritable jeu du chat et de la souris s'engage entre Columbo et les suspects.",
-      "releaseInfo": "1971"
+      "name": "Dallas",
+      "poster": "https://image.tmdb.org/t/p/w500/k5ixKcik0xaxHrSCxizELSKrHgF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sCTNR6iYgEAaYxjvibhzt8sc1nQ.jpg",
+      "description": "Le patriarche Jock a trois fils. L'aîné est J.R., le PDG implacable d'Ewing Oil. Dans son ombre, mais tout aussi malveillant sont Bobby et Gary. Une décennie pendant laquelle trahisons, consanguinité, convoitise et avidité sont thèmes communs tandis que des dizaines de personnages entrent et sortent de l'univers \"Dallas.\"",
+      "releaseInfo": "1978"
     }
   ]
 }

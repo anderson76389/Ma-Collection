@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:270596",
+      "type": "series",
+      "name": "Le Meurtre de JonBenét Ramsey",
+      "poster": "https://image.tmdb.org/t/p/w500/6Vq0ZFj9lOE8EbUGbhgpTDgKwQI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+      "description": "Après le meurtre de leur fille, Patsy et John Ramsey affrontent le deuil et l'opinion publique, tandis qu'une enquête mal menée s'enlise entre tensions et frénésie médiatique.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:294607",
       "type": "series",
       "name": "Trinity",
@@ -100,6 +109,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:291350",
+      "type": "series",
+      "name": "Anna Pigeon",
+      "poster": "https://image.tmdb.org/t/p/w500/iLhi3wqsLOdHB61vySJRm7y09XS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/w6F8pr3bYBlr9LRCM4sIgfto5g3.jpg",
+      "description": "Anna Pigeon, autrefois citadine, a trouvé refuge dans la nature après une tragédie personnelle qui a bouleversé sa vie. Devenue garde forestière, elle sillonne les parcs nationaux des États-Unis, où elle tente d’apaiser ses démons intérieurs en se consacrant à la résolution de crimes souvent aussi sauvages que les paysages qui les entourent. Rien ne l’arrête, pas même les terrains les plus hostiles ou les vérités les plus dérangeantes.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:328735",
       "type": "series",
       "name": "Les Meurtres de l'Idaho : Cauchemar sur le campus",
@@ -160,24 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/gxI4LwqtuuJUEZiV4sZEjuGfYgO.jpg",
       "background": "https://image.tmdb.org/t/p/w780/fvcTpx2JFHzPTv5gf6ytlXhZXFQ.jpg",
       "description": "Au fil d'une enquête publique bâclée, un père se bat pour protéger son fils, unique témoin du meurtre de sa mère alors qu'il n'avait que deux ans. Inspiré de faits réels.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:277439",
-      "type": "series",
-      "name": "Cape Fear - Les Nerfs à vif",
-      "poster": "https://image.tmdb.org/t/p/w500/2BuGd8rDimZgJGkU0Gn34gjAYmY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/maOzDEEudq82nN9lRTumrGo9MvJ.jpg",
-      "description": "Une tempête approche pour un couple heureux d’avocats quand un tueur tristement célèbre resurgit de leur passé à sa sortie de prison.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:220102",
-      "type": "series",
-      "name": "Spider-Noir",
-      "poster": "https://image.tmdb.org/t/p/w500/tCup7Z7ax4FQJUciHGHKXUqC8GT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6t2FvBr9DS8MOq0m5FAwPBCdAW5.jpg",
-      "description": "Ben Reilly, détective privé, est engagé pour enquêter sur ce qui semble être de banales affaires... jusqu'à ce que des gangsters, des monstres et une mystérieuse femme fatale tissent une toile qui va le confronter à son ancienne vie de seul et unique super-héros de New York : L'Araignée.",
       "releaseInfo": "2026"
     }
   ]

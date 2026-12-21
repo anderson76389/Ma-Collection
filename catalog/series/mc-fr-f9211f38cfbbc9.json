@@ -45,14 +45,6 @@
       "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:324301",
-      "type": "series",
-      "name": "クレヨンしんちゃん",
-      "poster": "https://image.tmdb.org/t/p/w500/qTW3lU85NG83hXWtAdC3qwOgeDO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ecYulqPoYRFyttKyxaTpSEqDUbo.jpg",
-      "releaseInfo": "1992"
-    },
-    {
       "id": "tmdb:30623",
       "type": "series",
       "name": "Shin Chan",
@@ -71,33 +63,6 @@
       "releaseInfo": "2013"
     },
     {
-      "id": "tmdb:226688",
-      "type": "series",
-      "name": "BEYBLADE X",
-      "poster": "https://image.tmdb.org/t/p/w500/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/t1OnKzqQDTBZKD0KrUCIIu9PlRp.jpg",
-      "description": "Robin Kazami, blader débutant, s'associe à l'influenceuse Multi Nana-iro et à l'ancien champion Jaxon Cross pour former ce trio improbable, prêt à gravir les échelons du classement The X et à remporter le titre de champion blader !",
-      "releaseInfo": "2023"
-    },
-    {
-      "id": "tmdb:259140",
-      "type": "series",
-      "name": "Ranma1/2",
-      "poster": "https://image.tmdb.org/t/p/w500/paz1BKuMqwOW7FGMe5xqcTEstgx.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg",
-      "description": "Akane Tendo fait la connaissance de son nouveau fiancé, Ranma Saotomé, prodige des arts martiaux qui possède une particularité : il se transforme en fille au contact de l'eau froide.",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:216467",
-      "type": "series",
-      "name": "Mission: Yozakura Family",
-      "poster": "https://image.tmdb.org/t/p/w500/glBNKxn7UfZ2bwXfvwGgsbs9yIT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
-      "description": "Taiyô Asano est un lycéen à la timidité maladive. La seule personne avec qui il arrive à parler normalement est son amie d'enfance Mutsumi Yozakura. Mais cette dernière est la fille d'une famille d'espions qui oeuvre depuis plusieurs générations, et son grand frère, qui lui voue une affection excessive, a décidé d'éliminer Taiyô !",
-      "releaseInfo": "2024"
-    },
-    {
       "id": "tmdb:105009",
       "type": "series",
       "name": "Tokyo Revengers",
@@ -107,13 +72,13 @@
       "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:126437",
+      "id": "tmdb:226688",
       "type": "series",
-      "name": "Ao Ashi",
-      "poster": "https://image.tmdb.org/t/p/w500/zoQf7ZycPDtrxRWTLMlw7DMqgPI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
-      "description": "Ashito Aoi vit dans la préfecture d’Ehime, dans le sud du Japon. Il est le meilleur joueur d'un club de football ordinaire. Le jour où ils perdent le tournoi intercollèges, Ashito croise la route d’un homme qui l’a observé. C’est Tatsuya Fukuda, l'entraîneur des jeunes de la J-League du Tokyo City Esperion FC. À la recherche de talents pour constituer la meilleure équipe du monde, il propose à Ashito de le rejoindre à Tokyo.",
-      "releaseInfo": "2022"
+      "name": "BEYBLADE X",
+      "poster": "https://image.tmdb.org/t/p/w500/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/t1OnKzqQDTBZKD0KrUCIIu9PlRp.jpg",
+      "description": "Robin Kazami, blader débutant, s'associe à l'influenceuse Multi Nana-iro et à l'ancien champion Jaxon Cross pour former ce trio improbable, prêt à gravir les échelons du classement The X et à remporter le titre de champion blader !",
+      "releaseInfo": "2023"
     },
     {
       "id": "tmdb:73223",
@@ -125,6 +90,33 @@
       "releaseInfo": "2017"
     },
     {
+      "id": "tmdb:259140",
+      "type": "series",
+      "name": "Ranma1/2",
+      "poster": "https://image.tmdb.org/t/p/w500/paz1BKuMqwOW7FGMe5xqcTEstgx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg",
+      "description": "Akane Tendo fait la connaissance de son nouveau fiancé, Ranma Saotomé, prodige des arts martiaux qui possède une particularité : il se transforme en fille au contact de l'eau froide.",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:126437",
+      "type": "series",
+      "name": "Ao Ashi",
+      "poster": "https://image.tmdb.org/t/p/w500/zoQf7ZycPDtrxRWTLMlw7DMqgPI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
+      "description": "Ashito Aoi vit dans la préfecture d’Ehime, dans le sud du Japon. Il est le meilleur joueur d'un club de football ordinaire. Le jour où ils perdent le tournoi intercollèges, Ashito croise la route d’un homme qui l’a observé. C’est Tatsuya Fukuda, l'entraîneur des jeunes de la J-League du Tokyo City Esperion FC. À la recherche de talents pour constituer la meilleure équipe du monde, il propose à Ashito de le rejoindre à Tokyo.",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tmdb:216467",
+      "type": "series",
+      "name": "Mission: Yozakura Family",
+      "poster": "https://image.tmdb.org/t/p/w500/glBNKxn7UfZ2bwXfvwGgsbs9yIT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
+      "description": "Taiyô Asano est un lycéen à la timidité maladive. La seule personne avec qui il arrive à parler normalement est son amie d'enfance Mutsumi Yozakura. Mais cette dernière est la fille d'une famille d'espions qui oeuvre depuis plusieurs générations, et son grand frère, qui lui voue une affection excessive, a décidé d'éliminer Taiyô !",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tmdb:207347",
       "type": "series",
       "name": "Blue Box",
@@ -134,31 +126,13 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:324502",
+      "id": "tmdb:312359",
       "type": "series",
-      "name": "Overgeared",
-      "poster": "https://image.tmdb.org/t/p/w500/fmAQ2lOtLAoEU2p6wQ12wXbIgLM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
-      "description": "Grid, un homme malchanceux dans la vie et joueur de bas niveau dans le célèbre jeu vidéo Satisfy, trouve un objet puissant qui lui vaut un titre légendaire rare : L'Héritier de Pagma. Il est désormais un forgeron talentueux doté d’armes uniques, mais il se rend compte que sa réputation lui cause quelques soucis.",
+      "name": "Dragon Ball Super : Beerus",
+      "poster": "https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
+      "description": "Des années après la défaite de Majin Buu, la paix est revenue sur Terre. Mais lorsque Beerus, le Dieu de la Destruction, se réveille, cette tranquillité vole en éclats. Attiré sur Terre par des rumeurs concernant le Saiyan qui a vaincu Freezer, Beerus cherche à défier Goku en déployant une puissance capable de détruire des planètes entières. Goku et ses alliés doivent désormais affronter Beerus dans un combat qui fera trembler l'univers.",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:334504",
-      "type": "series",
-      "name": "Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa",
-      "poster": "https://image.tmdb.org/t/p/w500/dYJOSnFf9O9hDcTbSyZPQb5Xnb8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fo8rXXfSluWR6vHTslFiT10uSp3.jpg",
-      "description": "Satoru Takahashi, un jeune homme qui hérite de l'immeuble de son défunt père, dans un monde moderne où les humains et les yokai (créatures surnaturelles) cohabitent.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:237150",
-      "type": "series",
-      "name": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
-      "poster": "https://image.tmdb.org/t/p/w500/yF9t1erLr7qZu17cTiXggyUcS3R.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cANCBWXhNYtgq6Iu3pZmTDGBWOf.jpg",
-      "description": "Dans un pays où les nobles manient généralement leurs épées, Ars Louvent utilise sa compétence qui lui permet d'évaluer avec précision le potentiel latent des gens ! Ce jeune garçon réincarné en un fils de nobles œuvre à faire fructifier le modeste domaine de sa famille. Mais ce pouvoir apparemment anodin lui permettra de construire un territoire puissant lorsqu’il s’engage dans un voyage rempli de surprises.",
-      "releaseInfo": "2024"
     },
     {
       "id": "tmdb:283428",
@@ -170,12 +144,39 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:253811",
+      "type": "series",
+      "name": "TOUGEN ANKI",
+      "poster": "https://image.tmdb.org/t/p/w500/dp1qrCtUVpF5yXVXlvefyy4RwXJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/k7h9p81H6X6TGV70TgOp4TmjXco.jpg",
+      "description": "Les lignées « Oni » et « Momotaro » ont été transmises de génération en génération chez certains humains. Il y a longtemps, les ogres étaient conscients de leur nature féroce et vivaient reclus. Cependant, leur paix a été brisée par des envahisseurs menés par Momotaro. Pendant des milliers d'années, ces deux factions ont formé respectivement l'« Organisation Momotaro » et l'« Organisation Oni », et sont en guerre depuis lors. La protagoniste, Shiki Ichinose, apprend soudain qu'elle est de la lignée des Oni à la suite d'une attaque inattendue de Momotaro. Cette révélation met Shiki sur la voie de la découverte du destin dans son sang - la rencontre avec le démon qui réside en lui. - L'histoire d'une nouvelle génération de héros et de démons sombres commence ici !",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:320909",
       "type": "series",
       "name": "Les Noces des Lucioles",
       "poster": "https://image.tmdb.org/t/p/w500/1RXEvHmis1oKTAWtKOrzJqenpb6.jpg",
       "background": "https://image.tmdb.org/t/p/w780/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
       "description": "Durant l'ère Meiji, Satoko Kirigaya n’a qu’un seul souhait : se marier pour l'honneur de sa famille et ce, même si ses jours sont comptés. Mais alors qu'un assassin tente de la tuer, elle lui offre de l’épouser ! Une proposition que Shinpei Goto accepte, mais qui pourrait bien se retourner contre elle…",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:324502",
+      "type": "series",
+      "name": "Overgeared",
+      "poster": "https://image.tmdb.org/t/p/w500/fmAQ2lOtLAoEU2p6wQ12wXbIgLM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
+      "description": "Grid, un homme malchanceux dans la vie et joueur de bas niveau dans le célèbre jeu vidéo Satisfy, trouve un objet puissant qui lui vaut un titre légendaire rare : L'Héritier de Pagma. Il est désormais un forgeron talentueux doté d’armes uniques, mais il se rend compte que sa réputation lui cause quelques soucis.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:306721",
+      "type": "series",
+      "name": "Star Detective PreCure!",
+      "poster": "https://image.tmdb.org/t/p/w500/zuPQ9R5x17EM6xEA37TLRkL2BGD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bOgsRcvQcetWXtVnPgKtYYf9aSV.jpg",
+      "description": "Le jour de son 14e anniversaire, Anna Akechi rencontre une fée magique et se retrouve soudainement transportée de 2027 à 1999 ! Elle se lie d'amitié avec Mikuru, une jeune fille pleine d'entrain qui rêve de devenir détective. Lorsque de mystérieux vols font naître des rumeurs sur les Voleurs Fantômes, les deux jeunes filles se transforment en Detective Precure et utilisent leur courage, leur esprit de déduction et leur amitié pour résoudre des affaires et découvrir le secret du voyage dans le temps d'Anna.",
       "releaseInfo": "2026"
     }
   ]

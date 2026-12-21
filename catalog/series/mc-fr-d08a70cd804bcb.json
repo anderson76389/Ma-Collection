@@ -26,13 +26,20 @@
       "releaseInfo": "1987"
     },
     {
-      "id": "tmdb:55808",
+      "id": "tmdb:3863",
       "type": "series",
-      "name": "Gogglebox",
-      "poster": "https://image.tmdb.org/t/p/w500/lKJfeUQtCHJGELet0h0lCQkju5D.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mmRm55pCBRUmWGscuLncdfcVmGm.jpg",
-      "description": "Gogglebox est une série de téléréalité britannique. Le programme présente un certain nombre de familles et de groupes d'amis de différents endroits du Royaume-Uni qui réagissent aux programmes de télévision depuis leur propre domicile. De nombreuses versions de ce programme existent : avec des enfants, avec des célébrités, ou encore avec des 16/24 ans alors qu'ils regardent du contenu en ligne !",
-      "releaseInfo": "2013"
+      "name": "Countdown",
+      "poster": "https://image.tmdb.org/t/p/w500/dMQxcOLpq0D6TEOZCotxZ3zZv81.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/blrKzHCgz9LItbKGMrlOrSzHFlr.jpg",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "tmdb:91291",
+      "type": "series",
+      "name": "Celebrity Gogglebox",
+      "poster": "https://image.tmdb.org/t/p/w500/rOmeOChcP5L1ygbrpdOutLSgnBU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/x8WxnXKCuVK8uNsQOyd8VM4HqwY.jpg",
+      "releaseInfo": "2019"
     },
     {
       "id": "tmdb:61956",
@@ -43,15 +50,6 @@
       "releaseInfo": "2014"
     },
     {
-      "id": "tmdb:343048",
-      "type": "series",
-      "name": "Careless",
-      "poster": "https://image.tmdb.org/t/p/w500/eKFo16CfDXzCPbSJcJz5Cshb7Gx.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ca29Xxl00UGrYPo9WON204kwIPD.jpg",
-      "description": "Lorsque le routard écossais Robbie se retrouve à Sydney, il est déterminé à devenir le gardien d'une célèbre légende du rock'n'roll, Mike, qui a reçu un diagnostic de sclérose en plaques.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:136652",
       "type": "series",
       "name": "Kirstie's Handmade Christmas",
@@ -60,28 +58,20 @@
       "releaseInfo": "2014"
     },
     {
+      "id": "tmdb:344926",
+      "type": "series",
+      "name": "Epstein: Secrets, Power and Lies - with Emily Maitlis",
+      "poster": "https://image.tmdb.org/t/p/w500/jJO68fUxbpF6BUjDA7OdEDFCT3s.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m4oUU3TFhy6jik6mwxVCeQG9eCg.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:65376",
       "type": "series",
       "name": "Grand Designs: House of the Year",
       "poster": "https://image.tmdb.org/t/p/w500/kxGBcRStVZyNXZrTHkRMzzBJtkM.jpg",
       "background": "https://image.tmdb.org/t/p/w780/v1z4Rhujd9FWZbGCwnX5csDcSHc.jpg",
       "releaseInfo": "2015"
-    },
-    {
-      "id": "tmdb:343806",
-      "type": "series",
-      "name": "Our Scottish Hotel",
-      "poster": "https://image.tmdb.org/t/p/w500/7mxwTYx2KQmpuVAglhA0NXSySgK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/f5uhkGoaqBkB68NpjzWXi6bpegm.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:317692",
-      "type": "series",
-      "name": "Train‑ing It with Joe Wilkinson",
-      "poster": "https://image.tmdb.org/t/p/w500/ha8BvjRqQAT0V4ZY0Ato6a5GKqh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8brXvzhON471PdVSIJw64qyXADY.jpg",
-      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:344434",
@@ -116,6 +106,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:343806",
+      "type": "series",
+      "name": "Our Scottish Hotel",
+      "poster": "https://image.tmdb.org/t/p/w500/7mxwTYx2KQmpuVAglhA0NXSySgK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/f5uhkGoaqBkB68NpjzWXi6bpegm.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:232847",
       "type": "series",
       "name": "Top Guns : Pilotes d'élite",
@@ -125,12 +123,12 @@
       "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:340954",
+      "id": "tmdb:135368",
       "type": "series",
-      "name": "Aldi: The Next Big Seller",
-      "poster": "https://image.tmdb.org/t/p/w500/lLXgvBVd44r4Gsr2snpBywROa7c.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3pF5wXg2scLyCALwiTsoGOJ9Csx.jpg",
-      "releaseInfo": "2026"
+      "name": "Chateau DIY",
+      "poster": "https://image.tmdb.org/t/p/w500/zMI2yHRWDCTEVJtfKjyZDePTGfT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jaJ6yTAxB3m8fzyOeFLXBvXqKqo.jpg",
+      "releaseInfo": "2021"
     },
     {
       "id": "tmdb:342119",
@@ -141,11 +139,19 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:340370",
+      "id": "tmdb:330656",
       "type": "series",
-      "name": "Stacey Dooley's Australia: Off the Beaten Track",
-      "poster": "https://image.tmdb.org/t/p/w500/slMe1fSPFOGt7fkPRBMUnrQZO8F.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jlZTQIXkZzGpX8ESXnfYzDhPyTH.jpg",
+      "name": "Cruising Paradise: Above & Below Deck",
+      "poster": "https://image.tmdb.org/t/p/w500/3TBMDRpVcwIMjH2sWQYYGzGlbkz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bMqRVwYMcn9QUX9AtgEgLN3RHa8.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:340954",
+      "type": "series",
+      "name": "Aldi: The Next Big Seller",
+      "poster": "https://image.tmdb.org/t/p/w500/lLXgvBVd44r4Gsr2snpBywROa7c.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3pF5wXg2scLyCALwiTsoGOJ9Csx.jpg",
       "releaseInfo": "2026"
     }
   ]

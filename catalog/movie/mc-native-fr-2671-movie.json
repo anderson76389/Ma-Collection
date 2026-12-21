@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tmdb:1483319",
+      "type": "movie",
+      "name": "Shana",
+      "poster": "https://image.tmdb.org/t/p/w500/ubshpGKo9feMNxSCYk5yWdF9vbN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3jR9RY0l9tuls0YrJjHm31f5g4T.jpg",
+      "description": "Shana traverse les galères du quotidien avec une énergie débordante et le soutien de sa bande de copines. Lorsque sa grand-mère décède, elle hérite d’une bague censée protéger du mauvais œil. Shana a bien besoin de ce coup de pouce. D’autant qu’avec la sortie de prison de son compagnon toxique, les mésaventures s’accumulent !",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1517206",
+      "type": "movie",
+      "name": "Bouchra",
+      "poster": "https://image.tmdb.org/t/p/w500/gxJG2lWd2d7Akyj8fiEifJSDL85.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zWK4BJMWFqlTQqa6S5Ta2kWJ8jE.jpg",
+      "description": "Bouchra, cinéaste marocaine vivant à New York, est tétanisée par la peur de la page blanche. Un appel de sa mère depuis Casablanca fait resurgir des souvenirs enfouis et l'entraîne dans un voyage à travers les liens familiaux, la filiation et le frémissement de l’amour.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1074074",
       "type": "movie",
       "name": "L'Être Aimé",
@@ -109,14 +127,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1630914",
-      "type": "movie",
-      "name": "Hospitality",
-      "poster": "https://image.tmdb.org/t/p/w500/hWXzBMBj34b1GUUWTM2R6ETKk3P.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hT0fffZZIfIx3ItFvLEUyQMoHmE.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1440304",
       "type": "movie",
       "name": "Mauvaise Pioche",
@@ -168,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/2HD9MuSt5Fk6i7uAgI3m75VATjk.jpg",
       "background": "https://image.tmdb.org/t/p/w780/h7VBwwztl4it7BSA6HsJR41nC37.jpg",
       "description": "Paris, années 80. Le trafic d’héroïne envahit la capitale. Un duo de flics à l’ancienne Yvon Kastendeuch et Johnny Lansky tient encore la baraque… jusqu’à ce que ce dernier se fasse descendre. Pour faire tomber le réseau, Yvon est propulsé à la tête d’une unité expérimentale : la Police Flash 80. Il va devoir désormais faire équipe avec des jeunes recrues aux méthodes modernes, loin de ses habitudes de mâle dominant fan de Sardou et d’andouillette.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1471224",
-      "type": "movie",
-      "name": "Le crime du 3e étage",
-      "poster": "https://image.tmdb.org/t/p/w500/5FHAlQPHFyJEIN1UOxsADog1KUy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jJciPkyc8EcjKkZ9lGgp14VHnp.jpg",
-      "description": "Colette, professeure de cinéma spécialisée dans l’œuvre de Hitchcock, soupçonne son nouveau voisin d’en face d’avoir tué sa femme. Réalité ou déformation professionnelle ? Son mari, François, écrivain de romans historico-policiers un peu désuets, est d’abord sceptique face à l’obsession de Colette pour ce prétendu crime. Il se laisse cependant embarquer dans cette enquête rocambolesque, et, à mesure que les indices s’accumulent et que le mystère s’épaissit, ce couple ordinaire se transforme en duo de détectives hors pair. Alors, y a-t-il vraiment eu un crime au 3 e étage ?",
       "releaseInfo": "2026"
     }
   ]

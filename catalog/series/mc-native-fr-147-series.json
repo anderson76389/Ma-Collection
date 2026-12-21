@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:344590",
+      "type": "series",
+      "name": "Je déteste Cyril Hanouna",
+      "poster": "https://image.tmdb.org/t/p/w500/er2bnU1BfyIGormMkLZDbty3mXK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/o8cJpp74jKODusQqUAvACaCYzZN.jpg",
+      "description": "Son terrain de jeu ? Les caméras cachées ! Sa mission ? Piéger des célébrités et des anonymes dans des situations complètement délirantes, imaginées pour les surprendre et les déstabiliser !",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:341285",
       "type": "series",
       "name": "Mortelle Adèle",
@@ -167,15 +176,6 @@
       "name": "海底小纵队趣味汉字",
       "poster": "https://image.tmdb.org/t/p/w500/hGVO8tgjnIP3FDrtco8juWOFNsu.jpg",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:307467",
-      "type": "series",
-      "name": "Pandore",
-      "poster": "https://image.tmdb.org/t/p/w500/fUifPxou4lOetdi882sW9Rmwscy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rMPJ0zeSBlF5dEk0YKDYrvhidMU.jpg",
-      "description": "Dans l'Antiquité, les Grecs savaient que la boîte de Pandore représentait un immense danger pour l'humanité alors ils l'ont cachée aux confins du monde connu. Mais aujourd'hui la boîte a été retrouvée en Andalousie, et les dieux ont décidé de mettre douze mortels à l’épreuve ! Douze hommes et femmes, choisis pour leur force, leur ténacité et leur culture, vont devoir affronter des défis inspirés des légendes grecques les plus célèbres pour remporter une offrande d'une valeur de 100 000 euros. Chaque jeu va mettre à l'épreuve leurs capacités physiques, psychologiques et intellectuelles.",
-      "releaseInfo": "2025"
     }
   ]
 }

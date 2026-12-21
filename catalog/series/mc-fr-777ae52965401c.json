@@ -19,12 +19,29 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:321221",
+      "type": "series",
+      "name": "Minimum Wage",
+      "poster": "https://image.tmdb.org/t/p/w500/iTVhDUbzUFUJ18jrcYM4rw7qGk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tJSM9kwCWHXgoYbrfmJ2vwiizWq.jpg",
+      "description": "Des ados tentent de gérer une petite pizzeria en jonglant entre le lycée, une boss survoltée et un salaire minimum. Une série inspirée de vidéos populaires sur les réseaux sociaux.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:275139",
       "type": "series",
       "name": "Phony",
       "poster": "https://image.tmdb.org/t/p/w500/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
       "background": "https://image.tmdb.org/t/p/w780/roUD5m2nj6k88azMFsiqBae29cr.jpg",
       "description": "À son réveil après un accident de voiture, le lycéen Sonny Cooke trouve sa mère, Ellen, légèrement changée. Le problème, c'est qu'il est le seul à le remarquer et que personne ne le croit. Coincé avec cette femme qu'il soupçonne d'être un dangereux imposteur, Sonny tente de prouver qu'il n'est pas fou.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:313630",
+      "type": "series",
+      "name": "Eternally Yours",
+      "poster": "https://image.tmdb.org/t/p/w500/tzwHkyX36oOYThWaBtUa0yYc5l0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -85,7 +102,7 @@
       "id": "tmdb:292108",
       "type": "series",
       "name": "Ann Droid",
-      "poster": "https://image.tmdb.org/t/p/w500/rgg7vCZ9HIdT4vYGxOvg84L7ngF.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3CmZmxldjnY9TuSPQ0R1TUKJz1f.jpg",
       "background": "https://image.tmdb.org/t/p/w780/deUtNgB5zf7uyAzH7BbkRHF2S80.jpg",
       "releaseInfo": "2026"
     },
@@ -159,24 +176,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/hFKOglPtEpknH7HZPwadBboDPci.jpg",
       "background": "https://image.tmdb.org/t/p/w780/9mZlvYlGA4jblCvAvOpinrgn6hr.jpg",
       "description": "Un maman récemment divorcée tombe dans une dangereuse spirale de chantage, meurtre et football pour les jeunes.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:256695",
-      "type": "series",
-      "name": "Regular Show : Les cassettes oubliées",
-      "poster": "https://image.tmdb.org/t/p/w500/gZuwOtqQRPvLOhLV21qfaC3tIxS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/43Tu4TnFO57R6eK6XUBFGJrazrZ.jpg",
-      "description": "Mordecai, un geai bleu, et Rigby, un raton laveur, deux amis paresseux, travaillent dans un parc municipal. Mais, quoi qu'ils entreprennent, leurs tâches quotidiennes finissent invariablement par basculer dans un chaos totalement surréaliste, au grand désespoir de leur patron et de leurs collègues...",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:270476",
-      "type": "series",
-      "name": "Widow's Bay",
-      "poster": "https://image.tmdb.org/t/p/w500/99f8XKkUXC2pKGqNzbUgA9Ui1zA.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
-      "description": "Le maire d'une ville de Nouvelle-Angleterre souhaite en faire une destination touristique, malgré les avertissements sur le fait qu'elle est maudite.",
       "releaseInfo": "2026"
     }
   ]

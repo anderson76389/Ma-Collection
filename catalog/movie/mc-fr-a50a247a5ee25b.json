@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1452168",
+      "type": "movie",
+      "name": "Behemoth!",
+      "poster": "https://image.tmdb.org/t/p/w500/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "description": "Violoncelliste de talent, Alex Serian rentre chez lui à Los Angeles après vingt ans de tournée. La musique, fil conducteur et passion dévorante de son existence, entraîne alors Alex dans une aventure qui le transformera à jamais.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1742441",
       "type": "movie",
       "name": "V/H/S/MIXTAPE",
@@ -102,7 +111,7 @@
       "id": "tmdb:1482168",
       "type": "movie",
       "name": "L'éruption des Red Hot Chili Peppers : Hillel, notre frère",
-      "poster": "https://image.tmdb.org/t/p/w500/y9hHoO3eB7l3ZjYUZoJUJpZW22V.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/lKYNvV3I3V77cdxNwJRU8sWZoX7.jpg",
       "background": "https://image.tmdb.org/t/p/w780/eUDjpW2wQg2fvSFDohhkIZkjnFw.jpg",
       "description": "Explorez les années de formation des Red Hot Chili Peppers et l'influence profonde d'Hillel Slovak, membre fondateur du groupe.",
       "releaseInfo": "2026"
@@ -112,7 +121,7 @@
       "type": "movie",
       "name": "La Voix du Pardon 2",
       "poster": "https://image.tmdb.org/t/p/w500/xu1B6kE637p3QWdp53YEZoAYIT7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qHBnPZA3J6hSl9a3Q1JAQzDeo2L.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/swiSakxuCsfEsReLf6eX9h6RxRW.jpg",
       "description": "Après le succès retentissant de \"I Can Only Imagine,\" Bart Millard, membre de MercyMe, vit un rêve : des salles combles, une communauté d'admirateurs dévoués et une carrière florissante. Mais son monde bascule sous le poids de défis dévastateurs, dont un diagnostic bouleversant pour son jeune fils, Sam.",
       "releaseInfo": "2026"
     },
@@ -168,15 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/c11km7kLK2F30fTNHP5Si9m8foG.jpg",
       "background": "https://image.tmdb.org/t/p/w780/w4aTYTHpm97iTN1UGIC9kFZIuc7.jpg",
       "description": "\"Taylor Swift | Le Eras Tour | The Final Show\" est le film du concert intégral, incluant \"THE TORTURED POETS DEPARTMENT\", tourné à Vancouver, en Colombie-Britannique, lors du dernier concert de la tournée historique.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1425122",
-      "type": "movie",
-      "name": "Un Noël chez les Jonas Brothers",
-      "poster": "https://image.tmdb.org/t/p/w500/xogqelBdvmQP3VdE1MDNKvVjdzo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ajYw16ISz3qsdYTg4zy5rob1iAQ.jpg",
-      "description": "Les Jonas Brothers peinent à rentrer chez eux à temps pour fêter Noël avec leurs familles.",
       "releaseInfo": "2025"
     }
   ]

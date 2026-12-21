@@ -48,9 +48,9 @@
       "id": "tmdb:1381273",
       "type": "movie",
       "name": "Paper Tiger",
-      "poster": "https://image.tmdb.org/t/p/w500/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-      "description": "New York, Queens, 1986. Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
+      "description": "New York, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens, avec leurs deux garçons adolescents, Scott et Ben. Un soir, Gary, le frère d'Irwin, réapparaît après une longue absence et lui propose de s'associer.",
       "releaseInfo": "2026"
     },
     {
@@ -59,6 +59,15 @@
       "name": "Best Pancakes in the County",
       "poster": "https://image.tmdb.org/t/p/w500/qHBwf1eAY5CJVywGHKQbE5Lpmit.jpg",
       "background": "https://image.tmdb.org/t/p/w780/J07IuhpnFtT4Ag7b2BXNauym3E.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1379486",
+      "type": "movie",
+      "name": "Victorian Psycho",
+      "poster": "https://image.tmdb.org/t/p/w500/hNa93P4GP6nxi5LybmIRvo1HMzZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+      "description": "En 1858, la gouvernante Winifred Notty arrive au manoir gothique isolé connu sous le nom d’Ensor House. Chargée de l'apprentissage des bonnes manières et de l'enseignement de l'histoire familiale aux enfants, elle devra y parvenir en dissimulant ses tendances psychopathiques. Alors que Winifred s’adapte à la vie d'Ensor House, des membres du personnel disparaissent mystérieusement; rapidement, les propriétaires du domaine en viennent à soupçonner leur nouvelle gouvernante.",
       "releaseInfo": "2026"
     },
     {
@@ -143,6 +152,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1760638",
+      "type": "movie",
+      "name": "You Can't Leave",
+      "poster": "https://image.tmdb.org/t/p/w500/xyaTJOKBA1Npm6NCIgr09vvJn93.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/funjffI3I0TcGLfekaqkYg8ZlMc.jpg",
+      "description": "James est en quête de réponses concernant la mystérieuse disparition de sa sœur. Son parcours le mène, lui et un groupe d’amis, dont Olivia, au cœur d’une forêt reculée où ils se retrouvent piégés dans une prison surnaturelle et se retrouvent traqués par des entités obscures.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1561726",
       "type": "movie",
       "name": "Masterplan",
@@ -154,27 +172,10 @@
     {
       "id": "tmdb:1458099",
       "type": "movie",
-      "name": "The Last Pickpocket in New-York",
-      "poster": "https://image.tmdb.org/t/p/w500/huEvi7UfPl6pfXNlZPVbvIOb8rb.jpg",
+      "name": "The Last Pickpocket in New York",
+      "poster": "https://image.tmdb.org/t/p/w500/ijH8eonTPxsdbVEz4ctnt1ZFdRm.jpg",
       "background": "https://image.tmdb.org/t/p/w780/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
-      "description": "Harry est le dernier pickpocket de New-York.  Alors que l’argent liquide se fait rare, il continue d’exercer son art en toute discrétion.  Un jour, Harry dérobe une mystérieuse clef USB à un jeune mafieux et se retrouve pris en chasse par une dangereuse organisation criminelle…",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1125627",
-      "type": "movie",
-      "name": "DreamQuil",
-      "poster": "https://image.tmdb.org/t/p/w500/jiTZ0Ti3p7jfI80h6ppGSdqIuBt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aRfZdEvvPYAoJNn25qJTTYmcyi2.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1255833",
-      "type": "movie",
-      "name": "Englouti",
-      "poster": "https://image.tmdb.org/t/p/w500/oHTsnadFChkOPfp86qneV4ZpcEM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-      "description": "Au large de la côte californienne, Jay Gardiner part à la recherche de la dépouille de son père récemment disparu. Alors qu'il sonde les fonds marins, le jeune plongeur se retrouve soudainement avalé par un énorme cachalot. Piégé dans l'estomac de l'animal, il ne lui reste plus qu'une heure d'oxygène. Tandis que le compte à rebours est lancé, Jay prend conscience que les leçons de vie durement transmises par son père pourraient bien être la clé de sa survie.",
+      "description": "Harry Lehman, pickpocket de carrière, survit depuis des décennies en subtilisant portefeuilles et objets de valeur dans les rues de New York. Mais lorsqu'il vole un objet appartenant à la mauvaise personne, il se retrouve pris dans un engrenage qui le dépasse. Forcé de traverser la ville pour réparer son erreur et sauver sa peau, Harry doit affronter son âge, ses regrets et un monde criminel qui a évolué plus vite que lui.",
       "releaseInfo": "2026"
     }
   ]

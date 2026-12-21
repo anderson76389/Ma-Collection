@@ -9,6 +9,22 @@
       "releaseInfo": "2016"
     },
     {
+      "id": "tmdb:75135",
+      "type": "series",
+      "name": "Gruen",
+      "poster": "https://image.tmdb.org/t/p/w500/eircZtSlulYhV607liWK96iwrGn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xIab0pEw4Y6LTxY4pRTezLa7BF8.jpg",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tmdb:259361",
+      "type": "series",
+      "name": "Guy Montgomery's Guy Mont Spelling Bee",
+      "poster": "https://image.tmdb.org/t/p/w500/z7G5xMyH4PYnpcNVCWc3Uzi9cKe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3edQ01WhQS5Yhw3WUGnAluRAqHZ.jpg",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tmdb:256371",
       "type": "series",
       "name": "Austin",
@@ -17,42 +33,11 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:338661",
-      "type": "series",
-      "name": "Shakedown",
-      "poster": "https://image.tmdb.org/t/p/w500/aZskL2s5Xlku1VxMDqoT0OX9x4p.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9KgzJQxl34nzBNoYazfSoMUFT3A.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:88439",
-      "type": "series",
-      "name": "Planet America",
-      "poster": "https://image.tmdb.org/t/p/w500/bfjHMhpSpdmJW5txgQtfyLhbVpI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tTZqXO6b30r9JKmzjpENVbWdsxS.jpg"
-    },
-    {
       "id": "tmdb:337947",
       "type": "series",
       "name": "Separated at Birth",
       "poster": "https://image.tmdb.org/t/p/w500/wwFudKQR7r8DLoAarBBkOSILByH.jpg",
       "background": "https://image.tmdb.org/t/p/w780/jBi9d1n3KVnIfmyVyzlzAWm7F4m.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:338435",
-      "type": "series",
-      "name": "The Great Food Con",
-      "poster": "https://image.tmdb.org/t/p/w500/vLGKob4luRlywXZG28cqIkMjFnr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hFLh4rah80uWzbzktBm5h8KftxE.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:342249",
-      "type": "series",
-      "name": "Mark of a Murderer",
-      "poster": "https://image.tmdb.org/t/p/w500/lFZglvD8E9MmMmZdVPu1enGeuN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/h74L4l6vc8gqfZUWQae65tDX1mq.jpg",
       "releaseInfo": "2026"
     },
     {

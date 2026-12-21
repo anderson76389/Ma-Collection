@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:14658",
-      "type": "series",
-      "name": "Survivor",
-      "poster": "https://image.tmdb.org/t/p/w500/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1oaj0RL4cM0WuUQJUuarpVWrhb0.jpg",
-      "description": "Une aventure dans laquelle un groupe de personnes ont échoué sur une ile isolée. Le dernier survivant de cette aventure repartira chez lui avec la somme d'1 millions de dollars.",
-      "releaseInfo": "2000"
-    },
-    {
       "id": "tmdb:37678",
       "type": "series",
       "name": "The Voice (États-Unis)",
@@ -19,13 +10,21 @@
       "releaseInfo": "2011"
     },
     {
-      "id": "tmdb:30957",
+      "id": "tmdb:14658",
       "type": "series",
-      "name": "The Amazing Race",
-      "poster": "https://image.tmdb.org/t/p/w500/x1jq0atcQg6UkaZpco0kFL6QHuM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mSkisNewxu55Ivar5EubhcIuoqn.jpg",
-      "description": "Cette compétition de réalité voit les équipes se lancer dans une randonnée autour du monde vers des destinations incroyables où elles doivent s'affronter dans une série de défis, certains mentaux et d'autres physiques. Ce n'est que lorsque les tâches sont terminées qu'ils apprendront leur prochain emplacement. Les équipes les plus en retard seront progressivement éliminées au fur et à mesure que le concours progresse, la première équipe à arriver à la destination finale remportant la course et le prix de 1 million de dollars.",
-      "releaseInfo": "2001"
+      "name": "Survivor",
+      "poster": "https://image.tmdb.org/t/p/w500/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1oaj0RL4cM0WuUQJUuarpVWrhb0.jpg",
+      "description": "Une aventure dans laquelle un groupe de personnes ont échoué sur une ile isolée. Le dernier survivant de cette aventure repartira chez lui avec la somme d'1 millions de dollars.",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "tmdb:59690",
+      "type": "series",
+      "name": "The Great British Sewing Bee",
+      "poster": "https://image.tmdb.org/t/p/w500/objJLD41VhiEUfyTCiPyrS9SWXR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5WDj9Byf0UKLqlSxsIupvFTMsmP.jpg",
+      "releaseInfo": "2013"
     },
     {
       "id": "tmdb:94038",
@@ -35,22 +34,6 @@
       "background": "https://image.tmdb.org/t/p/w780/7Iw6wdO2NVW0YbYvUm9H35LFfSe.jpg",
       "description": "Les drag queens mettent en valeur leur charisme, leur caractère unique, leur culot et leur talent canadiens pour devenir la première superstar du drag au Canada et gagner le grand prix de 100 000 $.",
       "releaseInfo": "2020"
-    },
-    {
-      "id": "tmdb:92301",
-      "type": "series",
-      "name": "The Last Cowboy",
-      "poster": "https://image.tmdb.org/t/p/w500/cfuLF7Kg4jiJHlejnQsNsWWE33S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tLLKdlawWsTeWoQNYLxETrJigVA.jpg",
-      "releaseInfo": "2019"
-    },
-    {
-      "id": "tmdb:334759",
-      "type": "series",
-      "name": "Sweet Deceit",
-      "poster": "https://image.tmdb.org/t/p/w500/vMiMuswOQS3ufdzfjKH8Df7tvc8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/160WLvcboP94lwnnOd2fN5T9Nrq.jpg",
-      "releaseInfo": "2026"
     }
   ]
 }

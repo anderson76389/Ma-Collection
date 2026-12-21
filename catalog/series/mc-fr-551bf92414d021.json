@@ -5,18 +5,9 @@
       "type": "series",
       "name": "Les Simpson",
       "poster": "https://image.tmdb.org/t/p/w500/py1CAYqgpKKtLBdtctLIXfDYDjW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8HHJUncPJ30rmYAuSRYjHpz2B3R.jpg",
       "description": "Située à Springfield, ville américaine moyenne, la série se concentre sur les singeries et les aventures quotidiennes de la famille Simpson : Homer, Marge, Bart, Lisa et Maggie, ainsi que des milliers d'autres personnages.",
       "releaseInfo": "1989"
-    },
-    {
-      "id": "tmdb:32726",
-      "type": "series",
-      "name": "Bob's Burgers",
-      "poster": "https://image.tmdb.org/t/p/w500/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rUABoTPO0OLq2wlHiFWezxpV6fo.jpg",
-      "description": "Bob Belcher tient un petit restaurant de burgers dans une ville fictive américaine, aidé par sa femme, l'exubérante Linda, ainsi que ses trois enfants : Tina, l'aînée passionnée par les chevaux et les postérieurs, Gene, le garçon excentrique qui ne recule jamais devant un challenge, et enfin Louise, la petite dernière au caractère bien trempé toujours en train de faire des manigances.",
-      "releaseInfo": "2011"
     },
     {
       "id": "tmdb:1549",
@@ -28,24 +19,6 @@
       "releaseInfo": "1999"
     },
     {
-      "id": "tmdb:2370",
-      "type": "series",
-      "name": "Hell's Kitchen",
-      "poster": "https://image.tmdb.org/t/p/w500/shOVFku8daIGRpgjTdMZBxUAvsV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kitfuCa2TqX6oY5HvdFRjMMaLwc.jpg",
-      "description": "Hell's Kitchen (en français la cuisine de l'enfer ou cuisine infernale) est une compétition américaine  de cuisine télévisée réelle basée sur la série britannique du même nom diffusée sur Fox. Elle est présentée par Gordon Ramsay. Deux équipes de chefs concourent pour un poste de chef dans un restaurant…",
-      "releaseInfo": "2005"
-    },
-    {
-      "id": "tmdb:291084",
-      "type": "series",
-      "name": "Médecin malgré tout",
-      "poster": "https://image.tmdb.org/t/p/w500/gRf2g2iR8j2uMlClrNTaiHbrZ6c.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/LdlhYdSZmp34pBlxPJ2mfPS9Ew.jpg",
-      "description": "Martin Best est un chirurgien brillant qui quitte abruptement sa carrière prestigieuse à Boston pour devenir médecin généraliste dans un charmant village de pêcheurs de la côte Est où il passait ses étés étant enfant. Malheureusement, les manières brusques et limite impolies de Martin au chevet des patients déplaisent aux habitants excentriques et exigeants du village, et il s'aliène rapidement la population, même s'il est leur seul recours.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:214162",
       "type": "series",
       "name": "Animal Control",
@@ -53,14 +26,6 @@
       "background": "https://image.tmdb.org/t/p/w780/xpUndYidC1kECwQ2JJZR3bdL2Et.jpg",
       "description": "Le quotidien d'un groupe d'employés de la SPA dont la vie est compliquée par le fait que les relations avec les animaux sont simples, mais pas celles avec les humains !",
       "releaseInfo": "2023"
-    },
-    {
-      "id": "tmdb:114603",
-      "type": "series",
-      "name": "Name That Tune",
-      "poster": "https://image.tmdb.org/t/p/w500/eB0p59u9M7ESzmh6gtVHuVFziPQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7uly9uOevv0Lbm91J13Z7jK9lXw.jpg",
-      "releaseInfo": "2021"
     },
     {
       "id": "tmdb:202224",
@@ -89,20 +54,11 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:298469",
-      "type": "series",
-      "name": "99 à Battre (États-Unis)",
-      "poster": "https://image.tmdb.org/t/p/w500/3fgcPSWb7BRceJe1ppG01seuD9g.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3zpScPAgn0Z9ddfxKwvkRasKyf0.jpg",
-      "description": "100 candidats s'affrontent dans une série d'épreuves aussi originales qu'amusantes. À chaque manche, le dernier est éliminé. Une seule règle : ne jamais terminer dernier. Le dernier candidat encore en lice remporte le grand prix de 1 000 000 $.",
-      "releaseInfo": "2025"
-    },
-    {
       "id": "tmdb:297025",
       "type": "series",
       "name": "Next Level Baker",
-      "poster": "https://image.tmdb.org/t/p/w500/AeR0JF0FGNKAs7UorVLl4Msel2T.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zssSmaV1VF0l7GHiVCsRctMK50v.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/nG7gPXh1FxqQ1W7jiimGcTMtFp0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6oKCM7LO23QWTQ6RdSsCEprqKR0.jpg",
       "releaseInfo": "2025"
     },
     {

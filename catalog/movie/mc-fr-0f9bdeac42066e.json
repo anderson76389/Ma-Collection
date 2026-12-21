@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tmdb:1559982",
+      "type": "movie",
+      "name": "Le Sucre de la vie",
+      "poster": "https://image.tmdb.org/t/p/w500/piFzDVwhYSfbF0LwbUPBSK3nZih.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "description": "La vie d'une propriétaire de boulangerie de Chicago prend un tournant extraordinaire lorsqu'une mystérieuse révélation l'entraîne dans un voyage de rédemption, l'obligeant à affronter son passé et à saisir de nouvelles possibilités...",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1170608",
+      "type": "movie",
+      "name": "Dune : Troisième partie",
+      "poster": "https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "description": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1379537",
       "type": "movie",
       "name": "The Gallerist",
@@ -14,8 +32,17 @@
       "type": "movie",
       "name": "Behemoth!",
       "poster": "https://image.tmdb.org/t/p/w500/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1ZEuaTo0pwpg3Gnzs52vwq3CeSX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
       "description": "Violoncelliste de talent, Alex Serian rentre chez lui à Los Angeles après vingt ans de tournée. La musique, fil conducteur et passion dévorante de son existence, entraîne alors Alex dans une aventure qui le transformera à jamais.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1461490",
+      "type": "movie",
+      "name": "Hershey",
+      "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
+      "description": "Le parcours de Milton Hershey, qui, avec sa femme Kitty, a bâti une entreprise de chocolat. En 1909, Milton et Kitty ont fondé l'école industrielle Hershey, qui offrait une éducation et un logement gratuits aux orphelins et aux enfants défavorisés. Vingt ans avant sa mort, Milton a transféré la majeure partie de sa fortune au Milton Hershey School Trust, jetant ainsi les bases de l'une des plus riches dotations éducatives du pays.",
       "releaseInfo": "2026"
     },
     {
@@ -40,9 +67,9 @@
       "id": "tmdb:1381273",
       "type": "movie",
       "name": "Paper Tiger",
-      "poster": "https://image.tmdb.org/t/p/w500/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-      "description": "New York, Queens, 1986. Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
+      "description": "New York, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens, avec leurs deux garçons adolescents, Scott et Ben. Un soir, Gary, le frère d'Irwin, réapparaît après une longue absence et lui propose de s'associer.",
       "releaseInfo": "2026"
     },
     {
@@ -77,7 +104,7 @@
       "type": "movie",
       "name": "Club Kid",
       "poster": "https://image.tmdb.org/t/p/w500/lfznSwfaXWLxW5TR09IoNV9OwhM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/megaft44gjiiDm7KD074VsjXY4Q.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
       "description": "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête.",
       "releaseInfo": "2026"
     },
@@ -104,7 +131,7 @@
       "type": "movie",
       "name": "The Mosquito Bowl",
       "poster": "https://image.tmdb.org/t/p/w500/9vqBni5nflDX9CmvftTB08Q9kca.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
       "description": "Après Pearl Harbor, quatre stars de football américain universitaire s'engagent dans les Marines, découvrant la force de la fraternité et le prix de la guerre.",
       "releaseInfo": "2026"
     },
@@ -129,10 +156,10 @@
     {
       "id": "tmdb:1458099",
       "type": "movie",
-      "name": "The Last Pickpocket in New-York",
-      "poster": "https://image.tmdb.org/t/p/w500/huEvi7UfPl6pfXNlZPVbvIOb8rb.jpg",
+      "name": "The Last Pickpocket in New York",
+      "poster": "https://image.tmdb.org/t/p/w500/ijH8eonTPxsdbVEz4ctnt1ZFdRm.jpg",
       "background": "https://image.tmdb.org/t/p/w780/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
-      "description": "Harry est le dernier pickpocket de New-York.  Alors que l’argent liquide se fait rare, il continue d’exercer son art en toute discrétion.  Un jour, Harry dérobe une mystérieuse clef USB à un jeune mafieux et se retrouve pris en chasse par une dangereuse organisation criminelle…",
+      "description": "Harry Lehman, pickpocket de carrière, survit depuis des décennies en subtilisant portefeuilles et objets de valeur dans les rues de New York. Mais lorsqu'il vole un objet appartenant à la mauvaise personne, il se retrouve pris dans un engrenage qui le dépasse. Forcé de traverser la ville pour réparer son erreur et sauver sa peau, Harry doit affronter son âge, ses regrets et un monde criminel qui a évolué plus vite que lui.",
       "releaseInfo": "2026"
     },
     {
@@ -151,33 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/33MhDOKB0S5VwuaD9lZyV0v0st0.jpg",
       "background": "https://image.tmdb.org/t/p/w780/5yzM78Tp8nYwSCQtyRcmnHmCn5C.jpg",
       "description": "Quand leur fils est enlevé, un candidat à la mairie de Los Angeles et sa femme s'efforcent de réunir l'argent de la rançon et font des choix qui pourraient bouleverser leur vie.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1381078",
-      "type": "movie",
-      "name": "L'Amour de ta vie",
-      "poster": "https://image.tmdb.org/t/p/w500/1zrnRcJ8JOTXYp0Qizad1rnuIA0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4hneB0UFKOZAGJHqJ3VhDcG72uH.jpg",
-      "description": "Maya dont la rencontre fortuite avec Charlie donne naissance à une histoire d'amour passionnée et à la vie dont elle n'osait pas rêver. Lorsque tout bascule, Maya doit déterminer qui elle est, ce qu'elle veut et comment réapprendre à aimer.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1281331",
-      "type": "movie",
-      "name": "The Social Reckoning",
-      "poster": "https://image.tmdb.org/t/p/w500/tT7zUMxr0guYP3GnKsFjINjLkiE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
-      "description": "Frances Haugen, une jeune ingénieure chez Facebook, qui sollicite l'aide de Jeff Horwitz, journaliste au Wall Street Journal. Ensemble, ils se lancent dans une enquête pleine de dangers qui les mènera à révéler au grand jour les secrets les mieux gardés du puissant réseau social.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1458857",
-      "type": "movie",
-      "name": "À vie",
-      "poster": "https://image.tmdb.org/t/p/w500/c3O1ApzLnQ1jUXA60kXDraiPPIv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nDScZ6YR2nfNCeK5bmJ1ujb355b.jpg",
-      "description": "Quand Anika, une jeune mère célibataire qui se bat pour préserver l'unité de sa famille, commence à échanger des lettres avec un détenu, Carousel, une relation improbable se noue à distance et prend bientôt une tournure inattendue. Naît alors une puissante histoire d'amour et de rédemption, portée par l'espoir de pouvoir un jour échapper au poids du passé. Car même les relations les plus inconcevables peuvent changer des vies et offrir une seconde chance d'être heureux.",
       "releaseInfo": "2026"
     }
   ]

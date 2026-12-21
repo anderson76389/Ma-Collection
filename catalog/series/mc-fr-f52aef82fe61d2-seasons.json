@@ -10,24 +10,6 @@
       "releaseInfo": "2000"
     },
     {
-      "id": "tmdb:37678",
-      "type": "series",
-      "name": "The Voice (États-Unis)",
-      "poster": "https://image.tmdb.org/t/p/w500/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
-      "description": "Les meilleurs chanteurs du pays s’affrontent dans un grand concours de chant, dont le gagnant est couronné « The Voice ». Le programme repose sur un format innovant en quatre étapes : les auditions à l’aveugle, les battles, les épreuves éliminatoires et, les prestations en direct.",
-      "releaseInfo": "2011"
-    },
-    {
-      "id": "tmdb:30957",
-      "type": "series",
-      "name": "The Amazing Race",
-      "poster": "https://image.tmdb.org/t/p/w500/x1jq0atcQg6UkaZpco0kFL6QHuM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mSkisNewxu55Ivar5EubhcIuoqn.jpg",
-      "description": "Cette compétition de réalité voit les équipes se lancer dans une randonnée autour du monde vers des destinations incroyables où elles doivent s'affronter dans une série de défis, certains mentaux et d'autres physiques. Ce n'est que lorsque les tâches sont terminées qu'ils apprendront leur prochain emplacement. Les équipes les plus en retard seront progressivement éliminées au fur et à mesure que le concours progresse, la première équipe à arriver à la destination finale remportant la course et le prix de 1 million de dollars.",
-      "releaseInfo": "2001"
-    },
-    {
       "id": "tmdb:94038",
       "type": "series",
       "name": "Canada's Drag Race : que la meilleure gagne",
@@ -35,22 +17,6 @@
       "background": "https://image.tmdb.org/t/p/w780/7Iw6wdO2NVW0YbYvUm9H35LFfSe.jpg",
       "description": "Les drag queens mettent en valeur leur charisme, leur caractère unique, leur culot et leur talent canadiens pour devenir la première superstar du drag au Canada et gagner le grand prix de 100 000 $.",
       "releaseInfo": "2020"
-    },
-    {
-      "id": "tmdb:92301",
-      "type": "series",
-      "name": "The Last Cowboy",
-      "poster": "https://image.tmdb.org/t/p/w500/cfuLF7Kg4jiJHlejnQsNsWWE33S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tLLKdlawWsTeWoQNYLxETrJigVA.jpg",
-      "releaseInfo": "2019"
-    },
-    {
-      "id": "tmdb:334759",
-      "type": "series",
-      "name": "Sweet Deceit",
-      "poster": "https://image.tmdb.org/t/p/w500/vMiMuswOQS3ufdzfjKH8Df7tvc8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/160WLvcboP94lwnnOd2fN5T9Nrq.jpg",
-      "releaseInfo": "2026"
     }
   ]
 }

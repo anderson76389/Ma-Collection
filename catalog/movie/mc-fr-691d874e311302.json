@@ -9,20 +9,20 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1627624",
-      "type": "movie",
-      "name": "Τελευταία Κλήση",
-      "poster": "https://image.tmdb.org/t/p/w500/cLgbupB4xCyBnGeiDOfYXepM632.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/al0jSjK6p44ayWX8z4K3YS3dbjF.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1382513",
       "type": "movie",
       "name": "Cocotte",
       "poster": "https://image.tmdb.org/t/p/w500/5EZ8GvrxXG3Y8pQBUIP8XFiL6Ux.jpg",
       "background": "https://image.tmdb.org/t/p/w780/3sTjEnQE2KuJjgXc6pR4OPJS8NC.jpg",
       "description": "À grand pouvoir, grandes responsabilités - mais si l’héroïne était une poule ? Échappée d’un élevage industriel, elle trouve refuge dans la cour d’un restaurant en ruine. Là, elle découvre l’amour, défie la loi du bec et se bat pour protéger ses œufs. Sa quête, tendre et ironique, résonne avec les combats silencieux et petits arrangements de la vie humaine.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1627624",
+      "type": "movie",
+      "name": "Τελευταία Κλήση",
+      "poster": "https://image.tmdb.org/t/p/w500/cLgbupB4xCyBnGeiDOfYXepM632.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/al0jSjK6p44ayWX8z4K3YS3dbjF.jpg",
       "releaseInfo": "2026"
     },
     {

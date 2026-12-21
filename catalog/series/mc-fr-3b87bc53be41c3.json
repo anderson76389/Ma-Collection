@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:344926",
+      "type": "series",
+      "name": "Epstein: Secrets, Power and Lies - with Emily Maitlis",
+      "poster": "https://image.tmdb.org/t/p/w500/jJO68fUxbpF6BUjDA7OdEDFCT3s.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m4oUU3TFhy6jik6mwxVCeQG9eCg.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:343048",
       "type": "series",
       "name": "Careless",
@@ -30,7 +38,7 @@
       "type": "series",
       "name": "It Gets Worse",
       "poster": "https://image.tmdb.org/t/p/w500/xm3NMFDjgPRjgCmH5uo3LuVZYBX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/c5nYh3atmgiUCpvVnS28lYxDopL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lwPDW0D2m5GiUSE8MR1sqlIoh4a.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -152,14 +160,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/aS4WhhL1YA0oTJDmu9ebva7vmhK.jpg",
       "background": "https://image.tmdb.org/t/p/w780/8oPvHyKO9wjs8ZDyDlq270r3OKu.jpg",
       "description": "Leo et Clive sont voisins à Manchester. Leo tient un bar, Clive est électricien avec 2 ados. Mais alors que leur vie devrait enfin se stabiliser, le monde autour d’eux devient de plus en plus tendu.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:319910",
-      "type": "series",
-      "name": "Make That Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/7guFs3oa3vgVl9BvgqtvdqIgZiz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/a1mtLESCMDFiPRzXHSEGTIo9rgB.jpg",
       "releaseInfo": "2026"
     }
   ]

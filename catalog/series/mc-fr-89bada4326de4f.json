@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:270596",
+      "type": "series",
+      "name": "Le Meurtre de JonBenét Ramsey",
+      "poster": "https://image.tmdb.org/t/p/w500/6Vq0ZFj9lOE8EbUGbhgpTDgKwQI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+      "description": "Après le meurtre de leur fille, Patsy et John Ramsey affrontent le deuil et l'opinion publique, tandis qu'une enquête mal menée s'enlise entre tensions et frénésie médiatique.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:294607",
       "type": "series",
       "name": "Trinity",
@@ -169,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/mZD2tsOsW8FTqgS40hOqWic4KkU.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mKrhRPB7rMvy0bIU1l1NYhgh1eI.jpg",
       "description": "Quand un coup de plusieurs millions tourne mal, Lucky, escroc virtuose, prend la fuite pour échapper au FBI et à un trafiquant sans pitié. Elle doit lutter pour sa survie, et pour quitter le métier.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:286709",
-      "type": "series",
-      "name": "The Westies",
-      "poster": "https://image.tmdb.org/t/p/w500/6nNxw6SsbEtSpktVEGdoYDqPH7C.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tT2MwxaST3Fx1Dg4u9v82sDrIu.jpg",
-      "description": "Au début des années 1980, la construction du centre d'exposition Jacob Javitz, sur le territoire des Westies, un gang irlandais particulièrement redouté de Hell’s Kitchen, laisse entrevoir une manne financière. Bien qu’en nette infériorité numérique face aux cinq puissantes familles de la mafia italienne, leur brutalité et leur ruse leur ont permis de se tailler une part du butin, dans un équilibre aussi fragile que temporaire. Mais les tensions internes, entre une jeune génération plus audacieuse et des dirigeants attachés aux vieilles méthodes, menacent d’enflammer la poudrière et de plonger les Westies au cœur d’une enquête du FBI qui ne cesse de gagner en intensité.",
       "releaseInfo": "2026"
     }
   ]

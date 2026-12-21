@@ -10,20 +10,20 @@
       "releaseInfo": "1969"
     },
     {
+      "id": "tmdb:3562",
+      "type": "series",
+      "name": "NOVA",
+      "poster": "https://image.tmdb.org/t/p/w500/giUBXYnDAaJgNqA6iE3BMVE2EHp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6tIHF6spOHL5rQ5HoQ3EVyL5uag.jpg",
+      "releaseInfo": "1974"
+    },
+    {
       "id": "tmdb:4384",
       "type": "series",
       "name": "Frontline",
       "poster": "https://image.tmdb.org/t/p/w500/9hlfC6LHVRJ2ekIWYG8FTttIYmQ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/4Nbq8ARdNjZsurfuPjnCBRRXKnA.jpg",
       "releaseInfo": "1983"
-    },
-    {
-      "id": "tmdb:10478",
-      "type": "series",
-      "name": "Washington Week with The Atlantic",
-      "poster": "https://image.tmdb.org/t/p/w500/3EHbi6w6wvYIiCUxg7Hu51g29Ph.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lJU78z3ov1Ar3IaC2pltivWNS1k.jpg",
-      "releaseInfo": "1967"
     },
     {
       "id": "tmdb:80715",
@@ -34,6 +34,22 @@
       "releaseInfo": "2018"
     },
     {
+      "id": "tmdb:10478",
+      "type": "series",
+      "name": "Washington Week with The Atlantic",
+      "poster": "https://image.tmdb.org/t/p/w500/3EHbi6w6wvYIiCUxg7Hu51g29Ph.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lJU78z3ov1Ar3IaC2pltivWNS1k.jpg",
+      "releaseInfo": "1967"
+    },
+    {
+      "id": "tmdb:4591",
+      "type": "series",
+      "name": "America's Test Kitchen From Cook's Illustrated",
+      "poster": "https://image.tmdb.org/t/p/w500/g7SsdjJ2RJUu9WpRcg7iNedCqVh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dXSZzDVE6bQ6Y8fwDRijYYaOrob.jpg",
+      "releaseInfo": "2001"
+    },
+    {
       "id": "tmdb:93645",
       "type": "series",
       "name": "Christopher Kimball's Milk Street Television",
@@ -42,10 +58,18 @@
       "releaseInfo": "2017"
     },
     {
+      "id": "tmdb:18940",
+      "type": "series",
+      "name": "Cook's Country",
+      "poster": "https://image.tmdb.org/t/p/w500/vSe1ojqtDBiEvnUiU1c5GFxVuia.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mBV27trF7gkA9RBFwVwnFAepCN6.jpg",
+      "releaseInfo": "2008"
+    },
+    {
       "id": "tmdb:5467",
       "type": "series",
       "name": "MotorWeek",
-      "poster": "https://image.tmdb.org/t/p/w500/9Ag4e9AaUsXQ9i04gq8m6lq06IM.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7fcKYElBFrNe3INyI3DiHIqo0e6.jpg",
       "background": "https://image.tmdb.org/t/p/w780/t0t0TrDohzJt87BJipfgOsUKsYK.jpg",
       "releaseInfo": "1981"
     },
@@ -61,14 +85,6 @@
       "type": "series",
       "name": "Texas Parks and Wildlife",
       "poster": "https://image.tmdb.org/t/p/w500/yQpRwhKoE5KGovG2Ngclo5J1YRz.jpg"
-    },
-    {
-      "id": "tmdb:52129",
-      "type": "series",
-      "name": "Sara's Weeknight Meals",
-      "poster": "https://image.tmdb.org/t/p/w500/5MLIYz1kd02UNmNWMuGp7sbCUNE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2xfAMeDssPfSUW1aXT54LHbyVU3.jpg",
-      "releaseInfo": "2008"
     },
     {
       "id": "tmdb:344848",

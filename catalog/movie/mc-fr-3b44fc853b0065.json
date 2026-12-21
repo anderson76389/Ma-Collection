@@ -1,12 +1,30 @@
 {
   "metas": [
     {
+      "id": "tmdb:1213643",
+      "type": "movie",
+      "name": "Killing Castro",
+      "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg",
+      "description": "Basé sur des faits réels. En 1960. Peu après avoir remporté la révolution cubaine, Fidel Castro se rend à New York pour prononcer son premier discours devant les Nations unies. Castro rencontre Malcolm X qui l'invite à séjourner au célèbre Hotel Theresa à Harlem. Sous les yeux du monde entier, un agent du FBI, chargé à l'origine d'enquêter sur Malcolm X, devient soudain l'atout le plus précieux du FBI. Il est chargé d'empêcher Castro d'être éliminé par la CIA et la mafia italienne, par tous les moyens.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1532610",
       "type": "movie",
       "name": "Tabloïd",
       "poster": "https://image.tmdb.org/t/p/w500/nJbTPpeu8Y2xlHtwE2gsDeExsr.jpg",
       "background": "https://image.tmdb.org/t/p/w780/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
       "description": "Avec une équipe de journalistes aussi talentueux qu'indésirables, ils vont déclencher une révolution de l'information à coups de scandales, de sexe et de faits divers - et faire basculer la presse dans une nouvelle ère...",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1461490",
+      "type": "movie",
+      "name": "Hershey",
+      "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
+      "description": "Le parcours de Milton Hershey, qui, avec sa femme Kitty, a bâti une entreprise de chocolat. En 1909, Milton et Kitty ont fondé l'école industrielle Hershey, qui offrait une éducation et un logement gratuits aux orphelins et aux enfants défavorisés. Vingt ans avant sa mort, Milton a transféré la majeure partie de sa fortune au Milton Hershey School Trust, jetant ainsi les bases de l'une des plus riches dotations éducatives du pays.",
       "releaseInfo": "2026"
     },
     {
@@ -37,6 +55,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1562777",
+      "type": "movie",
+      "name": "The Stunt Driver",
+      "poster": "https://image.tmdb.org/t/p/w500/fph0piUmCFAdmApMpjznWhqqNch.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mCSWDVb87GpfQKEyvHIlBt6Obht.jpg",
+      "description": "Le film raconte la quête du cascadeur cascadeur Ken Carter pour exécuter une audacieuse opération consistant à lancer une fusée sur le fleuve Saint-Laurent entre le Canada et les États-Unis dans les années 1970, en faisant face à des défis absurdes en cours de route.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:977942",
       "type": "movie",
       "name": "The Uprising",
@@ -50,7 +77,7 @@
       "type": "movie",
       "name": "By Any Means",
       "poster": "https://image.tmdb.org/t/p/w500/evCy2B3j57AwSNBZqlePjMl3zj3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1jANqIbqrWJZb8GM5Kb3L6U8iHi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ibinpckYUdPCp4XDo4UfyUBo5kQ.jpg",
       "description": "Un jeune agent noir du FBI est envoyé au Mississippi dans les années 60 afin d’enquêter sur une vague de meurtres brutaux visant des leaders du mouvement des droits civiques. Contraint de faire équipe avec le célèbre tueur à gages de la mafia Greg Scarpa, il se retrouve entraîné dans une traque meurtrière où la frontière entre justice et vengeance devient de plus en plus floue.",
       "releaseInfo": "2026"
     },
@@ -104,7 +131,7 @@
       "type": "movie",
       "name": "La Grande Révélation",
       "poster": "https://image.tmdb.org/t/p/w500/bvZ8GzOwDsWmIq1Ti8rT0qf62Fm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iQodpfb5trczzmqxAgnsUYPw2rv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/r19pit61EI91tnOv7U4SxHhRPlN.jpg",
       "description": "Amérique du Nord, 18ème siècle. Alors que les colonies sont au bord de l’effondrement, une amitié improbable se tisse entre le charismatique révérend George Whitefield et Benjamin Franklin. Leur relation privilégiée et l’évolution de la foi de ce dernier vont alors changer l’histoire à tout jamais.",
       "releaseInfo": "2026"
     },
@@ -150,33 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/5Af6vLWQk8gj5099GhgpgY0jCiu.jpg",
       "background": "https://image.tmdb.org/t/p/w780/66goUG18qJdtbnJ7R4HIsibUMKI.jpg",
       "description": "Avant la Coupe du Monde de la FIFA 2002, le capitaine irlandais Roy Keane quitte l'équipe à leur camp d'entraînement à Saipan après une dispute houleuse avec le sélectionneur Mick McCarthy.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1159539",
-      "type": "movie",
-      "name": "Peter Hujar's Day",
-      "poster": "https://image.tmdb.org/t/p/w500/awq1O9RRi6JW74fDmGXJJGD5le8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ickUXG5jIuBmjgiLIjseX8nlm6M.jpg",
-      "description": "En décembre 1974, l’écrivaine Linda Rosenkrantz et le photographe Peter Hujar enregistrent une conversation dans l’appartement new-yorkais de cette dernière, alors qu’elle travaille sur un projet de livre qui consiste à demander à des artistes de raconter leur journée de la veille. Leur échange révèle un aperçu de la scène artistique new-yorkaise et des luttes personnelles qui ont jalonné la vie de l’artiste. Célèbre pour son intransigeance, Hujar est considéré comme l’un des personnages les plus importants de la scène culturelle de New York dans les années 1970 et 1980.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1214931",
-      "type": "movie",
-      "name": "Nuremberg",
-      "poster": "https://image.tmdb.org/t/p/w500/6iYLH0TjqCyEkCYadpLUMHr9S8J.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bf5TG9RODkPXmtJSgf8Iymof1wl.jpg",
-      "description": "Washington, 1945. Hitler s'est suicidé, l'Allemagne a capitulé et les Alliés détiennent 22 officiers nazis, dont Hermann Göring, plus haut gradé du Troisième Reich. Contrairement à ses collègues, qui préconisent leur exécution, Robert H. Jackson, juge à la Cour suprême des États-Unis, obtient que ceux-ci soient traduits devant une cour internationale. Un an avant l'ouverture du procès à Nuremberg, Jackson confie à un psychiatre de l'armée américaine, Douglas Kelley, le mandat d'évaluer les accusés. Secondé par son traducteur, Kelley se met à la tâche, en privilégiant le cas du Reichsmarschall Göring, un pervers narcissique, qui s'engage avec lui dans un jeu du chat et de la souris.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1432596",
-      "type": "movie",
-      "name": "Palestine 36",
-      "poster": "https://image.tmdb.org/t/p/w500/7MfS2Q7kHIdGeRe17Z26q5N9MPm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xLcPsJ7lZ4pVHJiAgMvDwmm4v0r.jpg",
-      "description": "Palestine, 1936. La grande révolte arabe, destinée à faire émerger un État indépendant, se prépare alors que le territoire est sous mandat britannique.",
       "releaseInfo": "2025"
     }
   ]

@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:4614",
-      "type": "series",
-      "name": "NCIS : Enquêtes Spéciales",
-      "poster": "https://image.tmdb.org/t/p/w500/salC1Yhi3QW8DW5iIJGFQOzPWVQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
-      "description": "L'agent spécial Leroy Jethro Gibbs, de la Section criminelle de la Gendarmerie maritime, dirige un groupe de personnes aux personnalités colorées qui enquête sur les crimes. Ceux-ci vont du meurtre et de l'espionnage au terrorisme, et sont reliés de manière assurée au personnel du corps de la Marine. L'équipe est composée d'Anthony DiNozzo, un ex-inspecteur plein d'esprit spécialisé en homicides, d'Abby Sciuto, l'excentrique spécialiste d'enquête en technique de laboratoire, de Timothy McGee, brillant lorsqu'inquiet, et de Ziva David, ex-officier de liaison du Mossad. Le Dr Donald \"Ducky\" Mallard contribue à la résolution de cas grâce à sa grande expérience dans le domaine de la médecine légale.",
-      "releaseInfo": "2003"
-    },
-    {
       "id": "tmdb:153312",
       "type": "series",
       "name": "Tulsa King",
@@ -21,11 +12,20 @@
     {
       "id": "tmdb:259909",
       "type": "series",
-      "name": "Dexter - Résurrection",
+      "name": "Dexter: Resurrection",
       "poster": "https://image.tmdb.org/t/p/w500/teZOzBZhugzh7UfW6xuPp4wJ5oU.jpg",
       "background": "https://image.tmdb.org/t/p/w780/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "description": "Après avoir survécu à ses blessures, Dexter se retrouve à New York. Il tente de renouer une relation avec son fils mais des meurtres rituels ensanglantent Big Apple.",
       "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:296244",
+      "type": "series",
+      "name": "Frisco King",
+      "poster": "https://image.tmdb.org/t/p/w500/yw0ugC2tlhjTZUAYrsF7W0ZcsW4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "description": "Après s'être lié d'amitié avec Dwight Manfredi lors des dix années de détention dans une prison fédérale, Russell Lee Washington Jr est envoyé à Tulsa par la famille mafieuse new-yorkaise Renzetti pour éliminer Dwight une bonne fois pour toutes. Mais une fois sur place, Russell est profondément marqué par ce que Dwight a bâti à Tulsa - un empire criminel atypique, bâti sur des règles de loyauté, de respect, et un certain sens de la justice. Inspiré par cette vision d’un nouveau départ, il décide de tourner le dos à sa mission.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:117488",
@@ -53,15 +53,6 @@
       "background": "https://image.tmdb.org/t/p/w780/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
       "description": "Deux adolescents fans de musique heavy-metal font parfois des choses idiotes parce qu'ils s'ennuient. Pour eux, tout est \"cool\" ou \"nul\".",
       "releaseInfo": "2022"
-    },
-    {
-      "id": "tmdb:218347",
-      "type": "series",
-      "name": "Sweetpea",
-      "poster": "https://image.tmdb.org/t/p/w500/cRg28aeZF8zGwxi8YnJKdZv57oC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
-      "description": "Sweetpea est l'histoire explosive de Rhiannon Lewis, une jeune femme timide et discrète qui devient violente lorsque son père meurt et que celle qui l'a harcelée à l'école revient en ville.",
-      "releaseInfo": "2024"
     }
   ]
 }

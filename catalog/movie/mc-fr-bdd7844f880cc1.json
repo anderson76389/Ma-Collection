@@ -1,6 +1,33 @@
 {
   "metas": [
     {
+      "id": "tmdb:1831555",
+      "type": "movie",
+      "name": "Triangle mortel : L'affaire Pamela Smart",
+      "poster": "https://image.tmdb.org/t/p/w500/fdhHQywkpUsyRnznaHF9IeaKwvO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
+      "description": "Quand le mari de Pamela Smart est assassiné, sa liaison avec un élève adolescent se retrouve au cœur d'une affaire qui captive le pays tout entier.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1559982",
+      "type": "movie",
+      "name": "Le Sucre de la vie",
+      "poster": "https://image.tmdb.org/t/p/w500/piFzDVwhYSfbF0LwbUPBSK3nZih.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "description": "La vie d'une propriétaire de boulangerie de Chicago prend un tournant extraordinaire lorsqu'une mystérieuse révélation l'entraîne dans un voyage de rédemption, l'obligeant à affronter son passé et à saisir de nouvelles possibilités...",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1003596",
+      "type": "movie",
+      "name": "Avengers : Doomsday",
+      "poster": "https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "description": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1389765",
       "type": "movie",
       "name": "Batman: Knightfall Part 2: Knightquest",
@@ -15,16 +42,16 @@
       "name": "Dune : Troisième partie",
       "poster": "https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
       "background": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "description": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+      "description": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1003596",
+      "id": "tmdb:1841136",
       "type": "movie",
-      "name": "Avengers : Doomsday",
-      "poster": "https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-      "description": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
+      "name": "the eternal sunshine tour",
+      "poster": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
+      "description": "Pour son grand retour sur scène, tant attendu, Ariana Grande nous entraîne à travers l’effondrement de sa réalité, une renaissance cosmique, des retrouvailles avec son enfant intérieur et les souvenirs qui ont façonné son parcours. Elle transforme l’« Eternal Sunshine Tour » en une célébration cinématographique placée sous le signe de la guérison, du lien à autrui et de la musique qui a marqué sa vie.",
       "releaseInfo": "2026"
     },
     {
@@ -32,8 +59,17 @@
       "type": "movie",
       "name": "Bad Day",
       "poster": "https://image.tmdb.org/t/p/w500/jVu8oo7wJutvTMKxxiL2xrzuEvw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
       "description": "Cameron Diaz incarne Joy dans cette comédie sur une mère célibataire qui, lors du pire jour de sa vie, se bat pour tenir une petite promesse faite à sa fille.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1213643",
+      "type": "movie",
+      "name": "Killing Castro",
+      "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg",
+      "description": "Basé sur des faits réels. En 1960. Peu après avoir remporté la révolution cubaine, Fidel Castro se rend à New York pour prononcer son premier discours devant les Nations unies. Castro rencontre Malcolm X qui l'invite à séjourner au célèbre Hotel Theresa à Harlem. Sous les yeux du monde entier, un agent du FBI, chargé à l'origine d'enquêter sur Malcolm X, devient soudain l'atout le plus précieux du FBI. Il est chargé d'empêcher Castro d'être éliminé par la CIA et la mafia italienne, par tous les moyens.",
       "releaseInfo": "2026"
     },
     {
@@ -58,7 +94,7 @@
       "id": "tmdb:1866031",
       "type": "movie",
       "name": "Tous en scène : Le concours de danse",
-      "poster": "https://image.tmdb.org/t/p/w500/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/5tjugOHNlHX3JHew207GG044nsJ.jpg",
       "description": "Dans ce joyeux court-métrage d'animation qui réunit les personnages des films à succès \"Tous en scène\", un jeune Buster Moon enflamme la piste pour célébrer les fêtes.",
       "releaseInfo": "2026"
@@ -104,7 +140,7 @@
       "type": "movie",
       "name": "Unholy Night",
       "poster": "https://image.tmdb.org/t/p/w500/81ihdQpZDOfsKCQQrsGYLnGMkhu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/n32q6TVuhIBacyCOGwfGULOKG95.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qkgrtXdYIdntZmrhz3JolhahXKF.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -139,44 +175,8 @@
       "type": "movie",
       "name": "Behemoth!",
       "poster": "https://image.tmdb.org/t/p/w500/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1ZEuaTo0pwpg3Gnzs52vwq3CeSX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
       "description": "Violoncelliste de talent, Alex Serian rentre chez lui à Los Angeles après vingt ans de tournée. La musique, fil conducteur et passion dévorante de son existence, entraîne alors Alex dans une aventure qui le transformera à jamais.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1137888",
-      "type": "movie",
-      "name": "L'Homme à la hotte",
-      "poster": "https://image.tmdb.org/t/p/w500/uUiuSLdVS6gLohVdQbdJaUGsmuT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-      "description": "Lorsqu'une elfe rancunière vole la hotte magique du Père Noël à l'approche du réveillon, Noël est menacé. Pour la récupérer sans enfreindre ses propres règles, le Père Noël fait appel à Vance, un voleur figurant sur sa « liste des vilains ». Vance réunit une équipe de marginaux et sa fille pour monter un braquage afin de sauver les fêtes.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1084814",
-      "type": "movie",
-      "name": "Du fioul dans les artères",
-      "poster": "https://image.tmdb.org/t/p/w500/f2MApfmXnpDnWhLEA0k6bZo8kOl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/c4uK9427aoTn8XWZ6kq16FQ7su9.jpg",
-      "description": "Étienne est un chauffeur routier dévoué et passionné. Chevillé à la route chaque semaine, au détriment de sa vie affective, Étienne se contente de brèves entrevues sur des parkings avec des anonymes. Mais lorsqu'il rencontre Bartosz, un routier polonais, son cœur chavire. Malgré des itinéraires incompatibles, Étienne est prêt à tout pour donner à cette histoire le temps d'exister.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1078446",
-      "type": "movie",
-      "name": "Violent Night 2",
-      "poster": "https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-      "description": "Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un père Noël toujours aussi blasé et bagarreur (David Harbour) doit défendre les commerçants terrorisés par un chef de gang (Jared Harris) et ses hommes. Privé de sa magie après avoir perdu l'esprit de Noël, il devra retrouver foi en la bonté humaine et appeler en renfort ultime la redoutable Mère Noël (Kristen Bell).",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:940009",
-      "type": "movie",
-      "name": "Ray Gunn",
-      "poster": "https://image.tmdb.org/t/p/w500/9GWsDvRLsva2JlshagTVEs5HgRi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
-      "description": "Dans le futur, les humains cohabitent avec les extraterrestres. Le dernier détective privé humain est engagé pour enquêter sur la fidélité d'une célèbre pop star.",
       "releaseInfo": "2026"
     }
   ]

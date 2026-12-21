@@ -1,6 +1,33 @@
 {
   "metas": [
     {
+      "id": "tmdb:1559982",
+      "type": "movie",
+      "name": "Le Sucre de la vie",
+      "poster": "https://image.tmdb.org/t/p/w500/piFzDVwhYSfbF0LwbUPBSK3nZih.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "description": "La vie d'une propriétaire de boulangerie de Chicago prend un tournant extraordinaire lorsqu'une mystérieuse révélation l'entraîne dans un voyage de rédemption, l'obligeant à affronter son passé et à saisir de nouvelles possibilités...",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1170608",
+      "type": "movie",
+      "name": "Dune : Troisième partie",
+      "poster": "https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "description": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1213643",
+      "type": "movie",
+      "name": "Killing Castro",
+      "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg",
+      "description": "Basé sur des faits réels. En 1960. Peu après avoir remporté la révolution cubaine, Fidel Castro se rend à New York pour prononcer son premier discours devant les Nations unies. Castro rencontre Malcolm X qui l'invite à séjourner au célèbre Hotel Theresa à Harlem. Sous les yeux du monde entier, un agent du FBI, chargé à l'origine d'enquêter sur Malcolm X, devient soudain l'atout le plus précieux du FBI. Il est chargé d'empêcher Castro d'être éliminé par la CIA et la mafia italienne, par tous les moyens.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1532610",
       "type": "movie",
       "name": "Tabloïd",
@@ -41,7 +68,7 @@
       "type": "movie",
       "name": "Behemoth!",
       "poster": "https://image.tmdb.org/t/p/w500/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1ZEuaTo0pwpg3Gnzs52vwq3CeSX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
       "description": "Violoncelliste de talent, Alex Serian rentre chez lui à Los Angeles après vingt ans de tournée. La musique, fil conducteur et passion dévorante de son existence, entraîne alors Alex dans une aventure qui le transformera à jamais.",
       "releaseInfo": "2026"
     },
@@ -52,6 +79,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/bd0RIvxejjzn3aaromB6MXNDmVP.jpg",
       "background": "https://image.tmdb.org/t/p/w780/gr4teF7IqC2HWuoEzo8OtdDIaW5.jpg",
       "description": "Survivor Series: WarGames 2026 était un événement de catch professionnel diffusé en direct, produit par la WWE. Il s'agissait de la 40e édition annuelle des Survivor Series — la cinquième sous l'appellation « WarGames » — qui s'est tenue durant le week-end de Thanksgiving, le samedi 28 novembre 2026, au Daikin Park de Houston, au Texas. C'était la deuxième fois que les Survivor Series avaient lieu à Houston, après l'édition de 2017. L'événement marquait également le 30e anniversaire des débuts de Dwayne « The Rock » Johnson, survenus lors des Survivor Series 1996.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1461490",
+      "type": "movie",
+      "name": "Hershey",
+      "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
+      "description": "Le parcours de Milton Hershey, qui, avec sa femme Kitty, a bâti une entreprise de chocolat. En 1909, Milton et Kitty ont fondé l'école industrielle Hershey, qui offrait une éducation et un logement gratuits aux orphelins et aux enfants défavorisés. Vingt ans avant sa mort, Milton a transféré la majeure partie de sa fortune au Milton Hershey School Trust, jetant ainsi les bases de l'une des plus riches dotations éducatives du pays.",
       "releaseInfo": "2026"
     },
     {
@@ -78,7 +114,7 @@
       "name": "Josephine",
       "poster": "https://image.tmdb.org/t/p/w500/eqMWdviWwaRahQ7QkHLpXCpqIfu.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
-      "description": "Après avoir été accidentellement témoin d'un viol dans un parc, Joséphine, huit ans, est traumatisée et devient de plus en plus violente.",
+      "description": "Alors qu’elle se promène avec son père dans le Golden Gate Park de San Francisco, Josephine, huit ans, est témoin d’une agression sexuelle. Incapable de mettre des mots sur ce qu’elle a vu, elle est pourtant la seule personne dont le témoignage pourrait permettre d’inculper l’agresseur…",
       "releaseInfo": "2026"
     },
     {
@@ -94,9 +130,9 @@
       "id": "tmdb:1381273",
       "type": "movie",
       "name": "Paper Tiger",
-      "poster": "https://image.tmdb.org/t/p/w500/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-      "description": "New York, Queens, 1986. Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
+      "description": "New York, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens, avec leurs deux garçons adolescents, Scott et Ben. Un soir, Gary, le frère d'Irwin, réapparaît après une longue absence et lui propose de s'associer.",
       "releaseInfo": "2026"
     },
     {
@@ -131,7 +167,7 @@
       "type": "movie",
       "name": "Club Kid",
       "poster": "https://image.tmdb.org/t/p/w500/lfznSwfaXWLxW5TR09IoNV9OwhM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/megaft44gjiiDm7KD074VsjXY4Q.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
       "description": "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête.",
       "releaseInfo": "2026"
     },
@@ -142,42 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/wuFfq29NUhaksIIxg5EV24J3n2b.jpg",
       "background": "https://image.tmdb.org/t/p/w780/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
       "description": "Winstead est un chien déterminé. Quand une urgence médicale déchire la famille Goss, il est prêt à tout pour rétablir l'harmonie avant le réveillon de Noël.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1813355",
-      "type": "movie",
-      "name": "La Légende de Derry",
-      "poster": "https://image.tmdb.org/t/p/w500/95jDCfMC1MNXowaXxPpHuWP5zAr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/z26LxXDMmAIzKr06FPDudCJyvsM.jpg",
-      "description": "Des centaines d’années avant Pennywise, trois jeunes s’aventurent dans la forêt de l’Ouest où ils rencontrent un esprit ancien terrifiant.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1458300",
-      "type": "movie",
-      "name": "The Mosquito Bowl",
-      "poster": "https://image.tmdb.org/t/p/w500/9vqBni5nflDX9CmvftTB08Q9kca.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
-      "description": "Après Pearl Harbor, quatre stars de football américain universitaire s'engagent dans les Marines, découvrant la force de la fraternité et le prix de la guerre.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1084409",
-      "type": "movie",
-      "name": "A Talent for Murder",
-      "poster": "https://image.tmdb.org/t/p/w500/6bvxjh0G4q5GrTOGWagYBJ1s7DY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
-      "description": "La solitude de Patricia Highsmith dans les Alpes suisses est interrompue par Edward, un jeune agent littéraire envoyé par sa maison d'édition pour la convaincre d'écrire un dernier roman de Tom Ripley. Highsmith utilise son imagination macabre pour effrayer Edward, mais avant qu'ils ne s'en rendent compte, une collaboration s'instaure entre eux.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:858035",
-      "type": "movie",
-      "name": "Klara et le Soleil",
-      "poster": "https://image.tmdb.org/t/p/w500/zJZ1ii7XPAJkdBWKIQN2fyyz5cQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
-      "description": "Klara est une amie artificielle qui ne souhaite qu'une chose: trouver le foyer idéal. Lorsque Klara rencontre Josie, chacune perçoit immédiatement chez l'autre une âme soeur. Josie entretient une relation compliquée avec sa mère et toutes deux ont traversé de lourdes épreuves, mais l'émerveillement sincère de Klara et sa loyauté sans faille commencent peu à peu à apaiser les blessures de cette famille et à apporter de la lumière dans l'univers complexe de Josie.",
       "releaseInfo": "2026"
     }
   ]

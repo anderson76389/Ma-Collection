@@ -1,21 +1,21 @@
 {
   "metas": [
     {
+      "id": "tmdb:1003596",
+      "type": "movie",
+      "name": "Avengers : Doomsday",
+      "poster": "https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "description": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1389765",
       "type": "movie",
       "name": "Batman: Knightfall Part 2: Knightquest",
       "poster": "https://image.tmdb.org/t/p/w500/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
       "background": "https://image.tmdb.org/t/p/w780/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
       "description": "Batman gît brisé sous les coups du machiavélique Bane. Bruce Wayne, paralysé, ne peut plus protéger Gotham : un successeur s'impose. Jean-Paul Valley, alias Azrael, hérite de la cape du Chevalier Noir. Mais ses méthodes bien plus violentes suffiront-elles à stopper Bane ?",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1003596",
-      "type": "movie",
-      "name": "Avengers : Doomsday",
-      "poster": "https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-      "description": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
       "releaseInfo": "2026"
     },
     {
@@ -41,7 +41,7 @@
       "type": "movie",
       "name": "Spider-Man : Brand New Day",
       "poster": "https://image.tmdb.org/t/p/w500/6OEtkkzoyusZDm2uMJojlWZSLR9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
       "description": "Quatre ans se sont écoulés, Peter, désormais adulte, vit seul, s'est volontairement effacé de la vie et des souvenirs de ses proches. Luttant contre le crime dans un New York qui ne le reconnaît plus, il se consacre entièrement à la protection de la ville - un Spider-Man à plein temps - mais à mesure que les responsabilités s'intensifient, la pression provoque une transformation physique surprenante qui menace son existence, tandis qu'une étrange nouvelle vague de crimes donne naissance à l'une des menaces les plus redoutables qu'il ait jamais affrontées.",
       "releaseInfo": "2026"
     },
@@ -96,6 +96,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/rKfNT2iIQIWUE9FhBmtwEqwb9qE.jpg",
       "background": "https://image.tmdb.org/t/p/w780/skmFqH67nh8zJacf7WcR204Kgvl.jpg",
       "description": "Manfred parie avec son ami Jérôme qu'il peut séduire sa femme, Cherry, en 100 nuits. S'il gagne, il obtiendra le château de Jérôme et toutes ses richesses, tandis que Cherry sera exécutée.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:507244",
+      "type": "movie",
+      "name": "Afterburn",
+      "poster": "https://image.tmdb.org/t/p/w500/fSXZFZVfJmC2v0TkW711QD5o76N.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kHOfxq7cMTXyLbj0UmdoGhT540O.jpg",
+      "description": "Des années après qu'une éruption solaire a détruit notre civilisation, un chasseur de trésors est envoyé en Europe pour récupérer la Joconde. Mais une fois sur place, cerné par des seigneurs de guerre prêts à tout pour s'en emparer, il comprend qu'il s'agit cette fois de bien plus qu'un simple tableau...",
       "releaseInfo": "2025"
     },
     {
@@ -168,14 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/nVwu3mN7hr1yF467pGct3yQFM41.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xkjWiRQtrenqGRWO2Enry2JIl4d.jpg",
       "description": "Un groupe d'amis curieux se faufile dans une usine de conserves d'épinards abandonnée pour enquêter sur la légende du « Sailor Man », qui hanterait l'usine et les quais locaux.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1375762",
-      "type": "movie",
-      "name": "Shiver Me Timbers",
-      "poster": "https://image.tmdb.org/t/p/w500/o26avHeCyBUHDoHBYCaflWT6heZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/npHXB310U9t5pklCM55DDJ2blWM.jpg",
       "releaseInfo": "2025"
     }
   ]

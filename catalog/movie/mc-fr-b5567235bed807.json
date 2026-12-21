@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:1859842",
+      "type": "movie",
+      "name": "Gary Gulman: Grandiloquent",
+      "poster": "https://image.tmdb.org/t/p/w500/4TWZGrwEQJggoeIPMOpBG70TniD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/i7nb7CE5ubne1BY5h17l4UROEri.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1058588",
       "type": "movie",
       "name": "The Invisible Guest",
@@ -32,15 +40,6 @@
       "name": "Whitmer Thomas: Terminal Crew of Dudes",
       "poster": "https://image.tmdb.org/t/p/w500/rPNtLjfJ6txQF0q53qzF2mRfu1v.jpg",
       "background": "https://image.tmdb.org/t/p/w780/kEhHDIBzN72wcsHI7J7NQgf6Css.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1746859",
-      "type": "movie",
-      "name": "Meurtre à Idaho College : sur la trace de Kohberger",
-      "poster": "https://image.tmdb.org/t/p/w500/p5ZVcxNNbYHiv5FloXofmJLB61Z.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/azjR8VIjpgoB23OkZFG3tZ1DLb8.jpg",
-      "description": "De nouvelles preuves révèlent le profil inquiétant du tueur Bryan Kohberger, qu'il s'agisse d'images filmées par des caméras corporelles ou de criminalistique numérique, révélant qui il était réellement.",
       "releaseInfo": "2026"
     },
     {

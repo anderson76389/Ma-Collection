@@ -55,10 +55,26 @@
     {
       "id": "tmdb:1393326",
       "type": "movie",
-      "name": "Ghost in the Cell",
+      "name": "Hantu dalam Sel",
       "poster": "https://image.tmdb.org/t/p/w500/gF6Ijrq5bixh4qemCuroRwXtbBc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/tK3QdOOrX4qEkmSlvrmc8cK7iOU.jpg",
       "description": "Dans une prison de haute sécurité, l'arrivée d'un nouveau détenu entraîne une série de meurtres barbares. Enfermés dans leurs cellules, les prisonniers doivent s'unir pour démasquer un fantôme surnaturel s'ils ne veulent pas être les victimes de la prochaine mise en scene macabre.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1489931",
+      "type": "movie",
+      "name": "Suzzanna: Santet Dosa di Atas Dosa",
+      "poster": "https://image.tmdb.org/t/p/w500/aNRfWMwoCbOEr78q0rR6YJw949m.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/x1xLzh1w9wn9lq5KCzlrxIQWzS0.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:662723",
+      "type": "movie",
+      "name": "Danur: The Last Chapter",
+      "poster": "https://image.tmdb.org/t/p/w500/5AeiKN5nbjKsfUEKZwXiQczkpuV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lzUbj964SGiFdGSzX1DJRn3bzCE.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -150,22 +166,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/3XNtKiE4jzYi5A9Q3DRTiQsoXID.jpg",
       "background": "https://image.tmdb.org/t/p/w780/u406tzmoD60CmCqGbSRLE2bifmT.jpg",
       "description": "Quand une maladie rare vient bouleverser sa vie, une jeune femme aisée doit en percer le mystère... avant de se perdre pour de bon.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1385536",
-      "type": "movie",
-      "name": "Sore: Istri Dari Masa Depan",
-      "poster": "https://image.tmdb.org/t/p/w500/u4pNXPmBuYeTtksakUCZgJ1zpSB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qSn03vfLRhsaje74b6B2d3vZEcU.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1367947",
-      "type": "movie",
-      "name": "Gowok: Kamasutra Jawa",
-      "poster": "https://image.tmdb.org/t/p/w500/k5nijiJPCn7cFF4KMEkHXnUIgEg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mOXU0BMEQGyxuje25CtlyCHbQ4U.jpg",
       "releaseInfo": "2025"
     }
   ]

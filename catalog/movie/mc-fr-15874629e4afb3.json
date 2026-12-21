@@ -28,6 +28,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1758536",
+      "type": "movie",
+      "name": "Le Veuf : Jusqu'à ce que la mort...",
+      "poster": "https://image.tmdb.org/t/p/w500/1Yv7Kg5DEW1k6PCV4PEoDuv87sH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kejOti7YfpTr88Y4fWnd3UVDr8e.jpg",
+      "description": "Dans ce documentaire, un journaliste et un enquêteur dévoilent la vérité sur un tueur dont le charme masquait une série de mariages ratés et de décès suspects.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1755291",
       "type": "movie",
       "name": "NAZA",
@@ -43,6 +52,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7Ud7QIJo21odjCaev6V4md9sK16.jpg",
       "description": "DON’T LOOK BACK IN ANGER retrace les retrouvailles des frères Liam et Noel Gallagher et la tournée triomphale à guichets fermés qui s’en est suivie. Oasis Live '25 a marqué l'un des retours rock les plus attendus de notre époque. Le film documentaire offre un regard intimiste sur le plus grand événement musical de 2025, capturant tout autant l'expérience et les émotions du groupe que celles de ses fans partout à travers le monde.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1688804",
+      "type": "movie",
+      "name": "Freefall : Boeing au banc des accusés",
+      "poster": "https://image.tmdb.org/t/p/w500/oadqt3V5c8j5ZIbYkdfQLcWzI4C.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dYOH6BTxKmf1LTnQPZR3XxRvLrc.jpg",
+      "description": "Après le décès très médiatisé du lanceur d'alerte de Boeing, John Barnett, l'enquête se poursuit sur le géant de l'aviation autrefois emblématique, révélant de nouvelles révélations surprenantes et des témoignages d'initiés dans le sillage d'une crise d'entreprise qui s'aggrave.",
       "releaseInfo": "2026"
     },
     {
@@ -123,6 +141,16 @@
       "name": "S4: The Bob Lazar Story",
       "poster": "https://image.tmdb.org/t/p/w500/sQB50PgwLfftaRdNB36eJxtH3AZ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/377Bqi11cmWEQeOAs7GOkCEfazk.jpg",
+      "description": "Plus de 35 ans après les révélations de Bob Lazar, ce documentaire lève le voile sur les secrets d’une installation dont l’existence est toujours niée par le gouvernement. À travers le témoignage de Lazar, des reconstitutions et de nouveaux éléments, il rouvre un dossier qui continue de susciter la curiosité à travers le monde.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1596335",
+      "type": "movie",
+      "name": "The AI Doc: Or How I Became an Apocaloptimist",
+      "poster": "https://image.tmdb.org/t/p/w500/A610QT1gWjhJ1dJrXP9qMm4JMLr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lIvkPPTAHBpKhifdczZH0s8eozB.jpg",
+      "description": "Un futur papa tente de comprendre ce qui se passe dans cette folie autour de l'IA et explore la technologie la plus puissante que l'humanité ait jamais créée… ainsi que les enjeux si nous nous trompons.",
       "releaseInfo": "2026"
     },
     {
@@ -138,7 +166,7 @@
       "id": "tmdb:1629369",
       "type": "movie",
       "name": "L'Ascension brisée de Moriah Wilson",
-      "poster": "https://image.tmdb.org/t/p/w500/zoa2XatA43nKhF1kx8nVcVyH1M0.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5VdcUIbJ9tBq7mpGB5gfZrY0IQ1.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xQFxoGYtwMBAq89DPa9gUcLlOdA.jpg",
       "description": "Ce documentaire examine en détail la vie rayonnante de la cycliste Moriah Wilson et les efforts déployés par l'individu coupable de son meurtre choquant pour échapper à la justice.",
       "releaseInfo": "2026"
@@ -147,36 +175,9 @@
       "id": "tmdb:1482168",
       "type": "movie",
       "name": "L'éruption des Red Hot Chili Peppers : Hillel, notre frère",
-      "poster": "https://image.tmdb.org/t/p/w500/y9hHoO3eB7l3ZjYUZoJUJpZW22V.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/lKYNvV3I3V77cdxNwJRU8sWZoX7.jpg",
       "background": "https://image.tmdb.org/t/p/w780/eUDjpW2wQg2fvSFDohhkIZkjnFw.jpg",
       "description": "Explorez les années de formation des Red Hot Chili Peppers et l'influence profonde d'Hillel Slovak, membre fondateur du groupe.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1633264",
-      "type": "movie",
-      "name": "Louis Theroux : Plongée dans la manosphère",
-      "poster": "https://image.tmdb.org/t/p/w500/ouOvRvsgF37yEx3D6ZLWyuxZFjE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cmpiLnDIdxQNFZLZZFRj1rSo7fW.jpg",
-      "description": "Disposant d'un accès privilégié, le documentariste plébiscité enquête sans filtre sur un réseau ultra-masculiniste en pleine expansion et ses influenceurs controversés.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1451867",
-      "type": "movie",
-      "name": "Ghost Elephants",
-      "poster": "https://image.tmdb.org/t/p/w500/jaxGFuZBFe8VLmsWf0cyDwAy78m.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qEqvcwXH5skWfed1rgZq45FL36G.jpg",
-      "description": "Sur les hauts plateaux angolais enveloppés de brume, trois maîtres pisteurs KhoiSan se lancent dans une quête spirituelle pour redécouvrir les légendaires « éléphants fantômes » de Lisima, des créatures que l'on croyait perdues à jamais, mais dont on se souvient grâce à la transe, aux rituels et à la mémoire ancestrale.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1445363",
-      "type": "movie",
-      "name": "EPiC: Elvis Presley in Concert",
-      "poster": "https://image.tmdb.org/t/p/w500/2K2NH5dforjT9kLcUC0eeBpdZkC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ttOBvac1oW0OCCfFzZlXh3NeKyl.jpg",
-      "description": "Des images, longtemps égarées, de la résidence légendaire d'Elvis Presley à Las Vegas dans les années 1970, associées à des images rares en 16mm d'Elvis en tournée et en 8mm provenant des archives de Graceland, ainsi qu'à des enregistrements d'Elvis racontant « sa version de l'histoire », redécouverts lors des recherches menées par Baz Luhrmann pour son film « Elvis », commercialisé en 2022.",
       "releaseInfo": "2026"
     }
   ]

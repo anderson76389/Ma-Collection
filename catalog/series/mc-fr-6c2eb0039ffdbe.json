@@ -28,6 +28,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:306179",
+      "type": "series",
+      "name": "Awkwafina : la cheffe improbable",
+      "poster": "https://image.tmdb.org/t/p/w500/kHkVrRxFtbQFY0b9RWoug5A0S1M.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1csFLrwh28PrWyWyeUXzgyt4930.jpg",
+      "description": "L’actrice hollywoodienne et comédienne Nora Lum (a.k.a. Awkwafina) est descendante de la royauté de la restauration... mais elle ne sait pas cuisiner. Partez avec elle dans ce road trip culinaire inspirant, et dans sa quête de raviver la cuisine chinoise tant affectionnée par sa famille.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:338684",
       "type": "series",
       "name": "Une vie arrachée : Natalee Holloway",
@@ -67,7 +76,7 @@
       "id": "tmdb:336418",
       "type": "series",
       "name": "Meurtre au cimetière",
-      "poster": "https://image.tmdb.org/t/p/w500/aSD3YkLuTBnoYgyTCXtZRAxezNP.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/6g4KLwY6jt4iICk3zDsGX2nrc6y.jpg",
       "background": "https://image.tmdb.org/t/p/w780/Ag8tSoa5uLQ6W9m3YR1qS0FAUyh.jpg",
       "description": "Lorsqu'un policier de la Nouvelle-Orléans tente d'élucider le meurtre du propriétaire d'un cimetière pour animaux, il découvre un sombre passé.",
       "releaseInfo": "2026"
@@ -103,7 +112,7 @@
       "id": "tmdb:330320",
       "type": "series",
       "name": "Conversations with a Killer: The Charles Manson Tapes",
-      "poster": "https://image.tmdb.org/t/p/w500/8yyWUZjItJEO5dpKyCE8IghET9i.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tCVHTlGdco73etaNGsRdFXx0LPy.jpg",
       "background": "https://image.tmdb.org/t/p/w780/cQ3lyswcCNGxBnyrwHbEBOqGsXE.jpg",
       "description": "Retraçant l'ascension de Charles Manson en tant que gourou de secte, les meurtres de 1969 et son procès, à l'aide d'enregistrements carcéraux inédits, d'entretiens et d'images d'archives.",
       "releaseInfo": "2026"
@@ -169,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/gMa7MzuSaQ7vgfWQAbLrSeeB4fC.jpg",
       "background": "https://image.tmdb.org/t/p/w780/jaT8cc5VhOXO1JCbuNt8cgeu3ah.jpg",
       "description": "Raconté par ceux qui y étaient, ce documentaire minutieux chronique le procès de Michael Jackson et examine l'héritage complexe de la star.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:279884",
-      "type": "series",
-      "name": "Rafa",
-      "poster": "https://image.tmdb.org/t/p/w500/utyZY9NKMC0Ci9Rh0ohW9giFKee.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gHPr19knxIUckVn2r11Jjb4WvjM.jpg",
-      "description": "L'un des plus grands joueurs de tennis de tous les temps, Rafael Nadal, revient sur sa carrière, son héritage et sa dernière saison.",
       "releaseInfo": "2026"
     }
   ]

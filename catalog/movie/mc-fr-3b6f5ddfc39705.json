@@ -98,6 +98,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tmdb:1257406",
+      "type": "movie",
+      "name": "Два прокурора",
+      "poster": "https://image.tmdb.org/t/p/w500/aSkFB1NdCtghIoVz55k0We5dUrK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3bFyBL1gFghrWH3FG0wNwZc1BGp.jpg",
+      "description": "Union Soviétique, 1937. Des milliers de lettres de détenus accusés à tort par le régime sont brûlées dans une cellule de prison. Contre toute attente, l’une d’entre elles arrive à destination, sur le bureau du procureur local fraîchement nommé, Alexander Kornev. Il se démène pour rencontrer le prisonnier, victime d’agents de la police secrète, la NKVD. Bolchévique chevronné et intègre, le jeune procureur croit à un dysfonctionnement. Sa quête de justice le conduira jusqu’au bureau du procureur-général à Moscou. A l’heure des grandes purges staliniennes, c’est la plongée d’un homme dans un régime totalitaire qui ne dit pas son nom.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:586387",
       "type": "movie",
       "name": "Август",
@@ -153,14 +162,6 @@
       "name": "Царевна-лягушка",
       "poster": "https://image.tmdb.org/t/p/w500/hkKIXuBmJUXiCyNI22Y4CY89Ntp.jpg",
       "background": "https://image.tmdb.org/t/p/w780/3E73IimAzFLCYpDYJMsSwo7kqTk.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1260853",
-      "type": "movie",
-      "name": "Роднина",
-      "poster": "https://image.tmdb.org/t/p/w500/dBsXuFQdS2n2asxRDLTjwDk6EMc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/j3JgvFcB4kyF7FfAFzQeHE16FpC.jpg",
       "releaseInfo": "2025"
     }
   ]

@@ -13,7 +13,7 @@
       "id": "tmdb:607833",
       "type": "movie",
       "name": "인턴",
-      "poster": "https://image.tmdb.org/t/p/w500/nPu9o9yHwN8Gu2Yc1av6KKMbXZf.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3UbuvjkKxUmmoXzkuuAvZ8M8zz9.jpg",
       "background": "https://image.tmdb.org/t/p/w780/3U0FvbKqf1Q8fUMWNSPxgfcRIyB.jpg",
       "releaseInfo": "2026"
     },
@@ -72,9 +72,10 @@
     {
       "id": "tmdb:1461254",
       "type": "movie",
-      "name": "살목지",
+      "name": "Salmokji: Whispering Water",
       "poster": "https://image.tmdb.org/t/p/w500/uVJyWlSPCWftRUXRM6lxTqOzPY6.jpg",
       "background": "https://image.tmdb.org/t/p/w780/edVIvTc8RofOTxoAZN7a5kxIAay.jpg",
+      "description": "Un incident survient lorsqu’une équipe de tournage se rend près d’un réservoir pour mettre à jour des images de la route — là même où une silhouette non identifiée avait été filmée — et qu’elle fait une rencontre dans les eaux sombres et profondes.",
       "releaseInfo": "2026"
     },
     {
@@ -131,6 +132,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1394098",
+      "type": "movie",
+      "name": "Sister",
+      "poster": "https://image.tmdb.org/t/p/w500/8zMWuQA1dOfJtTlmGkjjiZ9i6um.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xyEW0UbHZJhndSqaCgaUoMVYTfW.jpg",
+      "description": "Hae-ran, immigrée sans-papiers, s'endette auprès d'escrocs pour payer l'opération vitale de sa sœur. Avec l'aide de Tae-su, elle enlève So-jin, la fille d'un puissant industriel, mais le rapport de force s'inverse brutalement. Prise au piège entre ravisseur et otage, Hae-ran affronte un choix impossible, tandis qu'une vérité enfouie refait surface.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1401542",
       "type": "movie",
       "name": "Project Y",
@@ -163,14 +173,6 @@
       "name": "윗집 사람들",
       "poster": "https://image.tmdb.org/t/p/w500/7FJTNAJEC8Y41RhlLtbJ5xeFKSO.jpg",
       "background": "https://image.tmdb.org/t/p/w780/1o41rCxC1MQQtoclUgf6tsgSDas.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1160984",
-      "type": "movie",
-      "name": "정보원",
-      "poster": "https://image.tmdb.org/t/p/w500/vY1eAlMBfng26chmN5PvHV6Wn8z.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hwM4vWXh4cIdIynxlLn92Ul9fQd.jpg",
       "releaseInfo": "2025"
     }
   ]

@@ -10,22 +10,22 @@
       "releaseInfo": "2001"
     },
     {
-      "id": "tmdb:252500",
+      "id": "tmdb:111412",
       "type": "series",
-      "name": "Le Cercle",
-      "poster": "https://image.tmdb.org/t/p/w500/lPz9qDxB4j6GcCFaXK94lyc3JNP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5hMNHnDysQtvdhZE6GGV3MIaNhV.jpg",
-      "description": "Tant qu'il y aura du cinéma, LE CERCLE sera là. C'est la seule émission télévisée de débats critiques 100% consacrée au cinéma. Chaque semaine, elle offre des joutes enflammées, joyeuses et sans condescendance, sur les films à l'affiche ; et invite avec \"Le questionnaire du CERCLE\" les réalisatrices et réalisateurs à venir partager leur passion cinéphile.",
-      "releaseInfo": "2005"
+      "name": "Un bon moment",
+      "poster": "https://image.tmdb.org/t/p/w500/6nkjrMNx4x5xVbOyBwacfrFf1NM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vkEywcBMux7nekCH9YY3aXokVlY.jpg",
+      "description": "Kyan Khojandi et Bruno Muschio (Navo) reçoivent différents invités chaque semaine afin de passer un bon moment.",
+      "releaseInfo": "2020"
     },
     {
-      "id": "tmdb:235904",
+      "id": "tmdb:306567",
       "type": "series",
-      "name": "Spinners",
-      "poster": "https://image.tmdb.org/t/p/w500/uwiVqtc7NKIl61hVT4enJOxV9tW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tWunElWzuQKWCkJcyXk3QQ3b3i2.jpg",
-      "description": "Ethan, 17 ans, fait le chauffeur pour un gang local. Dégoûté par cette vie, Ethan découvre une possible sortie au travers du spinning, un sport automobile extrême s'apparentant à du rodéo motorisé. Mais la guerre entre les gangs remet tout en question.",
-      "releaseInfo": "2023"
+      "name": "Recap",
+      "poster": "https://image.tmdb.org/t/p/w500/5TGqM00DZDIid21m4d8DvaG5Wg2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5GiUyfZqNuXoaLv2HrqRjSQbO64.jpg",
+      "description": "Dans un monde où personne ne se souvient de son passé, Morley, sa femme Eleanor et leur fils adolescent Kingsley dépendent des vidéos récapitulatives qu’ils enregistrent chaque soir pour se remémorer qui ils sont et comment survivre. Lorsque ces messages commencent à révéler des incohérences troublantes, la famille décide de quitter la sécurité de sa ferme isolée pour s’aventurer dans les bois qui l’entourent en quête de réponses.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:270963",
@@ -37,6 +37,15 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tmdb:343332",
+      "type": "series",
+      "name": "SNL France",
+      "poster": "https://image.tmdb.org/t/p/w500/897str3Wa2fi2266zxxoNyVL4FO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1WJ53SmTZQ6eU87YQoafwloXCt9.jpg",
+      "description": "Cinquante ans de sketchs cultes, une pépinière de stars et un humour qui n'a jamais demandé la permission de déraper. Véritable monument de la télévision américaine, SATURDAY NIGHT LIVE s'offre une adaptation française sur CANAL+. La célèbre machine à faire rire traverse l'Atlantique. Et cette fois, les vannes seront en français.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:300589",
       "type": "series",
       "name": "Super Plan",
@@ -46,12 +55,13 @@
       "releaseInfo": "2025"
     },
     {
-      "id": "tmdb:343623",
+      "id": "tmdb:77771",
       "type": "series",
-      "name": "UEFA Champions League",
-      "poster": "https://image.tmdb.org/t/p/w500/6ZcbEhNPfKTuzKJyKNKKKdZw5QN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/88JUOw5GglJGGiuwHjSSQhLPW78.jpg",
-      "releaseInfo": "1955"
+      "name": "Intérieur Sport",
+      "poster": "https://image.tmdb.org/t/p/w500/2KT6Cnpfnm1Iq7VwrldIqmFr2WM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5LoBFrIYChyxZckG5Do9YSeQOrh.jpg",
+      "description": "Intérieur sport propose de s'immerger dans le quotidien des sportifs de haut niveau, que ce soit lors de leur préparation aux grands événements ou en pleine compétition.",
+      "releaseInfo": "2007"
     }
   ]
 }

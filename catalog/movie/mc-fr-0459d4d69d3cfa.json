@@ -1,12 +1,55 @@
 {
   "metas": [
     {
-      "id": "tmdb:1649424",
+      "id": "tmdb:1692422",
       "type": "movie",
-      "name": "70 Up",
-      "poster": "https://image.tmdb.org/t/p/w500/fssXQF0BvwvAa8VXKVqRwPTmdVw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mndUwa51l1Nt95D7sLqXURyyiAr.jpg",
-      "releaseInfo": "2027"
+      "name": "Rain Catcher",
+      "poster": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zdeAOUIVg5fKrk973ywx3sZQQpX.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1393964",
+      "type": "movie",
+      "name": "After the Silence",
+      "poster": "https://image.tmdb.org/t/p/w500/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1882756",
+      "type": "movie",
+      "name": "'Around the Room' with the cast of Avengers: Doomsday",
+      "poster": "https://image.tmdb.org/t/p/w500/y6HCg7cqEQZdsPCHnym0PGxOCDE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/A3rvzpG92k4HZmLjaM6X58q2tSg.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1831555",
+      "type": "movie",
+      "name": "Triangle mortel : L'affaire Pamela Smart",
+      "poster": "https://image.tmdb.org/t/p/w500/fdhHQywkpUsyRnznaHF9IeaKwvO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
+      "description": "Quand le mari de Pamela Smart est assassiné, sa liaison avec un élève adolescent se retrouve au cœur d'une affaire qui captive le pays tout entier.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1559982",
+      "type": "movie",
+      "name": "Le Sucre de la vie",
+      "poster": "https://image.tmdb.org/t/p/w500/piFzDVwhYSfbF0LwbUPBSK3nZih.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "description": "La vie d'une propriétaire de boulangerie de Chicago prend un tournant extraordinaire lorsqu'une mystérieuse révélation l'entraîne dans un voyage de rédemption, l'obligeant à affronter son passé et à saisir de nouvelles possibilités...",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1003596",
+      "type": "movie",
+      "name": "Avengers : Doomsday",
+      "poster": "https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "description": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:1389765",
@@ -23,16 +66,7 @@
       "name": "Dune : Troisième partie",
       "poster": "https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
       "background": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "description": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1003596",
-      "type": "movie",
-      "name": "Avengers : Doomsday",
-      "poster": "https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-      "description": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
+      "description": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
       "releaseInfo": "2026"
     },
     {
@@ -41,6 +75,15 @@
       "name": "the eternal sunshine tour",
       "poster": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
       "background": "https://image.tmdb.org/t/p/w780/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
+      "description": "Pour son grand retour sur scène, tant attendu, Ariana Grande nous entraîne à travers l’effondrement de sa réalité, une renaissance cosmique, des retrouvailles avec son enfant intérieur et les souvenirs qui ont façonné son parcours. Elle transforme l’« Eternal Sunshine Tour » en une célébration cinématographique placée sous le signe de la guérison, du lien à autrui et de la musique qui a marqué sa vie.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1773035",
+      "type": "movie",
+      "name": "Snow Globe Town",
+      "poster": "https://image.tmdb.org/t/p/w500/fpAE3b9ec4USGyT7oKRFV0whZpP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pAauIOouJdEp8T4RD3vfTnv4NKJ.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -61,11 +104,20 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1780021",
+      "type": "movie",
+      "name": "Another Disaster Holiday",
+      "poster": "https://image.tmdb.org/t/p/w500/rrGur7C9yr4FHQeXvLT0VSCJPMN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
+      "description": "Quand ses enfants adoptent le nouveau compagnon de son ex, Joseph, père abonné à la poisse, profite du voyage prénatal de sa femme pour s'incruster dans leurs vacances.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1515392",
       "type": "movie",
       "name": "Bad Day",
       "poster": "https://image.tmdb.org/t/p/w500/jVu8oo7wJutvTMKxxiL2xrzuEvw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
       "description": "Cameron Diaz incarne Joy dans cette comédie sur une mère célibataire qui, lors du pire jour de sa vie, se bat pour tenir une petite promesse faite à sa fille.",
       "releaseInfo": "2026"
     },
@@ -74,7 +126,7 @@
       "type": "movie",
       "name": "Killing Castro",
       "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ilTcnOBtYq5M7gMrVKvQHNitkOq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg",
       "description": "Basé sur des faits réels. En 1960. Peu après avoir remporté la révolution cubaine, Fidel Castro se rend à New York pour prononcer son premier discours devant les Nations unies. Castro rencontre Malcolm X qui l'invite à séjourner au célèbre Hotel Theresa à Harlem. Sous les yeux du monde entier, un agent du FBI, chargé à l'origine d'enquêter sur Malcolm X, devient soudain l'atout le plus précieux du FBI. Il est chargé d'empêcher Castro d'être éliminé par la CIA et la mafia italienne, par tous les moyens.",
       "releaseInfo": "2026"
     },
@@ -100,7 +152,7 @@
       "id": "tmdb:1866031",
       "type": "movie",
       "name": "Tous en scène : Le concours de danse",
-      "poster": "https://image.tmdb.org/t/p/w500/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/5tjugOHNlHX3JHew207GG044nsJ.jpg",
       "description": "Dans ce joyeux court-métrage d'animation qui réunit les personnages des films à succès \"Tous en scène\", un jeune Buster Moon enflamme la piste pour célébrer les fêtes.",
       "releaseInfo": "2026"
@@ -120,57 +172,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/dyDgYGS6phGuJvqeJbSnaWu3iDc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg",
       "description": "Alors que le stress des fêtes approche à grands pas, la famille Heffley – au grand dam de Greg – prend une décision de dernière minute : s'envoler vers un complexe hôtelier « tout compris » sur une île, en quête d'un repos et d'une détente bien mérités. Mais, au fil de péripéties hilarantes, les Heffley découvrent bien vite que le paradis n'est peut-être pas tout à fait ce qu'on leur avait promis.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1379537",
-      "type": "movie",
-      "name": "The Gallerist",
-      "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
-      "description": "Une galeriste désespérée est prête à tout pour relancer sa carrière, allant jusqu’à faire passer un cadavre pour une œuvre d’art contemporaine lors d’Art Basel à Miami...",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1337187",
-      "type": "movie",
-      "name": "The Designer",
-      "poster": "https://image.tmdb.org/t/p/w500/xNuvgL8775Gz58ejL8I7sSkU6vG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jWL6Rf3t8DaXbgwZ7W0NLct8F6B.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1818957",
-      "type": "movie",
-      "name": "Gianmarco Soresi: God Forbid",
-      "poster": "https://image.tmdb.org/t/p/w500/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zpbDxSp80rM8gx1tUIiC5xshyLq.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1801852",
-      "type": "movie",
-      "name": "Fraggle Rock : un cadeau pour les Fêtes",
-      "poster": "https://image.tmdb.org/t/p/w500/dSHsdPFpJHjRc4VBETjvNqtDRNp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/72GEYmf40psyPIQIRkjQKkv3900.jpg",
-      "description": "C’est la période des fêtes à Fraggle Rock, et Wembley n’a qu’une hâte : répandre la bonne humeur en tant que Capitaine de l'âme de la fête. Quand l’esprit des fêtes s’évanouit, il se met en tête de découvrir ce qui rend cette période si magique.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1629109",
-      "type": "movie",
-      "name": "Unholy Night",
-      "poster": "https://image.tmdb.org/t/p/w500/81ihdQpZDOfsKCQQrsGYLnGMkhu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/n32q6TVuhIBacyCOGwfGULOKG95.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1408207",
-      "type": "movie",
-      "name": "Année Zéro",
-      "poster": "https://image.tmdb.org/t/p/w500/tZcXKzlSzpZxqPu2iEg8h9Lrmr5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
-      "description": "Un empire qui vacille. Un souverain rongé par la peur. Une étoile qui se lève au-dessus de Bethléem. À la naissance du Christ, la terreur d’Hérode conduit au massacre des innocents.  Pour sauver son enfant, Marie doit fuir et protéger celui que les prophéties annoncent comme le Sauveur du monde. Alors que la violence se propage et que l’espoir s’éteint, la véritable bataille commence - non pour la conquête d’un trône, mais pour sauver l’âme de l’humanité.",
       "releaseInfo": "2026"
     }
   ]

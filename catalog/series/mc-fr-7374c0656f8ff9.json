@@ -1,20 +1,11 @@
 {
   "metas": [
     {
-      "id": "tmdb:4614",
-      "type": "series",
-      "name": "NCIS : Enquêtes Spéciales",
-      "poster": "https://image.tmdb.org/t/p/w500/salC1Yhi3QW8DW5iIJGFQOzPWVQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
-      "description": "L'agent spécial Leroy Jethro Gibbs, de la Section criminelle de la Gendarmerie maritime, dirige un groupe de personnes aux personnalités colorées qui enquête sur les crimes. Ceux-ci vont du meurtre et de l'espionnage au terrorisme, et sont reliés de manière assurée au personnel du corps de la Marine. L'équipe est composée d'Anthony DiNozzo, un ex-inspecteur plein d'esprit spécialisé en homicides, d'Abby Sciuto, l'excentrique spécialiste d'enquête en technique de laboratoire, de Timothy McGee, brillant lorsqu'inquiet, et de Ziva David, ex-officier de liaison du Mossad. Le Dr Donald \"Ducky\" Mallard contribue à la résolution de cas grâce à sa grande expérience dans le domaine de la médecine légale.",
-      "releaseInfo": "2003"
-    },
-    {
       "id": "tmdb:456",
       "type": "series",
       "name": "Les Simpson",
       "poster": "https://image.tmdb.org/t/p/w500/py1CAYqgpKKtLBdtctLIXfDYDjW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8HHJUncPJ30rmYAuSRYjHpz2B3R.jpg",
       "description": "Située à Springfield, ville américaine moyenne, la série se concentre sur les singeries et les aventures quotidiennes de la famille Simpson : Homer, Marge, Bart, Lisa et Maggie, ainsi que des milliers d'autres personnages.",
       "releaseInfo": "1989"
     },
@@ -28,15 +19,6 @@
       "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:32726",
-      "type": "series",
-      "name": "Bob's Burgers",
-      "poster": "https://image.tmdb.org/t/p/w500/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rUABoTPO0OLq2wlHiFWezxpV6fo.jpg",
-      "description": "Bob Belcher tient un petit restaurant de burgers dans une ville fictive américaine, aidé par sa femme, l'exubérante Linda, ainsi que ses trois enfants : Tina, l'aînée passionnée par les chevaux et les postérieurs, Gene, le garçon excentrique qui ne recule jamais devant un challenge, et enfin Louise, la petite dernière au caractère bien trempé toujours en train de faire des manigances.",
-      "releaseInfo": "2011"
-    },
-    {
       "id": "tmdb:55216",
       "type": "series",
       "name": "Scènes de ménages",
@@ -46,21 +28,12 @@
       "releaseInfo": "2009"
     },
     {
-      "id": "tmdb:103540",
+      "id": "tmdb:105009",
       "type": "series",
-      "name": "Percy Jackson et les Olympiens",
-      "poster": "https://image.tmdb.org/t/p/w500/mAX4KE8ewwuDAIzwv3WTpqE3yh7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-      "description": "À 12 ans, Percy Jackson découvre qu’il est le fils de Poséidon, le dieu des mers et des tremblements de terre. Étant un demi-dieu, il se rend à la colonie des Sang-Mêlé, où tous les demi-dieux peuvent s’entraîner à survivre. Il apprend par la suite que les dieux grecs ont installés l’Olympe au sommet de l’Empire State Building, aux États-Unis. Il rencontre à la colonie Annabeth Chase, fille d’Athéna, et retrouve son ami Grover Underwood, un Satyre (créature mi homme mi bouc) . Il se verra confier plusieurs quêtes, liées à une grande prophétie, au cours desquelles il affrontera tromperies, manipulations et monstres, pour sauver l’Olympe en compagnie de nombreux alliés, car il se trouvera au centre d’une guerre opposant les dieux grecs et les Titans pour la seconde fois de l’histoire de l’Olympe.",
-      "releaseInfo": "2023"
-    },
-    {
-      "id": "tmdb:125935",
-      "type": "series",
-      "name": "Abbott Elementary",
-      "poster": "https://image.tmdb.org/t/p/w500/zk2aNVIHoapdWKOcaYp7PhX9SxD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/s3owzvmihtDrunVxB2DyGjn9iJt.jpg",
-      "description": "Dans cette comédie en milieu de travail, un groupe d'enseignants dévoués et passionnés - et un directeur légèrement sourd - sont réunis dans une école publique de Philadelphie où, malgré les obstacles qui leur sont opposés, ils sont déterminés à aider leurs élèves à réussir dans la vie. Bien que ces incroyables fonctionnaires soient en infériorité numérique et sous-financés, ils aiment ce qu'ils font - même s'ils n'aiment pas l'attitude moins que stellaire du district scolaire envers l'éducation des enfants.",
+      "name": "Tokyo Revengers",
+      "poster": "https://image.tmdb.org/t/p/w500/kzDHRAkFjeed0lJpjE1eKJDcowS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
+      "description": "Takemichi Hanagaki n'a pas vraiment réussi sa vie. Il fait des petits boulots sans intérêt et lorsqu'il apprend que la seule petite amie qu'il ait jamais eu au collège, Hinata Tachibana, a été tuée par l'impitoyable gang Tokyo Manji-kai, il est anéanti. Le lendemain, toujours sous le choc, il est poussé sur les rails de la gare lors d'un mouvement de foule. Mais Takemichi ne meurt pas et quand il se réveille, il est revenu douze ans en arrière. Il va ainsi retrouver ses meilleures années, mais aussi tenter de sauver celle qui l'aime et prendre sa revanche sur la vie…",
       "releaseInfo": "2021"
     },
     {
@@ -82,33 +55,6 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:105009",
-      "type": "series",
-      "name": "Tokyo Revengers",
-      "poster": "https://image.tmdb.org/t/p/w500/kzDHRAkFjeed0lJpjE1eKJDcowS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
-      "description": "Takemichi Hanagaki n'a pas vraiment réussi sa vie. Il fait des petits boulots sans intérêt et lorsqu'il apprend que la seule petite amie qu'il ait jamais eu au collège, Hinata Tachibana, a été tuée par l'impitoyable gang Tokyo Manji-kai, il est anéanti. Le lendemain, toujours sous le choc, il est poussé sur les rails de la gare lors d'un mouvement de foule. Mais Takemichi ne meurt pas et quand il se réveille, il est revenu douze ans en arrière. Il va ainsi retrouver ses meilleures années, mais aussi tenter de sauver celle qui l'aime et prendre sa revanche sur la vie…",
-      "releaseInfo": "2021"
-    },
-    {
-      "id": "tmdb:154521",
-      "type": "series",
-      "name": "Les Kardashian",
-      "poster": "https://image.tmdb.org/t/p/w500/ybAUSnGl7rNPx7PWRnhPeeUEXgB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oUHVXnV7x5Lr3jxEQTedkFvXv2b.jpg",
-      "description": "La famille que vous connaissez et aimez est ici avec une toute nouvelle série, donnant un accès complet à leur vie.  Kris, Kourtney, Kim, Khloé, Kendall et Kylie ramènent les caméras pour révéler la vérité derrière les gros titres.  Des pressions intenses de la gestion d'entreprises d'un milliard de dollars aux joies hilarantes de la récréation et des abandons scolaires, cette série amène les téléspectateurs dans le giron avec une histoire d'une honnêteté fascinante sur l'amour et la vie sous les projecteurs.",
-      "releaseInfo": "2022"
-    },
-    {
-      "id": "tmdb:295778",
-      "type": "series",
-      "name": "Scrubs",
-      "poster": "https://image.tmdb.org/t/p/w500/jpDgSz2nkCrAUmis4KxAMv1kFTF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg",
-      "description": "J.D. et Turk travaillent ensemble pour la première fois depuis longtemps. La médecine a changé, les internes ont changé, mais leur amitié a résisté à l'épreuve du temps. Les personnages, anciens et nouveaux, naviguent dans les eaux du Sacred Heart avec humour, émotion et quelques surprises en cours de route.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:312359",
       "type": "series",
       "name": "Dragon Ball Super : Beerus",
@@ -118,20 +64,12 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:305551",
+      "id": "tmdb:306567",
       "type": "series",
-      "name": "Merry Berry Love",
-      "poster": "https://image.tmdb.org/t/p/w500/qzH80C1YNzucLsVJfW23RxvX9vS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vPDVee1j6w0hJ2xMJ2bU5HVBA0Z.jpg",
-      "description": "\"Après avoir tout perdu du jour au lendemain, Lee Yubin, architecte d'intérieur coréen à succès, met le cap sur une sublime petite île japonaise. Sur Chora, il rencontre Shirahama Karin, une agricultrice déterminée à cultiver des fraises malgré sa mystérieuse maladie. Issus de deux mondes différents, ils se retrouvent au cœur d'un quiproquo inattendu. En parallèle, une autre idylle voit le jour sur l'île. Park Kunam, en visa vacances-travail, décide de rester après être tombé sous le charme de Mizuno Mari, une cartomancienne incapable de prédire son propre avenir sentimental. Au fil de leur relation, ils deviennent de précieux alliés pour Yubin et Karin.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:332379",
-      "type": "series",
-      "name": "Countdown to Avengers: Doomsday Official Podcast",
-      "poster": "https://image.tmdb.org/t/p/w500/jQKt9R0LRWGXYF4TfhyrIrqqvv3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kuS2wdKyXBc5kdgDdHx02Yi3zDF.jpg",
+      "name": "Recap",
+      "poster": "https://image.tmdb.org/t/p/w500/5TGqM00DZDIid21m4d8DvaG5Wg2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5GiUyfZqNuXoaLv2HrqRjSQbO64.jpg",
+      "description": "Dans un monde où personne ne se souvient de son passé, Morley, sa femme Eleanor et leur fils adolescent Kingsley dépendent des vidéos récapitulatives qu’ils enregistrent chaque soir pour se remémorer qui ils sont et comment survivre. Lorsque ces messages commencent à révéler des incohérences troublantes, la famille décide de quitter la sécurité de sa ferme isolée pour s’aventurer dans les bois qui l’entourent en quête de réponses.",
       "releaseInfo": "2026"
     },
     {
@@ -141,32 +79,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/6FUCSYJwvXAdFVh4kN5poChdCpv.jpg",
       "background": "https://image.tmdb.org/t/p/w780/1Y7Z1LcruxeDg7g0DT4GX9r64OS.jpg",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:345210",
-      "type": "series",
-      "name": "Furie meurtrière Qu'est-il arrivé à Todd Stermer",
-      "poster": "https://image.tmdb.org/t/p/w500/zccrDxyGI2Jb2iVNXRk3wzXHdSm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/AgHgwB0Ma11LOaKuBRHXqKhOKax.jpg",
-      "description": "Une famille en plein tumulte. Des soupçons qui surgissent à chaque instant. Un foyer déchiré. Lorsqu’un mari adoré périt brûlé vif, son épouse soutient qu’il s’agit d’un accident ; la famille, quant à elle, se retrouve cruellement divisée quant à la responsabilité du drame.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:340321",
-      "type": "series",
-      "name": "스타일 워즈",
-      "poster": "https://image.tmdb.org/t/p/w500/4TPb5YUlD957jPjVh3pSQMgeFnb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1TGswrKv75QTlwP0Q3pj9tBm4tm.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:317771",
-      "type": "series",
-      "name": "Raising Chelsea",
-      "poster": "https://image.tmdb.org/t/p/w500/hSGIC2obS67qRXqu2a0ODiVOu8V.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7Mx1wnpe0PDw11wVfenESACejW8.jpg",
-      "description": "Dans cette série intimiste en trois épisodes, suivez Jamie Laing et Sophie Habboo, les anciennes stars de \"Made in Chelsea\", tandis qu'ils découvrent la réalité difficile, terrifiante et hilarante de la vie de parents. Une grossesse qui apporte son lot d'excitation et de panique jusqu'à la naissance du bébé. Entourés de leurs proches, ils affrontent, entre rires et larmes, un quotidien où joie et chaos vont de pair.",
-      "releaseInfo": "2026"
     }
   ]
 }

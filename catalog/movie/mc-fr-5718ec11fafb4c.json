@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:1404304",
+      "type": "movie",
+      "name": "The Isolate Thief",
+      "poster": "https://image.tmdb.org/t/p/w500/gmmCh2BvTKp0YGT2FYG0eOQJELi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mwqxKmbW6ssqa5CKHrgocqbkL0C.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1601243",
       "type": "movie",
       "name": "Oscar Shaw",

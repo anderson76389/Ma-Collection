@@ -1,75 +1,93 @@
 {
   "metas": [
     {
-      "id": "tmdb:1515392",
+      "id": "tmdb:940009",
       "type": "movie",
-      "name": "Bad Day",
-      "poster": "https://image.tmdb.org/t/p/w500/jVu8oo7wJutvTMKxxiL2xrzuEvw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-      "description": "Cameron Diaz incarne Joy dans cette comédie sur une mère célibataire qui, lors du pire jour de sa vie, se bat pour tenir une petite promesse faite à sa fille.",
+      "name": "Ray Gunn",
+      "poster": "https://image.tmdb.org/t/p/w500/6nk2JzxSHj8AsecBcL9wfQHObsX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+      "description": "À Metropia, une ville tentaculaire dans un futur alternatif vu depuis l'année 1939, le détective privé Raymond Gunn est entraîné dans une affaire impliquant des aliens, des meurtriers et une star des médias nommée Venus Nova.",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1623160",
+      "id": "tmdb:693134",
       "type": "movie",
-      "name": "Au nom d'un autre",
-      "poster": "https://image.tmdb.org/t/p/w500/25KobNlL95tUdQNxGSsKNybREYA.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-      "description": "Le 24 décembre au matin, un homme entre dans un commissariat et avoue avoir tué deux ou trois personnes. Mais derrière ses aveux se cache une question à laquelle il est plus difficile de répondre : pourquoi a-t-il décidé de se rendre à ce moment-là et qu'espère-t-il obtenir ? Très vite, son histoire se retrouve liée à une affaire classée qui défie toute logique.",
+      "name": "Dune : Deuxième partie",
+      "poster": "https://image.tmdb.org/t/p/w500/iRNbRAIGQQr5diGnjpwJFm0dgt4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+      "description": "Le voyage mythique de Paul Atreides qui s'allie à Chani et aux Fremen dans sa quête de vengeance envers les conspirateurs qui ont anéanti sa famille. Devant choisir entre l'amour de sa vie et le destin de l'univers, il fera tout pour éviter un terrible futur que lui seul peut prédire.",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:438631",
+      "type": "movie",
+      "name": "Dune",
+      "poster": "https://image.tmdb.org/t/p/w500/qpyaW4xUPeIiYA5ckg5zAZFHvsb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+      "description": "L'histoire de Paul Atreides, jeune homme aussi doué que brillant, voué à connaître un destin hors du commun qui le dépasse totalement. Car, s'il veut préserver l'avenir de sa famille et de son peuple, il devra se rendre sur Dune, la planète la plus dangereuse de l'Univers. Mais aussi la seule à même de fournir la ressource la plus précieuse capable de décupler la puissance de l'Humanité. Tandis que des forces maléfiques se disputent le contrôle de cette planète, seuls ceux qui parviennent à dominer leur peur pourront survivre…",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tmdb:1417487",
+      "type": "movie",
+      "name": "De haut vol 2",
+      "poster": "https://image.tmdb.org/t/p/w500/6XyqqjgKVB0qLNnQSPqYtTKpkp4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+      "description": "Acculée et en cavale, la voleuse de génie Neha affronte des ennemis vengeurs qui la font chanter pour la forcer à un braquage impossible en croisière : dérober une couronne royale.",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1625106",
+      "id": "tmdb:1559982",
       "type": "movie",
-      "name": "Permafrost",
-      "poster": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
-      "description": "L'histoire suit Marcus Tell et Ann Wilding, le duo le plus improbable de la police suédoise, contraints de s'unir lorsque leurs enquêtes, apparemment très différentes, aboutissent à la même conclusion dramatique : une attaque pendant la semaine des prix Nobel à Stockholm.",
+      "name": "Le Sucre de la vie",
+      "poster": "https://image.tmdb.org/t/p/w500/piFzDVwhYSfbF0LwbUPBSK3nZih.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "description": "La vie d'une propriétaire de boulangerie de Chicago prend un tournant extraordinaire lorsqu'une mystérieuse révélation l'entraîne dans un voyage de rédemption, l'obligeant à affronter son passé et à saisir de nouvelles possibilités...",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:76341",
+      "id": "tmdb:1619544",
       "type": "movie",
-      "name": "Mad Max : Fury Road",
-      "poster": "https://image.tmdb.org/t/p/w500/oLy2V6AWSEfdPgKOtrSGnwB3Q2R.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
-      "description": "Hanté par un lourd passé, Mad Max estime que le meilleur moyen de survivre est de rester seul. Cependant, il se retrouve embarqué par une bande qui parcourt le désert à bord d’un véhicule militaire piloté par l’Impératrice Furiosa. Ils fuient la Citadelle où sévit le terrible Immortan Joe qui s’est fait voler un objet irremplaçable. Enragé, ce Seigneur de guerre envoie ses hommes pour traquer les rebelles impitoyablement…",
-      "releaseInfo": "2015"
-    },
-    {
-      "id": "tmdb:508",
-      "type": "movie",
-      "name": "Love Actually",
-      "poster": "https://image.tmdb.org/t/p/w500/rJAML5icaPEkj8CU4wLHjpL4RWd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
-      "description": "L'amour est partout, imprévisible, inexplicable, insurmontable. Il frappe quand il veut et souvent, ça fait pas mal de dégâts... Pour le nouveau Premier Ministre britannique, il va prendre la jolie forme d'une jeune collaboratrice. Pour l'écrivain au coeur brisé parti se réfugier dans le sud de la France, il surgira d'un lac. Il s'éloigne de cette femme qui, installée dans une vie de couple ronronnante, suspecte soudain son mari de songer à une autre. Il se cache derrière les faux-semblants de ce meilleur ami qui aurait bien voulu être autre chose que le témoin du mariage de celle qu'il aime. Pour ce veuf et son beau-fils, pour cette jeune femme qui adore son collègue, l'amour est l'enjeu, le but, mais également la source d'innombrables complications. À l'approche de Noël, à Londres, ces vies et ces amours vont se croiser, se frôler et se confronter.",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "tmdb:1641520",
-      "type": "movie",
-      "name": "డీఎన్‌కే",
-      "poster": "https://image.tmdb.org/t/p/w500/ycduYExZfOc2baqjNT3pUf90sQu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sdqt5U97QRDLMgKyn5dXfpQjrGp.jpg",
+      "name": "Affreux Anniversaire",
+      "poster": "https://image.tmdb.org/t/p/w500/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+      "description": "Un mari tente de sauver son mariage en organisant une fête d'anniversaire spéciale pour sa femme. Mais ce qui commence comme une soirée parfaite sombre bientôt dans le chaos lorsque l'arrivée d'un médium brise l'ambiance festive, et les invités se retrouvent empêtrés dans leurs plus profonds mensonges, dans une maison qui semble avoir une vie propre.",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1483525",
+      "id": "tmdb:940721",
       "type": "movie",
-      "name": "Possible Love",
-      "poster": "https://image.tmdb.org/t/p/w500/xbbtrASNT5BzcKrzULPBCSXtOW2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
-      "description": "Mi-ok et son époux Ho-seok, récemment licencié, mènent une vie tranquille avec leur jeune fils Cheol, jusqu'à leur rencontre, lors de funérailles, avec un couple dont le style de vie aisé est parfaitement opposé au leur : Ye-ji, une documentariste qui s'intéresse au parcours d'ouvriers licenciés, et son mari Sang-woo. Après avoir accepté de participer au tournage, Mi-ok se rapproche de Ye-ji et ressent un trouble grandissant pour le mystérieux Sang-woo. Tandis que leurs mondes entrent en collision, des tensions émergent dans leur quotidien.",
+      "name": "Godzilla Minus One",
+      "poster": "https://image.tmdb.org/t/p/w500/tBzOqSc51CiUeOlxW2unvYVBU8v.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vlmiJOeDMbiyaJCAjFPtlkDcOEv.jpg",
+      "description": "La guerre est finie, mais le combat est loin d'être terminé pour Shikishima, pilote rongé par la culpabilité. Peut-il se pardonner et aider à sauver le Japon de la furie de Godzilla ?",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:1272405",
+      "type": "movie",
+      "name": "功夫",
+      "poster": "https://image.tmdb.org/t/p/w500/ePp3zpFrhqR2qJFG0A5kShtBl8J.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aKmWWZYCmMR5vyW2rAxeECgxsBU.jpg",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1087192",
+      "id": "tmdb:18491",
       "type": "movie",
-      "name": "Dragons",
-      "poster": "https://image.tmdb.org/t/p/w500/515phfKCjq7zBEY2UoslEAoNgnW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/AeDzjt00Hfh9CuW7TIUdYBJmWYM.jpg",
-      "description": "Sur l'île accidentée de Berk, où Vikings et dragons se vouent une haine viscérale depuis des générations, Harold fait figure d'exception. Fils inventif mais négligé du chef Stoïck la Brute, il bouscule les traditions en se liant d'amitié avec Krokmou, une Furie nocturne. Leur duo improbable va révéler la vraie nature des dragons et bouleverser les fondements de la société viking. Avec la forte et ambitieuse Astrid et l'excentrique forgeron du village Gueulfor à ses côtés, Harold fait face à un monde déchiré par la peur et l'incompréhension. Lorsqu'une ancienne menace refait surface et met en péril les Vikings autant que les dragons, l'amitié entre Harold et Krokmou devient la clé de l'élaboration d'un avenir meilleur. Ensemble, ils doivent trouver la voie menant à la paix, s'envolant au-delà des frontières de leurs mondes pour redéfinir la véritable nature d'un héros et d'un chef.",
-      "releaseInfo": "2025"
+      "name": "The End of Evangelion",
+      "poster": "https://image.tmdb.org/t/p/w500/yBanOpNIccxjZlH4QH7ag4ojWOI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",
+      "description": "La Seele organise un assaut général contre la NERV pour détruire les Eva avant que Gendō déclenche le Troisième impact et prenne le contrôle du Projet de complémentarité.",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "tmdb:1620662",
+      "type": "movie",
+      "name": "Champions",
+      "poster": "https://image.tmdb.org/t/p/w500/m7Xz1sHTF7MFDJaaMpGCxgUGugE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
+      "description": "Le tempérament de Marco a brisé son mariage et sa carrière. Condamné à entraîner des joueurs en situation de handicap, il doit repenser sa vie et apprécier ce qui compte vraiment.",
+      "releaseInfo": "2026"
     }
   ]
 }

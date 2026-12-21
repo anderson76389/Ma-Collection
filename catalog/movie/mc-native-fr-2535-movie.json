@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tmdb:1872903",
+      "type": "movie",
+      "name": "Sur la trace des Indiens des Caraïbes",
+      "poster": "https://image.tmdb.org/t/p/w500/vOrQ1LxndWLMm0LJDsbBFhfCduy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9BZFGMm3M9iw4q7NYQjco3ibrC1.jpg",
+      "description": "Quand Christophe Colomb débarque sur une île des Bahamas en octobre 1492, il ne rencontre pas seulement un nouveau monde, mais aussi un nouveau peuple. Il nomme ses habitants les \"Indiens\" et perçoit certains comme de \"bons sauvages\", d'autres comme de \"féroces cannibales\". Pour décrire cette rencontre entre ces deux mondes du point de vue des habitants des Antilles, des chercheurs caribéens, européens et américains enquêtent à partir des vestiges laissés par les peuples autochtones. Les peintures rupestres, les objets rituels, les ossements et les tessons de céramiques permettent de dessiner un nouveau récit, bien différent de celui transmis par les colons européens.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1863391",
+      "type": "movie",
+      "name": "La basket, histoires secrètes d'un objet culte",
+      "poster": "https://image.tmdb.org/t/p/w500/vPszZI9IvtHLYo4rPHQBoLhPT8j.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vbIYwNs7tRJcp0SkDQHyjFcQ3DI.jpg",
+      "description": "Nike, Adidas, Puma se livrent une bataille économique et culturelle sans merci pour capter les esprits et les envies des consommateurs. C'est une guerre d'influence qui se joue à nos pieds. Chaque année, six milliards de baskets sont produites sur la planète, générant un chiffre d'affaires de plus de 100 milliards d'euros. Qu'elles soient sportives, urbaines ou tendances, les sneakers sont partout. Bien plus qu'un objet de consommation, elles sont désormais un phénomène mondial et l'objet d'une bataille d'image entre l'Europe, l'Amérique et l'Asie.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1859290",
       "type": "movie",
       "name": "Gospel pour 100 voix au Dôme de Paris",
@@ -160,24 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/qyhiR2YQsmUYSIJCBFBiuXTcKs0.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aKfp9bjfEH8IfNSVbZBwiOADzsB.jpg",
       "description": "Depuis le 7 octobre 2023, Israël traverse la crise politique, morale et démocratique la plus profonde de son histoire récente. Le traumatisme des attaques du Hamas et la guerre prolongée à Gaza, au Liban, en Iran ont accentué des dynamiques déjà à l’œuvre : concentration du pouvoir exécutif, affaiblissement des contrepouvoirs et fragilisation des libertés publiques. Le fonctionnement institutionnel se maintient, tandis que les conditions du débat démocratique se transforment, rendant plus difficile l’exercice de la critique et accentuant les lignes de fracture au sein de la société.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1642600",
-      "type": "movie",
-      "name": "Harceleurs",
-      "poster": "https://image.tmdb.org/t/p/w500/yHE9nlvMq8f7YzSrYTi1CDAtMrT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dOxiqjaYzhnYw06zAQGvTxeqyP3.jpg",
-      "description": "Camille est professeure dans un collège d'une ville pavillonnaire, son fils Mathias est en 3e dans le même établissement. Des faits de harcèlement lui sont signalés et, avant qu'elle n'ait le temps d'en comprendre l'ampleur et d'agir, l'élève harcelé fait une tentative de suicide et tombe dans le coma. Les parents, les autres élèves, tout le monde est sous le choc. En attendant le verdict autour du sort de la victime, les efforts se concentrent sur la recherche du coupable, et tout tend à croire que c'est le fils de Camille. Qui est vraiment son fils, que cache-t-il ? Comment gérer la situation ? Et surtout pourquoi n'a-t-elle rien vu ? Camille se retrouve prise en étau entre son rôle de professeure et de mère...",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1785219",
-      "type": "movie",
-      "name": "Route 66, une légende américaine",
-      "poster": "https://image.tmdb.org/t/p/w500/Avnhwbud3Fsh8Hua864tKH38iBv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kFOOi6HlDtGROdVvAxGN3DTB8Li.jpg",
-      "description": "Tracée entre Chicago et Los Angeles, la route 66 déroule près de quatre mille kilomètres à travers huit Etats, du Midwest aux rives du Pacifique, en passant par les plaines de l'Oklahoma et les déserts de l'Arizona. Mais ce film n'est ni un guide de voyage ni un documentaire historique au sens classique, il raconte comment un ruban d'asphalte est devenu une véritable fiction américaine. Rayée des registres fédéraux en 1985, la route se transforme en patrimoine avec l'Historic Route 66 mais c'est surtout par les images qu'elle survit. Un siècle après sa création, elle demeure une fiction collective, assez puissante pour continuer à raconter l'Amérique, ses rêves de liberté comme ses contradictions.",
       "releaseInfo": "2026"
     }
   ]

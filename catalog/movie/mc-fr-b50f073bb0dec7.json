@@ -50,7 +50,7 @@
       "type": "movie",
       "name": "The Nights Before Christmas",
       "poster": "https://image.tmdb.org/t/p/w500/313RVYAdotWQQRuUSrZj9CIoEdk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/afsb7j77TKOPr9H0ajPzzn6sY7R.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5qgG3WEdqHeB0mXwBtcQ86JeWVj.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -60,6 +60,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/8KKRRkvbIFrvwFzvg8026PquZWv.jpg",
       "background": "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
       "description": "Coincés par une tempête de neige durant les fêtes de fin d'année, Ryan Mitchell et Hannah Hendricks, deux éditeurs que tout oppose, doivent se rendre en voiture à New York, où chacun espère sauver sa carrière. Après un parcours semé d'embuches et de détours dans des petites villes, l'esprit des fêtes transforme leur rivalité farouche en une chose inattendue.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1195803",
+      "type": "movie",
+      "name": "Wicker",
+      "poster": "https://image.tmdb.org/t/p/w500/fjoHeK9kmoN46dUPGVpZA5rD27g.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "description": "Mise au ban de son village, une pêcheuse solitaire commande au vannier local un mari en osier. Cet époux improbable se révèle doté d’une sensibilité et de talents qui dépassent toutes ses attentes. À son contact, elle découvre un désir insoupçonné et, peu à peu, s’éprend véritablement de lui. Mais bientôt, son étrange mari attise les convoitises, la jalousie et les fantasmes des villageois, faisant vaciller les certitudes d’une communauté jusque-là bien ordonnée.",
       "releaseInfo": "2026"
     },
     {
@@ -165,15 +174,6 @@
       "name": "40 Dates and 40 Nights",
       "poster": "https://image.tmdb.org/t/p/w500/lWEhjO801M52CY5Gx6OAwZZ6m7o.jpg",
       "background": "https://image.tmdb.org/t/p/w780/dgleeErFcEHEacYabCTDwr1zAl2.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1358005",
-      "type": "movie",
-      "name": "Office Romance",
-      "poster": "https://image.tmdb.org/t/p/w500/lHHZ0EiJZeFcNu1vjSxMdoCCMrU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1N5yz1IDw6Ci8le1YgeM6xtBijA.jpg",
-      "description": "Jackie, présidente-directrice générale d'Air Cruz, dirige son entreprise d'une main de fer, notamment en appliquant une politique stricte interdisant toute relation entre collègues. Lorsqu'une nouvelle avocate séduisante vient travailler pour elle, cette politique est mise à rude épreuve.",
       "releaseInfo": "2026"
     }
   ]

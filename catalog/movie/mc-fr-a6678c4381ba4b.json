@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1831555",
+      "type": "movie",
+      "name": "Triangle mortel : L'affaire Pamela Smart",
+      "poster": "https://image.tmdb.org/t/p/w500/fdhHQywkpUsyRnznaHF9IeaKwvO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
+      "description": "Quand le mari de Pamela Smart est assassiné, sa liaison avec un élève adolescent se retrouve au cœur d'une affaire qui captive le pays tout entier.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1732479",
       "type": "movie",
       "name": "Le 14e",
@@ -70,6 +79,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/duZIrDULyk3PBIxoUmKXm3uqlBv.jpg",
       "background": "https://image.tmdb.org/t/p/w780/q90G7OV76xR7NOHu8m19iaudHO1.jpg",
       "description": "Un mardi matin d'août 2023, un groupe d'enfants partit pour l'école, empruntant un téléphérique de fortune pour traverser un col de montagne du nord-ouest du Pakistan. Ce qui suivit allait faire la une des journaux du monde entier. Soudain, à 275 mètres au-dessus du sol, deux câbles cédèrent, mettant les adolescents en danger de mort.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1771323",
+      "type": "movie",
+      "name": "Super Scam Me",
+      "poster": "https://image.tmdb.org/t/p/w500/y07DF84TR67NVAevJR6JMydIL5H.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cLA7LxfHF75U2m6zx9sEd7yhQBL.jpg",
+      "description": "Après des années d'enquêtes sur les arnaques sentimentales, Mariana van Zeller se lance dans l'une de ses investigations les plus immersives à ce jour. Dans le cadre d'une véritable expérience sociale, elle se crée un nouveau profil sur un site de rencontre et se fait passer pour la victime d'une arnaque sentimentale afin de comprendre et de dénoncer les tactiques, les technologies et les manipulations psychologiques utilisées par ces criminels pour tromper leurs victimes.",
       "releaseInfo": "2026"
     },
     {
@@ -157,26 +175,8 @@
       "type": "movie",
       "name": "The History of Concrete",
       "poster": "https://image.tmdb.org/t/p/w500/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dsyJUsyrl2rBiF0k9RpSKT2YQzL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xHGzc5F3Ofh8C8L67HsVKMR3pza.jpg",
       "description": "Après avoir assisté à un atelier sur la manière d’écrire et de vendre un film Hallmark, le réalisateur John Wilson tente d’utiliser la même formule pour vendre un documentaire sur le béton.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1762506",
-      "type": "movie",
-      "name": "Frères d'Armes : l'héritage",
-      "poster": "https://image.tmdb.org/t/p/w500/n29MsV1m2OCbDp6PLeHxziOVOLG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mMLVXM8UOKSxVSxnXcmuBPMiHsC.jpg",
-      "description": "À l'occasion du 25e anniversaire de la série Band of Brothers, récompensée par un Emmy®, cette émission spéciale revient sur l'impact de cette série.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1447853",
-      "type": "movie",
-      "name": "Oasis: Don't Look Back in Anger",
-      "poster": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7Ud7QIJo21odjCaev6V4md9sK16.jpg",
-      "description": "DON’T LOOK BACK IN ANGER retrace les retrouvailles des frères Liam et Noel Gallagher et la tournée triomphale à guichets fermés qui s’en est suivie. Oasis Live '25 a marqué l'un des retours rock les plus attendus de notre époque. Le film documentaire offre un regard intimiste sur le plus grand événement musical de 2025, capturant tout autant l'expérience et les émotions du groupe que celles de ses fans partout à travers le monde.",
       "releaseInfo": "2026"
     }
   ]

@@ -13,7 +13,7 @@
       "id": "tmdb:336418",
       "type": "series",
       "name": "Meurtre au cimetière",
-      "poster": "https://image.tmdb.org/t/p/w500/aSD3YkLuTBnoYgyTCXtZRAxezNP.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/6g4KLwY6jt4iICk3zDsGX2nrc6y.jpg",
       "background": "https://image.tmdb.org/t/p/w780/Ag8tSoa5uLQ6W9m3YR1qS0FAUyh.jpg",
       "description": "Lorsqu'un policier de la Nouvelle-Orléans tente d'élucider le meurtre du propriétaire d'un cimetière pour animaux, il découvre un sombre passé.",
       "releaseInfo": "2026"
@@ -31,7 +31,7 @@
       "id": "tmdb:330320",
       "type": "series",
       "name": "Conversations with a Killer: The Charles Manson Tapes",
-      "poster": "https://image.tmdb.org/t/p/w500/8yyWUZjItJEO5dpKyCE8IghET9i.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tCVHTlGdco73etaNGsRdFXx0LPy.jpg",
       "background": "https://image.tmdb.org/t/p/w780/cQ3lyswcCNGxBnyrwHbEBOqGsXE.jpg",
       "description": "Retraçant l'ascension de Charles Manson en tant que gourou de secte, les meurtres de 1969 et son procès, à l'aide d'enregistrements carcéraux inédits, d'entretiens et d'images d'archives.",
       "releaseInfo": "2026"
@@ -61,6 +61,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/aGgI3aulBfSHZZAiPxXjnpvdvOG.jpg",
       "background": "https://image.tmdb.org/t/p/w780/eMoQ0fBysYIWx4HROKowEDk4iZ4.jpg",
       "description": "Une agression sexuelle commise par un guide touristique espagnol suscite une avalanche de plaintes similaires de la part d'étudiantes américaines. Voici leur quête de justice.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:312506",
+      "type": "series",
+      "name": "Scream : Meurtre au lycée",
+      "poster": "https://image.tmdb.org/t/p/w500/pIC0ekeWk1KKVN7j5eEGC8AIV8n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vne1uNiDV92uggQ0Wc8XUoILe6N.jpg",
+      "description": "Série documentaire sur le meurtre brutal d'une ado dont les meurtriers ont tout avoué en vidéo.",
       "releaseInfo": "2026"
     },
     {
@@ -169,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/fQafOeX3lWo9AaW97JLJdBYxPHr.jpg",
       "background": "https://image.tmdb.org/t/p/w780/AixpLrWdahG1wNnNwyXUNSKum5Z.jpg",
       "description": "Dans cette série inspirée de faits réels, des enquêteurs et familles de victimes racontent le mystère non résolu du Tylenol contaminé au cyanure responsable d'au moins sept morts.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:289123",
-      "type": "series",
-      "name": "Fred et Rose West : Un cauchemar britannique",
-      "poster": "https://image.tmdb.org/t/p/w500/hy0fYD6IaHBnGK1SNReUF0S0fCS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kXf0oLGrdKiAhoRJaABAAJiD5hy.jpg",
-      "description": "Des interrogatoires récemment trouvés et des témoignages de personnes concernées retracent l'histoire de Fred et Rose West, deux des tueurs les plus prolifiques du Royaume-Uni.",
       "releaseInfo": "2025"
     }
   ]

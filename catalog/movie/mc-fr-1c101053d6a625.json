@@ -18,6 +18,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1723570",
+      "type": "movie",
+      "name": "Mary Beth Barone: Galaxy Brain",
+      "poster": "https://image.tmdb.org/t/p/w500/ouLtBhnTkpmgxzASXgMUTootCDx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4X3GQW8zt29dVja3z34F2E54Row.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1662958",
       "type": "movie",
       "name": "Louis C.K.: Ridiculous",
@@ -162,15 +170,6 @@
       "name": "Matt Rife: Unwrapped - A Christmas Crowd Work Special",
       "poster": "https://image.tmdb.org/t/p/w500/dMmT1IWPEJSSLaklHZi7XyrTVyM.jpg",
       "background": "https://image.tmdb.org/t/p/w780/6lMnIh1QMtrPeQmt6Os8Xo84DVr.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1581099",
-      "type": "movie",
-      "name": "Kevin Hart: Acting My Age",
-      "poster": "https://image.tmdb.org/t/p/w500/89HPieER8jX9sGKKzhagGIGkMxi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/24UcTCeD1zjZgk5uLF72i5p1kl7.jpg",
-      "description": "Plus âgé, plus sage, toujours aussi drôle. Kevin Hart se confie sur les tribulations de la quarantaine, des pilules revigorantes aux dangers des blessures inattendues.",
       "releaseInfo": "2025"
     }
   ]

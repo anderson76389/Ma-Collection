@@ -10,15 +10,6 @@
       "releaseInfo": "2022"
     },
     {
-      "id": "tmdb:72748",
-      "type": "series",
-      "name": "C.B. Strike",
-      "poster": "https://image.tmdb.org/t/p/w500/ikykGXrCX85YUWOjkJdwmytsVOb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg",
-      "description": "Vétéran de la guerre devenu détective privé, C.B. Strike s'est établi dans un minuscule bureau de Denmark Street, à Londres. Affecté physiquement et psychologiquement, Strike est doté d'une perspicacité incomparable et d'une expérience unique en tant qu’enquêteur au sein de la police militaire. Des atouts qui se révèlent cruciaux pour la résolution d'affaires complexes.",
-      "releaseInfo": "2017"
-    },
-    {
       "id": "tmdb:34634",
       "type": "series",
       "name": "Alaska : La ruée vers l'or",
@@ -28,13 +19,13 @@
       "releaseInfo": "2010"
     },
     {
-      "id": "tmdb:243875",
+      "id": "tmdb:72748",
       "type": "series",
-      "name": "Georgie & Mandy's First Marriage",
-      "poster": "https://image.tmdb.org/t/p/w500/vonR5GlaCJpSqIQMUcBm6VQYYuu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg",
-      "description": "Cette suite de Young Sheldon suit Georgie et Mandy alors qu'ils élèvent leur jeune famille au Texas.",
-      "releaseInfo": "2024"
+      "name": "C.B. Strike",
+      "poster": "https://image.tmdb.org/t/p/w500/ikykGXrCX85YUWOjkJdwmytsVOb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg",
+      "description": "Vétéran de la guerre devenu détective privé, C.B. Strike s'est établi dans un minuscule bureau de Denmark Street, à Londres. Affecté physiquement et psychologiquement, Strike est doté d'une perspicacité incomparable et d'une expérience unique en tant qu’enquêteur au sein de la police militaire. Des atouts qui se révèlent cruciaux pour la résolution d'affaires complexes.",
+      "releaseInfo": "2017"
     },
     {
       "id": "tmdb:253372",
@@ -46,13 +37,13 @@
       "releaseInfo": "2025"
     },
     {
-      "id": "tmdb:34045",
+      "id": "tmdb:305245",
       "type": "series",
-      "name": "Soeurs épouses",
-      "poster": "https://image.tmdb.org/t/p/w500/lnSXPiP9nYx23AbaekTCdTBq722.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bpD0l55NTyHzIGX0QdTdogTk1ro.jpg",
-      "description": "Série documentaire suivant le quotidien d'une famille polygame de l'Utah, aux États-Unis.",
-      "releaseInfo": "2010"
+      "name": "Douce Nuit",
+      "poster": "https://image.tmdb.org/t/p/w500/5KKmG94mjp1ds1r99n3i0IGWQXg.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eAEHeiCnGGDH6yuwXDziQuZcSw1.jpg",
+      "description": "Lors de la nuit de Noël 1976 en Pologne, trois jeunes gens meurent tragiquement, fauchés par un autobus alors qu'ils revenaient de la messe de minuit. Alors que les autorités locales s'empressent de classer l'affaire en un simple et malheureux accident de la route, la mère des victimes refuse de croire à cette version. Épaulée par un jeune enquêteur ambitieux et obstiné, elle va se confronter à une terrible loi du silence qui paralyse tout le village. Ensemble, ils vont tenter de briser l'omerta pour faire éclater une vérité bien plus sombre et obtenir justice.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:273801",
@@ -62,6 +53,15 @@
       "background": "https://image.tmdb.org/t/p/w780/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
       "description": "Cette série comique met en lumière les histoires les plus étranges de l'État du soleil. Des reconstitutions avec les plus grands d'Hollywood.",
       "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:34045",
+      "type": "series",
+      "name": "Soeurs épouses",
+      "poster": "https://image.tmdb.org/t/p/w500/lnSXPiP9nYx23AbaekTCdTBq722.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bpD0l55NTyHzIGX0QdTdogTk1ro.jpg",
+      "description": "Série documentaire suivant le quotidien d'une famille polygame de l'Utah, aux États-Unis.",
+      "releaseInfo": "2010"
     }
   ]
 }

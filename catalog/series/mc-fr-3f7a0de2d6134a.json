@@ -1,6 +1,32 @@
 {
   "metas": [
     {
+      "id": "tmdb:342511",
+      "type": "series",
+      "name": "Nick Cannon, papa canon",
+      "poster": "https://image.tmdb.org/t/p/w500/9LVOBLxRU4YIwGkazE6FvDEQS9g.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg",
+      "description": "Nick Cannon divertit le monde depuis des décennies. Aujourd'hui, il laisse les caméras entrer dans le rôle qui compte le plus pour lui : celui de père.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:336605",
+      "type": "series",
+      "name": "Gabby et la maison magique Les petits défis de Noël",
+      "poster": "https://image.tmdb.org/t/p/w500/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg",
+      "description": "Dans cette série animée par Laila Lockhart Kraner, la vedette de \"Gabby et la maison magique\", des binômes de jeunes pâtissiers talentueux relèvent des défis festifs à l'occasion des fêtes de fin d'année.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:343119",
+      "type": "series",
+      "name": "Men v Food",
+      "poster": "https://image.tmdb.org/t/p/w500/tDgnOdsCELJyHgou4kLVCz8BiPM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2PR9uBhhCF3H0nZGLqRBNKj6sH1.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:285919",
       "type": "series",
       "name": "Accidental Tourist",
@@ -90,6 +116,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:341891",
+      "type": "series",
+      "name": "Chris Harrison's the Vow",
+      "poster": "https://image.tmdb.org/t/p/w500/yBR3icMi2BZK7MEc7qx6EEDugxP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6PsBrIJxjNd2rQvy4IJq72SqcYF.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:337116",
       "type": "series",
       "name": "Unskilled Adult",
@@ -128,38 +162,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/uQGScYnHfK4HsCYRstYpPDtj6ZL.jpg",
       "background": "https://image.tmdb.org/t/p/w780/H8VA7K15NWVKLbUbp8ZQ17zvU2.jpg",
       "description": "Trente personnes passent deux semaines en prison et révèlent ce dont elles sont capables à travers des jeux de pouvoir, dans cette célèbre étude de psychologie sociale revisitée.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:313137",
-      "type": "series",
-      "name": "The Golden Life",
-      "poster": "https://image.tmdb.org/t/p/w500/e7OGE2mfvhfDCd1jJNju5G155hX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pnWDLePHuMROfNN0a13asDpUr7I.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:334759",
-      "type": "series",
-      "name": "Sweet Deceit",
-      "poster": "https://image.tmdb.org/t/p/w500/vMiMuswOQS3ufdzfjKH8Df7tvc8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/160WLvcboP94lwnnOd2fN5T9Nrq.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:330430",
-      "type": "series",
-      "name": "Love After Lockup: Relationship Rehab",
-      "poster": "https://image.tmdb.org/t/p/w500/lvydGQD9vHgfMlOEltux0baOAKR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hcPMPvdavwC7z6vfUquVyOHfphm.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:337188",
-      "type": "series",
-      "name": "Sam and Colby: Paranormal Investigators",
-      "poster": "https://image.tmdb.org/t/p/w500/htpwxP4F3Zi3eHRHugWCz1KkKIO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bp2ILAUzQGkrOJ63jZ5GTCJhtdh.jpg",
       "releaseInfo": "2026"
     }
   ]

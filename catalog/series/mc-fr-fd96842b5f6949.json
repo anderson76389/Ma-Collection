@@ -1,20 +1,11 @@
 {
   "metas": [
     {
-      "id": "tmdb:212440",
-      "type": "series",
-      "name": "La seconde guerre mondiale vue du ciel",
-      "poster": "https://image.tmdb.org/t/p/w500/dZl9OxMyHRI6lDRNV4RUvJtYhxx.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vwP8lTgiscnRzbaTucRRzXHpy4G.jpg",
-      "description": "Une toute nouvelle série qui retrace en détail les évènements les plus marquants de la Seconde Guerre mondiale d'un point de vue aérien unique.",
-      "releaseInfo": "2022"
-    },
-    {
       "id": "tmdb:35086",
       "type": "series",
       "name": "Alaska State Troopers",
-      "poster": "https://image.tmdb.org/t/p/w500/iwI0baUzUbT4k0EpZoY245lTk0s.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ifnrPkfLOIu2l2Ym0K11u29Q6ri.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/kJsjrCenmPzhvyRoPuTQi7B98ty.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dGGZY62MaDv6jmYZZEGD7Q2myhn.jpg",
       "description": "Suivez ces agents de sécurité qui ont pour mission de protéger les vies, les biens et les droits constitutionnels des habitants dans l’un des Etats les plus hostiles : l’Alaska.",
       "releaseInfo": "2009"
     }

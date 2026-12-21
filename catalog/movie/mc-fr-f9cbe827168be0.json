@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1461490",
+      "type": "movie",
+      "name": "Hershey",
+      "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
+      "description": "Le parcours de Milton Hershey, qui, avec sa femme Kitty, a bâti une entreprise de chocolat. En 1909, Milton et Kitty ont fondé l'école industrielle Hershey, qui offrait une éducation et un logement gratuits aux orphelins et aux enfants défavorisés. Vingt ans avant sa mort, Milton a transféré la majeure partie de sa fortune au Milton Hershey School Trust, jetant ainsi les bases de l'une des plus riches dotations éducatives du pays.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1287520",
       "type": "movie",
       "name": "November 1963",
@@ -41,7 +50,7 @@
       "type": "movie",
       "name": "The Mosquito Bowl",
       "poster": "https://image.tmdb.org/t/p/w500/9vqBni5nflDX9CmvftTB08Q9kca.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
       "description": "Après Pearl Harbor, quatre stars de football américain universitaire s'engagent dans les Marines, découvrant la force de la fraternité et le prix de la guerre.",
       "releaseInfo": "2026"
     },
@@ -61,6 +70,23 @@
       "poster": "https://image.tmdb.org/t/p/w500/tT7zUMxr0guYP3GnKsFjINjLkiE.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
       "description": "Frances Haugen, une jeune ingénieure chez Facebook, qui sollicite l'aide de Jeff Horwitz, journaliste au Wall Street Journal. Ensemble, ils se lancent dans une enquête pleine de dangers qui les mènera à révéler au grand jour les secrets les mieux gardés du puissant réseau social.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1336166",
+      "type": "movie",
+      "name": "Rolling Loud: The Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/nLQwi4N8rAD450TscJirYe4pVhG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eQC3h5fyEjNhSULe7yQlFaDkSub.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1562777",
+      "type": "movie",
+      "name": "The Stunt Driver",
+      "poster": "https://image.tmdb.org/t/p/w500/fph0piUmCFAdmApMpjznWhqqNch.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mCSWDVb87GpfQKEyvHIlBt6Obht.jpg",
+      "description": "Le film raconte la quête du cascadeur cascadeur Ken Carter pour exécuter une audacieuse opération consistant à lancer une fusée sur le fleuve Saint-Laurent entre le Canada et les États-Unis dans les années 1970, en faisant face à des défis absurdes en cours de route.",
       "releaseInfo": "2026"
     },
     {
@@ -95,7 +121,7 @@
       "type": "movie",
       "name": "By Any Means",
       "poster": "https://image.tmdb.org/t/p/w500/evCy2B3j57AwSNBZqlePjMl3zj3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1jANqIbqrWJZb8GM5Kb3L6U8iHi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ibinpckYUdPCp4XDo4UfyUBo5kQ.jpg",
       "description": "Un jeune agent noir du FBI est envoyé au Mississippi dans les années 60 afin d’enquêter sur une vague de meurtres brutaux visant des leaders du mouvement des droits civiques. Contraint de faire équipe avec le célèbre tueur à gages de la mafia Greg Scarpa, il se retrouve entraîné dans une traque meurtrière où la frontière entre justice et vengeance devient de plus en plus floue.",
       "releaseInfo": "2026"
     },
@@ -139,7 +165,7 @@
       "id": "tmdb:1620034",
       "type": "movie",
       "name": "Martin Short : Une vie XXL",
-      "poster": "https://image.tmdb.org/t/p/w500/5u8r3iMUVeVejv8G2PrRvlTbogC.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/z4QdUukg4FnbcwM6qeP6ZCoQZhf.jpg",
       "background": "https://image.tmdb.org/t/p/w780/vate7k6MyLQDeFYkHqCrLhRes6m.jpg",
       "description": "Dans ce documentaire, Martin Short évoque une vie nourrie par la joie à travers des séquences cultes, des interviews et des vidéos inédites où apparaissent de nombreuses stars.",
       "releaseInfo": "2026"
@@ -151,33 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/2sDgNilJGVFpl1x4DMzYHjk0L0f.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
       "description": "Michael dresse le portrait cinématographique de la vie et de l’héritage de l’un des artistes les plus influents de notre époque.  Le film raconte l’histoire de Michael Jackson au-delà de la musique, depuis la découverte d’un talent hors du commun en tant que leader des Jackson Five, jusqu’à l’artiste visionnaire dont l’ambition créative a alimenté une quête incessante pour devenir le plus grand artiste au monde.  Mettant en lumière sa vie hors scène et ses performances les plus emblématiques de ses débuts en solo, le film offre au public une place au premier rang pour découvrir Michael Jackson comme jamais auparavant.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1641966",
-      "type": "movie",
-      "name": "L'Envers du sport : Coups de feu à Hawthorne Hill",
-      "poster": "https://image.tmdb.org/t/p/w500/kUhNOJZgOkOUiLO4qwt43Z6d5fv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6KMv3pPMkPlHoDdy461x3qep6GX.jpg",
-      "description": "Une dispute houleuse entre un entraîneur équestre et son élève dégénère en terrible acte de violence dans ce documentaire à rebondissements sur un crime réel.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1193550",
-      "type": "movie",
-      "name": "California Schemin'",
-      "poster": "https://image.tmdb.org/t/p/w500/2tYRbCPZVQD1AjZ6YGMRx71lbDU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lsNYBdtXxmCjm9zZ4jrJtKmMNJZ.jpg",
-      "description": "D'après l'histoire vraie de deux écossais qui ont arnaqué l'industrie musicale en adoptant l'accent américain et en se faisant passer pour le duo de rap californien Silibil N' Brains.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1641962",
-      "type": "movie",
-      "name": "L'Envers du sport : Échec et clash",
-      "poster": "https://image.tmdb.org/t/p/w500/lSl3fWUhRXDtYLKvvnmB8fFBphA.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8SEs6yUgrE5shU8tqXuR2MQIdlc.jpg",
-      "description": "Comment une partie entre deux grands maîtres d'échecs a-t-elle pu déboucher sur un scandale de sex-toy anal ? Ce documentaire revient sur une affaire surréaliste.",
       "releaseInfo": "2026"
     }
   ]

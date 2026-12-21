@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:324454",
+      "type": "series",
+      "name": "Late Night Law",
+      "poster": "https://image.tmdb.org/t/p/w500/c0zbnGeRiTAnvIXeSkMfvNLKVpX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nNZcmKcDtR3pexbFIc8jhqoAyHh.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:316918",
       "type": "series",
       "name": "K9 PD with Jim Belushi",
@@ -20,7 +28,7 @@
       "id": "tmdb:308762",
       "type": "series",
       "name": "Crime in Progress",
-      "poster": "https://image.tmdb.org/t/p/w500/1RF5vIlXfJs9MWsjhJaM8X8CQRD.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1sfAau6iipRgi671BtVbYYHEfgU.jpg",
       "background": "https://image.tmdb.org/t/p/w780/m34ZKGnWobTp1tbn4V8QyPCpMPt.jpg",
       "releaseInfo": "2026"
     },
@@ -66,7 +74,7 @@
       "id": "tmdb:294242",
       "type": "series",
       "name": "Squatters",
-      "poster": "https://image.tmdb.org/t/p/w500/2itRsBuJ5BGrDhjbHX77tsAAqDC.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/eUuh7CfeTBSDCvRj10kvFEEGRoZ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/qLcB05relxI8uR1d10Cc0IeQGQk.jpg",
       "releaseInfo": "2025"
     },
@@ -140,7 +148,7 @@
       "id": "tmdb:280685",
       "type": "series",
       "name": "Ozark Law",
-      "poster": "https://image.tmdb.org/t/p/w500/tmUSbU7Tz8G6OooJoO8V4yqQws1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jdlgqK78rFp2lx54gJDjrSDjPN5.jpg",
       "background": "https://image.tmdb.org/t/p/w780/gJinaXMDVPStjPthSReaMrptbZH.jpg",
       "releaseInfo": "2025"
     },
@@ -151,14 +159,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/gOPrLLvzB4m8Ifh9nOidepYZ7z4.jpg",
       "background": "https://image.tmdb.org/t/p/w780/5SxLIVFpPvg6eBAEoEauXsxPsaP.jpg",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:277316",
-      "type": "series",
-      "name": "Cold Case Files: The Grim Sleeper",
-      "poster": "https://image.tmdb.org/t/p/w500/dH6hMZug6OEXBzNdWhvE5LouROL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vey6RohbMfUzwWiRGm8P7wnYtIR.jpg",
-      "releaseInfo": "2024"
     }
   ]
 }

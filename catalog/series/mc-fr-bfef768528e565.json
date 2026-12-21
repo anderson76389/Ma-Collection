@@ -62,6 +62,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:323186",
+      "type": "series",
+      "name": "Mysteries of Ancient Medicine",
+      "poster": "https://image.tmdb.org/t/p/w500/5ZvASdcZ5Pcq5HswflfHDm1Zp0p.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b6RVva3RgjIVS8GzNCccp5ruGyD.jpg",
+      "description": "Face à la mort, à la peste ou à toute autre épidémie, comment nos ancêtres réagissaient-ils ? Même si l’on pourrait penser que la superstition et la médecine charlatanesque étaient leurs seules options, la réalité est bien plus intéressante… L’archéologie moderne met au jour des traditions longtemps enfouies, des méthodes de guérison mystérieuses et des énigmes médicales. De l’astrologie et des présages aux pommades, en passant par les bains de sudation et les saignées, les traitements anciens donnaient parfois des résultats surprenants.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:321047",
       "type": "series",
       "name": "Hidden Beneath the Cities",
@@ -160,14 +169,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/blpGO6acqpdSigoX7rT9zym4Avb.jpg",
       "background": "https://image.tmdb.org/t/p/w780/6xaB8qT8IiEvOSgmJ8JPzLE9IxV.jpg",
       "description": "Retour sur le chaos et les conséquences de Katrina, un témoignage historique poignant.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:294679",
-      "type": "series",
-      "name": "Shark Quest: Hunt For The Apex Predator",
-      "poster": "https://image.tmdb.org/t/p/w500/fzNrKNhNImWLU35iP1FS4TB2ls6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qecZMyJw51zHP5vMmEvOmJx7FoU.jpg",
       "releaseInfo": "2025"
     }
   ]

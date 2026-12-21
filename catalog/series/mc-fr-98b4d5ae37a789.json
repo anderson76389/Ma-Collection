@@ -103,9 +103,9 @@
       "id": "tmdb:301626",
       "type": "series",
       "name": "Le Conte de deux cités",
-      "poster": "https://image.tmdb.org/t/p/w500/ht3OVVRBTrTeVtUVQiKSekjIFVH.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/cGIwMeTO3iSJLsHnaPuqjUgIr21.jpg",
       "background": "https://image.tmdb.org/t/p/w780/1erQOjm3PZP6PNVRIuxdNmesCBu.jpg",
-      "description": "Londres, 1782. Alors que la guerre fait rage entre la France et la Grande-Bretagne, la jeune Lucie Manette voit sa vie bouleversée par un message tout droit venu de Paris : son père, présumé mort depuis près de 20 ans, serait peut-être encore vivant. Le messager, un émigré français idéaliste, Charles Darnay, est arrêté et accusé de trahison. Lucie fait appel à un jeune avocat aussi brillant qu’imprévisible, Sydney Carton, pour libérer Darnay dans l'espoir qu'il l’aide à retrouver son père.",
+      "description": "C'était la meilleure des époques… Trois jeunes gens se croisent dans les rues du Londres georgien, déclenchant un voyage épique au cœur de la France révolutionnaire. Un drame palpitant avec Kit Harington, adapté du célèbre roman de Dickens, conte d'amour et de vengeance.",
       "releaseInfo": "2026"
     },
     {
@@ -144,15 +144,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:283297",
-      "type": "series",
-      "name": "Sterling Point",
-      "poster": "https://image.tmdb.org/t/p/w500/mhqEXKwIv5wIlG1eih5OQB25vi8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hefI7YLI8SrMaXx5Omssoq3Sh3Z.jpg",
-      "description": "Annie Jacobson, 17 ans, découvre qu'elle a hérité d'une île isolée au Canada de la part d'un grand-père qu'elle n'a jamais eu le droit de rencontrer. Quand Annie décide qu'elle veut en savoir plus, elle se retrouve plongée dans un monde de secrets, se forge une amitié inattendue et affronte une histoire familiale complexe qu'elle n'aurait jamais dû découvrir.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:301284",
       "type": "series",
       "name": "The Killings at Parrish Station",
@@ -176,6 +167,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/ourBbG4B1dAjfFUCzuUYEZpR101.jpg",
       "background": "https://image.tmdb.org/t/p/w780/zoa11EvyuasC3j7PmH1QGftrSvf.jpg",
       "description": "Des membres de votre équipage ont été remplacés par un métamorphe extraterrestre déterminé à semer la confusion, à saboter le vaisseau et à tuer tout le monde. Éliminez l'imposteur ou devenez la victime de ses plans meurtriers.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:220102",
+      "type": "series",
+      "name": "Spider-Noir",
+      "poster": "https://image.tmdb.org/t/p/w500/tCup7Z7ax4FQJUciHGHKXUqC8GT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6t2FvBr9DS8MOq0m5FAwPBCdAW5.jpg",
+      "description": "Ben Reilly, détective privé, est engagé pour enquêter sur ce qui semble être de banales affaires... jusqu'à ce que des gangsters, des monstres et une mystérieuse femme fatale tissent une toile qui va le confronter à son ancienne vie de seul et unique super-héros de New York : L'Araignée.",
       "releaseInfo": "2026"
     }
   ]

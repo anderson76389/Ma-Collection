@@ -1,36 +1,13 @@
 {
   "metas": [
     {
-      "id": "tmdb:2051",
+      "id": "tmdb:249522",
       "type": "series",
-      "name": "The Price Is Right",
-      "poster": "https://image.tmdb.org/t/p/w500/7MSqORrf1RZsmLUTQ2XoEJEtzt5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
-      "releaseInfo": "1972"
-    },
-    {
-      "id": "tmdb:113890",
-      "type": "series",
-      "name": "Michael McIntyre's The Wheel",
-      "poster": "https://image.tmdb.org/t/p/w500/i4z94VQOeyXkLfrqA66BBNHKbfD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cv16LGHXpfgW9TVtNfQC7Kc3hJH.jpg",
-      "releaseInfo": "2020"
-    },
-    {
-      "id": "tmdb:30901",
-      "type": "series",
-      "name": "I'm a Celebrity...Get Me Out of Here!",
-      "poster": "https://image.tmdb.org/t/p/w500/onHYUGm8Cj31ZSN8DIJP7xMIFuC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/w9VkmK2gX1QGjRmswVkN5MSk6Nr.jpg",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "tmdb:258321",
-      "type": "series",
-      "name": "Jet Lag: The Game",
-      "poster": "https://image.tmdb.org/t/p/w500/9XhuLVDsLfNV6DUQXQhgf8uRWAD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pz1pXAwnI3SUIHcL8YRCwjzncAE.jpg",
-      "releaseInfo": "2022"
+      "name": "Beast Games",
+      "poster": "https://image.tmdb.org/t/p/w500/lRGPSBjAT7piQJj2zKUJbChND34.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
+      "description": "Un millier de concurrents vont s'affronter dans des épreuves physiques et mentales à couper le souffle, pour tenter de gagner la somme de 5 millions de dollars. Chaque semaine, les participants devront faire preuve de force et d'esprit pour rester dans la course et remporter le premier prix.",
+      "releaseInfo": "2024"
     }
   ]
 }

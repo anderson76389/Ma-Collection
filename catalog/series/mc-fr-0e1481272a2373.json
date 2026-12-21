@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:256726",
+      "type": "series",
+      "name": "Saltimbanques",
+      "poster": "https://image.tmdb.org/t/p/w500/m4TU7ETlG9mrSlWqteLqSV7QNFN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+      "description": "Dans la Corée des années 1960, Min Ja, une jeune femme façonnée par une enfance difficile, rêve de réussir dans l’industrie musicale coréenne. Se jetant à corps perdu à la première occasion d’y entrer, elle est rejointe par ses amis d’enfance Dong Gu et Min Hui, cette dernière ayant toujours entretenu une relation faite d’amour et de haine avec Min Ja.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:279246",
       "type": "series",
       "name": "L'impératrice remariée",
@@ -166,15 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/ny8zYj40mWGTgKJi1a8hjNFUj9n.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mp2AFsWsuyxCzenJh3DTKw7z4jG.jpg",
       "description": "Une ambitieuse procureure perd la mémoire et emménage avec un entraîneur de boxe qui prétend être son petit ami... Cette étrange situation laissera-t-elle place à l'amour ?",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:296140",
-      "type": "series",
-      "name": "My Bias, My Boss",
-      "poster": "https://image.tmdb.org/t/p/w500/b5jBoSQ7CW1zDJURuctD30mATuO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eBD46F44qKGPZiRLffO4q3JF8Hc.jpg",
-      "description": "Une fan inconditionnelle décroche un poste dans une entreprise de mode, pour découvrir peu après que celle-ci a été cofondée par son idole absolue. Bien décidée à rester professionnelle, elle dissimule son identité de fan, mais se laisse rapidement déstabiliser par le PDG de l’entreprise, un véritable bourreau de travail. Alors que des sentiments amoureux secrets et non réciproques ainsi que des difficultés personnelles soigneusement cachées viennent compliquer les relations entre les trois protagonistes, elle se retrouve tiraillée entre son obsession de toujours et une nouvelle relation aussi inattendue que troublante.",
       "releaseInfo": "2026"
     }
   ]

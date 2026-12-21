@@ -40,7 +40,7 @@
       "id": "tmdb:1824693",
       "type": "movie",
       "name": "Bobby Lee: Finally",
-      "poster": "https://image.tmdb.org/t/p/w500/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/E1BbYcYdzmHiVvu2FXnBX0MLk1.jpg",
       "background": "https://image.tmdb.org/t/p/w780/z9xWewzdJmH2ewuFcBkLywzAGyL.jpg",
       "releaseInfo": "2026"
     },
@@ -78,14 +78,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/lVMY9gUcGpYozb4WVEJTNuUG2fN.jpg",
       "background": "https://image.tmdb.org/t/p/w780/9dP8mdJrdvvYLDNw75ioarb2SlZ.jpg",
       "description": "Jamie Foxx livre une comédie honnête sur les soins personnels dans « Take Care of Yourself ». Il se joint à la formation « Hularious » avec Hannah Berner, Ralph Barbosa, Bill Burr, Chris Distefano, Jim Gaffigan, Zarna Garg, Nikki Glaser, Ilana Glazer et d'autres.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1788735",
-      "type": "movie",
-      "name": "Family Guy Happy Hell-o-ween",
-      "poster": "https://image.tmdb.org/t/p/w500/4IuQIUgqyLpbD7R7zmPp9A08rsQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/i5XAKlLzmbGsBtr8T3vyGZHkanT.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -175,6 +167,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/aRfFP8stzodl0bo8ywoNZXdaVwo.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7t6f6VxA2ZXbbZSVctgt7bZG2DI.jpg",
       "description": "Un homme acquiert un androïde à intelligence artificielle pour faire face à la perte de sa femme. En essayant de créer un partenaire vraiment sensible, il transforme un \"lovebot\" inoffensif en une compagne dangereuse.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1722167",
+      "type": "movie",
+      "name": "Mickey Mouse Clubhouse+: Mickey's Country Farm",
+      "poster": "https://image.tmdb.org/t/p/w500/p5wANcxHKhSfLs4JkRenRpvaVic.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dRjWfwmbtcJjwgDf6XGoKLfxBpk.jpg",
       "releaseInfo": "2026"
     }
   ]

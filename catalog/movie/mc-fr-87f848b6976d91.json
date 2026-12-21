@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1461490",
+      "type": "movie",
+      "name": "Hershey",
+      "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
+      "description": "Le parcours de Milton Hershey, qui, avec sa femme Kitty, a bâti une entreprise de chocolat. En 1909, Milton et Kitty ont fondé l'école industrielle Hershey, qui offrait une éducation et un logement gratuits aux orphelins et aux enfants défavorisés. Vingt ans avant sa mort, Milton a transféré la majeure partie de sa fortune au Milton Hershey School Trust, jetant ainsi les bases de l'une des plus riches dotations éducatives du pays.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1381078",
       "type": "movie",
       "name": "L'Amour de ta vie",
@@ -110,7 +119,7 @@
       "type": "movie",
       "name": "Girls Like Girls",
       "poster": "https://image.tmdb.org/t/p/w500/gbP30EOIwUW0HZY9BwQMTRrk8uX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hSdK33Mjsdfb8TpoUTI3A3OE3RO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/f1L2n701wbcjlJ80vx9acAWLRdY.jpg",
       "description": "Coley, une jeune fille de 17 ans originaire de la campagne de l'Oregon, explore son intimité après le décès de sa mère. Rencontrer Sonya éveille de nouveaux sentiments, mais les doutes sur elle-même les empêchent de se connecter.",
       "releaseInfo": "2026"
     },
@@ -165,15 +174,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/37r0FZuv9OAQgMApDoJ8gvd5LWs.jpg",
       "background": "https://image.tmdb.org/t/p/w780/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
       "description": "Un couple comblé voit son bonheur mis à l’épreuve lorsqu’un rebondissement inattendu vient tout bouleverser à une semaine de son mariage.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1513996",
-      "type": "movie",
-      "name": "Maya & Samar",
-      "poster": "https://image.tmdb.org/t/p/w500/6UdKNWOlZFTiGxOyaOoNZcqMj7t.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ztDdhv8O92O2pSyoTbdwLwsNYz0.jpg",
-      "description": "Dans l'Athènes contemporaine, deux jeunes femmes issues de cultures opposées se lancent dans une liaison brève mais passionnée qui met en danger la vie de l'une, tout en propulsant l'autre vers une célébrité instantanée sur Internet.",
       "releaseInfo": "2026"
     }
   ]

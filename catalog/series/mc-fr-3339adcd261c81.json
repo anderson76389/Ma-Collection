@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:4614",
-      "type": "series",
-      "name": "NCIS : Enquêtes Spéciales",
-      "poster": "https://image.tmdb.org/t/p/w500/salC1Yhi3QW8DW5iIJGFQOzPWVQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
-      "description": "L'agent spécial Leroy Jethro Gibbs, de la Section criminelle de la Gendarmerie maritime, dirige un groupe de personnes aux personnalités colorées qui enquête sur les crimes. Ceux-ci vont du meurtre et de l'espionnage au terrorisme, et sont reliés de manière assurée au personnel du corps de la Marine. L'équipe est composée d'Anthony DiNozzo, un ex-inspecteur plein d'esprit spécialisé en homicides, d'Abby Sciuto, l'excentrique spécialiste d'enquête en technique de laboratoire, de Timothy McGee, brillant lorsqu'inquiet, et de Ziva David, ex-officier de liaison du Mossad. Le Dr Donald \"Ducky\" Mallard contribue à la résolution de cas grâce à sa grande expérience dans le domaine de la médecine légale.",
-      "releaseInfo": "2003"
-    },
-    {
       "id": "tmdb:153312",
       "type": "series",
       "name": "Tulsa King",
@@ -19,13 +10,31 @@
       "releaseInfo": "2022"
     },
     {
+      "id": "tmdb:57532",
+      "type": "series",
+      "name": "La Pat' Patrouille",
+      "poster": "https://image.tmdb.org/t/p/w500/nw2jRlCbBapEsRAMtsLONBbqXxp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
+      "description": "La Pat’ Patrouille compte six chiots héroïques qui répondent aux noms de Chase, Marcus, Rocky, Ruben, Zuma, et Stella. Ils sont menés par Ryder, un garçon de 10 ans féru de technologie. Tous ensemble, ils vivent des aventures palpitantes pour protéger la communauté de la Grande Vallée. La devise de Ryder ? « Aucune mission n'est trop dure car mes amis, ils assurent ! »",
+      "releaseInfo": "2013"
+    },
+    {
       "id": "tmdb:259909",
       "type": "series",
-      "name": "Dexter - Résurrection",
+      "name": "Dexter: Resurrection",
       "poster": "https://image.tmdb.org/t/p/w500/teZOzBZhugzh7UfW6xuPp4wJ5oU.jpg",
       "background": "https://image.tmdb.org/t/p/w780/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "description": "Après avoir survécu à ses blessures, Dexter se retrouve à New York. Il tente de renouer une relation avec son fils mais des meurtres rituels ensanglantent Big Apple.",
       "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:296244",
+      "type": "series",
+      "name": "Frisco King",
+      "poster": "https://image.tmdb.org/t/p/w500/yw0ugC2tlhjTZUAYrsF7W0ZcsW4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "description": "Après s'être lié d'amitié avec Dwight Manfredi lors des dix années de détention dans une prison fédérale, Russell Lee Washington Jr est envoyé à Tulsa par la famille mafieuse new-yorkaise Renzetti pour éliminer Dwight une bonne fois pour toutes. Mais une fois sur place, Russell est profondément marqué par ce que Dwight a bâti à Tulsa - un empire criminel atypique, bâti sur des règles de loyauté, de respect, et un certain sens de la justice. Inspiré par cette vision d’un nouveau départ, il décide de tourner le dos à sa mission.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:117488",
@@ -55,15 +64,6 @@
       "releaseInfo": "2022"
     },
     {
-      "id": "tmdb:218347",
-      "type": "series",
-      "name": "Sweetpea",
-      "poster": "https://image.tmdb.org/t/p/w500/cRg28aeZF8zGwxi8YnJKdZv57oC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
-      "description": "Sweetpea est l'histoire explosive de Rhiannon Lewis, une jeune femme timide et discrète qui devient violente lorsque son père meurt et que celle qui l'a harcelée à l'école revient en ville.",
-      "releaseInfo": "2024"
-    },
-    {
       "id": "tmdb:100575",
       "type": "series",
       "name": "Tyler Perry's Ruthless",
@@ -71,15 +71,6 @@
       "background": "https://image.tmdb.org/t/p/w780/m4Ll8IKd5EFtyECqQjxiMMl4hjs.jpg",
       "description": "Un spin-off de \"The Oval\", suit Ruth Truesdale alors qu'elle est forcée de jouer gentiment avec un culte religieux scandaleux de puissants fanatiques fous de sexe dans l'espoir de se libérer elle-même et sa fille.",
       "releaseInfo": "2020"
-    },
-    {
-      "id": "tmdb:255834",
-      "type": "series",
-      "name": "Garfield",
-      "poster": "https://image.tmdb.org/t/p/w500/olvmCQDMf08abnAB7kWBhZZC8zd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
-      "description": "Jon Arbuckle vit en ville avec Garfield, un chat paresseux, sarcastique et amateur de lasagnes. Qu'il soit en quête de son prochain repas ou qu'il transforme une journée ordinaire en une aventure absurde, Garfield vit la vie à sa façon.",
-      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:286277",
@@ -90,40 +81,13 @@
       "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:331480",
-      "type": "series",
-      "name": "Mais qui diable est Hamish ?",
-      "poster": "https://image.tmdb.org/t/p/w500/wiAsnfYLidXtPArvaZkWLTD7ROz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
-      "description": "Inspiré d’événements réels, l’escroc le plus audacieux d’Australie revient au pays en quête d’un nouveau départ et pour trouver de nouvelles cibles.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:239334",
       "type": "series",
       "name": "Frenchie Shore",
       "poster": "https://image.tmdb.org/t/p/w500/AjnQUAy49iz7BMMve0ZKIfAWxFi.jpg",
       "background": "https://image.tmdb.org/t/p/w780/d99UTsCA3kOGW64a0hRkz4UaQ2T.jpg",
-      "description": "Dans la lignée de Jersey shore et Geordie Shore, les 10 plus grands fêtards de France sont réunis au Cap d’Agde pour des vacances de rêve.",
+      "description": "Dans la lignée de Jersey Shore et Geordie Shore, les dix plus grands fêtards de France sont réunis au Cap d'Agde pour des vacances de rêve.",
       "releaseInfo": "2023"
-    },
-    {
-      "id": "tmdb:341792",
-      "type": "series",
-      "name": "L'Elite : Army Rangers",
-      "poster": "https://image.tmdb.org/t/p/w500/lTLD2orOkHUOKNBbMPvITib1e7k.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cmrm3W9mNQNNNeOfLcEMv3u93UY.jpg",
-      "description": "Un aperçu inédit de l'école des Rangers de l'armée américaine, l'une des formations de leadership les plus exigeantes au monde. Pendant 62 jours éprouvants, une promotion de soldats surmonte des défis physiques et mentaux extrêmes pour prouver qu'elle possède les qualités requises pour obtenir l'une des plus hautes distinctions militaires : le prestigieux insigne de Ranger.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:283141",
-      "type": "series",
-      "name": "Lil Kev",
-      "poster": "https://image.tmdb.org/t/p/w500/rnWr6Xr72Lsqf2JH52BdticR3Dc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fMCewQBoRlPQOZcSmGJOf3cWDMO.jpg",
-      "description": "Inspirée de l'enfance et de l'humour de Kevin Hart, LIL KEV est une série d'animation qui jette un regard drôle et satirique sur les réalités de la vie au sein de la communauté noire, sans tabou. Un mélange entre Les Simpson et Sur Écoute.",
-      "releaseInfo": "2025"
     },
     {
       "id": "tmdb:240903",

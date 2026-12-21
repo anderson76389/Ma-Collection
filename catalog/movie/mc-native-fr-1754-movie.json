@@ -19,6 +19,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1877012",
+      "type": "movie",
+      "name": "Miss France 2026 : la naissance d'une reine",
+      "poster": "https://image.tmdb.org/t/p/w500/pM7m9GZNsBRF0XVGAYLB1VrenQH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/96ztfRGHtKV1wX47QPrmbvU9rh0.jpg",
+      "description": "Le 6 décembre dernier, au Zénith d'Amiens, Hinaupoko Devèze, Miss Tahiti, a fait chavirer le cœur de la France entière. À 23 ans, du haut de son mètre quatre-vingt-deux, elle devient la 96e Miss France, devant 6,8 millions de téléspectateurs ! Un destin qu'elle n'avait jamais imaginé, mais un rôle qui semblait pourtant taillé pour elle. Du jour au lendemain, tout bascule : elle passe en quelques jours de 20 000 à un demi-million d'abonnés, emportée par un véritable raz-de-marée médiatique.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1841526",
       "type": "movie",
       "name": "Un sourire en plus : vivre avec la trisomie 21",
@@ -115,6 +124,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1773378",
+      "type": "movie",
+      "name": "Un Noël pour huit",
+      "poster": "https://image.tmdb.org/t/p/w500/1KIkID5p5smDoR07BjI7mgaV2QQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xIVI0XJeuYLZCBvTT1lEvfjomI1.jpg",
+      "description": "Après avoir emménagé dans sa nouvelle maison, Julie l'aménage avec les meubles hérités de sa défunte grand-mère, dont une magnifique table qu'elle rêve d'inaugurer la veille de Noël autour d'un dîner pour huit personnes. Chaleureuse et sociable, elle se lie rapidement d'amitié avec son voisin Mark et sa fille Vanessa. Lorsque Mark propose de venir célébrer Noël avec sa famille, Julie pense que son souhait va se réaliser. Mais le mauvais temps menace de les empêcher de faire le voyage. Alors que la soirée s'annonce bien plus calme que prévu, quelques surprises pourraient bien transformer son réveillon.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1789826",
       "type": "movie",
       "name": "Confessions d'une accro à Noël",
@@ -156,23 +174,6 @@
       "name": "Restless",
       "poster": "https://image.tmdb.org/t/p/w500/iVcD9F3ZQBZBBsVq6hDE4iYO4yi.jpg",
       "background": "https://image.tmdb.org/t/p/w780/qXJ9GzTQrB4piZqUJtBUdZ7WbbP.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1759399",
-      "type": "movie",
-      "name": "Sophie Marceau, à voix haute",
-      "poster": "https://image.tmdb.org/t/p/w500/Amh2oNFsrL8coAEAgek7PU3R5mW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nPX4tmbWkYn8LTlB94K79BA73Er.jpg",
-      "description": "Indépendante, toujours fidèle à ce qu'elle ressent, Sophie Marceau fait entendre sa voix dans ce beau portrait documentaire composé d'extraits de films, de tournage et de pertinentes archives d'interviews.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1419939",
-      "type": "movie",
-      "name": "Aurore va au bal",
-      "poster": "https://image.tmdb.org/t/p/w500/AlbyFi87kKys1l15khp52GiQZiZ.jpg",
-      "description": "C'est enfin l'heure du bal de fin d'année ! Aurore rêvait d'y aller avec Nathan, le capitaine de l'équipe de basket, mais c'était foutu d'avance. Heureusement qu'il y a Mélanie, sa meilleure amie, que personne n'a invitée non plus. Le problème, c'est qu'au bal il y a aussi des monstres. Cet été, qui devait clore le chapitre du lycée, sera plus sombre que prévu.",
       "releaseInfo": "2026"
     }
   ]

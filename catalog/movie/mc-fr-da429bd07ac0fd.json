@@ -66,7 +66,7 @@
       "id": "tmdb:1630423",
       "type": "movie",
       "name": "My Dearest Assassin",
-      "poster": "https://image.tmdb.org/t/p/w500/b1VNnA0ewb6F0hccCpPpXD8c8oT.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/66VfvhLRBELMtOEHaTNFlzhSR77.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xA6AM5MvEkieZKlv1Tn3sN23I7i.jpg",
       "description": "Traquée pour la rareté de son groupe sanguin, une femme trouve refuge dans les bras d'un assassin impitoyable, dont elle tombe amoureuse. Ensemble, ils luttent pour survivre.",
       "releaseInfo": "2026"
@@ -90,7 +90,7 @@
     {
       "id": "tmdb:1393326",
       "type": "movie",
-      "name": "Ghost in the Cell",
+      "name": "Hantu dalam Sel",
       "poster": "https://image.tmdb.org/t/p/w500/gF6Ijrq5bixh4qemCuroRwXtbBc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/tK3QdOOrX4qEkmSlvrmc8cK7iOU.jpg",
       "description": "Dans une prison de haute sécurité, l'arrivée d'un nouveau détenu entraîne une série de meurtres barbares. Enfermés dans leurs cellules, les prisonniers doivent s'unir pour démasquer un fantôme surnaturel s'ils ne veulent pas être les victimes de la prochaine mise en scene macabre.",
@@ -132,6 +132,22 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1489931",
+      "type": "movie",
+      "name": "Suzzanna: Santet Dosa di Atas Dosa",
+      "poster": "https://image.tmdb.org/t/p/w500/aNRfWMwoCbOEr78q0rR6YJw949m.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/x1xLzh1w9wn9lq5KCzlrxIQWzS0.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:662723",
+      "type": "movie",
+      "name": "Danur: The Last Chapter",
+      "poster": "https://image.tmdb.org/t/p/w500/5AeiKN5nbjKsfUEKZwXiQczkpuV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lzUbj964SGiFdGSzX1DJRn3bzCE.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1418308",
       "type": "movie",
       "name": "กล่องผีสุ่มวิญญาณ",
@@ -155,22 +171,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/xxwgHtSCcUeo21jwui1i2KYKhr9.jpg",
       "background": "https://image.tmdb.org/t/p/w780/3RaVf9MWpB74kK8AtPJ7DJmfZNA.jpg",
       "description": "Dans un orphelinat, un adolescent rebelle et un responsable discret nouent un lien improbable tout en essayant d'accepter leurs passés douloureux.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1559575",
-      "type": "movie",
-      "name": "Kafir: Gerbang Sukma",
-      "poster": "https://image.tmdb.org/t/p/w500/vmggNXdqYLql6rUYR96r0YjnL6U.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/r3EO5gWWbfeKdq64Qwaerj8WNcE.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1319520",
-      "type": "movie",
-      "name": "พนักงานใหม่ (โปรดรับไว้พิจารณา)",
-      "poster": "https://image.tmdb.org/t/p/w500/dOu6nV4S4VBpTwnsKgc30lR1aVO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nyjtKo3D4avnkqUI9LXd7WeVfV.jpg",
       "releaseInfo": "2026"
     }
   ]

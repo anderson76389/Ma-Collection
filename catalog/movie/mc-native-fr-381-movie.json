@@ -52,6 +52,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1797921",
+      "type": "movie",
+      "name": "La Nuit des dameuses",
+      "poster": "https://image.tmdb.org/t/p/w500/uodjXBPBgKL3zCLqG5dfi10KmHq.jpg",
+      "description": "Emilie conduit sa dameuse sur les pistes enneigées d'une station de ski à la frontière franco-italienne. Toute la nuit elle prépare, à l'abri des regards, le lieu de plaisance de nombreux touristes. Mais sa routine nocturne prend un tout autre sens lorsqu'elle aperçoit des ombres étranges entre les sapins.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1793867",
       "type": "movie",
       "name": "Violences dans le football - Et si on se calmait ?",
@@ -162,14 +170,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/stobl5Umudxj62iKHOd7vb3yj6y.jpg",
       "background": "https://image.tmdb.org/t/p/w780/uekVI1Hxm0KDTWaAF0iQ6KleQQH.jpg",
       "description": "Quand Mila lui avoue qu’elle voit quelqu’un d’autre, le monde d’Adam vacille.  Il dérive alors à travers ses souvenirs et ses fantasmes, cherchant à retenir un amour qu’il n’avait jamais su regarder, et qui maintenant lui échappe.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1718395",
-      "type": "movie",
-      "name": "Stars 80 : l’histoire d'un phénomène culte",
-      "poster": "https://image.tmdb.org/t/p/w500/wfCrzqSmlJRMhM4bHTcaooS8kkV.jpg",
-      "description": "En 2006, une idée audacieuse voit le jour : réunir les stars des années 80 dans une même tournée pour célébrer leurs plus grands succès. Personne n'imagine alors l'ampleur que prendra l'aventure. Stars 80 devient rapidement un immense succès populaire.  Sur scène, les icônes d'une décennie entière partagent l'affiche. Des artistes qui dominaient autrefois les classements, chacun de leur côté, se retrouvent réunis dans une même aventure. Au fil des années, ils sont devenus une véritable troupe, des amis et compagnons de route embarqués dans une aventure collective hors norme.",
       "releaseInfo": "2026"
     }
   ]

@@ -1,49 +1,31 @@
 {
   "metas": [
     {
-      "id": "tmdb:211288",
+      "id": "tmdb:37854",
       "type": "series",
-      "name": "Tracker",
-      "poster": "https://image.tmdb.org/t/p/w500/kjJMlFtMOtqHpLWHl1OJ3qhSV01.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
-      "description": "Colter Shaw est un loup solitaire, qui parcourt le pays à bord de son camping-car, utilisant ses talents de pisteur pour aider les particuliers et les forces de l'ordre à résoudre toutes sortes de crimes ou à retrouver les personnes disparues.",
-      "releaseInfo": "2024"
+      "name": "One Piece",
+      "poster": "https://image.tmdb.org/t/p/w500/iEqtiZUuN3Ghlyw3nAZk33vijZJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
+      "description": "Il fut un temps où Gold Roger était le plus grand de tous les pirates, le \"Roi des Pirates\" était son surnom. A sa mort, son trésor d'une valeur inestimable connu sous le nom de \"One Piece\" fut caché quelque part sur \"Grand Line\". De nombreux pirates sont partis à la recherche de ce trésor mais tous sont morts avant même de l'atteindre. Monkey D. Luffy rêve de retrouver ce trésor légendaire et de devenir le nouveau \"Roi des Pirates\". Après avoir mangé un fruit du démon, il possède un pouvoir lui permettant de réaliser son rêve. Il lui faut maintenant trouver un équipage pour partir à l'aventure !",
+      "releaseInfo": "1999"
     },
     {
-      "id": "tmdb:107113",
+      "id": "tmdb:4194",
       "type": "series",
-      "name": "Only Murders in the Building",
-      "poster": "https://image.tmdb.org/t/p/w500/dEPEwV74c04cF2px4rVFdrD0kMc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-      "description": "Only Murders In The Building suit trois inconnus qui partagent une passion pour les faits divers et qui se retrouvent soudain mêlés à l'une de ces aventures, alors qu'ils enquêtent sur la mort mystérieuse d'un voisin dans leur immeuble de New York.",
-      "releaseInfo": "2021"
+      "name": "Star Wars: The Clone Wars",
+      "poster": "https://image.tmdb.org/t/p/w500/cQlhImExKeGvmzsGqBkdHUdnMiG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m6eRgkR1KC6Mr6gKx6gKCzSn6vD.jpg",
+      "description": "La galaxie est en proie à la Guerre des Clones, un conflit à grande échelle qui oppose les maléfiques Séparatistes et leurs immenses armées d'androïdes à la République. Les chevaliers Jedi, protecteurs de la République, luttent pour maintenir l'ordre et restaurer la paix tandis que de nouvelles planètes succombent chaque jour aux puissances du mal. Pour prendre l'avantage, le chevalier Jedi Anakin Skywalker et sa jeune padawan, Ahsoka Tano, sont chargés d'une mission capitale qui va les confronter au redoutable « parrain » de Tatooine, Jabba le Hutt. D'autres épreuves et de nouveaux dangers attendent nos héros sur Tatooine, car le comte Dooku ne tarde pas à se lancer à leur poursuite avec ses sinistres agents - dont la cruelle Asajj Ventress, prête à tout pour faire échouer Anakin et Ahsoka. Pendant ce temps, sur le front, Obi-Wan Kenobi et Maître Yoda s'efforcent vaillamment de préparer l'armée des clones à résister aux forces des Ténèbres…",
+      "releaseInfo": "2008"
     },
     {
-      "id": "tmdb:4556",
+      "id": "tmdb:615",
       "type": "series",
-      "name": "Scrubs",
-      "poster": "https://image.tmdb.org/t/p/w500/w7ri7byEYLdciSZOwWHj6TUAX7j.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg",
-      "description": "Scrubs est une série centrée sur la vie du personnel de l'hôpital du Sacré-Cœur et particulièrement sur celle de John Dorian, alias « J.D. ». Au début de la série, J.D. est un jeune interne qui entre à l'hôpital, tout comme son meilleur ami et colocataire, l'apprenti-chirurgien Christopher Turk. Ils sont accompagnés dans leurs premiers pas par leur camarade Elliot Reid, jeune femme brillante mais névrosée au charme de laquelle J.D. n'est pas insensible, et par Carla Espinosa, infirmière au caractère bien trempé qui ne laisse pas Turk indifférent.",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "tmdb:84958",
-      "type": "series",
-      "name": "Loki",
-      "poster": "https://image.tmdb.org/t/p/w500/zNwEwSXojMrQapZHQx5fO8iph4R.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/q3jHCb4dMfYF6ojikKuHd6LscxC.jpg",
-      "description": "La nouvelle série Disney+ Original des studios Marvel, Loki, se déroule après les événements relatés dans « Avengers: Endgame ». Elle met en scène le dieu de la malice juste après qu’il s'est affranchi de son frère Thor.",
-      "releaseInfo": "2021"
-    },
-    {
-      "id": "tmdb:902",
-      "type": "series",
-      "name": "Yu-Gi-Oh! Duel Monsters",
-      "poster": "https://image.tmdb.org/t/p/w500/dJas6Y7lXzgPHgr4ro0qCOTgNiM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gJYZBM200Flldo6im3EEdXslR1j.jpg",
-      "description": "Yûgi est un jeune lycéen timide, secret et foncièrement gentil. Trop gentil diront certains, mais certainement pas Joey, Tristan et Téa, ses meilleurs amis. Avec eux, il partage la passion d’un jeu de cartes, le « Duel de Monstres », créé par le mystérieux Pegasus. Une passion qui va les entraîner dans une étrange et fascinante aventure, une quête grâce à laquelle ils découvriront la force de l’union et la puissance de la stratégie. ",
-      "releaseInfo": "2000"
+      "name": "Futurama",
+      "poster": "https://image.tmdb.org/t/p/w500/eM8bbTn8C8vUwwS6upzzm7gX31u.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4xKG4S1IyLIglHbCYGJDsptgQNh.jpg",
+      "description": "Accidentellement cryogénisé le 31 décembre 1999 alors qu'il livrait une pizza, Fry se réveille 1.000 ans plus tard à New York. À l'aube de l'an 3000, le monde a bien changé, peuplé de robots et d'extraterrestres. Le jeune homme retrouve l'un de ses descendants qui l'engage lui et ses nouveaux amis, Leela et Bender, au Planet Express, une entreprise de livraison. Ensemble, ils vont devoir faire face à de périlleuses et délirantes missions dans un monde des plus surprenants.",
+      "releaseInfo": "1999"
     }
   ]
 }

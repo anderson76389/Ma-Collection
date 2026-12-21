@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tmdb:1092934",
+      "type": "movie",
+      "name": "Il ministero dell’amore",
+      "poster": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/AgoQV31gcHH7GSzCag8OHU6arP4.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1620662",
+      "type": "movie",
+      "name": "Champions",
+      "poster": "https://image.tmdb.org/t/p/w500/m7Xz1sHTF7MFDJaaMpGCxgUGugE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
+      "description": "Le tempérament de Marco a brisé son mariage et sa carrière. Condamné à entraîner des joueurs en situation de handicap, il doit repenser sa vie et apprécier ce qui compte vraiment.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1499546",
       "type": "movie",
       "name": "Les Cœurs affamés",
@@ -15,6 +32,14 @@
       "name": "La notte delle fragole",
       "poster": "https://image.tmdb.org/t/p/w500/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg",
       "background": "https://image.tmdb.org/t/p/w780/yVBsmVBD5DKJRX1U5PVXlVL6L35.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1329664",
+      "type": "movie",
+      "name": "È andata così",
+      "poster": "https://image.tmdb.org/t/p/w500/IpSuXa9O1yWq38g0bzhEmlXUX6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fA3I8Q5mtCWa52E2i2YHM8Bgmx9.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -138,30 +163,6 @@
       "name": "Nessun dolore",
       "poster": "https://image.tmdb.org/t/p/w500/kPDyWzS020AvrvrTFDAJfhTgUbU.jpg",
       "background": "https://image.tmdb.org/t/p/w780/w3YeU3KFyRgqbL55XIbbhTGnfsd.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1723662",
-      "type": "movie",
-      "name": "Dov’è la fiesta?",
-      "poster": "https://image.tmdb.org/t/p/w500/gtTw3Pbf0jj69Xq1nnHDXRztpEb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ehzfjmfO5BD0ZOsTJ8p8qCLdul.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1597199",
-      "type": "movie",
-      "name": "Ritorno a Buenos Aires",
-      "poster": "https://image.tmdb.org/t/p/w500/42yQnX3vuZkxSo44KmL051xCTKN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dvmsh2jUR1SkyLNWCaoQOI2y6uG.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1645164",
-      "type": "movie",
-      "name": "Serpenti",
-      "poster": "https://image.tmdb.org/t/p/w500/xHDfVddxKnvEaWeEEnr3T4Yemgc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/paupTWTQvr3Lsn0HcdoaQD02Aka.jpg",
       "releaseInfo": "2026"
     }
   ]

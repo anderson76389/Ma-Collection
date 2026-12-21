@@ -19,32 +19,6 @@
       "releaseInfo": "2003"
     },
     {
-      "id": "tmdb:125935",
-      "type": "series",
-      "name": "Abbott Elementary",
-      "poster": "https://image.tmdb.org/t/p/w500/zk2aNVIHoapdWKOcaYp7PhX9SxD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/s3owzvmihtDrunVxB2DyGjn9iJt.jpg",
-      "description": "Dans cette comédie en milieu de travail, un groupe d'enseignants dévoués et passionnés - et un directeur légèrement sourd - sont réunis dans une école publique de Philadelphie où, malgré les obstacles qui leur sont opposés, ils sont déterminés à aider leurs élèves à réussir dans la vie. Bien que ces incroyables fonctionnaires soient en infériorité numérique et sous-financés, ils aiment ce qu'ils font - même s'ils n'aiment pas l'attitude moins que stellaire du district scolaire envers l'éducation des enfants.",
-      "releaseInfo": "2021"
-    },
-    {
-      "id": "tmdb:4448",
-      "type": "series",
-      "name": "À mourir de rire",
-      "poster": "https://image.tmdb.org/t/p/w500/3CER8AdYtynbFBLIGLXv3wscDzl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/edH0CCAwswUNj8h6CyHJpX5JdIE.jpg",
-      "description": "Chaque semaine, AFV braque les projecteurs sur des vidéos hilarantes. Les fans se tournent pour assister aux échecs et aux fiascos et pour soumettre leurs propres incidents pour avoir la chance de devenir des vedettes.",
-      "releaseInfo": "1989"
-    },
-    {
-      "id": "tmdb:2035",
-      "type": "series",
-      "name": "20/20",
-      "poster": "https://image.tmdb.org/t/p/w500/7PeIlDjm9KviwuXMmvc7w5RGGNm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qi4Wdw3Bw0WZaJHjvx0N53jTPsL.jpg",
-      "releaseInfo": "1978"
-    },
-    {
       "id": "tmdb:987",
       "type": "series",
       "name": "Hôpital central",
@@ -54,30 +28,12 @@
       "releaseInfo": "1963"
     },
     {
-      "id": "tmdb:295778",
+      "id": "tmdb:2035",
       "type": "series",
-      "name": "Scrubs",
-      "poster": "https://image.tmdb.org/t/p/w500/jpDgSz2nkCrAUmis4KxAMv1kFTF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg",
-      "description": "J.D. et Turk travaillent ensemble pour la première fois depuis longtemps. La médecine a changé, les internes ont changé, mais leur amitié a résisté à l'épreuve du temps. Les personnages, anciens et nouveaux, naviguent dans les eaux du Sacred Heart avec humour, émotion et quelques surprises en cours de route.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:90266",
-      "type": "series",
-      "name": "Press Your Luck",
-      "poster": "https://image.tmdb.org/t/p/w500/uXhmdCZvqKPwSeisLDB9D1ayf7b.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9RQjFT67qtQzZMEE5mO2HFlV63B.jpg",
-      "description": "Un jeu télévisé où trois joueurs répondent à des questions-réponses afin d'accumuler des tours sur le tableau des prix du spectacle. Avec chaque rotation périlleuse, tous les gains d'un joueur peuvent disparaître en un éclair s'ils atterrissent sur le \"Whammy\" redouté.",
-      "releaseInfo": "2019"
-    },
-    {
-      "id": "tmdb:343625",
-      "type": "series",
-      "name": "Can You Hide... Shaq?",
-      "poster": "https://image.tmdb.org/t/p/w500/wDnP3U6tFl6usoANrMmQFIM2CLJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/v30wVFHnruIjsEQj6UKVLZnS6Kk.jpg",
-      "releaseInfo": "2026"
+      "name": "20/20",
+      "poster": "https://image.tmdb.org/t/p/w500/7PeIlDjm9KviwuXMmvc7w5RGGNm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qi4Wdw3Bw0WZaJHjvx0N53jTPsL.jpg",
+      "releaseInfo": "1978"
     }
   ]
 }

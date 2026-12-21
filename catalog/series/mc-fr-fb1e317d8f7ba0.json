@@ -4,10 +4,19 @@
       "id": "tmdb:248172",
       "type": "series",
       "name": "Baywatch",
-      "poster": "https://image.tmdb.org/t/p/w500/xScACnOUTiIpkKfQzwz0gjjejLP.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/91u54TacilPDdRhjyOwP2YWZGLT.jpg",
       "background": "https://image.tmdb.org/t/p/w780/eluOJSTid4jF0euYK9AErDw8kLY.jpg",
       "description": "Des sauvetages en mer audacieux, des plages immaculées et les emblématiques maillots de bain rouges sont de retour, accompagnés d’une toute nouvelle génération de sauveteurs de « Baywatch ». Ces derniers doivent jongler avec des vies personnelles complexes et chaotiques dans ce reboot riche en action, qui illustre bien qu’il existe deux types de famille : celle dans laquelle on naît et celle que l’on se choisit.",
       "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:337372",
+      "type": "series",
+      "name": "Eşref Tek",
+      "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
+      "description": "Après un drame sanglant à Chypre, Eşref Tek et son ami Kadir gagnent Istanbul. Eşref y ouvre un casino clandestin aux mises les plus élevées de la ville pour acheter une voiture de collection à un million de dollars, seul souvenir de Rüya, son amour d'enfance. Il croise les Orphelins et se heurte à la pègre quand Derin, la fille du baron du jeu Tayfun, tombe amoureuse de lui.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:345397",
@@ -96,6 +105,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:342010",
+      "type": "series",
+      "name": "Inka Enigma",
+      "poster": "https://image.tmdb.org/t/p/w500/e0lOHR42RtHCMioDvvOXB3MXrzy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/932bdkgdwazVMBeYh50yruAEvTx.jpg",
+      "description": "Au Pérou, une équipe accompagnée de trois tailleurs de pierre explore plusieurs sites incas. En examinant leurs murs monumentaux, elle cherche à comprendre comment les blocs ont pu être taillés, transportés et assemblés.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:303044",
       "type": "series",
       "name": "Campus Drivers",
@@ -153,23 +171,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/c9B7ZtP00CMh8TNoTpdWumOO4aW.jpg",
       "background": "https://image.tmdb.org/t/p/w780/i0qJ7DvMW1AkYA6K2m7XZVTH5V0.jpg",
       "description": "Le Charles de Gaulle, le seul porte-avions à propulsion nucléaire européen, vient d'appareiller pour une mission stratégique en Méditerranée orientale, où la situation est explosive. Quelques heures après le grand départ, une femme de l'équipage est retrouvée morte et une autre est portée disparue. Malgré les inquiétudes, le Commandant et l'État-major décident de maintenir l'opération.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:303745",
-      "type": "series",
-      "name": "L'amour sous couverture",
-      "poster": "https://image.tmdb.org/t/p/w500/xima3BlIJxlrONQgZ9mYuSLAq0f.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg",
-      "description": "Yoon Yi-jun, successeur du groupe Taekang, est le principal suspect d'un terrible meurtre. Pour découvrir la vérité, l'inspectrice Kang Jae-hee s'infiltre auprès de lui en se faisant passer pour son secrétaire. Mais plus elle se rapproche de la vérité, plus ils se rapprochent l'un de l'autre. Entre Jae-hee sous couverture et Yi-jun qui cache un secret, pourront-ils s'avouer leurs sentiments ?",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:336973",
-      "type": "series",
-      "name": "Hometown Giants",
-      "poster": "https://image.tmdb.org/t/p/w500/3aFyknHefFWZmV4tDUGgGYExHIG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4FNexVx1UJTBEqanRHQnaQkk3bB.jpg",
       "releaseInfo": "2026"
     }
   ]

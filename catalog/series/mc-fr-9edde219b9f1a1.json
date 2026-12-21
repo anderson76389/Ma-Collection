@@ -72,6 +72,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tmdb:245219",
+      "type": "series",
+      "name": "Le Président foudroyé",
+      "poster": "https://image.tmdb.org/t/p/w500/zG1sSSobkw99F8fquJZD8PR37hO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ksxQyZAU2fX1n9OOcGqgttmJg0O.jpg",
+      "description": "L'histoire de James Garfield, qui a émergé de l'ombre pour devenir le vingtième président des États-Unis, et de Charles Guiteau, l'homme qui l'a assassiné.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:257534",
       "type": "series",
       "name": "Devil in Disguise: John Wayne Gacy",
@@ -167,15 +176,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/7KUSPrM65y2AE9t3FOd0LAuvBCW.jpg",
       "background": "https://image.tmdb.org/t/p/w780/jkyjkLuKxKa2PXaTcPDfrBUHxi8.jpg",
       "description": "Raconté depuis les multiples points de vue des personnages afin d'explorer les questions de perspectives, de préjudices et de traumatisme, ce drame captivant s'inspire de l'histoire troublante d'un couple du Midwest qui adopte une fillette atteinte d'une forme rare de nanisme.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:232342",
-      "type": "series",
-      "name": "Toxic Town",
-      "poster": "https://image.tmdb.org/t/p/w500/d5n1BQpcDe2GBIXJ2y39qxnEsyp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pp4jnkOneeb4FFcni9VUCyo18sZ.jpg",
-      "description": "Dans la ville anglaise de Corby, les mères de dizaines de bébés nés avec des malformations mènent un combat pour traduire les responsables en justice.",
       "releaseInfo": "2025"
     }
   ]

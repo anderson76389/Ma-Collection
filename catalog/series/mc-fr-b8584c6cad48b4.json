@@ -19,28 +19,12 @@
       "releaseInfo": "2013"
     },
     {
-      "id": "tmdb:302115",
-      "type": "series",
-      "name": "Remembers…",
-      "poster": "https://image.tmdb.org/t/p/w500/4SKGw4Zp1K7tzjlyybJCUthHk1P.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5CDbKOsxW5lb7z2CF3a1MM482YL.jpg",
-      "releaseInfo": "2022"
-    },
-    {
       "id": "tmdb:8425",
       "type": "series",
       "name": "Only Connect",
       "poster": "https://image.tmdb.org/t/p/w500/mCS6E8Ca5RYthdYpz1j72Tr5AKD.jpg",
       "background": "https://image.tmdb.org/t/p/w780/jYK5uwwFNkoAHxW7THVrYdVEYBQ.jpg",
       "releaseInfo": "2008"
-    },
-    {
-      "id": "tmdb:234999",
-      "type": "series",
-      "name": "The Read",
-      "poster": "https://image.tmdb.org/t/p/w500/pFeCmd8PuYUXwZDgiMbdctMDZ8A.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uMpaWYl4xwyXndO4HicIqFNNzyD.jpg",
-      "releaseInfo": "2022"
     }
   ]
 }

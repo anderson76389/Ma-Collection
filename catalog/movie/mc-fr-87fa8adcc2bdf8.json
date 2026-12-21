@@ -13,7 +13,7 @@
       "id": "tmdb:607833",
       "type": "movie",
       "name": "인턴",
-      "poster": "https://image.tmdb.org/t/p/w500/nPu9o9yHwN8Gu2Yc1av6KKMbXZf.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3UbuvjkKxUmmoXzkuuAvZ8M8zz9.jpg",
       "background": "https://image.tmdb.org/t/p/w780/3U0FvbKqf1Q8fUMWNSPxgfcRIyB.jpg",
       "releaseInfo": "2026"
     },
@@ -114,6 +114,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tmdb:1316719",
+      "type": "movie",
+      "name": "The ugly",
+      "poster": "https://image.tmdb.org/t/p/w500/hrZxMi0QbXZBXPzQagLuV9szzb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wduUhYLGaYSD2mSu7YHd09l1N6j.jpg",
+      "description": "Aveugle de naissance, un maître artisan, admiré pour la beauté des sceaux qu’il grave, vit reclus avec son fils unique. Mais cette paix vole en éclats lorsque les ossements de sa femme, disparue quarante ans plus tôt, sont découverts. Son fils entreprend alors de mener l’enquête sur ce passé. Cette quête de vérité va dévoiler de lourds secrets, de ceux qui touchent à la laideur humaine.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:1151766",
       "type": "movie",
       "name": "Murder Report",
@@ -163,14 +172,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/8h6XsLGgfGhY0R9PEj9TVvpq9QL.jpg",
       "background": "https://image.tmdb.org/t/p/w780/fZ6cXVESqUp2mq9NkYykrjz3EEG.jpg",
       "description": "La rencontre inattendue d’un jeune homme avec la famille de sa petite amie. Au cours d’une journée et d’une nuit dans leur belle maison au jardin arboré, la vraie nature de chacun se dévoile.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:607845",
-      "type": "movie",
-      "name": "바이러스",
-      "poster": "https://image.tmdb.org/t/p/w500/rbWdnNmnSr46Z5Wk2zYG0AWICO7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zwFD32lmTDFLfwjCH4RvotH6LaP.jpg",
       "releaseInfo": "2025"
     }
   ]

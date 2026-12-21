@@ -1,22 +1,31 @@
 {
   "metas": [
     {
-      "id": "tmdb:61852",
+      "id": "tmdb:296244",
       "type": "series",
-      "name": "Henry Danger",
-      "poster": "https://image.tmdb.org/t/p/w500/f3TEP5SROTpL6e520ohhSNbUv1E.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1pnaMzcTXU6LmBd9rf4ZvNGBnce.jpg",
-      "description": "Henry est un enfant de 13 ans pas comme les autres. Il est Kid Danger et aide son acolyte, Captain Man, à sauver le monde. Il doit tout faire pour que ses amis ne découvrent pas son secret.",
+      "name": "Frisco King",
+      "poster": "https://image.tmdb.org/t/p/w500/yw0ugC2tlhjTZUAYrsF7W0ZcsW4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "description": "Après s'être lié d'amitié avec Dwight Manfredi lors des dix années de détention dans une prison fédérale, Russell Lee Washington Jr est envoyé à Tulsa par la famille mafieuse new-yorkaise Renzetti pour éliminer Dwight une bonne fois pour toutes. Mais une fois sur place, Russell est profondément marqué par ce que Dwight a bâti à Tulsa - un empire criminel atypique, bâti sur des règles de loyauté, de respect, et un certain sens de la justice. Inspiré par cette vision d’un nouveau départ, il décide de tourner le dos à sa mission.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:64198",
+      "type": "series",
+      "name": "Blaze et les Monster Machines",
+      "poster": "https://image.tmdb.org/t/p/w500/5DzjYIdgoePjMlmS7RCyUYWhpIK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5KrC0kondGLZ6cgZNrOazPYSXGb.jpg",
+      "description": "AJ est un mécano de 8 ans qui conduit son gros camion qu'il appelle « Blaze », le bolide le plus rapide d'Axle City. Les deux partent à l'aventure et trouvent sur leur chemin des problèmes de sciences et de maths. Ces problèmes, auxquels ils sont confrontés, sont causés par le rival de Blaze, Crusher, une semi-remorque qui fera tout pour vaincre ses rivaux jusqu'à la ligne d'arrivée.",
       "releaseInfo": "2014"
     },
     {
-      "id": "tmdb:1215",
+      "id": "tmdb:202297",
       "type": "series",
-      "name": "Californication",
-      "poster": "https://image.tmdb.org/t/p/w500/6mxF22FeS3AfGMPxPRGihBIOBYh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9o9SS26mUY4cp4iSFk7iwBeAQuP.jpg",
-      "description": "Hank Moody est romancier et séparé de la mère de sa fille de 13 ans. Il est aussi accro aux femmes et aux drogues et ne peut s'empêcher de dire la vérité, tout le temps et à tout le monde. Oui, Hank est auto-destructeur...",
-      "releaseInfo": "2007"
+      "name": "Fire Country : Pompiers sur Appel",
+      "poster": "https://image.tmdb.org/t/p/w500/2qhBMwFtQIUQId8nhaywVqKTPLw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
+      "description": "En quête de rédemption et d'une peine de prison raccourcie, le jeune condamné Bode Donovan rejoint un programme de lutte contre les incendies qui le ramène dans sa petite ville natale du nord de la Californie, où lui et d'autres détenus travaillent aux côtés de pompiers d'élite pour éteindre d'énormes incendies dans la région.",
+      "releaseInfo": "2022"
     }
   ]
 }

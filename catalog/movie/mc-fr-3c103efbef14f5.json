@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1461490",
+      "type": "movie",
+      "name": "Hershey",
+      "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
+      "description": "Le parcours de Milton Hershey, qui, avec sa femme Kitty, a bâti une entreprise de chocolat. En 1909, Milton et Kitty ont fondé l'école industrielle Hershey, qui offrait une éducation et un logement gratuits aux orphelins et aux enfants défavorisés. Vingt ans avant sa mort, Milton a transféré la majeure partie de sa fortune au Milton Hershey School Trust, jetant ainsi les bases de l'une des plus riches dotations éducatives du pays.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1286656",
       "type": "movie",
       "name": "I Play Rocky",
@@ -41,7 +50,7 @@
       "type": "movie",
       "name": "By Any Means",
       "poster": "https://image.tmdb.org/t/p/w500/evCy2B3j57AwSNBZqlePjMl3zj3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1jANqIbqrWJZb8GM5Kb3L6U8iHi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ibinpckYUdPCp4XDo4UfyUBo5kQ.jpg",
       "description": "Un jeune agent noir du FBI est envoyé au Mississippi dans les années 60 afin d’enquêter sur une vague de meurtres brutaux visant des leaders du mouvement des droits civiques. Contraint de faire équipe avec le célèbre tueur à gages de la mafia Greg Scarpa, il se retrouve entraîné dans une traque meurtrière où la frontière entre justice et vengeance devient de plus en plus floue.",
       "releaseInfo": "2026"
     },
@@ -113,7 +122,7 @@
       "type": "movie",
       "name": "La Grande Révélation",
       "poster": "https://image.tmdb.org/t/p/w500/bvZ8GzOwDsWmIq1Ti8rT0qf62Fm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iQodpfb5trczzmqxAgnsUYPw2rv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/r19pit61EI91tnOv7U4SxHhRPlN.jpg",
       "description": "Amérique du Nord, 18ème siècle. Alors que les colonies sont au bord de l’effondrement, une amitié improbable se tisse entre le charismatique révérend George Whitefield et Benjamin Franklin. Leur relation privilégiée et l’évolution de la foi de ce dernier vont alors changer l’histoire à tout jamais.",
       "releaseInfo": "2026"
     },
@@ -139,7 +148,7 @@
       "id": "tmdb:1613335",
       "type": "movie",
       "name": "Miracle aux JO : Le triomphe des hockeyeurs américains",
-      "poster": "https://image.tmdb.org/t/p/w500/zmMlJPZremA7iSqzg3SgZTXR28Z.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/cFq4Uf7m9AThqn7ZvmWmX8eKCra.jpg",
       "background": "https://image.tmdb.org/t/p/w780/1VSS8owtFBcpeH2b9vWRLsH7IBv.jpg",
       "description": "De jeunes hockeyeurs participent aux JO de 1980 en outsiders… et deviennent des héros. Une victoire racontée via de nouvelles images et les témoignages des premiers concernés.",
       "releaseInfo": "2026"
@@ -168,15 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/xAGzSQBN1tTGjuaB1njwnkN9Etf.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mZ6J2g6HCV2gj3iuCdSxcyBXq9c.jpg",
       "description": "Des chants du cœur de sa mère aux murmures d'un Dieu fidèle, l'histoire de David commence dans une dévotion silencieuse. Lorsque le géant Goliath se lève pour terroriser une nation, un jeune berger armé uniquement d'une fronde, de quelques pierres et d'une foi inébranlable s'avance. Poursuivi par le pouvoir et animé par un but précis, son parcours met à l'épreuve les limites de la loyauté, de l'amour et du courage, et culmine dans une bataille qui ne vise pas seulement la couronne, mais aussi l'âme d'un royaume.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1322692",
-      "type": "movie",
-      "name": "Saipan",
-      "poster": "https://image.tmdb.org/t/p/w500/5Af6vLWQk8gj5099GhgpgY0jCiu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/66goUG18qJdtbnJ7R4HIsibUMKI.jpg",
-      "description": "Avant la Coupe du Monde de la FIFA 2002, le capitaine irlandais Roy Keane quitte l'équipe à leur camp d'entraînement à Saipan après une dispute houleuse avec le sélectionneur Mick McCarthy.",
       "releaseInfo": "2025"
     }
   ]

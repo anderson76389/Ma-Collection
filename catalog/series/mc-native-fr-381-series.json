@@ -19,6 +19,13 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:345431",
+      "type": "series",
+      "name": "C'était caché",
+      "description": "Adaptée de \"La Pollution cachée des choses\", planches de la dessinatrice Camille Besse et du journaliste Eric la Blanche, cette série révèle la pollution dans le quotidien.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:311858",
       "type": "series",
       "name": "Prisoner",
@@ -168,14 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/q58uyLFhr4E6JKOrOh0XwIE7Zik.jpg",
       "background": "https://image.tmdb.org/t/p/w780/bfDQaRo4IwcXcqGpVG7oNf2e4uM.jpg",
       "description": "1995. Suite au démantèlement de MTLK Acier, sa dirigeante, Clémence Rosier, va tenter de découvrir les raisons de la mort accidentelle de son fils deux ans plus tôt.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:232668",
-      "type": "series",
-      "name": "Máscaras de Oxigênio Não Cairão Automaticamente",
-      "poster": "https://image.tmdb.org/t/p/w500/7pFVVWbJTFBuXI6GOVFSzjoxeJd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/l5tdFZo5MPVVUXTj0AtfX7oDoxJ.jpg",
       "releaseInfo": "2025"
     }
   ]

@@ -43,6 +43,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1630169",
+      "type": "movie",
+      "name": "Les Décentrés",
+      "poster": "https://image.tmdb.org/t/p/w500/jYzBMgJ47YRlCsnENcGatOenx7w.jpg",
+      "description": "Dans une métropole du futur, Émile, manager émérite de la Tour 200 a vingt-quatre heures pour remettre dans le droit chemin le locataire 047 qui a décidé de ne plus se lever.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1724083",
       "type": "movie",
       "name": "Giorgio Moroder & Donna Summer : I Feel Love",
@@ -111,6 +119,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1626645",
+      "type": "movie",
+      "name": "A Shot at Art",
+      "poster": "https://image.tmdb.org/t/p/w500/cBSATFCUb94OCNoRLox4k85Ezsj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5wv1ME9F5XyQiai5YaGhmUJ2y5o.jpg",
+      "description": "Deux bénévoles retraités gardent l'entrée d'une performance d'art contemporain, et si elles entraient?",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1599926",
       "type": "movie",
       "name": "Acid City",
@@ -150,24 +167,6 @@
       "type": "movie",
       "name": "Piranesi – Visionary of Shadow and Stone",
       "background": "https://image.tmdb.org/t/p/w780/Ak0o7SFHsDoHsvGjcMo47eRCR7E.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1457993",
-      "type": "movie",
-      "name": "L'Amour vache",
-      "poster": "https://image.tmdb.org/t/p/w500/vSow5J86WHQmya0uzsFYJt6z5cP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5KIJ4SNREe7EFEKAxk0PrKJQ0yZ.jpg",
-      "description": "Dans une petite ferme laitière quelque part en Irlande, Oona passe ses journées à traire les vaches avec sa mère autoritaire, Rosemary. Cette dernière semble se soucier davantage du lait et de ses vaches que de sa propre fille…",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1416903",
-      "type": "movie",
-      "name": "Casi septiembre",
-      "poster": "https://image.tmdb.org/t/p/w500/6G1AnqPoqFfYkY7FBFpd2VmxJ5R.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2fKtqx5AGFiFPkJ0kz7Rd3hwtRj.jpg",
-      "description": "Alejandra, une jeune femme vivant avec sa famille dans un camping d'une ville balnéaire, partage son quotidien entre routine et amours éphémères. Une nuit, sa rencontre avec Amara, une jeune citadine à l'aura mystérieuse, bouleverse son monde.",
       "releaseInfo": "2025"
     }
   ]

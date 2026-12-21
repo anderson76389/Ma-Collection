@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:2224",
-      "type": "series",
-      "name": "Le Daily Show",
-      "poster": "https://image.tmdb.org/t/p/w500/np5l5SGS990ZV6FcP9CCRPq3hSe.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
-      "description": "Trevor Noah et l'équipe de la plus fausse information au monde abordent les plus grandes histoires de l'actualité, de la politique et de la culture pop.",
-      "releaseInfo": "1996"
-    },
-    {
       "id": "tmdb:203489",
       "type": "series",
       "name": "Mike Judge's Beavis and Butt-Head",

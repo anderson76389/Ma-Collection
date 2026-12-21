@@ -1,31 +1,31 @@
 {
   "metas": [
     {
-      "id": "tmdb:112211",
+      "id": "tmdb:117821",
       "type": "series",
-      "name": "Platonic",
-      "poster": "https://image.tmdb.org/t/p/w500/kdE8GU9Gc5CEcWn3zqzCFxmp0Kd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aZerXLRyZMuGjQXI61f2CmSig7o.jpg",
-      "description": "Deux anciens meilleurs amis se retrouvent après de nombreuses années. L'amitié dévorante des deux quadragénaires chamboule leurs vies de façon hilarante.",
-      "releaseInfo": "2023"
+      "name": "WeCrashed",
+      "poster": "https://image.tmdb.org/t/p/w500/bR7M3XGyrRcyDVFrIjN7w4NIPra.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aQfJ1v9M8mvSSIFydpPd1qeDOV0.jpg",
+      "description": "Une série inspirée de faits réels et de l'histoire d'amour au cœur des événements. WeWork était une start-up de bureaux partagés devenue, en moins de dix ans, une marque mondiale d'une valeur de 47 milliards de dollars. Avant de perdre 40 milliards en moins d'un an. Que s'est-il passé ?",
+      "releaseInfo": "2022"
     },
     {
-      "id": "tmdb:119181",
+      "id": "tmdb:155537",
       "type": "series",
-      "name": "Physical",
-      "poster": "https://image.tmdb.org/t/p/w500/qZNM9Xq32pv2CPstcABf18ru3lw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/g7dUj2TTXht4bQ4yxc9r5o0Yntq.jpg",
-      "description": "Femme au foyer dans la Californie des années 80, Sheila Rubin affronte à l’abri des regards de redoutables démons intérieurs. Mais sa vie bascule lorsqu’elle découvre l’aérobic, qui lui ouvre la voie du succès et de l’émancipation.",
-      "releaseInfo": "2021"
+      "name": "Black Bird",
+      "poster": "https://image.tmdb.org/t/p/w500/qxDOHCeuxcPdT5W0IrX5c7cj7lt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/o2C222QdW4dmoyd2dgPlnCcI3cW.jpg",
+      "description": "Alors que Jimmy Keene commence à purger une peine de dix ans de prison, on lui propose un marché étonnant : s'il peut obtenir les aveux du tueur présumé Larry Hall, il sera libéré. Accomplir cette mission devient le défi d'une vie.",
+      "releaseInfo": "2022"
     },
     {
-      "id": "tmdb:278624",
+      "id": "tmdb:110382",
       "type": "series",
-      "name": "Lucky",
-      "poster": "https://image.tmdb.org/t/p/w500/mZD2tsOsW8FTqgS40hOqWic4KkU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mKrhRPB7rMvy0bIU1l1NYhgh1eI.jpg",
-      "description": "Quand un coup de plusieurs millions tourne mal, Lucky, escroc virtuose, prend la fuite pour échapper au FBI et à un trafiquant sans pitié. Elle doit lutter pour sa survie, et pour quitter le métier.",
-      "releaseInfo": "2026"
+      "name": "Pachinko",
+      "poster": "https://image.tmdb.org/t/p/w500/wUTXdmL6oNjhiStGveOaPeuFOYQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vVKlL4HyrQYAcJuaaUW49FrRqY5.jpg",
+      "description": "Les espoirs et les rêves de quatre générations d’une famille d’immigrés Coréens, alors qu’ils quittent leur pays et cherchent inlassablement à survivre et s’épanouir. Racontée du point de vue de Sunja, l’histoire est un pont entre la vie de Sunja, qui commence dans la Corée du Sud du début du XXème siècle, et celle de Solomon, son petit fils, dans les années 1980.",
+      "releaseInfo": "2022"
     }
   ]
 }

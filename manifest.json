@@ -633,13 +633,18 @@
     },
     {
       "type": "series",
-      "id": "mc-fr-89a93897e12483",
-      "name": "Diffusion TV · CTV · Épisodes diffusés cette semaine"
+      "id": "mc-fr-8c6456178a8448",
+      "name": "Diffusion TV · Discovery · Épisodes diffusés cette semaine"
     },
     {
       "type": "series",
-      "id": "mc-fr-8c6456178a8448",
-      "name": "Diffusion TV · Discovery · Épisodes diffusés cette semaine"
+      "id": "mc-fr-7ec8b28e33bc82",
+      "name": "Diffusion TV · Disney Channel · Épisodes diffusés cette semaine"
+    },
+    {
+      "type": "series",
+      "id": "mc-fr-8bbba4bee29ccf",
+      "name": "Diffusion TV · Disney XD · Épisodes diffusés cette semaine"
     },
     {
       "type": "series",
@@ -660,11 +665,6 @@
       "type": "series",
       "id": "mc-fr-551bf92414d021",
       "name": "Diffusion TV · FOX · Épisodes diffusés cette semaine"
-    },
-    {
-      "type": "series",
-      "id": "mc-fr-3dd6f3cfc6ee9e",
-      "name": "Diffusion TV · Hallmark Channel · Épisodes diffusés cette semaine"
     },
     {
       "type": "series",
@@ -693,11 +693,6 @@
     },
     {
       "type": "series",
-      "id": "mc-fr-c80efbdb665041",
-      "name": "Diffusion TV · ITV2 · Épisodes diffusés cette semaine"
-    },
-    {
-      "type": "series",
       "id": "mc-fr-721eb76c79a494",
       "name": "Diffusion TV · JTBC · Épisodes diffusés cette semaine"
     },
@@ -718,6 +713,11 @@
     },
     {
       "type": "series",
+      "id": "mc-fr-2b622575d26ca1",
+      "name": "Diffusion TV · Nickelodeon · Épisodes diffusés cette semaine"
+    },
+    {
+      "type": "series",
       "id": "mc-fr-21dbbed8aaf58f",
       "name": "Diffusion TV · OWN · Épisodes diffusés cette semaine"
     },
@@ -725,11 +725,6 @@
       "type": "series",
       "id": "mc-fr-8e166216e68388",
       "name": "Diffusion TV · Oxygen · Épisodes diffusés cette semaine"
-    },
-    {
-      "type": "series",
-      "id": "mc-fr-f581918768d592",
-      "name": "Diffusion TV · Paramount Network · Épisodes diffusés cette semaine"
     },
     {
       "type": "series",
@@ -1069,11 +1064,6 @@
     {
       "type": "movie",
       "id": "mc-newseen-mc-fr-39ea7f01c5acd5",
-      "name": "FR · Mubi · Nouveaux repérés dans l’échantillon"
-    },
-    {
-      "type": "series",
-      "id": "mc-newseen-mc-fr-1209be2888bb21",
       "name": "FR · Mubi · Nouveaux repérés dans l’échantillon"
     },
     {
