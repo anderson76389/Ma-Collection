@@ -226,6 +226,16 @@ try {
  assert.equal(await page.locator('[data-history=rows] li').count(),0);
  assert.ok(await page.locator('[data-history=export]').isDisabled());
  assert.ok(await page.locator('[data-history=portable]').isDisabled());
+ // Import the same HTML as data while offline, after the session changed.
+ await page.locator('[data-history=file]').setInputFiles(copy);
+ await page.locator('[data-history=view]:enabled').waitFor();
+ await page.locator('[data-history=view]').selectOption('progress');
+ assert.match(await page.locator('[data-history=status]').innerText(),/249 titres/);
+ assert.equal(await page.locator('[data-history=profile]').isDisabled(),true);
+ await page.locator('[data-history=search]').fill('episode 240');
+ assert.equal(await page.locator('[data-history=rows] li').count(),1);
+ await page.evaluate(()=>window.dispatchEvent(new Event('mc-cloud-session-changed')));
+ assert.equal(await page.locator('[data-history=rows] li').count(),0);
  const offline=await browser.newPage({offline:true,viewport:{width:360,height:720}});
  offline.on('pageerror',e=>errors.push(e.name));
  const requests=[];
