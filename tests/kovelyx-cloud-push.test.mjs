@@ -934,3 +934,76 @@ test("une page sans fin explicite ou avec des indicateurs contradictoires bloque
     assert.deepEqual(calls, ['GET']);
   }
 });
+
+test("publication simple interrompue entre deux blocs si la destination change", async () => {
+  for (const change of ["session", "serveur", "profil"]) {
+    const h = harness({others:otherProfiles});
+    await h.api.open();
+    const client = h.window.MaCollectionAccount;
+    const send = client.cloudFetch;
+    h.window.MaCollectionKovelyx.buildExport = async () => h.exportText.replace("Ancien","a".repeat(14500));
+    client.cloudFetch = async (path,options) => {
+      const response = await send(path,options);
+      if (path === "/v1/catalogue-chunk") {
+        if (change === "session")
+          client.status = () => ({cloudSignedIn:true, cloudEmail:"test@example.test", cloudSessionEpoch:2});
+        if (change === "serveur")
+          h.window.MaCollectionBackendConfig.current = () => ({url:"https://other.example"});
+        if (change === "profil")
+          h.elements.get("mc-kovelyx-cloud-profile").value = otherProfiles[0].id;
+      }
+      return response;
+    };
+    await h.api.publish();
+    assert.equal(h.calls.filter(c=>c.path==="/v1/catalogue-chunk").length,1);
+    assert.equal(h.published.length,0);
+    assert.equal(h.elements.get("mc-kovelyx-cloud-status").dataset.error,"true");
+    assert.equal(h.elements.get("mc-kovelyx-cloud-launch").hidden,true);
+  }
+});
+
+test("une nouvelle session doit recharger les profils avant toute publication", async () => {
+  const h = harness();
+  await h.api.open();
+  h.window.MaCollectionAccount.status = () => ({cloudSignedIn:true, cloudEmail:"test@example.test", cloudSessionEpoch:3});
+  await h.api.publish();
+  assert.equal(h.calls.length,1);
+  assert.equal(h.published.length,0);
+  await h.api.open();
+  await h.api.publish();
+  assert.equal(h.published.length,1);
+});
+
+test("si le compte change après la disposition, les autres réglages ne sont pas envoyés", async () => {
+  const h = harness({collectionLayoutSchema:true, metadataLanguageSchema:true});
+  await h.api.open();
+  h.elements.get("mc-kovelyx-cloud-language").value="fr";
+  const client = h.window.MaCollectionAccount;
+  const send = client.cloudFetch;
+  client.cloudFetch = async (path,options) => {
+    const response = await send(path,options);
+    if (path === "/v1/catalogue-manifest" && options.body.kind === "layout")
+      client.status = () => ({cloudSignedIn:true,cloudEmail:"next@example.test"});
+    return response;
+  };
+  await h.api.publish();
+  assert.deepEqual(h.published.map(p=>p.kind),["collections","layout"]);
+  assert.equal(h.calls.filter(c=>c.path==="/v1/sync" && c.options.method==="POST").length,0);
+  assert.equal(h.elements.get("mc-kovelyx-cloud-status").dataset.error,"true");
+  assert.equal(h.elements.get("mc-kovelyx-cloud-launch").hidden,true);
+});
+
+test("un bloc trop long ou un secret distant est refusé avant import, même si son empreinte est correcte", async () => {
+  for (const [title, extra, reason] of [["x".repeat(6001), {}, /Taille de bloc/], ["Films",{access_token:"private"}, /secret/]]) {
+    const h = harness();
+    const text = JSON.stringify([{id:"a",title,folders:[extra]}]);
+    const bytes = new TextEncoder().encode(text);
+    const sha256 = Buffer.from(await webcrypto.subtle.digest("SHA-256",bytes)).toString("hex");
+    const header = {category:"preferences",itemKey:"catalogue_collections",revision:1,
+      payload:{schema:1,sha256,parts:1,utf8Bytes:bytes.length}};
+    h.window.MaCollectionAccount.cloudFetch = async path => Response.json({
+      items:path.includes("snapshotKind") ? [{payload:{index:0,text}}] : [header], nextOffset:null
+    });
+    await assert.rejects(h.api.readProfile(h.profile),reason);
+  }
+});
