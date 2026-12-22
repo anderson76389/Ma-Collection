@@ -4690,7 +4690,22 @@ function seSearchQuery() {
 
 let seStreamingSort = 'popular';
 
+// Group typing and IME updates into one repaint. Any explicit repaint
+// (selection, reorder, reopen) already reads the newest query.
+let seSearchFrame = null;
+function scheduleSimpleSearch() {
+  if (seSearchFrame !== null) return;
+  seSearchFrame = requestAnimationFrame(() => {
+    seSearchFrame = null;
+    if (isSimpleEditorOpen()) renderSimpleCollection();
+  });
+}
+
 function renderSimpleCollection() {
+  if (seSearchFrame !== null) {
+    cancelAnimationFrame(seSearchFrame);
+    seSearchFrame = null;
+  }
   const host = document.getElementById('se-collection');
   if (!host) return;
   const q = seSearchQuery();
@@ -4707,27 +4722,34 @@ function renderSimpleCollection() {
         sortStreamingByPopular(folders);
       }
     }
-    const stats = getCategorySelectionStats(ci);
+    // Count each source once. The category count includes filtered folders,
+    // while only the rows matching the search need HTML.
+    let selectedFolders = 0;
+    const counts = new Map();
+    for (const folder of cat.folders || []) {
+      const count = getFolderSourceCountStats(folder);
+      if (count.active > 0) selectedFolders++;
+      counts.set(folder, count);
+    }
     const sortBtns = isStreaming ? `
         <button class="se-mini-btn ${seStreamingSort === 'popular' ? 'is-active' : ''}" data-streamsort="popular">Popular</button>
         <button class="se-mini-btn ${seStreamingSort === 'az' ? 'is-active' : ''}" data-streamsort="az">A–Z</button>` : '';
     html += `<div class="se-cat" data-ci="${ci}">
       <div class="se-cat-head">
         <span class="se-cat-name">${escapeHtml((cat.emoji ? cat.emoji + ' ' : '') + (cat.title || ''))}</span>
-        <span class="se-cat-count" id="se-catcount-${ci}">${stats.selectedFolders}/${stats.totalFolders}</span>
+        <span class="se-cat-count" id="se-catcount-${ci}">${selectedFolders}/${(cat.folders || []).length}</span>
         ${sortBtns}
         <button class="se-mini-btn" data-catall="${ci}">All</button>
         <button class="se-mini-btn" data-catnone="${ci}">None</button>
       </div>
-      <div class="se-folders">${folders.map(f => seFolderRowHtml(f, ci)).join('')}</div>
+      <div class="se-folders">${folders.map(f => seFolderRowHtml(f, ci, counts.get(f))).join('')}</div>
     </div>`;
   });
   host.innerHTML = html || '<div class="se-empty">No folders match your search.</div>';
 }
 
-function seFolderRowHtml(folder, ci) {
+function seFolderRowHtml(folder, ci, st) {
   const key = getFolderKey(folder);
-  const st = getFolderSourceCountStats(folder);
   const on = st.active > 0;
   const expanded = seExpanded.has(key);
   return `<div class="se-folder ${on ? 'on' : ''}" data-fkey="${escapeHtml(key)}" data-ci="${ci}">
@@ -5035,7 +5057,7 @@ function bindSimpleEditorEvents() {
     seGatherSettings();
     exportForSelfHost();
   });
-  document.getElementById('se-search')?.addEventListener('input', renderSimpleCollection);
+  document.getElementById('se-search')?.addEventListener('input', scheduleSimpleSearch);
   document.getElementById('se-all')?.addEventListener('click', () => { database.forEach((_, ci) => seSetCategory(ci, true)); renderSimpleCollection(); updateControlCenterStats(); renderSidebar(); });
   document.getElementById('se-none')?.addEventListener('click', () => { database.forEach((_, ci) => seSetCategory(ci, false)); renderSimpleCollection(); updateControlCenterStats(); renderSidebar(); });
 

@@ -89,3 +89,43 @@ test('Le Studio refuse un logo issu du vrai domaine Kaptain',()=>{
   assert(!rendered.includes('src="https://imkaptain.github.io/'));
   assert(!rendered.includes('class="mc-cinema-art-logo"'));
 });
+
+test("éditeur rapide, une seule recherche par image et un seul décompte par dossier", async () => {
+  const {readFileSync} = await import('node:fs');
+  const {runInNewContext} = await import('node:vm');
+  const app = readFileSync(new URL('../app.js',import.meta.url),'utf8');
+  const script = app.slice(app.indexOf("function seSearchQuery()"), app.indexOf("function seSourcesHtml("));
+  const input = {value:""};
+  const host = {innerHTML:""};
+  let render, open=true, counts=0, requests=0;
+  const context = {
+    database:[{title:"Cinéma",folders:[{id:"a",title:"Aventure"},{id:"b",title:"Films"}]}],
+    document:{getElementById:id=>id==="se-search" ? input : host},
+    getFolderKey:folder=>folder.id, seExpanded:new Set(), escapeHtml:v=>v,
+    requestAnimationFrame:fn=>{render=fn; return requests++;},
+    cancelAnimationFrame:()=>{render=null;},
+    isSimpleEditorOpen:()=>open,
+    getFolderSourceCountStats:()=>{counts++;return {total:2,active:1};}
+  };
+  runInNewContext(script,context);
+  for (const query of ["f","fi","fil"]) {
+    input.value=query;
+    context.scheduleSimpleSearch();
+  }
+  assert.equal(requests,1);
+  render();
+  assert.equal(counts,2);
+  assert.match(host.innerHTML,/Films/);
+  assert.doesNotMatch(host.innerHTML,/Aventure/);
+  assert.match(host.innerHTML,/2\/2/);
+  input.value="";
+  context.scheduleSimpleSearch();
+  context.renderSimpleCollection();
+  assert.equal(render,null);
+  assert.match(host.innerHTML,/Aventure/);
+  assert.equal(counts,4);
+  context.scheduleSimpleSearch();
+  open=false;
+  render();
+  assert.equal(counts,4);
+});

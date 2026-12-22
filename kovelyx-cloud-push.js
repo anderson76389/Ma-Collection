@@ -143,6 +143,7 @@
   document.head.appendChild(style);
   let busy = false;
   let profiles = [];
+  let profilesScope = "";
   const account = () => window.MaCollectionAccount;
   const uuid = value => uuidPattern.test(String(value || ""));
   function status(message, error = false) {
@@ -292,58 +293,63 @@
     count.addonIds = [...addonIds].sort();
     return count;
   }
-  async function applyPosterPreference(profileId) {
+  async function applyPosterPreference(profileId, request) {
     if ($("mc-kovelyx-cloud-poster-provider")?.value !== "bttr") return false;
     const payload = {pattern:bttrPattern(selectedPoster()),screens:[],allScreens:true};
-    const rows = await pagedSync(profileId);
+    const rows = await pagedSync(profileId, undefined, undefined, request);
     const existing = rows.find(row => row.category === "profile_settings" &&
       row.itemKey === "visual_custom_poster_v1" && !row.deleted);
     if (existing?.payload?.pattern === payload.pattern && existing?.payload?.allScreens === true) return false;
-    await cloud("/v1/sync", {method:"POST", body:{
+    await request("/v1/sync", {method:"POST", body:{
       profileId, category:"profile_settings", itemKey:"visual_custom_poster_v1",
       revision:existing?.revision || 0, deleted:false, payload
     }});
-    const confirmed = (await pagedSync(profileId)).find(row => row.category === "profile_settings" &&
+    const confirmed = (await pagedSync(profileId, undefined, undefined, request)).find(row => row.category === "profile_settings" &&
       row.itemKey === "visual_custom_poster_v1" && !row.deleted);
     if (confirmed?.payload?.pattern !== payload.pattern || confirmed?.payload?.allScreens !== true)
       throw new Error("Le réglage Better Posters n’a pas été confirmé après relecture.");
     return true;
   }
-  async function applyLanguagePreference(profileId, supported) {
+  async function applyLanguagePreference(profileId, supported, request) {
     const language = $("mc-kovelyx-cloud-language")?.value;
     if (!["fr","en"].includes(language)) return "";
     if (!supported) return "Le Worker actuel ne prend pas encore en charge la langue Cloud ; conservez ou choisissez la langue dans Kovelyx.";
     const key="metadata_language_v1";
     const find=rows=>rows.find(row=>row.category==="profile_settings"&&row.itemKey===key);
-    const existing=find(await pagedSync(profileId));
+    const existing=find(await pagedSync(profileId, undefined, undefined, request));
     if (!existing?.deleted && existing?.payload?.language===language) return "Langue des métadonnées déjà synchronisée.";
-    await cloud("/v1/sync",{method:"POST",body:{
+    await request("/v1/sync",{method:"POST",body:{
       profileId,category:"profile_settings",itemKey:key,revision:existing?.revision||0,deleted:false,payload:{language}
     }});
-    const confirmed=find(await pagedSync(profileId));
+    const confirmed=find(await pagedSync(profileId, undefined, undefined, request));
     if (confirmed?.deleted || confirmed?.payload?.language!==language) throw Error("Langue des métadonnées non confirmée.");
     return "Langue des métadonnées synchronisée.";
   }
-  async function finishPosterPreference(profileId, successMessage, languageSupported=false, layoutSupported=false, collections=[], selectedIds=[], expectedHash="") {
+  async function finishPosterPreference(profileId, successMessage, languageSupported=false, layoutSupported=false, collections=[], selectedIds=[], expectedHash="", transport) {
+    const {request, check} = transport;
+    check();
     let details=[], failures=[];
     try {
-      details.push(await synchronizeLayout(profileId, collections, selectedIds, expectedHash, layoutSupported));
+      details.push(await synchronizeLayout(profileId, collections, selectedIds, expectedHash, layoutSupported, request));
     } catch (error) {
       failures.push("Ordre et visibilité non synchronisés ("+(error.message||"erreur inconnue")+"). Les collections publiées restent conservées.");
     }
+    check();
     try {
-      const changed = await applyPosterPreference(profileId);
+      const changed = await applyPosterPreference(profileId, request);
       if ($("mc-kovelyx-cloud-poster-provider")?.value === "bttr") details.push(changed
         ? "Better Posters est aussi synchronisé." : "Better Posters est déjà configuré.");
     } catch (error) {
       failures.push("Le réglage Better Posters n’a PAS été synchronisé ("+(error.message||"erreur inconnue")+").");
     }
+    check();
     try {
-      const language=await applyLanguagePreference(profileId, languageSupported);
+      const language=await applyLanguagePreference(profileId, languageSupported, request);
       if (language) (languageSupported?details:failures).push(language);
     } catch(error) {
       failures.push("Langue des métadonnées non synchronisée ("+(error.message||"erreur inconnue")+").");
     }
+    check();
     $("mc-kovelyx-cloud-launch").hidden = false;
     status([successMessage,...details,...failures].join(" "), failures.length>0);
   }
@@ -444,10 +450,12 @@
     if (!uuid(id) || !profiles.some(p => p.id === id)) throw new Error("Choisissez un profil Kovelyx valide.");
     return id;
   }
-  function profileTransport() {
+  function profileTransport(selectedId) {
     const client = account();
     const scope = sessionScope();
     function check() {
+      if (selectedId && (scope !== profilesScope || selectedId !== $("mc-kovelyx-cloud-profile").value))
+        throw Error("Profil ou session modifié. Rechargez les profils avant de continuer.");
       if (!scope || client !== account() || scope !== sessionScope())
         throw Error("Session ou serveur modifié. Rechargez les profils avant de continuer.");
     }
@@ -483,8 +491,9 @@
       throw new Error("Ce profil a changé sur un autre appareil. Rechargez-le avant de publier ; le brouillon est conservé.");
     const text=JSON.stringify(collections), bytes=new TextEncoder().encode(text);
     if (!bytes.length || bytes.length>MAX_BYTES) throw new Error("Profil supérieur à 4 Mo : utilisez le fichier JSON local.");
-    const hash=await sha256(bytes), parts=split(text);
+    const hash=await sha256(bytes);
     if (hash!==current?.sha256) {
+      const parts=split(text);
       for(let i=0;i<parts.length;i++) await transport.request("/v1/catalogue-chunk", {method:"POST",body:{
         profileId,category:"catalogues",itemKey:"snapshot:collections:"+hash+":"+String(i).padStart(6,"0"),
         revision:0,deleted:false,payload:{index:i,text:parts[i]}
@@ -599,6 +608,9 @@
         throw new Error("Réponse de synchronisation invalide.");
       if (page.items.length > 25 || rows.length + page.items.length > maxRows)
         throw new Error("Pagination du catalogue incompatible avec le nombre de blocs annoncé.");
+      if (kind && page.items.some(row => typeof row?.payload?.text !== "string" ||
+          !row.payload.text.length || row.payload.text.length > CHUNK_CHARS))
+        throw new Error("Taille de bloc de catalogue invalide.");
       rows.push(...page.items);
       if (page.nextOffset === null) return rows;
       if (page.nextOffset !== offset + 25 || page.items.length !== 25)
@@ -623,14 +635,18 @@
 
   async function readCurrent(profileId, head, kind = "collections", request = cloud) {
     const rows = await pagedSync(profileId, kind, head.sha256, request, head.parts);
-    const chunks = rows.map(row => row.payload).sort((a,b) => a.index - b.index);
-    if (chunks.length !== head.parts || chunks.some((chunk,i) => chunk.index !== i || typeof chunk.text !== "string"))
+    const chunks = rows.map(row => row?.payload);
+    if (chunks.length !== head.parts || chunks.some(chunk => !Number.isSafeInteger(chunk?.index)))
+      throw new Error("Catalogue distant incomplet : publication annulée.");
+    chunks.sort((a,b) => a.index - b.index);
+    if (chunks.some((chunk,i) => chunk.index !== i))
       throw new Error("Catalogue distant incomplet : publication annulée.");
     const raw = chunks.map(item => item.text).join("");
     const bytes = new TextEncoder().encode(raw);
     if (bytes.length !== head.utf8Bytes || await sha256(bytes) !== head.sha256)
       throw new Error("Empreinte du catalogue distant invalide : publication annulée.");
     const data = JSON.parse(raw);
+    validateContent(data);
     if (kind === "collections" ? !Array.isArray(data) : (!data || typeof data !== "object" || Array.isArray(data) || !Array.isArray(data.items)))
       throw new Error("Catalogue distant illisible : publication annulée.");
     return data;
@@ -963,6 +979,7 @@
       const result = await cloud("/v1/profiles");
       if (session !== sessionScope()) throw Error("Session modifiée. Rechargez les profils.");
       profiles = (result.profiles || []).filter(row => uuid(row.id));
+      profilesScope = session;
       const list = $("mc-kovelyx-cloud-profile");
       const previous = list.value || window.MaCollectionProfileSuite?.activeCloudId?.();
       list.replaceChildren();
@@ -979,6 +996,7 @@
       status(profiles.length ? "Choisissez le profil à synchroniser." : "Aucun profil. Créez-le dans Kovelyx, puis actualisez.");
     } catch (error) {
       profiles = [];
+      profilesScope = "";
       $("mc-kovelyx-cloud-profile").replaceChildren();
       renderDestinations();
       status(error.message || "Connexion impossible.", true);
@@ -1023,6 +1041,7 @@
     if (signed) await loadProfiles();
     else {
       profiles = [];
+      profilesScope = "";
       $("mc-kovelyx-cloud-profile").replaceChildren();
       renderDestinations();
     }
@@ -1062,6 +1081,8 @@
   // L'API de transfert de catalogues reste utilisable pour les sauvegardes sans accès privé.
   async function publish({syncDevices = false} = {}) {
     if (busy) return;
+    if (profiles.length && profilesScope !== sessionScope())
+      return status("Session ou serveur modifié. Rechargez les profils avant de continuer.", true);
     const extras = additional.filter(el=>el.checked);
     if (!syncDevices || !extras.length) return publishOne(syncDevices);
     const select = $("mc-kovelyx-cloud-profile");
@@ -1112,6 +1133,11 @@
     $("mc-kovelyx-cloud-launch").hidden = true;
     setBusy(true);
     try {
+      // Bind every request, including the final re-read and optional settings,
+      // to the account, server and destination selected before the first await.
+      const transport = profileTransport(profileId);
+      const {request, check} = transport;
+      check();
       // /ready ne contient jamais de données de compte : refus précoce des Workers obsolètes.
       const server = window.MaCollectionBackendConfig.current().url;
       if (readyPause?.server === server && Date.now() < readyPause.until)
@@ -1125,6 +1151,7 @@
       const ready = await readyResponse.json().catch(() => ({}));
       if (ready.status !== "ok" || ready.catalogueSnapshotSchema !== 1)
         throw new Error("Votre Worker Kovelyx Cloudflare est trop ancien pour les catalogues. Mettez-le à jour après sauvegarde D1.");
+      check();
       status("Préparation des catalogues sans identifiants privés…");
       const exporter = window.MaCollectionKovelyx;
       if (!exporter?.buildExport) throw new Error("L'export Kovelyx est indisponible.");
@@ -1135,15 +1162,15 @@
         throw new Error("Publication annulée : " + inventory.missing +
           " dossier(s) sans source exploitable. Sélectionnez au moins une source par dossier.");
       // Conflits : ne jamais publier avec une révision périmée.
-      const old = await existingHead(profileId);
-      const merged = mode === "merge" && old ? mergeCollections(await readCurrent(profileId,old), incoming) : incoming;
+      const old = await existingHead(profileId, "collections", request);
+      const merged = mode === "merge" && old ? mergeCollections(await readCurrent(profileId, old, "collections", request), incoming) : incoming;
       validateContent(merged);
       const payload = JSON.stringify(merged);
       const bytes = new TextEncoder().encode(payload);
       if (!bytes.length || bytes.length > MAX_BYTES)
         throw new Error("Sélection supérieure à 4 Mo pour le cloud Kovelyx. Réduisez-la ou utilisez l'import PC.");
-      const parts = split(payload);
       const hash = await sha256(bytes);
+      check();
       if (syncDevices && sourceSummary(merged).tmdb) {
         status("Vérification de TMDB pour ce profil…");
         if (profileId !== chosenProfile() || server !== window.MaCollectionBackendConfig.current().url)
@@ -1159,15 +1186,16 @@
       if (old?.sha256 === hash) {
         // La fusion a déjà relu et vérifié tous les blocs. Confirmer la révision
         // évite de les transférer deux fois si le profil est toujours à jour.
-        if (mode !== "merge") await readCurrent(profileId, old);
-        const confirmed = await existingHead(profileId);
+        if (mode !== "merge") await readCurrent(profileId, old, "collections", request);
+        const confirmed = await existingHead(profileId, "collections", request);
         if (confirmed?.sha256 !== hash || confirmed.revision !== old.revision)
           throw new Error("La collection du profil a changé. Actualisez avant de réessayer.");
-        await finishPosterPreference(profileId, "Catalogues déjà présents et relus intégralement sur ce profil. Aucun remplacement nécessaire.", ready.metadataLanguageSchema === 1, ready.collectionLayoutSchema === 1, merged, incoming.map(c=>c.id), hash);
+        await finishPosterPreference(profileId, "Catalogues déjà présents et relus intégralement sur ce profil. Aucun remplacement nécessaire.", ready.metadataLanguageSchema === 1, ready.collectionLayoutSchema === 1, merged, incoming.map(c=>c.id), hash, transport);
         return;
       }
+      const parts = split(payload);
       for (let i = 0; i < parts.length; i++) {
-        await cloud("/v1/catalogue-chunk", {
+        await request("/v1/catalogue-chunk", {
           method: "POST",
           body: {
             profileId, category: "catalogues",
@@ -1179,7 +1207,7 @@
           status("Envoi sécurisé vers Cloudflare : " + (i + 1) + "/" + parts.length + " blocs.");
       }
       // Commit atomique après réception de TOUS les blocs, CAS contre un autre appareil.
-      await cloud("/v1/catalogue-manifest", {
+      await request("/v1/catalogue-manifest", {
         method: "POST",
         body: {
           profileId, kind:"collections", sha256:hash,
@@ -1191,18 +1219,18 @@
       // (D1, pagination, résolution du hash et blocs peuvent échouer séparément).
       // Vérifier la restitution sans republier ou écraser les données existantes.
       try {
-        const saved = await existingHead(profileId);
+        const saved = await existingHead(profileId, "collections", request);
         if (!saved || saved.sha256 !== hash || saved.parts !== parts.length ||
             saved.utf8Bytes !== bytes.length)
           throw new Error("manifeste distant non confirmé");
-        const recovered = await readCurrent(profileId, saved);
+        const recovered = await readCurrent(profileId, saved, "collections", request);
         if (JSON.stringify(recovered) !== payload)
           throw new Error("contenu différent après relecture");
       } catch (_) {
         status("Envoi accepté par Kovelyx, mais la relecture complète n'est pas encore vérifiée. Vérifiez la synchronisation du profil avant de réessayer.", true);
         return;
       }
-      await finishPosterPreference(profileId, "Catalogues publiés et relus intégralement sur ce profil Kovelyx. Les appareils connectés au même compte et profil récupèrent cette configuration à leur prochaine synchronisation.", ready.metadataLanguageSchema === 1, ready.collectionLayoutSchema === 1, merged, incoming.map(c=>c.id), hash);
+      await finishPosterPreference(profileId, "Catalogues publiés et relus intégralement sur ce profil Kovelyx. Les appareils connectés au même compte et profil récupèrent cette configuration à leur prochaine synchronisation.", ready.metadataLanguageSchema === 1, ready.collectionLayoutSchema === 1, merged, incoming.map(c=>c.id), hash, transport);
     } catch (error) {
       status(error.message || "Publication impossible ; les catalogues existants sont conservés.",true);
     } finally { if (!batch) setBusy(false); }
