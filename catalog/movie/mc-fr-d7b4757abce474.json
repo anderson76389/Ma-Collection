@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1866031",
+      "type": "movie",
+      "name": "Tous en scène : Le concours de danse",
+      "poster": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5tjugOHNlHX3JHew207GG044nsJ.jpg",
+      "description": "Dans ce joyeux court-métrage d'animation qui réunit les personnages des films à succès \"Tous en scène\", un jeune Buster Moon enflamme la piste pour célébrer les fêtes.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1588626",
       "type": "movie",
       "name": "Un Noël sans fin",
@@ -25,6 +34,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
       "description": "Le parcours de Milton Hershey, qui, avec sa femme Kitty, a bâti une entreprise de chocolat. En 1909, Milton et Kitty ont fondé l'école industrielle Hershey, qui offrait une éducation et un logement gratuits aux orphelins et aux enfants défavorisés. Vingt ans avant sa mort, Milton a transféré la majeure partie de sa fortune au Milton Hershey School Trust, jetant ainsi les bases de l'une des plus riches dotations éducatives du pays.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1599329",
+      "type": "movie",
+      "name": "100 % Noël",
+      "poster": "https://image.tmdb.org/t/p/w500/h0IsIi6QxeFfsobZHABfyP3krHV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/umIrgCdfDgZXXlzMCkLk38CURs.jpg",
+      "description": "Associée à contrecœur à une appli de rencontres, la podcasteuse Winona est jumelée sans le savoir à l'entrepreneur qui rénove la salle du réveillon de Noël de sa grand-mère.",
       "releaseInfo": "2026"
     },
     {
@@ -122,7 +140,7 @@
       "type": "movie",
       "name": "Les Ensorceleuses 2",
       "poster": "https://image.tmdb.org/t/p/w500/j1kEkItdsOyNorF32bU0xRgeoHN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nUcauJ000dFBYkgGpxyxJ5aWEH2.jpg",
       "description": "Une famille de sorcières multigénérationnelle, maudite à être sans amour pendant des siècles, tente de briser le sort en affrontant de sombres secrets et en se sacrifiant les uns pour les autres.",
       "releaseInfo": "2026"
     },
@@ -158,26 +176,8 @@
       "type": "movie",
       "name": "Teenage Sex and Death at Camp Miasma",
       "poster": "https://image.tmdb.org/t/p/w500/a5JvHUONtF8RyLL6M5nTlqqMJVE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/d1n2ySWSanU34eEsluRjfrjRq52.jpg",
       "description": "Un cinéaste queer est embauché pour diriger un nouvel épisode d'une franchise Slasher de longue date. Le réalisateur se fixe sur la perspective de lancer la «dernière fille» du film original, et les deux femmes entrent dans une frénésie de manie psychosexuelle.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1468683",
-      "type": "movie",
-      "name": "Heartstopper Forever",
-      "poster": "https://image.tmdb.org/t/p/w500/msN87xAXVdHjIcL2aijzY08rOqO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wG6yUcgv4xaj64KX7SSPEwBGXW0.jpg",
-      "description": "C'est la rentrée pour la bande de Truham-Higgs. Alors que la relation entre Nick et Charlie évolue, l'heure est venue de penser à ce qui les attend après le lycée.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:950028",
-      "type": "movie",
-      "name": "L'Invitation",
-      "poster": "https://image.tmdb.org/t/p/w500/uihwBgT2XEThMGykwZGghMsTgVm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg",
-      "description": "Le mariage de Joe et Angela ne tient plus qu’à un fil. Lorsqu’ils invitent leurs énigmatiques voisins à souper, la soirée prend une tournure inattendue. Est-ce que ce sera l’étincelle qui ravivera la flamme de leur couple, ou le feu qui le réduira en cendres?",
       "releaseInfo": "2026"
     }
   ]

@@ -23,15 +23,15 @@
       "type": "movie",
       "name": "Ray Gunn",
       "poster": "https://image.tmdb.org/t/p/w500/6nk2JzxSHj8AsecBcL9wfQHObsX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-      "description": "À Metropia, une ville tentaculaire dans un futur alternatif vu depuis l'année 1939, le détective privé Raymond Gunn est entraîné dans une affaire impliquant des aliens, des meurtriers et une star des médias nommée Venus Nova.",
+      "background": "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+      "description": "Dans la ville rétrofuturiste de Metropia, le détective privé Raymond Gunn est pris dans une affaire impliquant des aliens, des meurtriers et une star des médias nommée Vénus Nova.",
       "releaseInfo": "2026"
     },
     {
       "id": "tmdb:1300968",
       "type": "movie",
       "name": "Hunger Games : Lever de soleil sur la moisson",
-      "poster": "https://image.tmdb.org/t/p/w500/lDzaqRQC9IlglkygLxZaJFBm6vB.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3jDPLGpt7rHqiObTWCejedi9bgw.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "description": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais.",
       "releaseInfo": "2026"
@@ -59,7 +59,7 @@
       "type": "movie",
       "name": "Klara et le Soleil",
       "poster": "https://image.tmdb.org/t/p/w500/zJZ1ii7XPAJkdBWKIQN2fyyz5cQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
       "description": "Klara est une amie artificielle qui ne souhaite qu'une chose: trouver le foyer idéal. Lorsque Klara rencontre Josie, chacune perçoit immédiatement chez l'autre une âme soeur. Josie entretient une relation compliquée avec sa mère et toutes deux ont traversé de lourdes épreuves, mais l'émerveillement sincère de Klara et sa loyauté sans faille commencent peu à peu à apaiser les blessures de cette famille et à apporter de la lumière dans l'univers complexe de Josie.",
       "releaseInfo": "2026"
     },
@@ -73,12 +73,11 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1248832",
+      "id": "tmdb:1125627",
       "type": "movie",
-      "name": "Digger",
-      "poster": "https://image.tmdb.org/t/p/w500/gPCCGMQCrrMNM3mR3vqIdbdJxJ5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
-      "description": "L’homme le plus puissant du monde se lance dans une mission frénétique pour prouver qu’il est le sauveur de l’humanité avant que le désastre qu’il a déclenché ne détruise tout.",
+      "name": "DreamQuil",
+      "poster": "https://image.tmdb.org/t/p/w500/gW1P8hhBisLO1Yy6PpupdQEjYK1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aRfZdEvvPYAoJNn25qJTTYmcyi2.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -119,7 +118,7 @@
     {
       "id": "tmdb:1731694",
       "type": "movie",
-      "name": "LEGO Star Wars : The Mandalorian",
+      "name": "LEGO Star Wars: The Mandalorian",
       "poster": "https://image.tmdb.org/t/p/w500/x3HEvYXWOW6WHqsHmg2MUVy3SLm.jpg",
       "background": "https://image.tmdb.org/t/p/w780/upecGaCuQOIbSpdz85mrJ395UMg.jpg",
       "description": "Le Mandalorien et Grogu retrouvent leurs alliés improbables lors d’une fête épique pour célébrer leur héroïsme. Alors que leurs amis racontent leurs aventures à un public enthousiaste, une attaque de pirates menace.",

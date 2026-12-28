@@ -10,6 +10,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:338684",
+      "type": "series",
+      "name": "Une vie arrachée : Natalee Holloway",
+      "poster": "https://image.tmdb.org/t/p/w500/muAl6E2U6TFA0sFftyxy9FoJf6H.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/miTf8VA7vMGbjkuS2TJylUWSBg1.jpg",
+      "description": "En mai 2005, un groupe de lycéens d'une petite ville de l'Alabama célèbre la fin de ses études lors d'un voyage à Aruba. Mais Natalee Holloway, 18 ans, ne se présente jamais à l'embarquement pour le vol retour.\n\nSa disparition soudaine déclenche une vaste couverture médiatique et d'intenses recherches qui vont durer des années.\n\nPlus de vingt ans après les faits, sa mère, Beth Holloway, revient pour la première fois sur l'intégralité de cette affaire, depuis la disparition de sa fille jusqu'aux aveux spectaculaires du principal suspect. À travers des témoignages inédits, des images jamais dévoilées et l'accès à des enquêteurs, cette série documentaire retrace le combat acharné d'une mère pour découvrir la vérité.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:333533",
       "type": "series",
       "name": "Celui qui s'appelait Matthew Perry",
@@ -86,7 +95,7 @@
       "type": "series",
       "name": "Rafa",
       "poster": "https://image.tmdb.org/t/p/w500/utyZY9NKMC0Ci9Rh0ohW9giFKee.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gHPr19knxIUckVn2r11Jjb4WvjM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vPWh0IYIMv7PEuxLsNNEoW2F34F.jpg",
       "description": "L'un des plus grands joueurs de tennis de tous les temps, Rafael Nadal, revient sur sa carrière, son héritage et sa dernière saison.",
       "releaseInfo": "2026"
     },
@@ -136,6 +145,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:316804",
+      "type": "series",
+      "name": "One Piece : Les bonus",
+      "poster": "https://image.tmdb.org/t/p/w500/vsa5qAIgtSHPgXdf32RRjyyphkg.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qzwXSpoYHSDya64HMhs8I1iBKj8.jpg",
+      "description": "Embarquez pour les coulisses de la saison 2 avec cette plongée dans les effets spéciaux, les clins d'œil et les cascades incroyables.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:313298",
       "type": "series",
       "name": "Les Dinosaures",
@@ -161,24 +179,6 @@
       "background": "https://image.tmdb.org/t/p/w780/dF5w4FpM62F4wygVUJMiDhAGwX8.jpg",
       "description": "Will Smith part à l'aventure du pôle Sud au pôle Nord.",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:302919",
-      "type": "series",
-      "name": "The End of an Era",
-      "poster": "https://image.tmdb.org/t/p/w500/8qEyRXQMC3L77fjY924qcoxaaVs.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qheCyer8rj7B8tJC1anXlCFNrlf.jpg",
-      "description": "Un pass VIP inédit vous permet de suivre Taylor Swift pendant qu'elle achève sa tournée hors normes.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:255251",
-      "type": "series",
-      "name": "Sean Combs : L'heure des comptes",
-      "poster": "https://image.tmdb.org/t/p/w500/py50U7d1XaWcr7tCsXC2LoM68dM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cxVywdc4vqU1dCG19FSg4t9nQgL.jpg",
-      "description": "Cette série documentaire décrypte les accusations choquantes qui visent Sean « Diddy » Combs et son empire Bad Boy, couvrant plusieurs années de sa vie et de sa carrière.",
-      "releaseInfo": "2025"
     }
   ]
 }

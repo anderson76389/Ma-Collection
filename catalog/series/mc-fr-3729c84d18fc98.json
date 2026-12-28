@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:341099",
+      "type": "series",
+      "name": "スピリットサークル",
+      "poster": "https://image.tmdb.org/t/p/w500/eJdBP4SpVX96nliyJgEjS4Ams9n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg",
+      "description": "Confronté à un péché grave commis par sa propre âme… Fuuta Okeya est un collégien capable de voir les esprits. Sa vie bascule lorsqu’il rencontre Kouko Ishigami, une mystérieuse nouvelle élève. Kouko lui révèle qu’ils partagent un lien destine qui remonte à leurs vies antérieures. Pourquoi Kouko en a-t-elle après lui ? Et pourquoi doit-il la combattre ? Déterminé à découvrir la vérité, Fuuta se lance dans un voyage extraordinaire à travers ses vies antérieures, traversant le temps et l'espace, depuis un passé lointain jusqu'à un futur lointain. Lorsque tous les secrets seront enfin révélés, leurs destins entremêlés mèneront-ils à la destruction… ou au salut ?",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:302020",
       "type": "series",
       "name": "Tetsuryō! Meet With Railroad Girls",
@@ -40,7 +49,7 @@
       "id": "tmdb:312850",
       "type": "series",
       "name": "Nia Liston: The Merciless Maiden",
-      "poster": "https://image.tmdb.org/t/p/w500/iSP99hEjoLqSVAnH4JHKa9kI4eL.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7sKHH0tO4GPfIwlZQbDdKptvaLw.jpg",
       "background": "https://image.tmdb.org/t/p/w780/5obfnImCRn0LzQnRb4jxuCJRlxd.jpg",
       "description": "Aux portes de la mort, une guerrière intrépide et invaincue, succombe à ses blessures et se réincarne dans le corps frêle et maladif de Nia Liston. À la recherche d’un adversaire capable de se hisser à sa hauteur, la jeune fille entreprend de recouvrer sa force, en dépit de ce nouveau corps dont elle va devoir percer les secrets si elle souhaite retrouver sa splendeur d’antan.",
       "releaseInfo": "2026"
@@ -49,7 +58,7 @@
       "id": "tmdb:336654",
       "type": "series",
       "name": "My Girlfriend's Friend",
-      "poster": "https://image.tmdb.org/t/p/w500/saOqlHkybF06dYdFycUTROZI75o.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/rT7WxYIaecmLPzbelYcij27E1Nj.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
       "description": "Un jeune homme vit sa première relation amoureuse, mais son bonheur est perturbé par l'amie de sa petite amie. Cette dernière tente de le séduire de manière insistante par des approches provocantes. Il se retrouve tiraillé entre sa loyauté et un désir interdit.",
       "releaseInfo": "2026"
@@ -168,15 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/4WfTtcDLBycYQzryGYwZRpyxBvZ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/wpNi39uaat5A1VhaVpdcQlKuMB5.jpg",
       "description": "Fia a toujours rêvé de devenir une grande chevalière, même si elle ne manie pas très bien l'épée. Mais tandis qu'elle est à l'article de la mort, un combat réveille en elle des souvenirs de sa vie antérieure : celle de la sainte légendaire qui avait vaincu le roi des démons. Ses pouvoirs lui reviennent, mais ses anciens ennemis refont également surface.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:285710",
-      "type": "series",
-      "name": "Suikoden",
-      "poster": "https://image.tmdb.org/t/p/w500/aCnMXOrLVUF32hFbSMRXLJwUtkd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sqfxKwR0mYva1LJlkMqIMNb2W36.jpg",
-      "description": "Alors que la guerre fait rage aux confins du Royaume de Highland, Riliu et son meilleur ami Jowy aspirent à retrouver la quiétude des temps passés. Mais lorsqu’une attaque les sépare et les contraint à traverser le territoire ennemi, ils découvrent que le conflit pourrait être le fruit d’une machination soigneusement orchestrée. Déterminés à faire éclater la vérité, les deux soldats entreprennent…",
       "releaseInfo": "2026"
     }
   ]

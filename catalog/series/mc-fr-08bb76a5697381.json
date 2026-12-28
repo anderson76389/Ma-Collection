@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:328470",
+      "type": "series",
+      "name": "Scott Peterson: The New Evidence",
+      "poster": "https://image.tmdb.org/t/p/w500/c6IUly414Qx5pLAxa8gq3Ij1Mb2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hilfm2PaNG6OFbMUAiyptiWcVFm.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:324454",
       "type": "series",
       "name": "Late Night Law",
@@ -150,14 +158,6 @@
       "name": "Ozark Law",
       "poster": "https://image.tmdb.org/t/p/w500/jdlgqK78rFp2lx54gJDjrSDjPN5.jpg",
       "background": "https://image.tmdb.org/t/p/w780/gJinaXMDVPStjPthSReaMrptbZH.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:279937",
-      "type": "series",
-      "name": "Homicide Squad New Orleans",
-      "poster": "https://image.tmdb.org/t/p/w500/gOPrLLvzB4m8Ifh9nOidepYZ7z4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5SxLIVFpPvg6eBAEoEauXsxPsaP.jpg",
       "releaseInfo": "2025"
     }
   ]

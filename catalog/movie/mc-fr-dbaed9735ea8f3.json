@@ -46,8 +46,8 @@
     {
       "id": "tmdb:1736490",
       "type": "movie",
-      "name": "Un peu de lumière",
-      "poster": "https://image.tmdb.org/t/p/w500/8kb96ECYdM6u02BuVDMNJxMY2sK.jpg",
+      "name": "Un rayon de lumière",
+      "poster": "https://image.tmdb.org/t/p/w500/wI1nC5SPpqkkIHK1WxWjRIoEnP3.jpg",
       "background": "https://image.tmdb.org/t/p/w780/kpXBFnbHvEe99vQfhn0TDZW47LU.jpg",
       "description": "Un médecin, arrêté pour avoir soigné clandestinement des manifestants, décide de mettre fin à ses jours. Il consacre sa dernière journée à ses proches — jusqu’à ce que ses certitudes vacillent.",
       "releaseInfo": "2026"
@@ -68,6 +68,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/cj3uvHPlfEmdy8veYczXs7ibHah.jpg",
       "background": "https://image.tmdb.org/t/p/w780/u017fKh6C7nhOyBeYdRPY8EdhMv.jpg",
       "description": "Lorsque Jawad, le meilleur ami de Haya, se fiance, son univers de célibataire invétérée s'écroule — car qui aurait pu imaginer que le grand amour se cachait dans la « friend zone » ?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1582058",
+      "type": "movie",
+      "name": "خلى بالك من نفسك",
+      "poster": "https://image.tmdb.org/t/p/w500/6NC2oxIVAjbkW2C6LL9tUF1WsFC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xxZVFYMBri4dlwtpXu8hnHFIICz.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -163,14 +171,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/3OBRXbnlhZxMPpfLMLzQwF29IMC.jpg",
       "background": "https://image.tmdb.org/t/p/w780/uiSaYXR0jLLWma0EPA1tcBhX6wT.jpg",
       "description": "Coincées sous terre pendant une tempête, trois élèves d'une école pour filles doivent surmonter leurs conflits personnels pour survivre.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1555331",
-      "type": "movie",
-      "name": "D.I.S.C.O.",
-      "poster": "https://image.tmdb.org/t/p/w500/zNjm76IFBxiXMZ7ldWrVSudWeqo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/l437c1NjyPl6jL1qZla7WeUlxFi.jpg",
       "releaseInfo": "2026"
     }
   ]

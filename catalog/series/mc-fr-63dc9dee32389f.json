@@ -5,7 +5,7 @@
       "type": "series",
       "name": "All Elite Wrestling: Dynamite",
       "poster": "https://image.tmdb.org/t/p/w500/uXst536FXtszhbUJzFikifRKvrK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6Jzs7CghAsMRH05u4sOQG6eBM2M.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vWdiP5OtIRqKyi6yKj8o6Wkaljp.jpg",
       "description": "All Elite Wrestling (AEW) est une fédération de catch américaine basée à Jacksonville en Floride. La compagnie a été fondée par l’entrepreneur et dirigeant de football américain Tony Khan. Les lutteurs professionnels Cody Rhodes, ainsi que Matt et Nick Jackson, membre connus sous le nom de The Elite, sont les premiers talents sous contrat avec la compagnie en tant que lutteur. Ils sont aussi les vice-présidents exécutifs.",
       "releaseInfo": "2019"
     },
@@ -17,6 +17,14 @@
       "background": "https://image.tmdb.org/t/p/w780/xQtkFHvZfQN85Ir95ohYfxivcZ3.jpg",
       "description": "All Elite Wrestling Collision est un nouveau show de catch avec plus de performances athlétiques et des storylines plus prenantes : de nouveaux matchs passionnants, plus d'intrigues et d'action avec des stars telles que CM Punk, FTR et plus encore.",
       "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:108114",
+      "type": "series",
+      "name": "Road to the NHL Winter Classic",
+      "poster": "https://image.tmdb.org/t/p/w500/h1OnSoeMWvHWJbz7ZfMAVDECwHv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cFP4QVGaxI4MDdKbfbnl8o4LPVP.jpg",
+      "releaseInfo": "2010"
     }
   ]
 }

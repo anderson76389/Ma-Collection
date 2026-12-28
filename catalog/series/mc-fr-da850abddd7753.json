@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:224377",
+      "type": "series",
+      "name": "Harry Potter",
+      "poster": "https://image.tmdb.org/t/p/w500/Aahio8n39glkstegtRvMA3qqk2a.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+      "description": "Harry Potter n'a rien de spécial, du moins c'est ce que lui répète sa tante Pétunia. Mais lorsqu'une mystérieuse lettre d'admission à l'école de sorcellerie Poudlard lui parvient, elle lui ouvre les portes d'un monde caché fait de magie, d'amitié et d'aventures. Pourtant, derrière les murs enchantés de Poudlard se dissimulent de sombres secrets. Harry devra trouver le courage de faire ses preuves face au sorcier le plus redoutable de tous.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:171802",
       "type": "series",
       "name": "Blade Runner 2099",
@@ -168,15 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/ourBbG4B1dAjfFUCzuUYEZpR101.jpg",
       "background": "https://image.tmdb.org/t/p/w780/zoa11EvyuasC3j7PmH1QGftrSvf.jpg",
       "description": "Des membres de votre équipage ont été remplacés par un métamorphe extraterrestre déterminé à semer la confusion, à saboter le vaisseau et à tuer tout le monde. Éliminez l'imposteur ou devenez la victime de ses plans meurtriers.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:252107",
-      "type": "series",
-      "name": "Star City",
-      "poster": "https://image.tmdb.org/t/p/w500/nx33iPxIWH5uNGyvfWabKH0v3Ak.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rhJAGhOvkR8270bdXSSCzQSPY1a.jpg",
-      "description": "Dans une réalité alternative dans laquelle l'Union soviétique est la première nation à mettre un pied sur la lune, la course à l'espace est retracée de derrière le rideau de fer, montrant la vie des cosmonautes, des ingénieurs et des officiers du renseignement du programme spatial soviétique, ainsi que les risques que chacun d'eux a pris pour propulser l'humanité vers une nouvelle ère.",
       "releaseInfo": "2026"
     }
   ]

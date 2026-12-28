@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:343816",
+      "type": "series",
+      "name": "Drôles de bêtes",
+      "poster": "https://image.tmdb.org/t/p/w500/kUeHLmnwHs3yENO8Ezdjk4jtvXc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dlMG8mNyWiRQHWfDx7rXL3pspZg.jpg",
+      "description": "Ryan Reynolds raconte les frasques des créatures les plus insolites de la nature. Leurs comportements décalés et surprenants prouvent qu'il existe mille et une façons de s'épanouir dans le monde sauvage.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:340728",
       "type": "series",
       "name": "MEGASTORM",
@@ -160,15 +169,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/kJQL90dvjqkC8Lc0Ci29tqk2hcZ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/5RnuTD7AsrihhVDMoRCjFBZS8Nk.jpg",
       "description": "À travers les États-Unis, il y a environ 50 000 corps sans nom, qui étaient impossibles à identifier jusqu'à présent. Cette nouvelle série poignante suit le Projet ADN inconnu - une grande organisation pour la recherche et l'identification génétiques - dans son partenariat avec les forces de l'ordre pour résoudre les affaires classées, donner un nom aux corps non identifiés et donner des réponses aux familles à travers le pays.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:294862",
-      "type": "series",
-      "name": "Katrina 2005 : L’ouragan meurtrier",
-      "poster": "https://image.tmdb.org/t/p/w500/blpGO6acqpdSigoX7rT9zym4Avb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6xaB8qT8IiEvOSgmJ8JPzLE9IxV.jpg",
-      "description": "Retour sur le chaos et les conséquences de Katrina, un témoignage historique poignant.",
       "releaseInfo": "2025"
     }
   ]

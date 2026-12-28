@@ -1,12 +1,30 @@
 {
   "metas": [
     {
+      "id": "tmdb:1260649",
+      "type": "movie",
+      "name": "Jumanji : Bienvenue dans notre Monde",
+      "poster": "https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "description": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1003596",
       "type": "movie",
       "name": "Avengers : Doomsday",
       "poster": "https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
       "background": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "description": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1389765",
+      "type": "movie",
+      "name": "Batman: Knightfall Part 2: Knightquest",
+      "poster": "https://image.tmdb.org/t/p/w500/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+      "description": "Batman gît brisé sous les coups du machiavélique Bane. Bruce Wayne, paralysé, ne peut plus protéger Gotham : un successeur s'impose. Jean-Paul Valley, alias Azrael, hérite de la cape du Chevalier Noir. Mais ses méthodes bien plus violentes suffiront-elles à stopper Bane ?",
       "releaseInfo": "2026"
     },
     {
@@ -31,7 +49,7 @@
       "id": "tmdb:1300968",
       "type": "movie",
       "name": "Hunger Games : Lever de soleil sur la moisson",
-      "poster": "https://image.tmdb.org/t/p/w500/lDzaqRQC9IlglkygLxZaJFBm6vB.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3jDPLGpt7rHqiObTWCejedi9bgw.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "description": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais.",
       "releaseInfo": "2026"
@@ -50,7 +68,7 @@
       "type": "movie",
       "name": "Le Chat Chapeauté",
       "poster": "https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "description": "Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînant, eux et le public, dans un voyage fantastique à travers un monde encore jamais vu.",
       "releaseInfo": "2026"
     },
@@ -140,7 +158,7 @@
       "type": "movie",
       "name": "Spider-Man : Brand New Day",
       "poster": "https://image.tmdb.org/t/p/w500/6OEtkkzoyusZDm2uMJojlWZSLR9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
       "description": "Quatre ans se sont écoulés, Peter, désormais adulte, vit seul, s'est volontairement effacé de la vie et des souvenirs de ses proches. Luttant contre le crime dans un New York qui ne le reconnaît plus, il se consacre entièrement à la protection de la ville - un Spider-Man à plein temps - mais à mesure que les responsabilités s'intensifient, la pression provoque une transformation physique surprenante qui menace son existence, tandis qu'une étrange nouvelle vague de crimes donne naissance à l'une des menaces les plus redoutables qu'il ait jamais affrontées.",
       "releaseInfo": "2026"
     },
@@ -160,24 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/iprKhXVhUuGo3LbPurtB7Zcq6ph.jpg",
       "background": "https://image.tmdb.org/t/p/w780/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
       "description": "Lorsqu’une mystérieuse tempête surprend leur navire, la Pat’ Patrouille s’échoue sur une île tropicale encore inexplorée… et peuplée de dinosaures ! Ils y rencontrent Rex, un chiot courageux installé sur l’île depuis des années et devenu un véritable expert des dinosaures. Mais leur ennemi de toujours, M. Hellinger, arrive lui aussi sur l’île avec un projet dangereux : exploiter ses richesses naturelles en creusant des mines. Ses actions imprudentes déclenchent bientôt l’éruption d’un gigantesque volcan endormi. La Pat’ Patrouille se retrouve alors entraînée dans une série de missions de sauvetage spectaculaires, plus impressionnantes que tout ce qu’elle a connu jusqu’ici. Elle devra arrêter M. Hellinger et sauver l’île avant qu’il ne soit trop tard.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1318621",
-      "type": "movie",
-      "name": "Descendants : La Malédiction du Pays des Merveilles",
-      "poster": "https://image.tmdb.org/t/p/w500/y29AadGlANHW1GXbeXV8c0QHa0c.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qlfqDJ9Piv5ufzYA8j2319mwKZU.jpg",
-      "description": "Maintenant que la Reine de cœur est devenue gentille et que Cendrillon est en sécurité, tout semble parfait pour Red et Chloe. Mais elles ignorent qu'en changeant le passé, elles ont créé un nouveau méchant : le Chapelier fou. Quand ce dernier capture la Reine de cœur, Red et Chloe doivent faire équipe avec Pink, la nouvelle sœur de Red, Luis, le fils de Luisa Madrigal, et Max, le fils du Chapelier fou, pour la sauver et secourir le Pays des Merveilles.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1368337",
-      "type": "movie",
-      "name": "L'Odyssée",
-      "poster": "https://image.tmdb.org/t/p/w500/e0WY2Y5ED4KvAY1QXdroyMDHVwu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
-      "description": "Ulysse, roi d'Ithaque, entreprend un périple périlleux pour regagner son royaume après la guerre de Troie. Alors qu'ils traversent la Méditerranée avec ses soldats, ils se retrouvent bientôt à lutter non seulement contre les éléments, mais aussi contre une multitude d'obstacles mortels et de créatures mythiques.",
       "releaseInfo": "2026"
     }
   ]

@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1260649",
+      "type": "movie",
+      "name": "Jumanji : Bienvenue dans notre Monde",
+      "poster": "https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "description": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1170608",
       "type": "movie",
       "name": "Dune : Troisième partie",
@@ -16,6 +25,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/dyDgYGS6phGuJvqeJbSnaWu3iDc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg",
       "description": "Alors que le stress des fêtes approche à grands pas, la famille Heffley – au grand dam de Greg – prend une décision de dernière minute : s'envoler vers un complexe hôtelier « tout compris » sur une île, en quête d'un repos et d'une détente bien mérités. Mais, au fil de péripéties hilarantes, les Heffley découvrent bien vite que le paradis n'est peut-être pas tout à fait ce qu'on leur avait promis.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1455247",
+      "type": "movie",
+      "name": "Je vois des immeubles tomber comme la foudre",
+      "poster": "https://image.tmdb.org/t/p/w500/74i91K9bufHaMJ4LslBWk7CrNbt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hpeJZsjwcySRYOxveHZlETVBwE3.jpg",
+      "description": "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham, les secrets enfouis refont surface.",
       "releaseInfo": "2026"
     },
     {
@@ -40,7 +58,7 @@
       "id": "tmdb:1300968",
       "type": "movie",
       "name": "Hunger Games : Lever de soleil sur la moisson",
-      "poster": "https://image.tmdb.org/t/p/w500/lDzaqRQC9IlglkygLxZaJFBm6vB.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3jDPLGpt7rHqiObTWCejedi9bgw.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "description": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais.",
       "releaseInfo": "2026"
@@ -49,9 +67,9 @@
       "id": "tmdb:1567605",
       "type": "movie",
       "name": "Scrooge",
-      "poster": "https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1P0pCmXLJPb0CeLWEJYqiWVNJDZ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "description": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que par les esprits de Noëls du passé, du présent et du futur.",
+      "description": "Hanté par trois esprits la veille de Noël, Scrooge doit faire face à son passé, son présent et son avenir pour avoir une dernière chance de changer sa façon d’être et de se réconcilier avec ceux à qui il a causé du tort, dans sa quête de rédemption. Découvrez cette version sombre et amusante de l’histoire que vous aimez tant.",
       "releaseInfo": "2026"
     },
     {
@@ -59,7 +77,7 @@
       "type": "movie",
       "name": "Victorian Psycho",
       "poster": "https://image.tmdb.org/t/p/w500/hNa93P4GP6nxi5LybmIRvo1HMzZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nJdUhDy9by9Hg1zS2vz6fVWPjkl.jpg",
       "description": "En 1858, la gouvernante Winifred Notty arrive au manoir gothique isolé connu sous le nom d’Ensor House. Chargée de l'apprentissage des bonnes manières et de l'enseignement de l'histoire familiale aux enfants, elle devra y parvenir en dissimulant ses tendances psychopathiques. Alors que Winifred s’adapte à la vie d'Ensor House, des membres du personnel disparaissent mystérieusement; rapidement, les propriétaires du domaine en viennent à soupçonner leur nouvelle gouvernante.",
       "releaseInfo": "2026"
     },
@@ -95,7 +113,7 @@
       "type": "movie",
       "name": "Le Chat Chapeauté",
       "poster": "https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "description": "Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînant, eux et le public, dans un voyage fantastique à travers un monde encore jamais vu.",
       "releaseInfo": "2026"
     },
@@ -131,7 +149,7 @@
       "type": "movie",
       "name": "Klara et le Soleil",
       "poster": "https://image.tmdb.org/t/p/w500/zJZ1ii7XPAJkdBWKIQN2fyyz5cQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
       "description": "Klara est une amie artificielle qui ne souhaite qu'une chose: trouver le foyer idéal. Lorsque Klara rencontre Josie, chacune perçoit immédiatement chez l'autre une âme soeur. Josie entretient une relation compliquée avec sa mère et toutes deux ont traversé de lourdes épreuves, mais l'émerveillement sincère de Klara et sa loyauté sans faille commencent peu à peu à apaiser les blessures de cette famille et à apporter de la lumière dans l'univers complexe de Josie.",
       "releaseInfo": "2026"
     },
@@ -160,24 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/1ob7dZ1rvAgHOpVJGjJ2voibOp.jpg",
       "background": "https://image.tmdb.org/t/p/w780/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
       "description": "Lorsqu’un accident affecte les capacités de l’autrice de bestsellers, Verity Crawford, à achever son œuvre, une écrivaine solitaire, Lowen Ashleigh, qui peine à joindre les deux bouts est engagée pour lui prêter sa plume. En résidence dans la propriété reculée de la romancière, elle fait la découverte d’un manuscrit autobiographique glaçant et peine à démêler ce qui relève de la fiction ou de la réalité…",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1291366",
-      "type": "movie",
-      "name": "The Deputy",
-      "poster": "https://image.tmdb.org/t/p/w500/qL654LNOfBu49e12jnnQIv6mny.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3WBGquZOd4iNl288BmWzkp0Fbdy.jpg",
-      "description": "L’histoire suit Toby Sawyer, un adjoint du shérif à temps partiel dans le Mississippi rural, qui est réveillé en pleine nuit par le chef Krueger pour garder un corps jusqu’à l’arrivée du médecin légiste. Lorsqu’une heure plus tard le cadavre disparaît mystérieusement, Toby se lance dans une recherche effrénée...",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1503762",
-      "type": "movie",
-      "name": "Raison et Sentiments",
-      "poster": "https://image.tmdb.org/t/p/w500/hpYHHl0P978F6AX5Xeew0fi2ryI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
-      "description": "Une irrésistible nouvelle version du roman culte de Jane Austen, Raison et Sentiments, qui suit deux sœurs à travers leurs amours, leurs chagrins et le lien qui les unit d'une façon magistrale et profondément proche de nous.",
       "releaseInfo": "2026"
     }
   ]

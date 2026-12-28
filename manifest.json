@@ -598,11 +598,6 @@
     },
     {
       "type": "series",
-      "id": "mc-fr-bf862cdc6bd445",
-      "name": "Diffusion TV · BET · Épisodes diffusés cette semaine"
-    },
-    {
-      "type": "series",
       "id": "mc-fr-f5887fb1a72791",
       "name": "Diffusion TV · Bravo · Épisodes diffusés cette semaine"
     },
@@ -628,23 +623,13 @@
     },
     {
       "type": "series",
-      "id": "mc-fr-8044016da2630f",
-      "name": "Diffusion TV · Comedy Central · Épisodes diffusés cette semaine"
+      "id": "mc-fr-89a93897e12483",
+      "name": "Diffusion TV · CTV · Épisodes diffusés cette semaine"
     },
     {
       "type": "series",
       "id": "mc-fr-8c6456178a8448",
       "name": "Diffusion TV · Discovery · Épisodes diffusés cette semaine"
-    },
-    {
-      "type": "series",
-      "id": "mc-fr-7ec8b28e33bc82",
-      "name": "Diffusion TV · Disney Channel · Épisodes diffusés cette semaine"
-    },
-    {
-      "type": "series",
-      "id": "mc-fr-8bbba4bee29ccf",
-      "name": "Diffusion TV · Disney XD · Épisodes diffusés cette semaine"
     },
     {
       "type": "series",
@@ -713,16 +698,6 @@
     },
     {
       "type": "series",
-      "id": "mc-fr-2b622575d26ca1",
-      "name": "Diffusion TV · Nickelodeon · Épisodes diffusés cette semaine"
-    },
-    {
-      "type": "series",
-      "id": "mc-fr-21dbbed8aaf58f",
-      "name": "Diffusion TV · OWN · Épisodes diffusés cette semaine"
-    },
-    {
-      "type": "series",
       "id": "mc-fr-8e166216e68388",
       "name": "Diffusion TV · Oxygen · Épisodes diffusés cette semaine"
     },
@@ -740,6 +715,11 @@
       "type": "series",
       "id": "mc-fr-6ac590c6c1feaf",
       "name": "Diffusion TV · Sky Atlantic · Épisodes diffusés cette semaine"
+    },
+    {
+      "type": "series",
+      "id": "mc-fr-fbda3134d93bf6",
+      "name": "Diffusion TV · Sky Max · Épisodes diffusés cette semaine"
     },
     {
       "type": "series",

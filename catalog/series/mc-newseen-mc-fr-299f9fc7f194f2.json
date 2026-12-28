@@ -1,31 +1,49 @@
 {
   "metas": [
     {
-      "id": "tmdb:296244",
+      "id": "tmdb:290856",
       "type": "series",
-      "name": "Frisco King",
-      "poster": "https://image.tmdb.org/t/p/w500/yw0ugC2tlhjTZUAYrsF7W0ZcsW4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-      "description": "Après s'être lié d'amitié avec Dwight Manfredi lors des dix années de détention dans une prison fédérale, Russell Lee Washington Jr est envoyé à Tulsa par la famille mafieuse new-yorkaise Renzetti pour éliminer Dwight une bonne fois pour toutes. Mais une fois sur place, Russell est profondément marqué par ce que Dwight a bâti à Tulsa - un empire criminel atypique, bâti sur des règles de loyauté, de respect, et un certain sens de la justice. Inspiré par cette vision d’un nouveau départ, il décide de tourner le dos à sa mission.",
+      "name": "Marshals: A Yellowstone Story",
+      "poster": "https://image.tmdb.org/t/p/w500/jPOKjzCG8tgUigtWyA4ME9fNeia.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
+      "description": "Le ranch du Yellowstone derrière lui, Kayce Dutton rejoint une unité des U.S. Marhals. Cowboy et ancien Navy SEAL, il apporte la justice dans le Montana. Lui et ses coéquipiers sont le dernier rempart de la région dans la guerre contre la violence.",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:64198",
+      "id": "tmdb:97951",
       "type": "series",
-      "name": "Blaze et les Monster Machines",
-      "poster": "https://image.tmdb.org/t/p/w500/5DzjYIdgoePjMlmS7RCyUYWhpIK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5KrC0kondGLZ6cgZNrOazPYSXGb.jpg",
-      "description": "AJ est un mécano de 8 ans qui conduit son gros camion qu'il appelle « Blaze », le bolide le plus rapide d'Axle City. Les deux partent à l'aventure et trouvent sur leur chemin des problèmes de sciences et de maths. Ces problèmes, auxquels ils sont confrontés, sont causés par le rival de Blaze, Crusher, une semi-remorque qui fera tout pour vaincre ses rivaux jusqu'à la ligne d'arrivée.",
-      "releaseInfo": "2014"
+      "name": "Mayor of Kingstown",
+      "poster": "https://image.tmdb.org/t/p/w500/6rWIip9MZELAA0SKii5WqsBDCYW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/39bifj2FNytJ2m1cqOBcWMTKgmV.jpg",
+      "description": "Dans une petite ville du Michigan qui subsiste grâce à la prison locale et la vie policière comme criminelle qui règne autour du centre pénitencier. C'est l'histoire de la famille McClusky...",
+      "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:202297",
+      "id": "tmdb:2309",
       "type": "series",
-      "name": "Fire Country : Pompiers sur Appel",
-      "poster": "https://image.tmdb.org/t/p/w500/2qhBMwFtQIUQId8nhaywVqKTPLw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
-      "description": "En quête de rédemption et d'une peine de prison raccourcie, le jeune condamné Bode Donovan rejoint un programme de lutte contre les incendies qui le ramène dans sa petite ville natale du nord de la Californie, où lui et d'autres détenus travaillent aux côtés de pompiers d'élite pour éteindre d'énormes incendies dans la région.",
+      "name": "Danny Fantôme",
+      "poster": "https://image.tmdb.org/t/p/w500/tU7bcYn1sBq0QAdWuhXFN1esIvV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lnHFty7PsAnizaNjb509Kps6qeP.jpg",
+      "description": "Un jeune garçon du nom de Danny Fenton, dont les parents sont tous deux des scientifiques chasseurs de fantômes, réside dans la ville d'Amity Park.\n\nUn jour, il découvre une sorte de porte gigantesque dans le laboratoire de ses parents. Il s'agit du « Portail Fenton », qui ouvre un passage direct vers la dimension des fantômes. Il décide d'essayer la machine avant le retour de ses parents, mais l'énergie ectoplasmique déployée accidentellement par le Portail Fenton lui confère des pouvoirs surnaturels propres aux fantômes : une force, une vitesse et une résistance surhumaine, ainsi que les pouvoirs de voler, devenir invisible et traverser les murs. Au fur et à mesure de la série, il développe d'autres pouvoirs. Mais parfois, ses pouvoirs diminuent.",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "tmdb:103516",
+      "type": "series",
+      "name": "Star Trek: Strange New Worlds",
+      "poster": "https://image.tmdb.org/t/p/w500/tv3W5DNDzeQaHFFrrqDZ4joCQcN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fZJs6xgU9dqIg9phIXjZAZOInzy.jpg",
+      "description": "Suivez Christopher Pike, Spock et le numéro un dans la décennie qui a précédé l'arrivée du capitaine Kirk à bord de l'Enterprise alors qu'ils explorent de nouveaux mondes autour de la galaxie.",
       "releaseInfo": "2022"
+    },
+    {
+      "id": "tmdb:3322",
+      "type": "series",
+      "name": "Oz",
+      "poster": "https://image.tmdb.org/t/p/w500/oTQ9PUnCgf9CimYeWuDGp8iaT07.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6g75a6wnJWrljoLJBjaNWcsK7Lq.jpg",
+      "description": "Oz. Oswald. Pénitencier de haute sécurité. Emerald city. Quartier expérimental de la prison créé par le visionnaire Tim McManus qui souhaite améliorer les conditions de vie des détenus. Mais dans cet univers clos et étouffant se recrée une société terrifiante où dominent la haine, la violence, la peur, la mort. Où tout espoir est vain, où la rédemption est impossible. \"Oz est l'endroit où je vis. Oz est l'endroit où je vais mourir, où la plupart d'entre nous vont mourir. Ce que nous sommes importe peu. Ce que nous allons devenir ne compte pas\" explique le narrateur depuis sa cage en verre. Bienvenue dans l'antichambre de l'enfer.",
+      "releaseInfo": "1997"
     }
   ]
 }

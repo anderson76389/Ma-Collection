@@ -18,24 +18,6 @@
       "releaseInfo": "1984"
     },
     {
-      "id": "tmdb:37678",
-      "type": "series",
-      "name": "The Voice (États-Unis)",
-      "poster": "https://image.tmdb.org/t/p/w500/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
-      "description": "Les meilleurs chanteurs du pays s’affrontent dans un grand concours de chant, dont le gagnant est couronné « The Voice ». Le programme repose sur un format innovant en quatre étapes : les auditions à l’aveugle, les battles, les épreuves éliminatoires et, les prestations en direct.",
-      "releaseInfo": "2011"
-    },
-    {
-      "id": "tmdb:14658",
-      "type": "series",
-      "name": "Survivor",
-      "poster": "https://image.tmdb.org/t/p/w500/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1oaj0RL4cM0WuUQJUuarpVWrhb0.jpg",
-      "description": "Une aventure dans laquelle un groupe de personnes ont échoué sur une ile isolée. Le dernier survivant de cette aventure repartira chez lui avec la somme d'1 millions de dollars.",
-      "releaseInfo": "2000"
-    },
-    {
       "id": "tmdb:31991",
       "type": "series",
       "name": "WWE NXT",
@@ -43,6 +25,22 @@
       "background": "https://image.tmdb.org/t/p/w780/2ugy3IP3yvdRdEepHDOml82TKFT.jpg",
       "description": "WWE NXT est une émission et une académie de catch de la World Wrestling Entertainment (WWE), devenue depuis le 20 juin 2012, la troisième division de la WWE avec Raw et SmackDown. Cette nouvelle division met en avant des nouveaux catcheurs, d'abord sélectionnés dans l'ancien club-école de la WWE, la Florida Championship Wrestling, puis sur la scène indépendante internationale.",
       "releaseInfo": "2010"
+    },
+    {
+      "id": "tmdb:46707",
+      "type": "series",
+      "name": "WWE Main Event",
+      "poster": "https://image.tmdb.org/t/p/w500/cy4Ceb9iWPzHn7V0J0F13h1Zhx3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tPcJ2gGjyeSocDXKh1XMyM0SIZz.jpg",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "tmdb:2051",
+      "type": "series",
+      "name": "The Price Is Right",
+      "poster": "https://image.tmdb.org/t/p/w500/7MSqORrf1RZsmLUTQ2XoEJEtzt5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
+      "releaseInfo": "1972"
     },
     {
       "id": "tmdb:1549",
@@ -54,36 +52,13 @@
       "releaseInfo": "1999"
     },
     {
-      "id": "tmdb:46707",
+      "id": "tmdb:249522",
       "type": "series",
-      "name": "WWE Main Event",
-      "poster": "https://image.tmdb.org/t/p/w500/cy4Ceb9iWPzHn7V0J0F13h1Zhx3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ajAG3632pM9QnSOBcsKuFtTgTq2.jpg",
-      "releaseInfo": "2012"
-    },
-    {
-      "id": "tmdb:92661",
-      "type": "series",
-      "name": "25 Words or Less",
-      "poster": "https://image.tmdb.org/t/p/w500/gwu2aVl89amkSfBL5TqhvazYQAE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zi7hR8mfpApWoj3N3poBsJW9uxL.jpg",
-      "releaseInfo": "2018"
-    },
-    {
-      "id": "tmdb:2051",
-      "type": "series",
-      "name": "The Price Is Right",
-      "poster": "https://image.tmdb.org/t/p/w500/7MSqORrf1RZsmLUTQ2XoEJEtzt5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
-      "releaseInfo": "1972"
-    },
-    {
-      "id": "tmdb:6390",
-      "type": "series",
-      "name": "Escape to the Country",
-      "poster": "https://image.tmdb.org/t/p/w500/cIJsjd0HdyKIODAgPuXeEpOAJ9j.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vzw3tHpCWkGUsVwLV0SvqMHZJqt.jpg",
-      "releaseInfo": "2002"
+      "name": "Beast Games",
+      "poster": "https://image.tmdb.org/t/p/w500/lRGPSBjAT7piQJj2zKUJbChND34.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
+      "description": "Un millier de concurrents vont s'affronter dans des épreuves physiques et mentales à couper le souffle, pour tenter de gagner la somme de 5 millions de dollars. Chaque semaine, les participants devront faire preuve de force et d'esprit pour rester dans la course et remporter le premier prix.",
+      "releaseInfo": "2024"
     },
     {
       "id": "tmdb:1711",
@@ -92,24 +67,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/b9Ki18BAlZqtU28THIgUkSfnq8T.jpg",
       "background": "https://image.tmdb.org/t/p/w780/d1MtRbMampXOZ7il2dDF6fDTTNU.jpg",
       "releaseInfo": "2004"
-    },
-    {
-      "id": "tmdb:4086",
-      "type": "series",
-      "name": "Burgers and Co avec Guy FIERI",
-      "poster": "https://image.tmdb.org/t/p/w500/fPpDR6kw8bA0iZ8a0dUbexVVzn3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tKtxE1KzqKDg3HIXNnlr7VpuWzd.jpg",
-      "description": "Les « diners » et les « drive-ins » vintage étant de plus en plus tendance chez les gourmets, Guy Fieri sillonne les États-Unis à la recherche des meilleurs burgers, barbecues et fritures du pays, souvent plébiscités par les locaux. Dans chaque resto, Fieri discute avec le personnel et les clients et leur demande leur avis sur la nourriture. Guy Fieri sillonne les États-Unis à la recherche des meilleurs burgers, barbecues et fritures, souvent plébiscités par les locaux.",
-      "releaseInfo": "2007"
-    },
-    {
-      "id": "tmdb:2778",
-      "type": "series",
-      "name": "Wheel of Fortune",
-      "poster": "https://image.tmdb.org/t/p/w500/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
-      "description": "Ce jeu télévisé voit les concurrents résoudre des énigmes de mots, similaires à celles utilisées dans Hangman, pour gagner de l'argent et des prix déterminés en faisant tourner une roue de carnaval géante.",
-      "releaseInfo": "1983"
     },
     {
       "id": "tmdb:62481",
@@ -121,21 +78,61 @@
       "releaseInfo": "2013"
     },
     {
-      "id": "tmdb:34634",
+      "id": "tmdb:60603",
       "type": "series",
-      "name": "Alaska : La ruée vers l'or",
-      "poster": "https://image.tmdb.org/t/p/w500/wzsQetFAT5pIMF98MWwE7sq9Hf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7phPrvswZeLQDc0n381q6xmgJGw.jpg",
-      "description": "Des passionnés sont prêts à tout, et surtout à mener une sérieuse compétition, afin d'arriver à extraire et amasser la plus grande quantité d'or possible, au coeur de sites miniers parmi les plus riches en Amérique.",
-      "releaseInfo": "2010"
+      "name": "Le mystère d'Oak Island",
+      "poster": "https://image.tmdb.org/t/p/w500/gtkxUUmHDF31iDUOlxQqUXmiU71.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3dGIUAlrWUvPDMP7mk6GFvkQcSb.jpg",
+      "description": "Rick et Marty Lagina, deux frères du Michigan passionnés depuis toujours par le mystère de Oak Island, redoublent d’efforts pour découvrir le trésor légendaire avec des machines sophistiquées.",
+      "releaseInfo": "2014"
     },
     {
-      "id": "tmdb:21755",
+      "id": "tmdb:2778",
       "type": "series",
-      "name": "Pawn Stars, les rois des enchères",
-      "poster": "https://image.tmdb.org/t/p/w500/3YxmQmoSbv9bXHYWIEDztstZguC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zzZzApaNDa2IxQUWo8x3Rbgs7iW.jpg",
-      "description": "L'émission met en scène la vie de la boutique de prêt sur gage Gold & Silver Pawn Shop à Las Vegas. Trois générations travaillent ensemble dans le magasin : Rick Harrison est propriétaire de la boutique avec son père Richard Benjamin Harrison dit « Le Vieux », et exploite le magasin avec son fils Corey Harrison dit « Big Hoss ». L'émission met aussi à l'honneur Austin Russell dit « Chumlee (en) », ami d'enfance de Corey et employé du magasin2. Des particuliers apportent des objets plus ou moins anciens qu'ils souhaitent le plus souvent vendre. Ces objets font l'objet d'une expertise (historique, état etc.) et une négociation s'engage pour en fixer le prix. Si la transaction aboutit, le paiement s'effectue en espèces. Entre ces scènes, l'émission montre les chamailleries au sein de l'équipe.",
+      "name": "Wheel of Fortune",
+      "poster": "https://image.tmdb.org/t/p/w500/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
+      "description": "Ce jeu télévisé voit les concurrents résoudre des énigmes de mots, similaires à celles utilisées dans Hangman, pour gagner de l'argent et des prix déterminés en faisant tourner une roue de carnaval géante.",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "tmdb:26870",
+      "type": "series",
+      "name": "Celebrity Masterchef",
+      "poster": "https://image.tmdb.org/t/p/w500/yXgAMMx9NStqN09jwTg3uX7PoZx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fDDzd3XMANnX30okdcu2rNrPSnz.jpg",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tmdb:62974",
+      "type": "series",
+      "name": "8 Out of 10 Cats Does Countdown",
+      "poster": "https://image.tmdb.org/t/p/w500/l4LGTlpRbGqgZURwzGXCZLHRr1k.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rALzi6BHoWdXuHjbOhzGjIKfhV4.jpg",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "tmdb:8425",
+      "type": "series",
+      "name": "Only Connect",
+      "poster": "https://image.tmdb.org/t/p/w500/mCS6E8Ca5RYthdYpz1j72Tr5AKD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jYK5uwwFNkoAHxW7THVrYdVEYBQ.jpg",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "tmdb:240407",
+      "type": "series",
+      "name": "Sidemen",
+      "poster": "https://image.tmdb.org/t/p/w500/asetB1Lzs7d1fcXpeGGZCSI2HRw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tOaVCRJdTmR0U13kKkCY5QBmeMg.jpg",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tmdb:114439",
+      "type": "series",
+      "name": "Let's Make a Deal",
+      "poster": "https://image.tmdb.org/t/p/w500/9e2zBDDJNzwKymAWDuLhgViPc06.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ojZdqcOI3PjVfeNAAtLoruT4Fpl.jpg",
       "releaseInfo": "2009"
     },
     {
@@ -148,29 +145,30 @@
       "releaseInfo": "2008"
     },
     {
-      "id": "tmdb:1265",
+      "id": "tmdb:50042",
       "type": "series",
-      "name": "Bargain Hunt",
-      "poster": "https://image.tmdb.org/t/p/w500/vhvVEe3JozMWaHjjcs7II3FK9Y3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qkSTUKxUnllR8M3H3aqDDQysiG0.jpg",
-      "releaseInfo": "2000"
+      "name": "Below Deck : La vie à bord",
+      "poster": "https://image.tmdb.org/t/p/w500/xMkYEWMGB7F7YfzJ24DPXoDj8vo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yL3g0vf5938of5GHQrfClzuLC15.jpg",
+      "description": "Le jeune équipage d'un yacht de croisière de luxe navigue sur des eaux troublées par l'amour, les exigences des passagers et bien d'autres remous dramatiques.",
+      "releaseInfo": "2013"
     },
     {
-      "id": "tmdb:114439",
+      "id": "tmdb:94038",
       "type": "series",
-      "name": "Let's Make a Deal",
-      "poster": "https://image.tmdb.org/t/p/w500/9e2zBDDJNzwKymAWDuLhgViPc06.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ojZdqcOI3PjVfeNAAtLoruT4Fpl.jpg",
-      "releaseInfo": "2009"
+      "name": "Canada's Drag Race : que la meilleure gagne",
+      "poster": "https://image.tmdb.org/t/p/w500/dA6hrYQqeni10PdTP35oUewdtFX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7Iw6wdO2NVW0YbYvUm9H35LFfSe.jpg",
+      "description": "Les drag queens mettent en valeur leur charisme, leur caractère unique, leur culot et leur talent canadiens pour devenir la première superstar du drag au Canada et gagner le grand prix de 100 000 $.",
+      "releaseInfo": "2020"
     },
     {
-      "id": "tmdb:249522",
+      "id": "tmdb:6480",
       "type": "series",
-      "name": "Beast Games",
-      "poster": "https://image.tmdb.org/t/p/w500/lRGPSBjAT7piQJj2zKUJbChND34.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
-      "description": "Un millier de concurrents vont s'affronter dans des épreuves physiques et mentales à couper le souffle, pour tenter de gagner la somme de 5 millions de dollars. Chaque semaine, les participants devront faire preuve de force et d'esprit pour rester dans la course et remporter le premier prix.",
-      "releaseInfo": "2024"
+      "name": "House Hunters",
+      "poster": "https://image.tmdb.org/t/p/w500/2WGhHei4SbocBacJ078mwzxOpLk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ao8nyHyawWnuwRXdAnGUXBsjHRm.jpg",
+      "releaseInfo": "1999"
     }
   ]
 }

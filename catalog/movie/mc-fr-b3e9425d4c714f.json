@@ -1,12 +1,30 @@
 {
   "metas": [
     {
+      "id": "tmdb:1260649",
+      "type": "movie",
+      "name": "Jumanji : Bienvenue dans notre Monde",
+      "poster": "https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "description": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1515392",
       "type": "movie",
       "name": "Bad Day",
       "poster": "https://image.tmdb.org/t/p/w500/jVu8oo7wJutvTMKxxiL2xrzuEvw.jpg",
       "background": "https://image.tmdb.org/t/p/w780/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
       "description": "Cameron Diaz incarne Joy dans cette comédie sur une mère célibataire qui, lors du pire jour de sa vie, se bat pour tenir une petite promesse faite à sa fille.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1391239",
+      "type": "movie",
+      "name": "Mona",
+      "poster": "https://image.tmdb.org/t/p/w500/6igPcpRqTffhFPodhJbWWWYRFP5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+      "description": "Lorsque Mona Friedman décroche un petit rôle dans un théâtre de quartier, cette femme au foyer discrète et effacée découvre un espace où, pour la première fois, elle peut exister pleinement. Elle se prend au jeu avec une intensité inattendue, jusqu’à transformer ce petit rôle en véritable combat personnel. Prête à tout pour lui donner du sens et en préserver l’intégrité artistique, elle n’hésite pas à tenir tête à un metteur en scène autoritaire. À mesure qu’elle s’affirme, elle trouve peu à peu sa place dans le monde - et se révèle à elle-même.",
       "releaseInfo": "2026"
     },
     {
@@ -68,7 +86,7 @@
       "type": "movie",
       "name": "Mickey, Noël seul à la maison",
       "poster": "https://image.tmdb.org/t/p/w500/tzsYZNwqSGsU2k26Cudv6pnAJ0r.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pP46ZQ9o8ibKMmopr4cIBlIX9x9.jpg",
       "description": "Mickey se réjouissait de passer Noël à la maison, mais ses plans changent lorsque Minnie lui fait, à lui et à sa bande, la surprise de billets pour passer les fêtes dans un célèbre palais de glace. Dans la cohue du matin pour sortir à temps, Mickey et Pluto sont laissés derrière et se retrouvent seuls à la maison. Ils doivent alors protéger leur domicile de deux vilains coriaces, un raton laveur et une belette, qui en veulent à leur souper de Noël, pendant que Minnie et la bande tentent désespérément de rentrer chez eux.",
       "releaseInfo": "2026"
     },
@@ -82,12 +100,21 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1599329",
+      "type": "movie",
+      "name": "100 % Noël",
+      "poster": "https://image.tmdb.org/t/p/w500/h0IsIi6QxeFfsobZHABfyP3krHV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/umIrgCdfDgZXXlzMCkLk38CURs.jpg",
+      "description": "Associée à contrecœur à une appli de rencontres, la podcasteuse Winona est jumelée sans le savoir à l'entrepreneur qui rénove la salle du réveillon de Noël de sa grand-mère.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1457866",
       "type": "movie",
       "name": "Les Nouvelles Mésaventures de Cliff Booth",
       "poster": "https://image.tmdb.org/t/p/w500/bnDQDRV4kRzg3NOkzOUg6qVKS6N.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
-      "description": "Huit ans après le film de 2019, Cliff navigue sur Hollywood dans son nouveau rôle de fixateur de studio.",
+      "background": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "description": "En tant que « fixer », Booth serait l'homme que les studios appelleraient quand quelque chose doit disparaître discrètement. Scandales, chantage, stars problématiques, même les corps. Il opère dans l'ombre, loyal, inébranlable et totalement imperturbable face à la saleté qui se cache sous la surface dorée d'Hollywood.",
       "releaseInfo": "2026"
     },
     {
@@ -151,33 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/8KKRRkvbIFrvwFzvg8026PquZWv.jpg",
       "background": "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
       "description": "Coincés par une tempête de neige durant les fêtes de fin d'année, Ryan Mitchell et Hannah Hendricks, deux éditeurs que tout oppose, doivent se rendre en voiture à New York, où chacun espère sauver sa carrière. Après un parcours semé d'embuches et de détours dans des petites villes, l'esprit des fêtes transforme leur rivalité farouche en une chose inattendue.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1567605",
-      "type": "movie",
-      "name": "Scrooge",
-      "poster": "https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "description": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que par les esprits de Noëls du passé, du présent et du futur.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1585239",
-      "type": "movie",
-      "name": "Club Kid",
-      "poster": "https://image.tmdb.org/t/p/w500/lfznSwfaXWLxW5TR09IoNV9OwhM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
-      "description": "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1570488",
-      "type": "movie",
-      "name": "Mon beau Noël de chien",
-      "poster": "https://image.tmdb.org/t/p/w500/wuFfq29NUhaksIIxg5EV24J3n2b.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
-      "description": "Winstead est un chien déterminé. Quand une urgence médicale déchire la famille Goss, il est prêt à tout pour rétablir l'harmonie avant le réveillon de Noël.",
       "releaseInfo": "2026"
     }
   ]

@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:224377",
+      "type": "series",
+      "name": "Harry Potter",
+      "poster": "https://image.tmdb.org/t/p/w500/Aahio8n39glkstegtRvMA3qqk2a.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+      "description": "Harry Potter n'a rien de spécial, du moins c'est ce que lui répète sa tante Pétunia. Mais lorsqu'une mystérieuse lettre d'admission à l'école de sorcellerie Poudlard lui parvient, elle lui ouvre les portes d'un monde caché fait de magie, d'amitié et d'aventures. Pourtant, derrière les murs enchantés de Poudlard se dissimulent de sombres secrets. Harry devra trouver le courage de faire ses preuves face au sorcier le plus redoutable de tous.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:342644",
       "type": "series",
       "name": "Mon meurtre préféré",
@@ -31,7 +40,7 @@
       "id": "tmdb:326440",
       "type": "series",
       "name": "JAŸ-Z in 8",
-      "poster": "https://image.tmdb.org/t/p/w500/kAD61DkvA5C4gThfJ5CWAaDkuWs.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/kt9CY69axln0gWuwb63aFn9Yh86.jpg",
       "background": "https://image.tmdb.org/t/p/w780/trSG5vNAzqhcrTMEnXKSODCMoxy.jpg",
       "releaseInfo": "2026"
     },
@@ -166,14 +175,6 @@
       "background": "https://image.tmdb.org/t/p/w780/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
       "description": "Du monde de Westeros nous vient une histoire improbable centrée sur les aventures d'un duo inattendu : le chevalier Ser Duncan et son écuyer l'Œuf.",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:303175",
-      "type": "series",
-      "name": "Alex vs ARod",
-      "poster": "https://image.tmdb.org/t/p/w500/qZyWiRLcD2uuiyVKE2TukxLVMY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pMwpgzXcS6WYmazRGChUNjt2zyn.jpg",
-      "releaseInfo": "2025"
     }
   ]
 }

@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1260649",
+      "type": "movie",
+      "name": "Jumanji : Bienvenue dans notre Monde",
+      "poster": "https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "description": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1003596",
       "type": "movie",
       "name": "Avengers : Doomsday",
@@ -13,7 +22,7 @@
       "id": "tmdb:1389765",
       "type": "movie",
       "name": "Batman: Knightfall Part 2: Knightquest",
-      "poster": "https://image.tmdb.org/t/p/w500/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
       "background": "https://image.tmdb.org/t/p/w780/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
       "description": "Batman gît brisé sous les coups du machiavélique Bane. Bruce Wayne, paralysé, ne peut plus protéger Gotham : un successeur s'impose. Jean-Paul Valley, alias Azrael, hérite de la cape du Chevalier Noir. Mais ses méthodes bien plus violentes suffiront-elles à stopper Bane ?",
       "releaseInfo": "2026"
@@ -40,7 +49,7 @@
       "id": "tmdb:1300968",
       "type": "movie",
       "name": "Hunger Games : Lever de soleil sur la moisson",
-      "poster": "https://image.tmdb.org/t/p/w500/lDzaqRQC9IlglkygLxZaJFBm6vB.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3jDPLGpt7rHqiObTWCejedi9bgw.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "description": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais.",
       "releaseInfo": "2026"
@@ -68,7 +77,7 @@
       "type": "movie",
       "name": "Le Chat Chapeauté",
       "poster": "https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "description": "Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînant, eux et le public, dans un voyage fantastique à travers un monde encore jamais vu.",
       "releaseInfo": "2026"
     },
@@ -76,7 +85,7 @@
       "id": "tmdb:1796104",
       "type": "movie",
       "name": "Omega",
-      "poster": "https://image.tmdb.org/t/p/w500/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/9dpeXqhwW0aEFTILBJBVTl9J438.jpg",
       "background": "https://image.tmdb.org/t/p/w780/cVXhhqmeZ9xIQTJ2PGsz8XB0BwT.jpg",
       "description": "Après avoir survécu à un tsunami catastrophique, Raven est exilé sur une île-prison isolée habitée par des créatures colossales connues sous le nom d'Omegas. Mais lorsqu'une nouvelle terreur émerge, elle doit empêcher l'histoire de se répéter, même si cela lui coûte la liberté.",
       "releaseInfo": "2026"
@@ -156,28 +165,19 @@
     {
       "id": "tmdb:1731694",
       "type": "movie",
-      "name": "LEGO Star Wars : The Mandalorian",
+      "name": "LEGO Star Wars: The Mandalorian",
       "poster": "https://image.tmdb.org/t/p/w500/x3HEvYXWOW6WHqsHmg2MUVy3SLm.jpg",
       "background": "https://image.tmdb.org/t/p/w780/upecGaCuQOIbSpdz85mrJ395UMg.jpg",
       "description": "Le Mandalorien et Grogu retrouvent leurs alliés improbables lors d’une fête épique pour célébrer leur héroïsme. Alors que leurs amis racontent leurs aventures à un public enthousiaste, une attaque de pirates menace.",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:1204680",
+      "id": "tmdb:1481529",
       "type": "movie",
-      "name": "Coyote vs. Acme",
-      "poster": "https://image.tmdb.org/t/p/w500/dFwseuSlDUNiwMuElDb3OAOQ8En.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
-      "description": "L'avocat Kevin Avery est engagé par Vil Coyote, un personnage des Looney Tunes qui veut attaquer en justice le conglomérat ACME. D'après lui, l'entreprise fabriquerait des produits défectueux. Kevin va découvrir que son ancien patron, Buddy Crane, est désormais le représentant légal de ladite société...",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1284186",
-      "type": "movie",
-      "name": "Sacrifice",
-      "poster": "https://image.tmdb.org/t/p/w500/tKgFIiKnB025K3j80jhHTYZhMpy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/12kgv64tdeBHGCtTsZAb7nNaJX5.jpg",
-      "description": "Un gala de charité est interrompu par l'attaque d'un violent groupe de radicaux lancés dans une mystérieuse quête pour accomplir une prophétie.",
+      "name": "Piège glacial",
+      "poster": "https://image.tmdb.org/t/p/w500/m1OZzUcU5xMN3ZJK93njjqq1kah.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fiMhHTj1BcYBdM15hRLbSNg3hBs.jpg",
+      "description": "Quand une avalanche contrôlée tourne mal, Martia, géologue, son ex-mari et leur fille se retrouvent prisonniers d'une télécabine, privés de tout contact avec l'extérieur.",
       "releaseInfo": "2026"
     }
   ]

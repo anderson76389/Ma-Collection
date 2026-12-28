@@ -28,6 +28,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1841173",
+      "type": "movie",
+      "name": "Marcos : Un autre monde est possible",
+      "poster": "https://image.tmdb.org/t/p/w500/bdTGMsNvvpgHhNBpVNAc6pOfFLQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3uQMXjqWI9ErEC60PIITHBlcKXF.jpg",
+      "description": "En 1994, un homme masqué, le sous-commandant Marcos, devient le visage du soulèvement zapatiste. Ce documentaire explore la résistance des zapatistes, toujours vivace aujourd'hui.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1568060",
       "type": "movie",
       "name": "Menteurs Parfaits",
@@ -136,7 +145,7 @@
       "id": "tmdb:1422041",
       "type": "movie",
       "name": "La bola negra",
-      "poster": "https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/qPRSua5y2CvqBgi2w1UhzQWOegw.jpg",
       "background": "https://image.tmdb.org/t/p/w780/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
       "description": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
       "releaseInfo": "2026"
@@ -165,15 +174,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/fWCEAgqwVgSqelrDS48F843ZHx7.jpg",
       "background": "https://image.tmdb.org/t/p/w780/i65y7cMae36K0giN0GRaMjAHUru.jpg",
       "description": "Marfil, fille d'un homme d'affaires espagnol, voit sa vie new-yorkaise basculer lorsqu'elle est enlevée puis mystérieusement relâchée. Son père engage un garde du corps, Sebastian Moore, et, contraints de passer tout leur temps ensemble, une attirance inévitable naît entre eux, dans un monde où les apparences sont trompeuses. Adapté du roman de Mercedes Ron, autrice de la saga À Contre-sens.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1744876",
-      "type": "movie",
-      "name": "Fito Paez : Le monde dans une chanson",
-      "poster": "https://image.tmdb.org/t/p/w500/vG6rXAyLSu5MqIZG5jTjP6tpdbl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tThekN7w7Kyo41FGrrKYfC0ViVE.jpg",
-      "description": "Un film documentaire qui observe, écoute et interagit avec Fito Páez dans une profonde intimité. La caméra, presque invisible, est témoin de chacun de ses gestes, l'accompagnant pendant plus d'un an lors d'enregistrements, de répétitions, de tournées et de concerts dans les grandes villes d'Amérique latine, d'Europe et des États-Unis. C'est aussi un voyage à travers la vie de l'un des plus grands artistes hispanophones : ses amours et ses peines, ses enfants et ses amitiés, ses excès, ses tragédies, ses échecs et ses succès.",
       "releaseInfo": "2026"
     }
   ]

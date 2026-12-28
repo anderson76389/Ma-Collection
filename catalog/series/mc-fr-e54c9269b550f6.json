@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:4086",
-      "type": "series",
-      "name": "Burgers and Co avec Guy FIERI",
-      "poster": "https://image.tmdb.org/t/p/w500/fPpDR6kw8bA0iZ8a0dUbexVVzn3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tKtxE1KzqKDg3HIXNnlr7VpuWzd.jpg",
-      "description": "Les « diners » et les « drive-ins » vintage étant de plus en plus tendance chez les gourmets, Guy Fieri sillonne les États-Unis à la recherche des meilleurs burgers, barbecues et fritures du pays, souvent plébiscités par les locaux. Dans chaque resto, Fieri discute avec le personnel et les clients et leur demande leur avis sur la nourriture. Guy Fieri sillonne les États-Unis à la recherche des meilleurs burgers, barbecues et fritures, souvent plébiscités par les locaux.",
-      "releaseInfo": "2007"
-    },
-    {
       "id": "tmdb:62481",
       "type": "series",
       "name": "Tous contre Bobby Flay",
@@ -26,15 +17,6 @@
       "background": "https://image.tmdb.org/t/p/w780/elqlGbwpRCNTw4rhyOwMU4JWhS.jpg",
       "description": "La recherche du meilleur boulanger des Fêtes commence alors que les boulangers amateurs entrent dans la cuisine, où ils montrent leurs traditions familiales et leurs superbes compétences en pâtisserie. Pour survivre aux défis de semaine en semaine, ils doivent prouver leurs capacités devant nos juges durs.",
       "releaseInfo": "2014"
-    },
-    {
-      "id": "tmdb:254514",
-      "type": "series",
-      "name": "Harry Potter : Les Sorciers de la pâtisserie",
-      "poster": "https://image.tmdb.org/t/p/w500/wz5mPvGj9L93bA4Rvmau9fh1GNS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9mDlwBdCu501924dXnzz2Gtc8XI.jpg",
-      "description": "Des chefs pâtissiers s'affrontent sur le thème de Harry Potter pour remporter la toute première Coupe des Sorciers de la Pâtisserie.",
-      "releaseInfo": "2024"
     }
   ]
 }

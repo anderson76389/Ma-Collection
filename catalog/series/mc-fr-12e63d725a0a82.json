@@ -1,22 +1,13 @@
 {
   "metas": [
     {
-      "id": "tmdb:502",
+      "id": "tmdb:224377",
       "type": "series",
-      "name": "1 Rue Sesame",
-      "poster": "https://image.tmdb.org/t/p/w500/14k9BfZ2p4rQBMeJ5crKTfUZVwD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
-      "description": "Le soleil est là ! Cette version revisitée de la série \"Sesame Street\" réunit les personnages que vous aimez, les séquences préférées des fans et de nouvelles façons de s'amuser.",
-      "releaseInfo": "1969"
-    },
-    {
-      "id": "tmdb:81723",
-      "type": "series",
-      "name": "The Gilded Age",
-      "poster": "https://image.tmdb.org/t/p/w500/l36aFd248esuJJ1uIe0Za96bLTR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-      "description": "Aux États-Unis, le Gilded Age désigne la période de prospérité qui suivit la guerre de Sécession. En 1882, la jeune Marian Brook quitte la Pennsylvanie après la mort de son père pour s'installer avec ses tantes aristocrates à New-York. Accompagnée par Peggy Scott, une écrivaine en devenir, Marian va découvrir la haute société et se retrouver au milieu d'un conflit entre une de ses tantes et leurs voisins, l'ambitieux magnat des chemins de fer George Russel et sa femme Bertha.",
-      "releaseInfo": "2022"
+      "name": "Harry Potter",
+      "poster": "https://image.tmdb.org/t/p/w500/Aahio8n39glkstegtRvMA3qqk2a.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+      "description": "Harry Potter n'a rien de spécial, du moins c'est ce que lui répète sa tante Pétunia. Mais lorsqu'une mystérieuse lettre d'admission à l'école de sorcellerie Poudlard lui parvient, elle lui ouvre les portes d'un monde caché fait de magie, d'amitié et d'aventures. Pourtant, derrière les murs enchantés de Poudlard se dissimulent de sombres secrets. Harry devra trouver le courage de faire ses preuves face au sorcier le plus redoutable de tous.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:273801",
@@ -28,13 +19,12 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:341164",
+      "id": "tmdb:108114",
       "type": "series",
-      "name": "Oobah : arnaques pour un monde meilleur",
-      "poster": "https://image.tmdb.org/t/p/w500/xVkq4ziRcMNgpOiGLmAn21aO5gH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/z2e43le4BfA1l2g16nN9M9DEGyl.jpg",
-      "description": "Oobah Butler s’attaque aux plus grandes industries et aux institutions les plus puissantes au monde. Pour s’infiltrer dans les univers du vin, du bien-être, de la royauté et bien d’autres, il élabore des stratagèmes complexes et toujours plus audacieux : il manipule les avis en ligne, se glisse dans la peau de personnages fictifs et lance de fausses entreprises assorties d’histoires totalement inventées.",
-      "releaseInfo": "2026"
+      "name": "Road to the NHL Winter Classic",
+      "poster": "https://image.tmdb.org/t/p/w500/h1OnSoeMWvHWJbz7ZfMAVDECwHv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cFP4QVGaxI4MDdKbfbnl8o4LPVP.jpg",
+      "releaseInfo": "2010"
     },
     {
       "id": "tmdb:342644",
@@ -43,6 +33,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/og6owqe2vPaVptvyEiIJgzDar8F.jpg",
       "background": "https://image.tmdb.org/t/p/w780/rc7ggGGGQe51K31d7Z4BvAzpxgK.jpg",
       "description": "Karen Kilgariff et Georgia Hardstark emmènent leur podcast, qui connaît un immense succès, en tournée à travers les États-Unis ; elles y mêlent récits de faits divers, humour et témoignages profondément personnels issus de leur communauté passionnée, les « Murderinos ».",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:346891",
+      "type": "series",
+      "name": "Making Magic",
+      "poster": "https://image.tmdb.org/t/p/w500/hYCgQGYnJvR4jPYjCNi29dueH6k.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5OGoOp2jyGU5Hjorysqk4NFENam.jpg",
       "releaseInfo": "2026"
     }
   ]

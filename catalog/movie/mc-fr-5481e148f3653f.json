@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1692422",
+      "type": "movie",
+      "name": "The Watcher",
+      "poster": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eND0sgEgZJ2TlnL1txWMazMxqJf.jpg",
+      "description": "Dans un Londres pluvieux et plongé dans l'obscurité, Miles, photographe solitaire et voyeuriste, arpente les rues pour capturer des portraits morbides d'inconnus à leur insu. Sous le pseudonyme de « Rain Catcher », il publie ses clichés sur les réseaux sociaux, où il s'est forgé une certaine notoriété.  Mais sa vie bascule lorsqu'il remarque la présence récurrente d'une mystérieuse femme dans ses photographies. Celle-ci semble le suivre partout et entreprend de saboter progressivement son existence. Alors que sa réputation, sa carrière et ses proches sont menacés, Miles se lance dans une enquête obsessionnelle pour découvrir l'identité de cette étrange poursuivante et comprendre ses véritables motivations.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1543469",
       "type": "movie",
       "name": "Heartland",
@@ -80,6 +89,24 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1361982",
+      "type": "movie",
+      "name": "The Room Below",
+      "poster": "https://image.tmdb.org/t/p/w500/nnQ9kmxEr332OSYhVcQqIsHgXI3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5zGpKdXLGFYFqX0we1blyFiH3J1.jpg",
+      "description": "Mia, une future mère et auteure acclamée de livres pour enfants, est confrontée à d'étranges événements dans sa maison lorsqu'un garçon, qui ressemble étrangement à son fils décédé, disparaît.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1514026",
+      "type": "movie",
+      "name": "Buddy",
+      "poster": "https://image.tmdb.org/t/p/w500/lfdInOrdyTGXOuFBOLefamy6AgI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kghxBvN7f3vUt377yjO4ygbefYN.jpg",
+      "description": "Des enfants piégés dans une émission de télévision en apparence joyeuse doivent trouver un moyen d'échapper à l'emprise sinistre de Buddy, la peluche adorée mais malveillante qui anime l'émission.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1422011",
       "type": "movie",
       "name": "It Ends",
@@ -148,33 +175,6 @@
       "name": "Time of Death",
       "poster": "https://image.tmdb.org/t/p/w500/gDbKETTKi8te7TiE0k6FfqAoSvR.jpg",
       "background": "https://image.tmdb.org/t/p/w780/z1RpdUplP1HrHRB5iX8kdVwN8WK.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1663525",
-      "type": "movie",
-      "name": "Mystères des harmonies hantées: La clé du château",
-      "poster": "https://image.tmdb.org/t/p/w500/l9Pm8DnilY7A1POSOacy1JEYE5Y.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/p8bXnT5In5gd9vIEDQNfzfHu2pr.jpg",
-      "description": "Lorsqu'une émission de chasse aux fantômes arrive en ville, c'est à Gethsémani et Eamon de résoudre le meurtre inattendu de l'animateur, permettant ainsi au nouvel esprit de passer dans l'autre monde.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1083381",
-      "type": "movie",
-      "name": "Backrooms",
-      "poster": "https://image.tmdb.org/t/p/w500/thQQ3BBBhGDtWm3UTtabhyDJd8U.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
-      "description": "Une étrange porte apparaît dans le sous-sol d'un magasin de meubles.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1330021",
-      "type": "movie",
-      "name": "De si remarquables créatures",
-      "poster": "https://image.tmdb.org/t/p/w500/ay12YxITkgfpY107arfcHfuLnQG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bVGHSe47W6oCQL1Q88pvRAet51A.jpg",
-      "description": "Tova, une veuve âgée, se lie d'une amitié improbable avec Marcellus, une pieuvre géante et pacifique qui vit dans l'aquarium où elle travaille. Sans que Tova le sache, Marcellus s'est donné pour mission de résoudre un mystère qui guérira le cœur de la veuve et la mènera à une découverte qui changera sa vie. Basé sur le livre à succès.",
       "releaseInfo": "2026"
     }
   ]

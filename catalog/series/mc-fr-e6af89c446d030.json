@@ -9,6 +9,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:335904",
+      "type": "series",
+      "name": "Buckingham Palace A Year in the Life",
+      "poster": "https://image.tmdb.org/t/p/w500/kjGigUdFVYIv7UHTa90Pm4V1YOl.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hNyhAekgp4fRTOEdCiPKdbWp6XO.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:334268",
       "type": "series",
       "name": "Forever Home",
@@ -152,15 +160,6 @@
       "name": "The Rumour",
       "poster": "https://image.tmdb.org/t/p/w500/4JeMr89guc4A0SxWA4q7qyvV8W5.jpg",
       "background": "https://image.tmdb.org/t/p/w780/vO0qT45UFxanyuzi52DX8LFXoGA.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:299916",
-      "type": "series",
-      "name": "Meurtres en Méditerranée",
-      "poster": "https://image.tmdb.org/t/p/w500/nHw9q9J9Kakvp3pSexel05u70vc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aVL8RX7F7F5tQlBlJaW6rFWI723.jpg",
-      "description": "Un duo improbable de combattantes du crime composé de deux sœurs très différentes. Shirley, une agricultrice néo-zélandaise à la recherche de son père, se rend à Athènes et rencontre sa demi-sœur et détective, Helen. Shirley commence bientôt à aider Helen à résoudre des crimes grâce à sa sagesse et à son esprit de brousse, tandis qu'elles tentent de retrouver leur père disparu.",
       "releaseInfo": "2025"
     }
   ]

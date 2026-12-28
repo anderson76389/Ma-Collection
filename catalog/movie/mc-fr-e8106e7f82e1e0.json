@@ -1,12 +1,21 @@
 {
   "metas": [
     {
+      "id": "tmdb:1389765",
+      "type": "movie",
+      "name": "Batman: Knightfall Part 2: Knightquest",
+      "poster": "https://image.tmdb.org/t/p/w500/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+      "description": "Batman gît brisé sous les coups du machiavélique Bane. Bruce Wayne, paralysé, ne peut plus protéger Gotham : un successeur s'impose. Jean-Paul Valley, alias Azrael, hérite de la cape du Chevalier Noir. Mais ses méthodes bien plus violentes suffiront-elles à stopper Bane ?",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:940009",
       "type": "movie",
       "name": "Ray Gunn",
       "poster": "https://image.tmdb.org/t/p/w500/6nk2JzxSHj8AsecBcL9wfQHObsX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-      "description": "À Metropia, une ville tentaculaire dans un futur alternatif vu depuis l'année 1939, le détective privé Raymond Gunn est entraîné dans une affaire impliquant des aliens, des meurtriers et une star des médias nommée Venus Nova.",
+      "background": "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+      "description": "Dans la ville rétrofuturiste de Metropia, le détective privé Raymond Gunn est pris dans une affaire impliquant des aliens, des meurtriers et une star des médias nommée Vénus Nova.",
       "releaseInfo": "2026"
     },
     {
@@ -28,11 +37,20 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1780407",
+      "type": "movie",
+      "name": "Snoopy présente : les 12 jours de Noël",
+      "poster": "https://image.tmdb.org/t/p/w500/uJ3Eb4zUtF1KFD5zd8CiYaFXWuu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
+      "description": "Afin de ne plus figurer sur la liste noire du père Noël, Snoopy fait de son mieux pour avoir une conduite irréprochable.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1117898",
       "type": "movie",
       "name": "Le Chat Chapeauté",
       "poster": "https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "description": "Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînant, eux et le public, dans un voyage fantastique à travers un monde encore jamais vu.",
       "releaseInfo": "2026"
     },
@@ -139,7 +157,7 @@
       "id": "tmdb:1716513",
       "type": "movie",
       "name": "Les Simpson : Extreme Makeover : Homer Edition",
-      "poster": "https://image.tmdb.org/t/p/w500/vim76mMXig00YRxN2iGYJASoGkP.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/p8QadmOzNsL7I74q1kfaV6SpvdF.jpg",
       "background": "https://image.tmdb.org/t/p/w780/4bW2662ZiJhJmK4IseCReVzgZ3C.jpg",
       "description": "La soirée en amoureux d'Homer et Marge tourne au cauchemar lorsque Marge apprend qu'Homer a laissé les enfants sans surveillance, avec pour seule « baby-sitter » la caméra de la sonnette. Frustrée par son mari imparfait, Marge, un peu éméchée, se met à imaginer une trilogie de fantasmes mettant en scène un Homer bien différent.",
       "releaseInfo": "2026"
@@ -160,24 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/gz64ZUKg4C4g1yfGD0o5opcBOKy.jpg",
       "background": "https://image.tmdb.org/t/p/w780/zMwhWailP1WY7sb6AoE6b8ugoy.jpg",
       "description": "Un petit animal des bois et un oiseau majestueux, ennemis jurés de la Vallée, qui échangent soudainement leurs corps et doivent faire équipe, en se mettant dans la peau  de l'autre, pour survivre à la plus folle aventure de leur vie.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:539745",
-      "type": "movie",
-      "name": "La Ferme des animaux",
-      "poster": "https://image.tmdb.org/t/p/w500/6pzI1DIlxwAFffw9OZcG6cr031U.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/msl0OTRGavjjzzPZmNuXbC0gv9M.jpg",
-      "description": "Un groupe d'animaux se rebellent contre leurs maîtres humains et prennent le contrôle de la ferme. Leur révolte terminée, ils sont confrontés à de nouveaux défis sous le règne d'un cochon rusé nommé Napoléon. Cette situation les oblige à trouver le courage de s'opposer à Napoléon.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1226863",
-      "type": "movie",
-      "name": "Super Mario Galaxy, le film",
-      "poster": "https://image.tmdb.org/t/p/w500/aSQktALDmbunDbwkuZbZFMEWVFr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
-      "description": "Mario et Luigi gèrent les tracas du royaume Champignon, se lient d'amitié avec Yoshi, tentent de réhabiliter mini-Bowser et se préparent pour l'anniversaire de Peach. Mais quand un appel à l'aide arrive de l'autre bout de la galaxie, l'équipe part découvrir des mondes nouveaux, des menaces inattendues et des personnages emblématiques, comme Rosalina et Bowser Jr.",
       "releaseInfo": "2026"
     }
   ]

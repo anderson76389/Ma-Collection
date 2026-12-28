@@ -5,8 +5,8 @@
       "type": "movie",
       "name": "Ray Gunn",
       "poster": "https://image.tmdb.org/t/p/w500/6nk2JzxSHj8AsecBcL9wfQHObsX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-      "description": "À Metropia, une ville tentaculaire dans un futur alternatif vu depuis l'année 1939, le détective privé Raymond Gunn est entraîné dans une affaire impliquant des aliens, des meurtriers et une star des médias nommée Venus Nova.",
+      "background": "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+      "description": "Dans la ville rétrofuturiste de Metropia, le détective privé Raymond Gunn est pris dans une affaire impliquant des aliens, des meurtriers et une star des médias nommée Vénus Nova.",
       "releaseInfo": "2026"
     },
     {
@@ -25,6 +25,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/95jDCfMC1MNXowaXxPpHuWP5zAr.jpg",
       "background": "https://image.tmdb.org/t/p/w780/z26LxXDMmAIzKr06FPDudCJyvsM.jpg",
       "description": "Des centaines d’années avant Pennywise, trois jeunes s’aventurent dans la forêt de l’Ouest où ils rencontrent un esprit ancien terrifiant.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1125627",
+      "type": "movie",
+      "name": "DreamQuil",
+      "poster": "https://image.tmdb.org/t/p/w500/gW1P8hhBisLO1Yy6PpupdQEjYK1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aRfZdEvvPYAoJNn25qJTTYmcyi2.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -52,6 +60,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/dkac4rAGzcLwmgDRN5quYKReV5j.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ifAdNCn67jW5y7hcDOUozjRBLU0.jpg",
       "description": "Laurel avait toujours imaginé que son premier baiser serait digne d'un conte de fées. Mais ce rêve vire au cauchemar lorsqu'elle se retrouve maudite : elle a désormais le pouvoir de voir la mort de toute personne qu'elle embrasse. Après qu'une vision lui a révélé que celui qui lui plaît est condamné à mourir dans une étrange série de meurtres visant ses amis les plus proches, elle se lance dans une course contre la montre pour démasquer le tueur avant que ce mystère ne se transforme en véritable massacre.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1514026",
+      "type": "movie",
+      "name": "Buddy",
+      "poster": "https://image.tmdb.org/t/p/w500/lfdInOrdyTGXOuFBOLefamy6AgI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kghxBvN7f3vUt377yjO4ygbefYN.jpg",
+      "description": "Des enfants piégés dans une émission de télévision en apparence joyeuse doivent trouver un moyen d'échapper à l'emprise sinistre de Buddy, la peluche adorée mais malveillante qui anime l'émission.",
       "releaseInfo": "2026"
     },
     {
@@ -159,24 +176,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/1x34FPfKP8uYO7LlzopbHpJFGAh.jpg",
       "background": "https://image.tmdb.org/t/p/w780/8nchwqjrC1YGT8aNNsHtGz87VTT.jpg",
       "description": "Dans un village de pêcheurs, un bateau apparaît mystérieusement dans le vieux port. La Rose de Nevada, perdue en mer avec tous ses hommes il y a 30 ans, est de retour. Pour les quelques personnes qui s'en souviennent, c'est un signe. La Rose of Nevada doit reprendre la mer, peut-être qu'alors la chance du village dévasté tournera. Nick accepte un emploi à bord du bateau pour tenter de subvenir aux besoins de sa famille. À ses côtés, Liam, nouvellement arrivé, se joint à l'équipage, afin d'échapper à son passé. Ils prennent la mer et, après un voyage réussi, rentrent au port. Mais quelque chose ne va pas. Ils ont remonté le temps et les villageois les accueillent comme s'ils étaient l'équipage d'origine.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1364953",
-      "type": "movie",
-      "name": "Mārama",
-      "poster": "https://image.tmdb.org/t/p/w500/7T7a2ybdD7l7YSlofgDvgJKPduO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fAVvEWnBCmJMouBvtXR35fg62xN.jpg",
-      "description": "Dans les landes désolées du Yorkshire du Nord en 1859 à l’époque de l’Angleterre victorienne, Mary Stevens, une femme māorie en quête de vérité sur ses origines, rejoint le manoir Hawkser. Entre les couloirs lugubres, apparaissent alors d’ancestrales visions qui révèlent peu à peu un mystère terrifiant.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1414413",
-      "type": "movie",
-      "name": "Sierra Madre",
-      "poster": "https://image.tmdb.org/t/p/w500/zE8Z6EiIzIHlzYyo35aAZZJzeOl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7ip5KR4eGFojBlEWKlw4cGxQCim.jpg",
-      "description": "Le capitaine Jordan Wright et son unité des forces spéciales américaines assistent au mariage de leur camarade Alberto dans une petite ville d'Amérique du Sud. Lorsque celui-ci est brutalement assassiné, ils jurent de protéger la population et de le venger. Assiégés par un cartel impitoyable, ils livrent un ultime combat pour défendre les leurs.",
       "releaseInfo": "2026"
     }
   ]

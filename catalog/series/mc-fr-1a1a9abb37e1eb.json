@@ -9,37 +9,12 @@
       "releaseInfo": "1984"
     },
     {
-      "id": "tmdb:92661",
-      "type": "series",
-      "name": "25 Words or Less",
-      "poster": "https://image.tmdb.org/t/p/w500/gwu2aVl89amkSfBL5TqhvazYQAE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zi7hR8mfpApWoj3N3poBsJW9uxL.jpg",
-      "releaseInfo": "2018"
-    },
-    {
       "id": "tmdb:2051",
       "type": "series",
       "name": "The Price Is Right",
       "poster": "https://image.tmdb.org/t/p/w500/7MSqORrf1RZsmLUTQ2XoEJEtzt5.jpg",
       "background": "https://image.tmdb.org/t/p/w780/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
       "releaseInfo": "1972"
-    },
-    {
-      "id": "tmdb:2778",
-      "type": "series",
-      "name": "Wheel of Fortune",
-      "poster": "https://image.tmdb.org/t/p/w500/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
-      "description": "Ce jeu télévisé voit les concurrents résoudre des énigmes de mots, similaires à celles utilisées dans Hangman, pour gagner de l'argent et des prix déterminés en faisant tourner une roue de carnaval géante.",
-      "releaseInfo": "1983"
-    },
-    {
-      "id": "tmdb:114439",
-      "type": "series",
-      "name": "Let's Make a Deal",
-      "poster": "https://image.tmdb.org/t/p/w500/9e2zBDDJNzwKymAWDuLhgViPc06.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ojZdqcOI3PjVfeNAAtLoruT4Fpl.jpg",
-      "releaseInfo": "2009"
     },
     {
       "id": "tmdb:249522",
@@ -51,6 +26,23 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tmdb:2778",
+      "type": "series",
+      "name": "Wheel of Fortune",
+      "poster": "https://image.tmdb.org/t/p/w500/4S36URhKU4sBL1gC2B5UxmTlZMl.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/A6Sp44grqCnvKs5Plhy3oQncUrq.jpg",
+      "description": "Ce jeu télévisé voit les concurrents résoudre des énigmes de mots, similaires à celles utilisées dans Hangman, pour gagner de l'argent et des prix déterminés en faisant tourner une roue de carnaval géante.",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "tmdb:62974",
+      "type": "series",
+      "name": "8 Out of 10 Cats Does Countdown",
+      "poster": "https://image.tmdb.org/t/p/w500/l4LGTlpRbGqgZURwzGXCZLHRr1k.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rALzi6BHoWdXuHjbOhzGjIKfhV4.jpg",
+      "releaseInfo": "2013"
+    },
+    {
       "id": "tmdb:8425",
       "type": "series",
       "name": "Only Connect",
@@ -59,12 +51,28 @@
       "releaseInfo": "2008"
     },
     {
-      "id": "tmdb:3863",
+      "id": "tmdb:114439",
       "type": "series",
-      "name": "Countdown",
-      "poster": "https://image.tmdb.org/t/p/w500/dMQxcOLpq0D6TEOZCotxZ3zZv81.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/blrKzHCgz9LItbKGMrlOrSzHFlr.jpg",
-      "releaseInfo": "1982"
+      "name": "Let's Make a Deal",
+      "poster": "https://image.tmdb.org/t/p/w500/9e2zBDDJNzwKymAWDuLhgViPc06.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ojZdqcOI3PjVfeNAAtLoruT4Fpl.jpg",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tmdb:55089",
+      "type": "series",
+      "name": "Who Wants to Be a Millionaire?",
+      "poster": "https://image.tmdb.org/t/p/w500/upsSj24N6lfI3qFkk4UmmxtX38x.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oyF43S8V9Vq2Q1EkDz08ldRLZpJ.jpg",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "tmdb:153720",
+      "type": "series",
+      "name": "The Weakest Link",
+      "poster": "https://image.tmdb.org/t/p/w500/zmOwXMeVWgRNmn8wVypnUZAhRgy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lE1KM0vBd61lho2O0qdPxEa8CYm.jpg",
+      "releaseInfo": "2021"
     },
     {
       "id": "tmdb:113890",
@@ -75,14 +83,6 @@
       "releaseInfo": "2020"
     },
     {
-      "id": "tmdb:258321",
-      "type": "series",
-      "name": "Jet Lag: The Game",
-      "poster": "https://image.tmdb.org/t/p/w500/9XhuLVDsLfNV6DUQXQhgf8uRWAD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pz1pXAwnI3SUIHcL8YRCwjzncAE.jpg",
-      "releaseInfo": "2022"
-    },
-    {
       "id": "tmdb:204031",
       "type": "series",
       "name": "Make Some Noise",
@@ -91,28 +91,53 @@
       "releaseInfo": "2022"
     },
     {
-      "id": "tmdb:231730",
+      "id": "tmdb:258321",
       "type": "series",
-      "name": "The Floor",
-      "poster": "https://image.tmdb.org/t/p/w500/p2jQNn7fhl9PpjaowmxmdDwTYIl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cHznGpISn6Uxy9EyLel5eX7WrXG.jpg",
-      "releaseInfo": "2024"
+      "name": "Jet Lag: The Game",
+      "poster": "https://image.tmdb.org/t/p/w500/9XhuLVDsLfNV6DUQXQhgf8uRWAD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pz1pXAwnI3SUIHcL8YRCwjzncAE.jpg",
+      "releaseInfo": "2022"
     },
     {
-      "id": "tmdb:234773",
+      "id": "tmdb:96907",
       "type": "series",
-      "name": "Alan Carr's Picture Slam",
-      "poster": "https://image.tmdb.org/t/p/w500/gNWqIXaqweQj0aHYwPqfxl4Pn3v.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hJYDQy51Mtn0BdRfzvhdND8xbWI.jpg",
-      "releaseInfo": "2023"
+      "name": "Mask Singer (Royaume-Uni)",
+      "poster": "https://image.tmdb.org/t/p/w500/vMLKuw9l499nhCjozTQatmx139V.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ffKKwWJLGde7cGiG7okbj1RlLKy.jpg",
+      "description": "Concours de chant dans lequel des célébrités s’affrontent, avec une particularité majeure : leur identité est dissimulée par des masques intégraux. Il s’agit de l’adaptation britannique du succès international.",
+      "releaseInfo": "2020"
     },
     {
-      "id": "tmdb:300062",
+      "id": "tmdb:3863",
       "type": "series",
-      "name": "Win Win",
-      "poster": "https://image.tmdb.org/t/p/w500/p03gsgFMEoPVfp1Wv0S7Ai4qlZQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/84TmeoKghcb9BtcT0Mixc2NXEb2.jpg",
-      "releaseInfo": "2025"
+      "name": "Countdown",
+      "poster": "https://image.tmdb.org/t/p/w500/dMQxcOLpq0D6TEOZCotxZ3zZv81.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/blrKzHCgz9LItbKGMrlOrSzHFlr.jpg",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "tmdb:154214",
+      "type": "series",
+      "name": "Ant & Dec's Limitless Win",
+      "poster": "https://image.tmdb.org/t/p/w500/hhp2nXtKMYYxjUP5Fjj8O5p1ISt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/krEvKYWrWGHdenP2nCTizrv9nms.jpg",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tmdb:197259",
+      "type": "series",
+      "name": "The 1% Club",
+      "poster": "https://image.tmdb.org/t/p/w500/FfrR4S2WCJFPf9fLg0D6rFAr88.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/atNMZzKDSHOi1wKU2gMC1TKyrKC.jpg",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tmdb:329437",
+      "type": "series",
+      "name": "Top Trumps: The Comedy Pack",
+      "poster": "https://image.tmdb.org/t/p/w500/5yYpJYjaS20BWGgWQcruOd1oVF4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rwngFpJ5rQ02Ek2nsFHBUQqHHdI.jpg",
+      "releaseInfo": "2026"
     }
   ]
 }

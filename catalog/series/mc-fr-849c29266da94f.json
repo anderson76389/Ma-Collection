@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:224377",
+      "type": "series",
+      "name": "Harry Potter",
+      "poster": "https://image.tmdb.org/t/p/w500/Aahio8n39glkstegtRvMA3qqk2a.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+      "description": "Harry Potter n'a rien de spécial, du moins c'est ce que lui répète sa tante Pétunia. Mais lorsqu'une mystérieuse lettre d'admission à l'école de sorcellerie Poudlard lui parvient, elle lui ouvre les portes d'un monde caché fait de magie, d'amitié et d'aventures. Pourtant, derrière les murs enchantés de Poudlard se dissimulent de sombres secrets. Harry devra trouver le courage de faire ses preuves face au sorcier le plus redoutable de tous.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:288672",
       "type": "series",
       "name": "Orgueil et Préjugés",
@@ -41,7 +50,7 @@
       "type": "series",
       "name": "Nocturne",
       "poster": "https://image.tmdb.org/t/p/w500/gwoPlr2g3moHYZH05DyRZVgUf6m.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
       "description": "Lorsqu’une victime du célèbre tueur en série Jurek Walter refait surface en vie, l’enquêteur Jonah Lynn entame une course contre la montre pour retrouver sa dernière proie encore portée disparue. Sa protégée Saga Bauer travaille sous couverture pour faire parler le tueur.",
       "releaseInfo": "2026"
     },
@@ -86,7 +95,7 @@
       "type": "series",
       "name": "À l'est d'Éden",
       "poster": "https://image.tmdb.org/t/p/w500/ygwE4kbLxKApQoC26Q0DiJQnkMl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4NTBRl66VLpp5N88wxPaxpvwRMj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gb4DoVpjJYfMc0PzmAcwbVBkoWW.jpg",
       "description": "Au début du 20e siècle, une femme d'une indépendance farouche provoque une rupture entre deux frères, lançant une saga qui va s'étendre sur deux générations.",
       "releaseInfo": "2026"
     },
@@ -166,15 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/mZD2tsOsW8FTqgS40hOqWic4KkU.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mKrhRPB7rMvy0bIU1l1NYhgh1eI.jpg",
       "description": "Quand un coup de plusieurs millions tourne mal, Lucky, escroc virtuose, prend la fuite pour échapper au FBI et à un trafiquant sans pitié. Elle doit lutter pour sa survie, et pour quitter le métier.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:298939",
-      "type": "series",
-      "name": "The Dark",
-      "poster": "https://image.tmdb.org/t/p/w500/mcrx2gcVd5mVVOQrdEWXayFbvVB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ym3eW2NwcOqa1tBdSmckk8Oy3kG.jpg",
-      "description": "Une détective enquête sur une mort mystérieuse dans la campagne écossaise, soupçonnant qu'il s'agit du début d'une série meurtrière menaçant la paisible communauté rurale.",
       "releaseInfo": "2026"
     }
   ]

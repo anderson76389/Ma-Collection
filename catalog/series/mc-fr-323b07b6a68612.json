@@ -104,6 +104,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tmdb:296976",
+      "type": "series",
+      "name": "KPOPPED",
+      "poster": "https://image.tmdb.org/t/p/w500/6gtw4PN7WzLrWO825c6z72IjMdd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/h2sZ6klVi4wj695IPhvJyo4Rhhv.jpg",
+      "description": "Des légendes de la musique font équipe avec des stars de la K-pop lors de battles musicales spectaculaires. Elles interprètent leurs plus grands tubes version K-pop avec fougue et se lancent dans une compétition amicale dont le vainqueur pourra se vanter.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:293088",
       "type": "series",
       "name": "Love Island: Beyond the Villa",
@@ -161,15 +170,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/aKAz1l3x6hYCu2UqBVqiDRhc6Gt.jpg",
       "background": "https://image.tmdb.org/t/p/w780/kWjKMtfzxpmfXzhtJVlpBFOGK5s.jpg",
       "description": "Richard et James reviennent sur de grands moments de The Grand Tour, célébrant les gloires du moteur à combustion interne, notamment la sainte trinité des hypercars, les muscle cars de Detroit, un sprint urbain dans une Bugatti, le char d'assaut le plus fou du monde et une course entre le passé, le présent et le futur.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:282628",
-      "type": "series",
-      "name": "The Clubhouse : Un an avec les Red Sox",
-      "poster": "https://image.tmdb.org/t/p/w500/yp3QEWjwkTQzNImHbnQ8jPY7heV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jfrh6Xj71lA2Aib2LNI5F6XDC45.jpg",
-      "description": "Cette série documentaire immersive vous emmène dans les coulisses des Boston Red Sox, au plus près des joueurs, lors d'une saison 2024 pleine de rebondissements.",
       "releaseInfo": "2025"
     }
   ]

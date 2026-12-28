@@ -95,6 +95,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1641817",
+      "type": "movie",
+      "name": "Mark Normand: None Too Pleased",
+      "poster": "https://image.tmdb.org/t/p/w500/1tXecciNhN98sXK4quLlVWN1p9O.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dIH6gJ3WKK0ibc4HuE8J6ftt1CA.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1617908",
       "type": "movie",
       "name": "Taylor Tomlinson: Prodigal Daughter",
@@ -162,14 +170,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/73wbpsAR1OK0faQCNXYHA37rAld.jpg",
       "background": "https://image.tmdb.org/t/p/w780/37vus3DvFELdQOz7w5poPylDMFU.jpg",
       "description": "L'alter ego maléfique de Sarah Sherman, SARAH SQUIRM, fait son apparition à l'écran avec son premier spectacle de stand-up.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1581729",
-      "type": "movie",
-      "name": "Matt Rife: Unwrapped - A Christmas Crowd Work Special",
-      "poster": "https://image.tmdb.org/t/p/w500/dMmT1IWPEJSSLaklHZi7XyrTVyM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6lMnIh1QMtrPeQmt6Os8Xo84DVr.jpg",
       "releaseInfo": "2025"
     }
   ]

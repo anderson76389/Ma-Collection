@@ -1,12 +1,29 @@
 {
   "metas": [
     {
+      "id": "tmdb:1579433",
+      "type": "movie",
+      "name": "Missions Croisées 2",
+      "poster": "https://image.tmdb.org/t/p/w500/yoj3gPWWJGEYhOLwSUigjNJniPw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
+      "description": "Gang Mu, ancien agent des forces spéciales, mène une vie paisible depuis les événements de sa précédente mission. Mais cette tranquillité vole en éclats lorsque le Président fait appel à lui pour récupérer un trésor national volé, entraînant Gang Mu et son épouse, Mi Seon, dans la mission la plus dangereuse de leur carrière. Mi Seon, ancienne médaillée d’argent de tir aux Jeux asiatiques devenue détective chevronnée, vient d’être rétrogradée et mutée dans un commissariat provincial en bord de mer. Elle saisit alors l’occasion de revenir sur le terrain, et faire équipe à nouveau avec son mari promet de faire jaillir des étincelles, aussi bien sur le terrain qu’en dehors.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1483525",
       "type": "movie",
       "name": "Possible Love",
       "poster": "https://image.tmdb.org/t/p/w500/xbbtrASNT5BzcKrzULPBCSXtOW2.jpg",
       "background": "https://image.tmdb.org/t/p/w780/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
       "description": "Mi-ok et son époux Ho-seok, récemment licencié, mènent une vie tranquille avec leur jeune fils Cheol, jusqu'à leur rencontre, lors de funérailles, avec un couple dont le style de vie aisé est parfaitement opposé au leur : Ye-ji, une documentariste qui s'intéresse au parcours d'ouvriers licenciés, et son mari Sang-woo. Après avoir accepté de participer au tournage, Mi-ok se rapproche de Ye-ji et ressent un trouble grandissant pour le mystérieux Sang-woo. Tandis que leurs mondes entrent en collision, des tensions émergent dans leur quotidien.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1418428",
+      "type": "movie",
+      "name": "암살자(들)",
+      "poster": "https://image.tmdb.org/t/p/w500/c55ijsOdntj6P25vDwHLdgsBpmV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mCUZLymzVjfYJXEON4wg8ilx2H8.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -23,6 +40,14 @@
       "name": "경주기행",
       "poster": "https://image.tmdb.org/t/p/w500/2dAd2APyFUyJ6qEv9VFHdHQtQI6.jpg",
       "background": "https://image.tmdb.org/t/p/w780/AnsHGXWGBZBppDuYzLarXOOeL1u.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1307247",
+      "type": "movie",
+      "name": "오케이 마담 2",
+      "poster": "https://image.tmdb.org/t/p/w500/xDbrWXB9yb5aEdt4peVy8OWNP2Y.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ddrLCUT8hqSlEICTTbdlFYB5q4a.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -127,7 +152,7 @@
       "type": "movie",
       "name": "The King's Warden",
       "poster": "https://image.tmdb.org/t/p/w500/kkJB3SeUJp7Y0IXXLkv5QZHJGkH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1s1r4OOdnU8VX2inALVTA2q94uY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bapUcUy7pkQSwpeXeTtmu6CAkb3.jpg",
       "description": "Un jeune roi est détrôné et exilé dans un petit village situé dans une vallée de montagne, en compagnie de sa dame d'honneur. Il y fait la connaissance des villageois, dont le chef du village.",
       "releaseInfo": "2026"
     },
@@ -148,32 +173,6 @@
       "background": "https://image.tmdb.org/t/p/w780/8yzfrJQRt90oBjSnKoziXl0A42l.jpg",
       "description": "Piégés dans les rues les plus dangereuses de Gangnam, Mi-sun et Do-kyung misent tout sur un dernier pari désespéré, qui leur permettra peut-être de découvrir une cachette remplie d'argent sale et d'or qui leur offrira enfin la liberté.",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1264805",
-      "type": "movie",
-      "name": "Once we were us",
-      "poster": "https://image.tmdb.org/t/p/w500/3ajXIRwoTGvnlLWVPgZPrHgXIW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2xtajuwR5EGFQm4pXuykWoEu4u0.jpg",
-      "description": "Séoul, 2008. Dans un bus en direction de leur ville natale, le destin réunit Eun-ho et Jeong-won, déclenchant une amitié improbable. Tout en luttant contre une vie urbaine trépidante et fatiguée, ils se retrouvent à partager de nobles rêves et un amour qui semble extraordinaire. Mais les dures réalités de la vie finissent par les amener à se séparer. Plus d'une décennie après leur séparation, les deux se retrouvent de manière inattendue sur un vol de retour vers la Corée, où ils réfléchissent au temps perdu.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1466115",
-      "type": "movie",
-      "name": "Even If This Love Disappears Tonight",
-      "poster": "https://image.tmdb.org/t/p/w500/bMA6E5cu1QUMehjBZOjWjqQjhey.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iL5eGI9ctHdUOV4yG6dyGKctSEX.jpg",
-      "description": "Une lycéenne se réveille chaque matin sans aucun souvenir du jour précédent. Elle sort avec un camarade timide, mais l'amour peut-il s'épanouir dans cet éternel recommencement ?",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1400501",
-      "type": "movie",
-      "name": "윗집 사람들",
-      "poster": "https://image.tmdb.org/t/p/w500/7FJTNAJEC8Y41RhlLtbJ5xeFKSO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1o41rCxC1MQQtoclUgf6tsgSDas.jpg",
-      "releaseInfo": "2025"
     }
   ]
 }

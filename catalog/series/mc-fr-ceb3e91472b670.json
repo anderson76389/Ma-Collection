@@ -1,11 +1,20 @@
 {
   "metas": [
     {
+      "id": "tmdb:224377",
+      "type": "series",
+      "name": "Harry Potter",
+      "poster": "https://image.tmdb.org/t/p/w500/Aahio8n39glkstegtRvMA3qqk2a.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+      "description": "Harry Potter n'a rien de spécial, du moins c'est ce que lui répète sa tante Pétunia. Mais lorsqu'une mystérieuse lettre d'admission à l'école de sorcellerie Poudlard lui parvient, elle lui ouvre les portes d'un monde caché fait de magie, d'amitié et d'aventures. Pourtant, derrière les murs enchantés de Poudlard se dissimulent de sombres secrets. Harry devra trouver le courage de faire ses preuves face au sorcier le plus redoutable de tous.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:254630",
       "type": "series",
       "name": "12 12 12",
       "poster": "https://image.tmdb.org/t/p/w500/awWRxpVXFJGbumYp7OM0slCjzRG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
       "description": "Un braquage prend 12 mois à préparer, 12 heures à mettre à exécution, et un braqueur qui n'est pas arrêté dans les 12 jours ne le sera jamais. Dans un chassé-croisé haletant de trois temporalités, un agent du FBI et un criminel de carrière se livrent à un jeu dangereux du chat et de la souris, à travers l'Europe.",
       "releaseInfo": "2026"
     },
@@ -169,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/wE5jZDeQuiulaAtjeaEq0y8tpey.jpg",
       "background": "https://image.tmdb.org/t/p/w780/m8BuLCx997QVljT0wdss62QaRre.jpg",
       "description": "La véritable histoire de ces femmes méconnues qui ont fait basculer, en faveur du Nord, la guerre civile américaine. Une personnalité mondaine de l’État de Virginie, sa mère, une ancienne esclave et l’une des plus célèbres courtisanes de la ville agissent dans l’ombre du pouvoir confédéré. Elles transforment leur Underground Railroad en un réseau d’espionnage clandestin efficace et bien plus dangereux, risquant leur vie et leur liberté pour favoriser la victoire et sauver la démocratie américaine.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:270572",
-      "type": "series",
-      "name": "Sa majesté des mouches",
-      "poster": "https://image.tmdb.org/t/p/w500/uUE4zRhAhgCXCSQTOWrJXrK4RcZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yRqFvu6rIytqZlzY0pBVvZG3W0S.jpg",
-      "description": "Des garçons échoués sur une île tropicale se retrouvent entièrement livrés à eux‑mêmes, sans la moindre présence adulte. D'abord décidés à instaurer des règles et à préserver un semblant de civilisation, ils se répartissent les rôles et organisent la vie du groupe. Mais très vite, les tensions, la violence et la soif de pouvoir s'installent.",
       "releaseInfo": "2026"
     }
   ]

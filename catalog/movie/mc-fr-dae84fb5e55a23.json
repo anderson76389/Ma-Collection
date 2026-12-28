@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1379486",
+      "type": "movie",
+      "name": "Victorian Psycho",
+      "poster": "https://image.tmdb.org/t/p/w500/hNa93P4GP6nxi5LybmIRvo1HMzZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nJdUhDy9by9Hg1zS2vz6fVWPjkl.jpg",
+      "description": "En 1858, la gouvernante Winifred Notty arrive au manoir gothique isolé connu sous le nom d’Ensor House. Chargée de l'apprentissage des bonnes manières et de l'enseignement de l'histoire familiale aux enfants, elle devra y parvenir en dissimulant ses tendances psychopathiques. Alors que Winifred s’adapte à la vie d'Ensor House, des membres du personnel disparaissent mystérieusement; rapidement, les propriétaires du domaine en viennent à soupçonner leur nouvelle gouvernante.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1813355",
       "type": "movie",
       "name": "La Légende de Derry",
@@ -25,6 +34,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg",
       "background": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "description": "L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant plus rien à perdre, Matt se tourne vers un traitement expérimental qui lui rend miraculeusement son apparence... mais altère profondément sa perception de la réalité. Il sombre alors dans une spirale destructrice, consumé par un irrépressible désir de vengeance.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1255833",
+      "type": "movie",
+      "name": "Englouti",
+      "poster": "https://image.tmdb.org/t/p/w500/oHTsnadFChkOPfp86qneV4ZpcEM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+      "description": "Au large de la côte californienne, Jay Gardiner part à la recherche de la dépouille de son père récemment disparu. Alors qu'il sonde les fonds marins, le jeune plongeur se retrouve soudainement avalé par un énorme cachalot. Piégé dans l'estomac de l'animal, il ne lui reste plus qu'une heure d'oxygène. Tandis que le compte à rebours est lancé, Jay prend conscience que les leçons de vie durement transmises par son père pourraient bien être la clé de sa survie.",
       "releaseInfo": "2026"
     },
     {
@@ -102,7 +120,7 @@
       "type": "movie",
       "name": "Onslaught",
       "poster": "https://image.tmdb.org/t/p/w500/92SC3guG88KQmZ8GQBKNIxz5OrB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ewe8HWEMBpACziYjcDkNN7uUxa5.jpg",
       "description": "Lorsqu’une escouade de supersoldats génétiquement modifiés s’évade dans le désert, une redoutable tireuse d’élite de l’armée doit livrer une guerre sans merci pour sauver sa fille.",
       "releaseInfo": "2026"
     },
@@ -156,25 +174,8 @@
       "type": "movie",
       "name": "Teenage Sex and Death at Camp Miasma",
       "poster": "https://image.tmdb.org/t/p/w500/a5JvHUONtF8RyLL6M5nTlqqMJVE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/d1n2ySWSanU34eEsluRjfrjRq52.jpg",
       "description": "Un cinéaste queer est embauché pour diriger un nouvel épisode d'une franchise Slasher de longue date. Le réalisateur se fixe sur la perspective de lancer la «dernière fille» du film original, et les deux femmes entrent dans une frénésie de manie psychosexuelle.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1128204",
-      "type": "movie",
-      "name": "Feed",
-      "poster": "https://image.tmdb.org/t/p/w500/ma12gevcUAufhvjCyrsLVDvgFmg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4ZeaWA6DzFVOjWTi70b9ZAaQktf.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1477712",
-      "type": "movie",
-      "name": "Ice Cream Man",
-      "poster": "https://image.tmdb.org/t/p/w500/ef4rk6H8TWWf5I7wsSsu4TVncbW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
-      "description": "Une ville estivale idyllique sombre dans la folie lorsqu'un marchand de glaces sert aux enfants des douceurs sucrées aux conséquences terrifiantes.",
       "releaseInfo": "2026"
     }
   ]

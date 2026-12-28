@@ -1,21 +1,48 @@
 {
   "metas": [
     {
-      "id": "tmdb:39283",
+      "id": "tmdb:136105",
       "type": "series",
-      "name": "Les Real Housewives de Dallas",
-      "poster": "https://image.tmdb.org/t/p/w500/6liq1qoLQu4siW3kVisSRAfkxiu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2LEWLQ61ERXRffIhFrWfOxFFyil.jpg",
-      "description": "Bienvenue à Dallas ! Loin de chômer, les femmes au foyer les plus glamours du Texas ont des journées aussi remplies que leurs comptes en banque… Entre soirées, amitiés, vie de famille mouvementée et scandales en tout genre, pour les Real Housewives à l’ego sans limites et au caractère bien trempé, tous les coups sont permis pour briller et grimper les échelons de la société !",
-      "releaseInfo": "2016"
+      "name": "The Real Housewives Ultimate Girls Trip",
+      "poster": "https://image.tmdb.org/t/p/w500/iuQPOVpNbI3ttHSrhwfdMpZUhmy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sV1noYIJ2D5uwQOgfKcadDVWivD.jpg",
+      "description": "Les univers Bravo entrent en collision alors que des femmes au foyer emblématiques de différentes villes se réunissent pour le voyage ultime des filles dans les magnifiques îles Turques et Caïques.",
+      "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:203448",
+      "id": "tmdb:137678",
       "type": "series",
-      "name": "Southern Hospitality",
-      "poster": "https://image.tmdb.org/t/p/w500/8s2Ks6S8lf5IFl6mqyNtEnalB6r.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aIz1q4sC5mn2yhurw1XcshhA4cu.jpg",
-      "releaseInfo": "2022"
+      "name": "Paris in Love",
+      "poster": "https://image.tmdb.org/t/p/w500/y5QhON3PDTdywg5eT2qytJoiRBF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6KEzg4Kl4K1wJi2fpA5eeJALVzV.jpg",
+      "description": "Avec son fiancé, sa famille et ses amis, Paris Hilton organise le mariage le plus « sliving » de tous les temps tout en travaillant, en se relaxant et en se préparant pour son voyage en tant que maman potentielle.",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tmdb:247758",
+      "type": "series",
+      "name": "The Valley",
+      "poster": "https://image.tmdb.org/t/p/w500/iHlns2igeXlt2Gmz3cubTUOIQfa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nGBWSonchWojfZMV1eLOYoaq2R3.jpg",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:90628",
+      "type": "series",
+      "name": "Accident, Suicide or Murder",
+      "poster": "https://image.tmdb.org/t/p/w500/u3EXmG9v3unoE1YfxbwEOZFJ59K.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/romGXUxCnMUue5dg3iYSRocZolE.jpg",
+      "description": "L'émission explore les incroyables affaires réelles, retraçant les enquêtes de bout en bout, mettant en évidence les points d'alerte et les preuves irréfutables, ainsi que les comportements ayant mené aux tragédies concernées.",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tmdb:63014",
+      "type": "series",
+      "name": "Appelez-moi Caitlyn",
+      "poster": "https://image.tmdb.org/t/p/w500/m27KexNPrOREbxw4413BUvQijqA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/474H8956S1sGbWEEpykUJZsf8Sf.jpg",
+      "description": "Caitlyn Jenner se livre à coeur ouvert sur sa nouvelle vie de transgenre.",
+      "releaseInfo": "2015"
     }
   ]
 }

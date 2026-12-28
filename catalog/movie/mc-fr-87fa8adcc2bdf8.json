@@ -10,6 +10,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1418428",
+      "type": "movie",
+      "name": "암살자(들)",
+      "poster": "https://image.tmdb.org/t/p/w500/c55ijsOdntj6P25vDwHLdgsBpmV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mCUZLymzVjfYJXEON4wg8ilx2H8.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:607833",
       "type": "movie",
       "name": "인턴",
@@ -56,7 +64,7 @@
       "type": "movie",
       "name": "The King's Warden",
       "poster": "https://image.tmdb.org/t/p/w500/kkJB3SeUJp7Y0IXXLkv5QZHJGkH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1s1r4OOdnU8VX2inALVTA2q94uY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bapUcUy7pkQSwpeXeTtmu6CAkb3.jpg",
       "description": "Un jeune roi est détrôné et exilé dans un petit village situé dans une vallée de montagne, en compagnie de sa dame d'honneur. Il y fait la connaissance des villageois, dont le chef du village.",
       "releaseInfo": "2026"
     },
@@ -127,7 +135,7 @@
       "type": "movie",
       "name": "Murder Report",
       "poster": "https://image.tmdb.org/t/p/w500/rcmJRflS4aFJg8Ockk7YePQWlzc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/71AwUbnqsXrPHJBwHpfGEEawSqK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/q7wxxMQLuw3zBl8cQclGASKbry2.jpg",
       "description": "Un tueur en série, Yeong Hoon, qui a assassiné 11 personnes, offre une interview spéciale à Seon Joo, une journaliste chevronnée qui cherche désespérément un scoop.",
       "releaseInfo": "2025"
     },
@@ -158,20 +166,12 @@
       "releaseInfo": "2025"
     },
     {
-      "id": "tmdb:1000520",
+      "id": "tmdb:1084390",
       "type": "movie",
-      "name": "태양의 노래",
-      "poster": "https://image.tmdb.org/t/p/w500/vnIPXGpnoIsJOCt2TCB9p4cBCJ0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/42Ey9q1qrr68exw6QeCQrzFHyyB.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1418849",
-      "type": "movie",
-      "name": "Ce que cette nature te dit",
-      "poster": "https://image.tmdb.org/t/p/w500/8h6XsLGgfGhY0R9PEj9TVvpq9QL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fZ6cXVESqUp2mq9NkYykrjz3EEG.jpg",
-      "description": "La rencontre inattendue d’un jeune homme avec la famille de sa petite amie. Au cours d’une journée et d’une nuit dans leur belle maison au jardin arboré, la vraie nature de chacun se dévoile.",
+      "name": "소주전쟁",
+      "poster": "https://image.tmdb.org/t/p/w500/eUiliFwnCR4OkKJuQiXhK5uF6zJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4wy0J3W2jh47abtSJSqBqiX4Aot.jpg",
+      "description": "Un jeune banquier insatiable se bat pour redorer le blason de sa famille et rompre son alliance avec un audacieux banquier du Sud et leur vaste opération de fraude hypothécaire lors de la crise financière de 2008.",
       "releaseInfo": "2025"
     }
   ]

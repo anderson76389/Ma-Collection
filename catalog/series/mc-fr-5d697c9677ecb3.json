@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Une vie arrachée : Natalee Holloway",
       "poster": "https://image.tmdb.org/t/p/w500/muAl6E2U6TFA0sFftyxy9FoJf6H.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ryBFDxselVFSGGNCNIXrc8F6XgY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/miTf8VA7vMGbjkuS2TJylUWSBg1.jpg",
       "description": "En mai 2005, un groupe de lycéens d'une petite ville de l'Alabama célèbre la fin de ses études lors d'un voyage à Aruba. Mais Natalee Holloway, 18 ans, ne se présente jamais à l'embarquement pour le vol retour.\n\nSa disparition soudaine déclenche une vaste couverture médiatique et d'intenses recherches qui vont durer des années.\n\nPlus de vingt ans après les faits, sa mère, Beth Holloway, revient pour la première fois sur l'intégralité de cette affaire, depuis la disparition de sa fille jusqu'aux aveux spectaculaires du principal suspect. À travers des témoignages inédits, des images jamais dévoilées et l'accès à des enquêteurs, cette série documentaire retrace le combat acharné d'une mère pour découvrir la vérité.",
       "releaseInfo": "2026"
     },
@@ -16,6 +16,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/6g4KLwY6jt4iICk3zDsGX2nrc6y.jpg",
       "background": "https://image.tmdb.org/t/p/w780/Ag8tSoa5uLQ6W9m3YR1qS0FAUyh.jpg",
       "description": "Lorsqu'un policier de la Nouvelle-Orléans tente d'élucider le meurtre du propriétaire d'un cimetière pour animaux, il découvre un sombre passé.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:333058",
+      "type": "series",
+      "name": "Le meurtre de Dan Markel : une histoire de famille",
+      "poster": "https://image.tmdb.org/t/p/w500/5EtHGrVmuFmfaVdRJbvpjkqN4vd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oLsJziZaI6gCUhAJOfGdDmlZM3U.jpg",
+      "description": "Jusqu'où iriez-vous pour votre famille ? Le meurtre brutal d'un éminent professeur de droit à Tallahassee, en Floride, révèle les sombres secrets d'une riche famille. Une galerie de suspects hauts en couleur nous plonge dans une histoire rocambolesque de meurtre commandité, de bataille pour la garde des enfants, d'ex-amants et de cabinet dentaire familial. Grâce à des témoignages exclusifs des protagonistes, dont beaucoup s'expriment pour la première fois, voici le récit définitif d'une affaire qui a mis 11 ans à être élucidée.",
       "releaseInfo": "2026"
     },
     {
@@ -109,6 +118,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tmdb:298867",
+      "type": "series",
+      "name": "Beauty and the Bester",
+      "poster": "https://image.tmdb.org/t/p/w500/obSkCHbM7FSxYS1raahO7TLVifO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/45R2UdckWwrZjABRsuSbeumGegW.jpg",
+      "description": "La célèbre Dre Nandipha était-elle mêlée à l'évasion de prison de Thabo Bester ? Cette série documentaire glaçante examine les liens énigmatiques qui les unissent.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:277831",
       "type": "series",
       "name": "The Yogurt Shop Murders",
@@ -148,8 +166,8 @@
       "id": "tmdb:293691",
       "type": "series",
       "name": "Une nuit dans l'Idaho : Massacre à l'université",
-      "poster": "https://image.tmdb.org/t/p/w500/b4D6AVcZoE45c6JAKmdpicU0zCc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rJpRytNyCwXZz2kzMp2U3TEb5Wa.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/6bN12TN79znJZjJlECcLSaV5HfF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eFK1v31SCDgctunzLxFdXtPqpik.jpg",
       "description": "Le 13 novembre 2022, au milieu de la nuit, quatre étudiants ont été brutalement assassinés dans une maison située hors de leur campus, dans la paisible ville universitaire de Moscow, dans l'Idaho. À travers des entretiens exclusifs et intimes avec les proches des victimes, Une nuit dans l'Idaho : Massacre à l'université se penche sur les rebondissements de cette tragédie et ses conséquences.",
       "releaseInfo": "2025"
     },
@@ -160,24 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/7mSoPrk2T08yCS4d8cWMyR5ptM.jpg",
       "background": "https://image.tmdb.org/t/p/w780/gyOlQ01A0CoSF8a5WTdBW6dMpCc.jpg",
       "description": "Qui a tué Nora Dalmasso ? Dans cette série sur un crime réel, des membres de sa famille et de la presse se livrent sur son meurtre et sur la tempête médiatique qui a suivi.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:291926",
-      "type": "series",
-      "name": "The Mortician",
-      "poster": "https://image.tmdb.org/t/p/w500/vhJ3FFCtL5I3FKJmJ75WL5xdQgy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2qe5IhZFWccV5r6lo6pB2R0fPUo.jpg",
-      "description": "La terrible histoire d'une morgue familiale de Los Angeles qui s'est livrée pendant des années à des pratiques moralement douteuses et inhumaines.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:289486",
-      "type": "series",
-      "name": "Cold Case : Les meurtres au Tylenol",
-      "poster": "https://image.tmdb.org/t/p/w500/fQafOeX3lWo9AaW97JLJdBYxPHr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/AixpLrWdahG1wNnNwyXUNSKum5Z.jpg",
-      "description": "Dans cette série inspirée de faits réels, des enquêteurs et familles de victimes racontent le mystère non résolu du Tylenol contaminé au cyanure responsable d'au moins sept morts.",
       "releaseInfo": "2025"
     }
   ]

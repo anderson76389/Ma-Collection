@@ -1,12 +1,13 @@
 {
   "metas": [
     {
-      "id": "tmdb:86225",
+      "id": "tmdb:133855",
       "type": "series",
-      "name": "Rob & Romesh Vs",
-      "poster": "https://image.tmdb.org/t/p/w500/wqzyblnfmdfsHWZi1Lf9avRxV5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/RfnVQlHhnRXVfJ23BQMibkR8eY.jpg",
-      "releaseInfo": "2019"
+      "name": "Never Mind the Buzzcocks",
+      "poster": "https://image.tmdb.org/t/p/w500/igVqtCRxZJwGCtZnMetujHHAlE1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uqSNv99wjtpk7jaNCb4OsIQ5cfr.jpg",
+      "description": "Le panel emblématique de la culture pop est de retour, alors que l'animateur Greg Davies est rejoint par les habitués Noel Fielding, Daisy May Cooper et Jamali Maddix pour un chaos sur le thème de la musique.",
+      "releaseInfo": "2021"
     }
   ]
 }

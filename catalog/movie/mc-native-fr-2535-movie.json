@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tmdb:1885895",
+      "type": "movie",
+      "name": "La Ch'tite Soirée",
+      "poster": "https://image.tmdb.org/t/p/w500/nwQtN7VtOS4pcgemIpLHvCb6TCz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/npMnX12sqa56gZ7GDVvZgjsZ0Rp.jpg",
+      "description": "Dany Boon réunit plus de 20 artistes, humoristes et comédiens pour une soirée au profit du «Ch’ti Fonds». Sketchs, créations inédites, chansons, surprises se succèdent pour une soirée placée sous le signe du rire, du partage et de la générosité sur la scène du Dôme de Paris. De nombreux invités, parmi lesquels Alex Vizorek, Isabelle Nanty, Laurent Gerra, Chantal Ladesou, Mathieu Madénian, Nawell Madani, Philippe Caverivière, Marine Leonardi, Ilyes Djadel, Alice Pol, Viktor Vincent, Sarah Lélé, Paul de Saint Sernin, François-Xavier Demaison, Patrick Mille, Yann Guillarme, ou encore Soprano, sont emmenés par le maître de cérémonie Mohamed Bouhafsi ! Un rendez-vous caritatif dont les bénéfices de la billetterie sont reversés au «Ch'ti Fonds», abrité par la Fondation de France, et créé par Dany Boon et Jérôme Seydoux, pour soutenir des projets de solidarité en faveur des personnes les plus fragiles. Captation le 9 décembre 2026 au Dôme de Paris des Palais des Sports à Paris 15e.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1884176",
+      "type": "movie",
+      "name": "48e Festival international du cirque de Monte-Carlo",
+      "poster": "https://image.tmdb.org/t/p/w500/6fSTdyk4t2J0u2WOGwWwS5FR677.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eMAHt4SVXAlttomSqFhVGojYjBn.jpg",
+      "description": "Lors de cette 48e édition du Festival international du cirque de Monte-Carlo, près de 200 artistes venus des quatre coins du monde font rayonner le chapiteau de l'Espace Fontvieille et toutes les grandes disciplines circassiennes : cavalerie et dressage, trapèze volant, main à main, saut à la bascule, contorsion, jonglage et bien d'autres encore. L'animation est à nouveau assurée par la troupe Bingo, avec Petit Gougou en maître de cérémonie. Véritable célébration des arts du cirque, ce rendez-vous incontournable est une expérience mémorable, mêlant tradition, audace et émergence des talents de demain, dans un tourbillon d'émotions et de prouesses spectaculaires. Captation entre les 16 et 25 janvier 2026 au chapiteau de l'Espace Fontvieille de Monaco.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1872903",
       "type": "movie",
       "name": "Sur la trace des Indiens des Caraïbes",
@@ -160,24 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/rjRq3MQECnur892fk8lNmealTVB.jpg",
       "background": "https://image.tmdb.org/t/p/w780/ig9rHZV312y3W8pr3uP2U2mFtiQ.jpg",
       "description": "Sur l'échiquier géopolitique mondial, un sac Dior, une robe Chanel ou un carré Hermès semblent à priori dérisoires face aux barils de pétrole ou aux contrats d'armement. Pourtant, la haute couture française a bâti le système d'influence le plus puissant et le plus viral de notre époque. Depuis 20 ans, les maisons de haute couture françaises sont devenues des empires mondiaux avec LVMH et Kering. En difficultés financières, ces groupes doivent gagner la bataille de l'image et du \"like\" en organisant des défilés hors norme. A l'ère du tout Instagram, une marque est capable de débourser un demi million d'euros pendant la Fashion Week pour avoir les plus grandes stars au premier rang de son défilé.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1805615",
-      "type": "movie",
-      "name": "GTA, le jeu no limit",
-      "poster": "https://image.tmdb.org/t/p/w500/8afN9cOWn4chAxnlFso15FkBvRm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5q0wDT7LlYpeujPch6VS3x7akRZ.jpg",
-      "description": "Alors que GTA 6, le jeu vidéo le plus attendu de l’histoire déferlera sur la planète en ce mois de novembre 2026, plongez au cœur de l’histoire d’un titan de la pop culture ! En trente ans, Grand Theft Auto, désormais connu sous l'acronyme GTA, est passé du statut de paria rejeté par la classe politique et les médias à celui d’œuvre iconique incontournable.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1799804",
-      "type": "movie",
-      "name": "Israël, une démocratie en péril",
-      "poster": "https://image.tmdb.org/t/p/w500/qyhiR2YQsmUYSIJCBFBiuXTcKs0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aKfp9bjfEH8IfNSVbZBwiOADzsB.jpg",
-      "description": "Depuis le 7 octobre 2023, Israël traverse la crise politique, morale et démocratique la plus profonde de son histoire récente. Le traumatisme des attaques du Hamas et la guerre prolongée à Gaza, au Liban, en Iran ont accentué des dynamiques déjà à l’œuvre : concentration du pouvoir exécutif, affaiblissement des contrepouvoirs et fragilisation des libertés publiques. Le fonctionnement institutionnel se maintient, tandis que les conditions du débat démocratique se transforment, rendant plus difficile l’exercice de la critique et accentuant les lignes de fracture au sein de la société.",
       "releaseInfo": "2026"
     }
   ]

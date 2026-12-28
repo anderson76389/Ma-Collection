@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1732479",
+      "type": "movie",
+      "name": "Le 14e",
+      "poster": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg",
+      "description": "Ce documentaire d'Ava DuVernay, nommée aux Oscars, retrace la bataille autour du 14e amendement de la Constitution américaine et s'interroge sur l'appartenance et la citoyenneté.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1461490",
       "type": "movie",
       "name": "Hershey",
@@ -13,7 +22,7 @@
       "id": "tmdb:1286656",
       "type": "movie",
       "name": "I Play Rocky",
-      "poster": "https://image.tmdb.org/t/p/w500/kFR4ItqqxZM39agxutDU8GJjBLe.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/qY5KwIwC3MsfFXLEVVnR8GJFMro.jpg",
       "background": "https://image.tmdb.org/t/p/w780/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
       "description": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps.",
       "releaseInfo": "2026"
@@ -168,15 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/kVa32BHWeXU52ov8obUUTbt7Ltm.jpg",
       "background": "https://image.tmdb.org/t/p/w780/jZNR5onRZijwyGr5iWbs3J9QcYr.jpg",
       "description": "Au XVIIIe siècle, à Manchester, Ann Lee devient la mère spirituelle des Shakers, un mouvement religieux prônant la chasteté et l'égalité entre les sexes, et dont les prières s'expriment par la danse. Persécutée en Angleterre, la jeune femme charismatique part s'établir avec ses disciples dans le Nouveau Monde, quelques années avant la révolution américaine.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1167307",
-      "type": "movie",
-      "name": "David",
-      "poster": "https://image.tmdb.org/t/p/w500/xAGzSQBN1tTGjuaB1njwnkN9Etf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mZ6J2g6HCV2gj3iuCdSxcyBXq9c.jpg",
-      "description": "Des chants du cœur de sa mère aux murmures d'un Dieu fidèle, l'histoire de David commence dans une dévotion silencieuse. Lorsque le géant Goliath se lève pour terroriser une nation, un jeune berger armé uniquement d'une fronde, de quelques pierres et d'une foi inébranlable s'avance. Poursuivi par le pouvoir et animé par un but précis, son parcours met à l'épreuve les limites de la loyauté, de l'amour et du courage, et culmine dans une bataille qui ne vise pas seulement la couronne, mais aussi l'âme d'un royaume.",
       "releaseInfo": "2025"
     }
   ]

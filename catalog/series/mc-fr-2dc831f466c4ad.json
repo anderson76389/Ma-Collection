@@ -1,24 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:2221",
-      "type": "series",
-      "name": "La Vue",
-      "poster": "https://image.tmdb.org/t/p/w500/pEUNIxCMh2jFjUj7u09f4O5CcR4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
-      "description": "Cinq femmes avec des perspectives très différentes sur la politique, Hollywood et ses stars, et l'actualité discutent de ces sujets et d'autres sujets de division du jour.",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "tmdb:1489",
-      "type": "series",
-      "name": "Jimmy Kimmel Live!",
-      "poster": "https://image.tmdb.org/t/p/w500/y7jTnhfIWXgrD4fc7DLOjwOO8nM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/taqVKvEmMlI2hs2g364fXWzv0ia.jpg",
-      "description": "Jimmy Kimmel Live! est une émission de télévision américaine, de type late-night show, créée et présentée par l'humoriste américain Jimmy Kimmel. Elle est diffusée depuis le 26 janvier 2003 sur le réseau ABC.",
-      "releaseInfo": "2003"
-    },
-    {
       "id": "tmdb:987",
       "type": "series",
       "name": "Hôpital central",
@@ -28,12 +10,11 @@
       "releaseInfo": "1963"
     },
     {
-      "id": "tmdb:2035",
+      "id": "tmdb:4404",
       "type": "series",
-      "name": "20/20",
-      "poster": "https://image.tmdb.org/t/p/w500/7PeIlDjm9KviwuXMmvc7w5RGGNm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qi4Wdw3Bw0WZaJHjvx0N53jTPsL.jpg",
-      "releaseInfo": "1978"
+      "name": "America's Funniest People",
+      "poster": "https://image.tmdb.org/t/p/w500/gIP5XA6cEQK8lXevT5fayoAiNqq.jpg",
+      "releaseInfo": "1990"
     }
   ]
 }

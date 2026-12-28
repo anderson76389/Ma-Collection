@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:291074",
+      "type": "series",
+      "name": "ted: the animated series",
+      "poster": "https://image.tmdb.org/t/p/w500/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gs9wen73Ct7IIEADgYmEa5viOVt.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:314271",
       "type": "series",
       "name": "Bass X Machina",
@@ -168,15 +176,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/Av4nP5DgAjRpPWOe81SoE0oc8D0.jpg",
       "background": "https://image.tmdb.org/t/p/w780/cvvj1RXGmmAZ1FZr6CrUu8LgQm5.jpg",
       "description": "Après la Guerre des Clones, Maul projette de reconstruire son organisation criminelle sur une planète épargnée par l'Empire. Il croise la route d'un jeune Padawan désabusé, qui pourrait devenir l'apprenti qu'il cherche, et une aide précieuse dans sa quête de vengeance.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:259819",
-      "type": "series",
-      "name": "Rooster Fighter",
-      "poster": "https://image.tmdb.org/t/p/w500/iCtbr0sIdaKZjhQH3Wr7hW6A1IU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nTDL4UmMLDBCeMtYh8F1LZtgmLV.jpg",
-      "description": "D'étranges créatures attaquent, mais Keiji les affronte en poussant son cri de guerre : Kokekokko !",
       "releaseInfo": "2026"
     }
   ]

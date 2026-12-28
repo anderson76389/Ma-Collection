@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1260649",
+      "type": "movie",
+      "name": "Jumanji : Bienvenue dans notre Monde",
+      "poster": "https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "description": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1003596",
       "type": "movie",
       "name": "Avengers : Doomsday",
@@ -49,7 +58,7 @@
       "id": "tmdb:1300968",
       "type": "movie",
       "name": "Hunger Games : Lever de soleil sur la moisson",
-      "poster": "https://image.tmdb.org/t/p/w500/lDzaqRQC9IlglkygLxZaJFBm6vB.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3jDPLGpt7rHqiObTWCejedi9bgw.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "description": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais.",
       "releaseInfo": "2026"
@@ -101,7 +110,7 @@
       "id": "tmdb:1796104",
       "type": "movie",
       "name": "Omega",
-      "poster": "https://image.tmdb.org/t/p/w500/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/9dpeXqhwW0aEFTILBJBVTl9J438.jpg",
       "background": "https://image.tmdb.org/t/p/w780/cVXhhqmeZ9xIQTJ2PGsz8XB0BwT.jpg",
       "description": "Après avoir survécu à un tsunami catastrophique, Raven est exilé sur une île-prison isolée habitée par des créatures colossales connues sous le nom d'Omegas. Mais lorsqu'une nouvelle terreur émerge, elle doit empêcher l'histoire de se répéter, même si cela lui coûte la liberté.",
       "releaseInfo": "2026"
@@ -165,15 +174,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/33MhDOKB0S5VwuaD9lZyV0v0st0.jpg",
       "background": "https://image.tmdb.org/t/p/w780/5yzM78Tp8nYwSCQtyRcmnHmCn5C.jpg",
       "description": "Quand leur fils est enlevé, un candidat à la mairie de Los Angeles et sa femme s'efforcent de réunir l'argent de la rançon et font des choix qui pourraient bouleverser leur vie.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1669915",
-      "type": "movie",
-      "name": "Angel and the Badman",
-      "poster": "https://image.tmdb.org/t/p/w500/mJe53zlhGBdcjtN1GqncNZ5Unm0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hULWeQoEJUhiZ6NlANxsLoMJJ5p.jpg",
-      "description": "Quand Quirt Evans, un redoutable hors-la-loi, débarque sur les terres d'un éleveur d'une balle dans le dos, il s'attend à une mort rapide, et non à de la pitié. Mais Penny, la fille de l'éleveur, lui offre la chance de vivre quelque chose qu'il n'a jamais eu : une vie sans violence. Cependant, le passé ne pardonne pas. Alors que le maréchal se rapproche et qu'un gang de hors-la-loi est prêt à incendier le ranch, Quirt doit décider quel genre d'homme il sera quand le monde exigera du sang",
       "releaseInfo": "2026"
     }
   ]

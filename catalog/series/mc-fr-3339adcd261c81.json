@@ -1,24 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:153312",
-      "type": "series",
-      "name": "Tulsa King",
-      "poster": "https://image.tmdb.org/t/p/w500/oyovexqrZRbafJNlNb5Sxgp9exQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-      "description": "Dwight Manfredi, surnommé « Le Général », vient de sortir de prison où il a passé 25 ans. Cet ancien membre de la mafia new-yorkaise est cependant contraint de s'exiler à Tulsa dans l'Oklahoma. Il va y rassembler sa propre « famille » pour développer un empire criminel.",
-      "releaseInfo": "2022"
-    },
-    {
-      "id": "tmdb:57532",
-      "type": "series",
-      "name": "La Pat' Patrouille",
-      "poster": "https://image.tmdb.org/t/p/w500/nw2jRlCbBapEsRAMtsLONBbqXxp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
-      "description": "La Pat’ Patrouille compte six chiots héroïques qui répondent aux noms de Chase, Marcus, Rocky, Ruben, Zuma, et Stella. Ils sont menés par Ryder, un garçon de 10 ans féru de technologie. Tous ensemble, ils vivent des aventures palpitantes pour protéger la communauté de la Grande Vallée. La devise de Ryder ? « Aucune mission n'est trop dure car mes amis, ils assurent ! »",
-      "releaseInfo": "2013"
-    },
-    {
       "id": "tmdb:259909",
       "type": "series",
       "name": "Dexter: Resurrection",
@@ -46,24 +28,6 @@
       "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:202297",
-      "type": "series",
-      "name": "Fire Country : Pompiers sur Appel",
-      "poster": "https://image.tmdb.org/t/p/w500/2qhBMwFtQIUQId8nhaywVqKTPLw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
-      "description": "En quête de rédemption et d'une peine de prison raccourcie, le jeune condamné Bode Donovan rejoint un programme de lutte contre les incendies qui le ramène dans sa petite ville natale du nord de la Californie, où lui et d'autres détenus travaillent aux côtés de pompiers d'élite pour éteindre d'énormes incendies dans la région.",
-      "releaseInfo": "2022"
-    },
-    {
-      "id": "tmdb:203489",
-      "type": "series",
-      "name": "Mike Judge's Beavis and Butt-Head",
-      "poster": "https://image.tmdb.org/t/p/w500/75am8jsmRHHcpIPkm4RyrMn851A.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
-      "description": "Deux adolescents fans de musique heavy-metal font parfois des choses idiotes parce qu'ils s'ennuient. Pour eux, tout est \"cool\" ou \"nul\".",
-      "releaseInfo": "2022"
-    },
-    {
       "id": "tmdb:100575",
       "type": "series",
       "name": "Tyler Perry's Ruthless",
@@ -71,14 +35,6 @@
       "background": "https://image.tmdb.org/t/p/w780/m4Ll8IKd5EFtyECqQjxiMMl4hjs.jpg",
       "description": "Un spin-off de \"The Oval\", suit Ruth Truesdale alors qu'elle est forcée de jouer gentiment avec un culte religieux scandaleux de puissants fanatiques fous de sexe dans l'espoir de se libérer elle-même et sa fille.",
       "releaseInfo": "2020"
-    },
-    {
-      "id": "tmdb:286277",
-      "type": "series",
-      "name": "Rubble & Crew",
-      "poster": "https://image.tmdb.org/t/p/w500/AbL8GIkcrAW0Q9fkmlvjuqWfVmp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bU61zseAE4I4S9uu4cUHFa1kP1H.jpg",
-      "releaseInfo": "2023"
     },
     {
       "id": "tmdb:239334",
@@ -90,15 +46,6 @@
       "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:240903",
-      "type": "series",
-      "name": "Aussie Shore",
-      "poster": "https://image.tmdb.org/t/p/w500/1c9aShHtiTfacpQQXH6HfuUqOdh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8gB9SRbr0XXxGUUbSD8VzTKsrxw.jpg",
-      "description": "Aussie Shore suit les frasques d'un groupe de jeunes déchaînés qui travaillent autant qu'ils font la fête, tout en faisant l'expérience de la colocation dans la ville de Cairns, une ville où l'on fait la fête sans relâche.",
-      "releaseInfo": "2024"
-    },
-    {
       "id": "tmdb:153246",
       "type": "series",
       "name": "Germany Shore",
@@ -106,13 +53,6 @@
       "background": "https://image.tmdb.org/t/p/w780/9hg7CnKOwNTpCWPDqQFlnuzHr8c.jpg",
       "description": "Germany Shore envoie des filles et des garçons dans le sud, où ils vont participer à la fête de leur vie. Ils sont tous jeunes, sexy et prêts à faire la fête ! Les habitants vivent pendant 2 semaines dans une villa de rêve où ils font la fête.",
       "releaseInfo": "2021"
-    },
-    {
-      "id": "tmdb:345067",
-      "type": "series",
-      "name": "The Elite: 61 Giorni All'Inferno",
-      "poster": "https://image.tmdb.org/t/p/w500/8EZ7I6RFVhEgJGKv2dL03Omn5Zk.jpg",
-      "releaseInfo": "2026"
     }
   ]
 }

@@ -1,22 +1,40 @@
 {
   "metas": [
     {
-      "id": "tmdb:503919",
+      "id": "tmdb:275",
       "type": "movie",
-      "name": "The Lighthouse",
-      "poster": "https://image.tmdb.org/t/p/w500/7weeodtjEEurGSfQFMvqddkIdHx.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sYLzRuEcwSz0L1Z92wQNrETHU9O.jpg",
-      "description": "Le film se passe dans une île lointaine et mystérieuse de Nouvelle Angleterre à la fin du XIXème siècle, et met en scène une \"histoire hypnotique et hallucinatoire\" de deux gardiens de phare.",
-      "releaseInfo": "2019"
+      "name": "Fargo",
+      "poster": "https://image.tmdb.org/t/p/w500/pvpLgOyk9SllaHv5N2Lokhdz2Me.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/747dgDfL5d8esobk7h4odaOFhUq.jpg",
+      "description": "Jerry Lundegaard, vendeur de voitures d’occasion à Minneapolis est endetté jusqu’au cou. Pour s’en sortir, il fait appel à Carl Showalter et Gaear Grimsrud, deux escrocs à la petite semaine, pour qu’ils enlèvent son épouse Jean. Il pourra ainsi partager avec les ravisseurs la rançon que son riche beau-père paiera pour la libération de sa fille. Mais le plan va rapidement tourner au désastre.",
+      "releaseInfo": "1996"
     },
     {
-      "id": "tmdb:310131",
+      "id": "tmdb:37247",
       "type": "movie",
-      "name": "The Witch",
-      "poster": "https://image.tmdb.org/t/p/w500/cO6EPLw3YfC700TS4JfUaRTGXaZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nKtwArjSVoS5EmOfVhlMid9SWRv.jpg",
-      "description": "1630, en Nouvelle-Angleterre. William et Katherine, un couple dévot, s’établit à la limite de la civilisation, menant une vie pieuse avec leurs cinq enfants et cultivant leur lopin de terre au milieu d’une étendue encore sauvage. La mystérieuse disparition de leur nouveau-né et la perte soudaine de leurs récoltes vont rapidement les amener à se dresser les uns contre les autres…",
-      "releaseInfo": "2016"
+      "name": "Le Lauréat",
+      "poster": "https://image.tmdb.org/t/p/w500/8ZsiVoV6A79wCzAmj0osCBH6rx9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lIY8ZTp6OJTAMfiorDGsPsJ5LT.jpg",
+      "description": "Benjamin Braddock vient d’achever ses études couvert de diplômes. Au cours d’une réception organisée par ses parents, il rencontre Mme Robinson, une amie de ces derniers. Elle séduit le jeune homme, lui faisant découvrir les plaisirs de l’amour. Les parents de Benjamin, qui ignorent tout de cette relation, incitent bientôt leur fils à sortir avec Elaine, la fille des Robinson. Réticent au début, il s’attache rapidement à l'étudiante…",
+      "releaseInfo": "1967"
+    },
+    {
+      "id": "tmdb:8348",
+      "type": "movie",
+      "name": "Le Canardeur",
+      "poster": "https://image.tmdb.org/t/p/w500/673ONHyXrK2ALLuiwSkD1ar4PGo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pTfUxe3IpPQdSk44ZZY8uP1Ih7g.jpg",
+      "description": "Le braqueur de banque John Thunderbolt et Lightfoot, un jeune aventurier, font équipe pour récupérer le magot d’un précédente casse réalisé par Thunderbolt et qu'il a pris soin de cacher. Tous les moyens pour y parvenir sont admis, y compris l’usage d’un canon antichar !",
+      "releaseInfo": "1974"
+    },
+    {
+      "id": "tmdb:912480",
+      "type": "movie",
+      "name": "Les Chambres rouges",
+      "poster": "https://image.tmdb.org/t/p/w500/kHq7tae8NlNqiBlo0UGV3hsQO5s.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/83g3gkDw6oc2mxkyB8DSoXQZJHl.jpg",
+      "description": "Kelly-Anne se réveille chaque matin aux portes du palais de justice pour s’assurer une place au procès hyper-médiatisé de Ludovic Chevalier, un tueur en série duquel elle est obsédée. Au fil des jours, la jeune femme tissera des liens avec une autre groupie, ce qui l’extirpera momentanément de sa solitude étouffante. Mais à force de côtoyer les parents des victimes dans un procès qui s’enlise, Kelly-Anne a de plus en plus de difficulté à maintenir son équilibre psychologique et à assumer sa fixation maladive pour le bourreau. Elle tentera alors par tous les moyens de mettre la main sur l’ultime pièce du puzzle : la vidéo manquante du meurtre d’une des victimes avec qui elle a une inquiétante ressemblance.",
+      "releaseInfo": "2023"
     }
   ]
 }

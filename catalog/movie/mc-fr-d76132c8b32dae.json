@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1732479",
+      "type": "movie",
+      "name": "Le 14e",
+      "poster": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg",
+      "description": "Ce documentaire d'Ava DuVernay, nommée aux Oscars, retrace la bataille autour du 14e amendement de la Constitution américaine et s'interroge sur l'appartenance et la citoyenneté.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1798383",
       "type": "movie",
       "name": "Au plus près des loups avec Bertie Gregory",
@@ -10,11 +19,20 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1480856",
+      "type": "movie",
+      "name": "Au bord du gouffre",
+      "poster": "https://image.tmdb.org/t/p/w500/duZIrDULyk3PBIxoUmKXm3uqlBv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/q90G7OV76xR7NOHu8m19iaudHO1.jpg",
+      "description": "Un mardi matin d'août 2023, un groupe d'enfants partit pour l'école, empruntant un téléphérique de fortune pour traverser un col de montagne du nord-ouest du Pakistan. Ce qui suivit allait faire la une des journaux du monde entier. Soudain, à 275 mètres au-dessus du sol, deux câbles cédèrent, mettant les adolescents en danger de mort.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1765072",
       "type": "movie",
       "name": "You Can See Everything",
       "poster": "https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
       "description": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite une équipe à filmer son quotidien.Mais ce qui devait être le portrait intime d’une figure aussi énigmatique que controversée se transforme en une odyssée vertigineuse de trois ans, où les frontières entre vérité, illusion et manipulation se brouillent dangereusement. Avec YOU CAN SEE EVERYTHING, Nathan Fielder et Lance Oppenheim repoussent les frontières du cinéma et nous entraînent dans une expérience aussi troublante qu’imprévisible",
       "releaseInfo": "2026"
     },
@@ -68,7 +86,7 @@
       "type": "movie",
       "name": "The History of Concrete",
       "poster": "https://image.tmdb.org/t/p/w500/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xHGzc5F3Ofh8C8L67HsVKMR3pza.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8UN41ApS1BxhGLdU36IVfpQ6a4l.jpg",
       "description": "Après avoir assisté à un atelier sur la manière d’écrire et de vendre un film Hallmark, le réalisateur John Wilson tente d’utiliser la même formule pour vendre un documentaire sur le béton.",
       "releaseInfo": "2026"
     },
@@ -160,24 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/1TzK8R7T4BGBLs871qoNX8VnqgZ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/n6TYhOl8NYSoIl8q6dI16IZiodB.jpg",
       "description": "Des images inédites et des témoignages de survivants retracent le naufrage en 2012 d'un paquebot de croisière de luxe et le désastre qui s'ensuivit, dans ce documentaire immersif.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1612018",
-      "type": "movie",
-      "name": "Jackass: le meilleur pour la fin",
-      "poster": "https://image.tmdb.org/t/p/w500/xd7tpoTpkOUIMf0Xd6DcCWqNrNQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dUbP1HNdI0aCq1zgRJw28PWSqmk.jpg",
-      "description": "Suit l'équipe de Jackass alors qu'elle effectue sa dernière série de cascades et de farces dangereuses, marquant la fin de la franchise.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1699155",
-      "type": "movie",
-      "name": "Maternal Instinct : L'énigme Taylor Parker",
-      "poster": "https://image.tmdb.org/t/p/w500/dOWWCLSwXS1MBtGEFeItbloiUEN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oGD1dZvojZssnd9Ua6RUalEEHQu.jpg",
-      "description": "La police arrête une femme qui affirme qu'elle vient d'accoucher. Mais ni le bébé ni le sang ne sont les siens. Les mensonges se succèdent dans ce documentaire sur un crime réel.",
       "releaseInfo": "2026"
     }
   ]

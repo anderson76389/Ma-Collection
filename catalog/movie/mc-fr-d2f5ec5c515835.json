@@ -1,10 +1,19 @@
 {
   "metas": [
     {
+      "id": "tmdb:1620334",
+      "type": "movie",
+      "name": "Vengeance",
+      "poster": "https://image.tmdb.org/t/p/w500/f6hRsHaHNxcIBKRCZUvd2yYFs9q.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
+      "description": "En l'espace d'une journée, Agata, 28 ans, perd son travail et son amant Jerzy. Alors qu'elle pense avoir touché le fond, la femme de Jerzy frappe à sa porte. Mais au lieu de la confronter, elle lui fait une proposition. Une alliance inattendue naît, animée par un seul et même objectif : que Jerzy goûte à son tour à la trahison, à l'humiliation et à l'impuissance. Agata et sa complice mettent donc leur plan à exécution, sans que rien ne se passe comme prévu.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1321666",
       "type": "movie",
       "name": "Lalka",
-      "poster": "https://image.tmdb.org/t/p/w500/mU8squGiM5tybYBHhjg4jPUzOCl.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/6vN4ppExgYQXuCeyXkrEfnvTqIT.jpg",
       "background": "https://image.tmdb.org/t/p/w780/cT0Beeme1WVc4udpfg9t0stX05s.jpg",
       "releaseInfo": "2026"
     },
@@ -157,15 +166,6 @@
       "name": "100 dni do matury",
       "poster": "https://image.tmdb.org/t/p/w500/vxS3Jx24pThJb3p9FbacVdBxtCy.jpg",
       "background": "https://image.tmdb.org/t/p/w780/sIUzCwQDgQQUvEobokAgMfsIn9D.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1325482",
-      "type": "movie",
-      "name": "La Mort avant le mariage",
-      "poster": "https://image.tmdb.org/t/p/w500/AwqmOW8xFQOByOvnAjkVotx0Eyl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vgLIWB6i15FOdhOCirPZ6Qw5Wvh.jpg",
-      "description": "Des parents tradis font face à leurs préjugés tout en gérant une crise à la laiterie du village quand leur fille Maja arrive avec son fiancé. Est-ce que l'amour vaincra ?",
       "releaseInfo": "2025"
     }
   ]

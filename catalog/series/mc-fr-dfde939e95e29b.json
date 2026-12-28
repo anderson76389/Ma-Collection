@@ -14,7 +14,7 @@
       "type": "series",
       "name": "The Body",
       "poster": "https://image.tmdb.org/t/p/w500/pi1hkk70TvHSSSenNFkryRPb0nG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
       "description": "Le soir d'Halloween, un rite d'initiation vire au cauchemar, faisant basculer une troupe de danseuses dans la culpabilité catholique, les désirs impies et les visions étranges.",
       "releaseInfo": "2026"
     },
@@ -23,7 +23,7 @@
       "type": "series",
       "name": "Nocturne",
       "poster": "https://image.tmdb.org/t/p/w500/gwoPlr2g3moHYZH05DyRZVgUf6m.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
       "description": "Lorsqu’une victime du célèbre tueur en série Jurek Walter refait surface en vie, l’enquêteur Jonah Lynn entame une course contre la montre pour retrouver sa dernière proie encore portée disparue. Sa protégée Saga Bauer travaille sous couverture pour faire parler le tueur.",
       "releaseInfo": "2026"
     },
@@ -100,6 +100,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:301626",
+      "type": "series",
+      "name": "Le Conte de deux cités",
+      "poster": "https://image.tmdb.org/t/p/w500/cGIwMeTO3iSJLsHnaPuqjUgIr21.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1erQOjm3PZP6PNVRIuxdNmesCBu.jpg",
+      "description": "C'était la meilleure des époques… Trois jeunes gens se croisent dans les rues du Londres georgien, déclenchant un voyage épique au cœur de la France révolutionnaire. Un drame palpitant avec Kit Harington, adapté du célèbre roman de Dickens, conte d'amour et de vengeance.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:95350",
       "type": "series",
       "name": "Lanterns",
@@ -169,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/99f8XKkUXC2pKGqNzbUgA9Ui1zA.jpg",
       "background": "https://image.tmdb.org/t/p/w780/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
       "description": "Le maire d'une ville de Nouvelle-Angleterre souhaite en faire une destination touristique, malgré les avertissements sur le fait qu'elle est maudite.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:224263",
-      "type": "series",
-      "name": "Stranger Things : Chroniques de 1985",
-      "poster": "https://image.tmdb.org/t/p/w500/5vr72cfj5cE8kftq1PWRCv2o3hh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ulBGaxq9GmJexyEOi4Xci74g6Vt.jpg",
-      "description": "Hawkins, hiver 1985. Nous voilà de retour dans une ville qui regorge de secrets, où nos héros adorés affrontent de nouveaux mystères... et une nouvelle vague de phénomènes étranges.",
       "releaseInfo": "2026"
     }
   ]

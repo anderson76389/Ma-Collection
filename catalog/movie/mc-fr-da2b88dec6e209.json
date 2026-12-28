@@ -19,6 +19,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1523898",
+      "type": "movie",
+      "name": "Se Eu Fosse Você 3",
+      "poster": "https://image.tmdb.org/t/p/w500/sudM1v7QIBplgYGexydNv7ZMLxr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1NtHLLXZHNilJ1d8st16ly0CTyW.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1257147",
       "type": "movie",
       "name": "Entre amies",
@@ -164,15 +172,6 @@
       "name": "A Própria Carne",
       "poster": "https://image.tmdb.org/t/p/w500/sygGPt8K4IlmJenNuLIhd75rIAe.jpg",
       "background": "https://image.tmdb.org/t/p/w780/27bqvAKiQvD7ixxjnzJFp6N285q.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1299209",
-      "type": "movie",
-      "name": "Le Fils de mille hommes",
-      "poster": "https://image.tmdb.org/t/p/w500/4GOFS58cGUvlymotE0qduKoFf0O.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7jiOCYtxAzaac6OXruH59QcoEjM.jpg",
-      "description": "Dans un petit village, un pêcheur solitaire qui rêve d’avoir un fils est attiré par une lumière éthérée qui le relie à d’autres âmes et à leurs secrets enfouis de longue date.",
       "releaseInfo": "2025"
     }
   ]

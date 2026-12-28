@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1690098",
+      "type": "movie",
+      "name": "Closer 3 : L'un sans l'autre",
+      "poster": "https://image.tmdb.org/t/p/w500/1qgTCXIJusDDYyTQnZhfQ10KjEZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/504d0Q9TpwPFlCTIa4OY0F2DVX.jpg",
+      "description": "Deux ans après leur rupture, Drayton débarque à New York pour lancer sa carrière de quarterback et reconquérir Dallas. Mais celle-ci a refait sa vie, tandis que Drayton doit composer avec une agente particulièrement envahissante !",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1461490",
       "type": "movie",
       "name": "Hershey",
@@ -165,15 +174,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/lnjgp5XBgXn3esVBcAT4s7XMFW3.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mN5HuZwSIueiA62F0LS3wBCFj55.jpg",
       "description": "Pour Alec, qui vit seul avec son père Dylan, acteur X, le désir se confond avec le porno. Son quotidien devient de plus en plus difficile à dissimuler lorsqu’il se rapproche de Nina, une camarade de classe. Pour s’ouvrir à ses sentiments, Alec devra se libérer et accepter de se mettre à nu.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1325734",
-      "type": "movie",
-      "name": "The Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/37r0FZuv9OAQgMApDoJ8gvd5LWs.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
-      "description": "Un couple comblé voit son bonheur mis à l’épreuve lorsqu’un rebondissement inattendu vient tout bouleverser à une semaine de son mariage.",
       "releaseInfo": "2026"
     }
   ]

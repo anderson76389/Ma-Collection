@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1600653",
+      "type": "movie",
+      "name": "The 12 Dates of Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/f3nQXkU6LjdfXVfIAorm7gRrHwh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
+      "description": "Alors que ses jeunes sœurs se marient avant elle, Christina (Lucy Hale) se lance un défi : enchaîner douze rendez-vous amoureux au cours des douze semaines précédant Noël pour trouver l'homme idéal. Mais ses retrouvailles avec Peter (Ian Harding), son amour de jeunesse, pourraient bien bouleverser ses plans…",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1092934",
       "type": "movie",
       "name": "Il ministero dell’amore",
@@ -99,7 +108,7 @@
       "id": "tmdb:1815857",
       "type": "movie",
       "name": "Amazon Music Live: Doja Cat",
-      "poster": "https://image.tmdb.org/t/p/w500/qp45mlBNr3brxjjymVG8GGhQJkI.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/hshblWHEllR7qV0J2hCL8Zc2UIe.jpg",
       "background": "https://image.tmdb.org/t/p/w780/rM6GrS4cq6mKI97iZQgR61esRKU.jpg",
       "releaseInfo": "2026"
     },
@@ -161,15 +170,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/hQaxPNX2He3K8bupE0JSX48XNY8.jpg",
       "background": "https://image.tmdb.org/t/p/w780/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
       "description": "Depuis l'apparition du virus TSJ, les îles Canaries sont devenues le dernier refuge en Europe. Alors qu'une unité part chercher du ravitaillement à Madrid, Roberto se joint à elle avec des intentions troubles. Cernés par les infectés et partagés entre des loyautés contradictoires, ils doivent survivre tout en affrontant un dilemme : suivre les ordres ou tout risquer pour ce qui reste d'humanité.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1185344",
-      "type": "movie",
-      "name": "The Beast",
-      "poster": "https://image.tmdb.org/t/p/w500/kpp9eauMipD9vFqiMFD97uejRdb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/r5RYEmZzm1Z6imS7XfiKPnMlyc7.jpg",
-      "description": "Lorsqu'une attaque mondiale coordonnée plonge la planète dans le chaos, le président américain et son dernier agent des services secrets montent à bord de \"The Beast\", une limousine high-tech militarisée et dotée d'un arsenal défensif impressionnant, pour se lancer dans une course effrénée qui décidera du sort du monde libre.",
       "releaseInfo": "2026"
     }
   ]

@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1579433",
+      "type": "movie",
+      "name": "Missions Croisées 2",
+      "poster": "https://image.tmdb.org/t/p/w500/yoj3gPWWJGEYhOLwSUigjNJniPw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
+      "description": "Gang Mu, ancien agent des forces spéciales, mène une vie paisible depuis les événements de sa précédente mission. Mais cette tranquillité vole en éclats lorsque le Président fait appel à lui pour récupérer un trésor national volé, entraînant Gang Mu et son épouse, Mi Seon, dans la mission la plus dangereuse de leur carrière. Mi Seon, ancienne médaillée d’argent de tir aux Jeux asiatiques devenue détective chevronnée, vient d’être rétrogradée et mutée dans un commissariat provincial en bord de mer. Elle saisit alors l’occasion de revenir sur le terrain, et faire équipe à nouveau avec son mari promet de faire jaillir des étincelles, aussi bien sur le terrain qu’en dehors.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1591961",
       "type": "movie",
       "name": "My Crazy Feminist Girlfriend",
@@ -55,6 +64,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1418428",
+      "type": "movie",
+      "name": "암살자(들)",
+      "poster": "https://image.tmdb.org/t/p/w500/c55ijsOdntj6P25vDwHLdgsBpmV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mCUZLymzVjfYJXEON4wg8ilx2H8.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:607833",
       "type": "movie",
       "name": "인턴",
@@ -94,6 +111,14 @@
       "name": "空枪",
       "poster": "https://image.tmdb.org/t/p/w500/rNqQQ3hFknhKpy8OTyGfzk7FY20.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mm8VecTY7YxWevgS8F2ygqLMAiv.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1307247",
+      "type": "movie",
+      "name": "오케이 마담 2",
+      "poster": "https://image.tmdb.org/t/p/w500/xDbrWXB9yb5aEdt4peVy8OWNP2Y.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ddrLCUT8hqSlEICTTbdlFYB5q4a.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -144,31 +169,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/eTDYVCQi0iTYlgNHT8uwWQsj3Dr.jpg",
       "background": "https://image.tmdb.org/t/p/w780/6HBbzW5D7StUBRi0yO6ZEq9rNB5.jpg",
       "description": "Les jeunes années du maître des arts martiaux, Wing Chun.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1058424",
-      "type": "movie",
-      "name": "Hope",
-      "poster": "https://image.tmdb.org/t/p/w500/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
-      "description": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait responsable de l'attaque, mais ils découvrent plus tard d'autres bovins morts ainsi que le corps du propriétaire de la ferme voisine...",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1491920",
-      "type": "movie",
-      "name": "Kung Fu Soccer",
-      "poster": "https://image.tmdb.org/t/p/w500/jc1SybJxwSqZMATFghslCk011Wp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/J1UgJwRxDQS92kw75KgeVFZMHf.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1633056",
-      "type": "movie",
-      "name": "八仙！",
-      "poster": "https://image.tmdb.org/t/p/w500/a5jFcSRxnZoibVbHsO8okpTtcvK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aazqIVNIqgRp3YwUNv5nEhdJE0T.jpg",
       "releaseInfo": "2026"
     }
   ]

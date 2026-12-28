@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:343816",
+      "type": "series",
+      "name": "Drôles de bêtes",
+      "poster": "https://image.tmdb.org/t/p/w500/kUeHLmnwHs3yENO8Ezdjk4jtvXc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dlMG8mNyWiRQHWfDx7rXL3pspZg.jpg",
+      "description": "Ryan Reynolds raconte les frasques des créatures les plus insolites de la nature. Leurs comportements décalés et surprenants prouvent qu'il existe mille et une façons de s'épanouir dans le monde sauvage.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:35086",
       "type": "series",
       "name": "Alaska State Troopers",

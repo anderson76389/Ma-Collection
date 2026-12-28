@@ -14,7 +14,7 @@
       "type": "series",
       "name": "Gabby et la maison magique Les petits défis de Noël",
       "poster": "https://image.tmdb.org/t/p/w500/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yuU7CFubVOznCTKdH2lxuGVqdCD.jpg",
       "description": "Dans cette série animée par Laila Lockhart Kraner, la vedette de \"Gabby et la maison magique\", des binômes de jeunes pâtissiers talentueux relèvent des défis festifs à l'occasion des fêtes de fin d'année.",
       "releaseInfo": "2026"
     },
@@ -22,7 +22,7 @@
       "id": "tmdb:343119",
       "type": "series",
       "name": "Men v Food",
-      "poster": "https://image.tmdb.org/t/p/w500/tDgnOdsCELJyHgou4kLVCz8BiPM.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/hkPjDVyJcdKQ7BjtIJyab8v2j3y.jpg",
       "background": "https://image.tmdb.org/t/p/w780/2PR9uBhhCF3H0nZGLqRBNKj6sH1.jpg",
       "releaseInfo": "2026"
     },
@@ -39,7 +39,7 @@
       "type": "series",
       "name": "Love Is Blind: South Africa",
       "poster": "https://image.tmdb.org/t/p/w500/5vxweLB8xLb6QaQ2IUgH48gXOD4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iabXkrbSkMckiyyhoLJAuLIsWBo.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -47,7 +47,7 @@
       "type": "series",
       "name": "Salish's 12 Games of Christmas",
       "poster": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kIJyyEolrxCOvvOZSfPou9JZujA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dJUU8CdoEj2iiDVHRRo1Mo026cd.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -71,7 +71,7 @@
       "type": "series",
       "name": "La conquête des boutiques",
       "poster": "https://image.tmdb.org/t/p/w500/awZejt5KgmNzqlQIReQa4vJelx4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9qKkdHizmDOXwABJx6LP6MdbWiO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oVdCe0qIsnBF03feNVDPVhAkdao.jpg",
       "description": "Dans cette téléréalité, dix équipes s'installent dans un centre commercial pour obtenir des boutiques, forger des alliances, déjouer les rivaux… et gagner 1 000 000 $.",
       "releaseInfo": "2026"
     },
@@ -97,14 +97,6 @@
       "name": "Concours Eurovision Asie de la chanson",
       "poster": "https://image.tmdb.org/t/p/w500/hr3UFPjDSwJoq5yPJpUmiCRod15.jpg",
       "background": "https://image.tmdb.org/t/p/w780/8Ok7nsAhYmFP9YHcixUrEzAH9yw.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:345528",
-      "type": "series",
-      "name": "Nayi Manzil",
-      "poster": "https://image.tmdb.org/t/p/w500/zN8TgwPSUR39MPx3XmZrnRugSNx.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bB0xCQpxvUyxwCkdtVTrjonmf2x.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -162,6 +154,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/uQGScYnHfK4HsCYRstYpPDtj6ZL.jpg",
       "background": "https://image.tmdb.org/t/p/w780/H8VA7K15NWVKLbUbp8ZQ17zvU2.jpg",
       "description": "Trente personnes passent deux semaines en prison et révèlent ce dont elles sont capables à travers des jeux de pouvoir, dans cette célèbre étude de psychologie sociale revisitée.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:313137",
+      "type": "series",
+      "name": "The Golden Life",
+      "poster": "https://image.tmdb.org/t/p/w500/e7OGE2mfvhfDCd1jJNju5G155hX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pnWDLePHuMROfNN0a13asDpUr7I.jpg",
       "releaseInfo": "2026"
     }
   ]

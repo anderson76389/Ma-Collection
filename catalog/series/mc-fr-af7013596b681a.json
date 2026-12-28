@@ -10,6 +10,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:291074",
+      "type": "series",
+      "name": "ted: the animated series",
+      "poster": "https://image.tmdb.org/t/p/w500/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gs9wen73Ct7IIEADgYmEa5viOVt.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:290826",
       "type": "series",
       "name": "DIG",
@@ -19,12 +27,11 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:287296",
+      "id": "tmdb:292113",
       "type": "series",
-      "name": "Honey",
-      "poster": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
-      "description": "En 1982, Marta, agent secret du MI6, doit échapper à la détection de Friedrich Bauman, le nouveau chef du contre-espionnage de la Stasi, alors qu'elle opérait en territoire hostile pendant la guerre froide.",
+      "name": "Bill's Included",
+      "poster": "https://image.tmdb.org/t/p/w500/czxopkFXg5u7iNwnqZpGfDD1Y6t.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vZ3VaxfGWMcdaCen2T0nmdGDDxZ.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -51,6 +58,7 @@
       "name": "It Gets Worse",
       "poster": "https://image.tmdb.org/t/p/w500/xm3NMFDjgPRjgCmH5uo3LuVZYBX.jpg",
       "background": "https://image.tmdb.org/t/p/w780/lwPDW0D2m5GiUSE8MR1sqlIoh4a.jpg",
+      "description": "Après avoir été expulsés de leur logement, Ethan, Abi et Sam, meilleurs amis malgré eux, traversent la vingtaine en tâtonnant, s'accrochant à leur amitié alors que le monde s'écroule.",
       "releaseInfo": "2026"
     },
     {
@@ -163,17 +171,8 @@
       "id": "tmdb:292108",
       "type": "series",
       "name": "Ann Droid",
-      "poster": "https://image.tmdb.org/t/p/w500/3CmZmxldjnY9TuSPQ0R1TUKJz1f.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1gyvIJo4Ew5jqcKVBnYqDy1uKtJ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/deUtNgB5zf7uyAzH7BbkRHF2S80.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:254528",
-      "type": "series",
-      "name": "The Hawk",
-      "poster": "https://image.tmdb.org/t/p/w500/sqe6Xs0UxpaSnJ7zUwzcixSC1OT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fBVNJL85Q60njpKPD6YaLi6tEsX.jpg",
-      "description": "Lonnie Hawkins alias \"The Hawk\", légende du golf en fin de carrière, se lance à la conquête d'un ultime titre majeur, entraînant tous ses proches sur un parcours très chaotique.",
       "releaseInfo": "2026"
     }
   ]

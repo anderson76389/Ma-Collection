@@ -1,11 +1,20 @@
 {
   "metas": [
     {
+      "id": "tmdb:1421903",
+      "type": "movie",
+      "name": "Werwulf : la bête maudite",
+      "poster": "https://image.tmdb.org/t/p/w500/aksIcsrJ3GpmdZOSCc7agbtcFqX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "description": "L’histoire terrifiante d’un homme tourmenté qui lutte contre une malédiction se manifestant à chaque pleine lune. Tout commence dans la campagne anglaise, en 1305, alors qu’un prédateur que personne n’a vu sème la destruction dans un village.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1379486",
       "type": "movie",
       "name": "Victorian Psycho",
       "poster": "https://image.tmdb.org/t/p/w500/hNa93P4GP6nxi5LybmIRvo1HMzZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nJdUhDy9by9Hg1zS2vz6fVWPjkl.jpg",
       "description": "En 1858, la gouvernante Winifred Notty arrive au manoir gothique isolé connu sous le nom d’Ensor House. Chargée de l'apprentissage des bonnes manières et de l'enseignement de l'histoire familiale aux enfants, elle devra y parvenir en dissimulant ses tendances psychopathiques. Alors que Winifred s’adapte à la vie d'Ensor House, des membres du personnel disparaissent mystérieusement; rapidement, les propriétaires du domaine en viennent à soupçonner leur nouvelle gouvernante.",
       "releaseInfo": "2026"
     },
@@ -51,6 +60,23 @@
       "poster": "https://image.tmdb.org/t/p/w500/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg",
       "background": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "description": "L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant plus rien à perdre, Matt se tourne vers un traitement expérimental qui lui rend miraculeusement son apparence... mais altère profondément sa perception de la réalité. Il sombre alors dans une spirale destructrice, consumé par un irrépressible désir de vengeance.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1125627",
+      "type": "movie",
+      "name": "DreamQuil",
+      "poster": "https://image.tmdb.org/t/p/w500/gW1P8hhBisLO1Yy6PpupdQEjYK1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aRfZdEvvPYAoJNn25qJTTYmcyi2.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1255833",
+      "type": "movie",
+      "name": "Englouti",
+      "poster": "https://image.tmdb.org/t/p/w500/oHTsnadFChkOPfp86qneV4ZpcEM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+      "description": "Au large de la côte californienne, Jay Gardiner part à la recherche de la dépouille de son père récemment disparu. Alors qu'il sonde les fonds marins, le jeune plongeur se retrouve soudainement avalé par un énorme cachalot. Piégé dans l'estomac de l'animal, il ne lui reste plus qu'une heure d'oxygène. Tandis que le compte à rebours est lancé, Jay prend conscience que les leçons de vie durement transmises par son père pourraient bien être la clé de sa survie.",
       "releaseInfo": "2026"
     },
     {
@@ -146,32 +172,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
       "background": "https://image.tmdb.org/t/p/w780/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
       "description": "Une fille découvre le sombre passé de son père après la découverte de son corps, disparu depuis 36 ans, sur une scène de crime horrible.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1423191",
-      "type": "movie",
-      "name": "Resident Evil",
-      "poster": "https://image.tmdb.org/t/p/w500/pICoWjcKSet6sA3yzxOkP8ChwYI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-      "description": "Bryan, un coursier médical, est en train d'effectuer une livraison lorsqu'une épidémie soudaine se déclare, le forçant à lutter pour sa survie.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1318467",
-      "type": "movie",
-      "name": "The Last Kiss",
-      "poster": "https://image.tmdb.org/t/p/w500/dkac4rAGzcLwmgDRN5quYKReV5j.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ifAdNCn67jW5y7hcDOUozjRBLU0.jpg",
-      "description": "Laurel avait toujours imaginé que son premier baiser serait digne d'un conte de fées. Mais ce rêve vire au cauchemar lorsqu'elle se retrouve maudite : elle a désormais le pouvoir de voir la mort de toute personne qu'elle embrasse. Après qu'une vision lui a révélé que celui qui lui plaît est condamné à mourir dans une étrange série de meurtres visant ses amis les plus proches, elle se lance dans une course contre la montre pour démasquer le tueur avant que ce mystère ne se transforme en véritable massacre.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1375161",
-      "type": "movie",
-      "name": "Don't Move",
-      "poster": "https://image.tmdb.org/t/p/w500/uh0ZSdM8iOQgHwnUlhhanP8Dkl6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1b0wNCRLYT3mGwvHyTEbqOk98Ix.jpg",
       "releaseInfo": "2026"
     }
   ]

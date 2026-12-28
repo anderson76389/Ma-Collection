@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:1457866",
-      "type": "movie",
-      "name": "Les Nouvelles Mésaventures de Cliff Booth",
-      "poster": "https://image.tmdb.org/t/p/w500/bnDQDRV4kRzg3NOkzOUg6qVKS6N.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
-      "description": "Huit ans après le film de 2019, Cliff navigue sur Hollywood dans son nouveau rôle de fixateur de studio.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:1287520",
       "type": "movie",
       "name": "November 1963",
@@ -65,10 +56,10 @@
     {
       "id": "tmdb:1084409",
       "type": "movie",
-      "name": "A Talent for Murder",
-      "poster": "https://image.tmdb.org/t/p/w500/6bvxjh0G4q5GrTOGWagYBJ1s7DY.jpg",
+      "name": "Un talent pour le crime",
+      "poster": "https://image.tmdb.org/t/p/w500/sQDol7extENXV5HC0gzqb70LMQc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
-      "description": "La solitude de Patricia Highsmith dans les Alpes suisses est interrompue par Edward, un jeune agent littéraire envoyé par sa maison d'édition pour la convaincre d'écrire un dernier roman de Tom Ripley. Highsmith utilise son imagination macabre pour effrayer Edward, mais avant qu'ils ne s'en rendent compte, une collaboration s'instaure entre eux.",
+      "description": "Patricia Highsmith, reine incontestée du roman policier, vit recluse dans les Alpes suisses depuis des années. Sa maison d'édition missionne un de ses employés, Edward Ridgeway, pour la convaincre d'écrire un dernier livre mettant en scène son personnage fétiche : Tom Ripley. Après l'avoir vertement congédié, Highsmith propose au jeune homme d'imaginer avec elle le meurtre parfait qui parachèverait son œuvre littéraire. Un jeu du chat et de la souris s'instaure où la fiction et la réalité pourraient bien se confondre.",
       "releaseInfo": "2026"
     },
     {
@@ -103,7 +94,7 @@
       "type": "movie",
       "name": "Your Mother Your Mother Your Mother",
       "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9CYXyzgWR9Ah5RUHbHNLKXm7Eig.jpg",
       "description": "À Houston, Latif, tueur à gages musulman et père de trois enfants, perd brutalement sa femme. Lorsque son nouveau-né refuse le lait maternisé, il se lance à la recherche d'Une nourrice, une démarche qui le conduit sur la piste d’un ex-militaire devenu prédicateur radical à la tête d’une milice d’extrême droite. Tandis que son ancien employeur tente de le ramener dans le milieu, Latif est entraîné dans un conflit qui menace sa famille autant que ses convictions.",
       "releaseInfo": "2026"
     },
@@ -121,7 +112,7 @@
       "type": "movie",
       "name": "Primetime",
       "poster": "https://image.tmdb.org/t/p/w500/8W69bkus937B2OzJapRmw2uY42s.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg",
       "description": "Chris Hansen présente l'émission policière « To Catch a Predator ». Diffusée sur NBC Dateline, cette émission tente de filmer des pédophiles présumés avec l'aide des forces de l'ordre et d'une équipe d'appâts se faisant passer pour des mineurs sur Internet. En 2006, Hansen est sur le point de révolutionner le monde de la télévision.",
       "releaseInfo": "2026"
     },
@@ -155,8 +146,8 @@
     {
       "id": "tmdb:1480574",
       "type": "movie",
-      "name": "Just Play Dead",
-      "poster": "https://image.tmdb.org/t/p/w500/e0WaDBrrBAMcq2stAXCR7rXEsiw.jpg",
+      "name": "La disparition de Jack Wolfe",
+      "poster": "https://image.tmdb.org/t/p/w500/9fUPgMHiycJojyMJaZKcLkQloIp.jpg",
       "background": "https://image.tmdb.org/t/p/w780/lBWfbmUj9Jw0EM1OYtDXr0B5FPW.jpg",
       "description": "Lorsque Jack Wolfe est acculé par le FBI, il prévoit de simuler sa propre mort et de toucher les 30 millions de dollars de son assurance-vie avec la complicité de sa femme “endeuillée”, Nora, tout en faisant accuser son amant, Chad, de son meurtre. Mais Nora a son propre plan : tuer Jack pour de bon, faire accuser Chad et garder la fortune pour elle seule.",
       "releaseInfo": "2026"
@@ -177,6 +168,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/42egzT6e4CIEdrEo4Xc31DKyGjA.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mATo9RWAc7IWGVbetpmmKJqWDiJ.jpg",
       "description": "Dans une société gouvernée par une IA sensible, un détective privé enquêtant sur un meurtre tombe sur un groupe rebelle capable d'ébranler le chef numérique.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1361969",
+      "type": "movie",
+      "name": "All Night Wrong",
+      "poster": "https://image.tmdb.org/t/p/w500/jFN9LcCG4a02wRWm2qfJ6nLY8BO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qmAcOMXT6oyzHntXvPM5jVUYX2n.jpg",
       "releaseInfo": "2026"
     }
   ]

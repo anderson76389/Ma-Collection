@@ -1,11 +1,20 @@
 {
   "metas": [
     {
+      "id": "tmdb:224377",
+      "type": "series",
+      "name": "Harry Potter",
+      "poster": "https://image.tmdb.org/t/p/w500/Aahio8n39glkstegtRvMA3qqk2a.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+      "description": "Harry Potter n'a rien de spécial, du moins c'est ce que lui répète sa tante Pétunia. Mais lorsqu'une mystérieuse lettre d'admission à l'école de sorcellerie Poudlard lui parvient, elle lui ouvre les portes d'un monde caché fait de magie, d'amitié et d'aventures. Pourtant, derrière les murs enchantés de Poudlard se dissimulent de sombres secrets. Harry devra trouver le courage de faire ses preuves face au sorcier le plus redoutable de tous.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:254630",
       "type": "series",
       "name": "12 12 12",
       "poster": "https://image.tmdb.org/t/p/w500/awWRxpVXFJGbumYp7OM0slCjzRG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
       "description": "Un braquage prend 12 mois à préparer, 12 heures à mettre à exécution, et un braqueur qui n'est pas arrêté dans les 12 jours ne le sera jamais. Dans un chassé-croisé haletant de trois temporalités, un agent du FBI et un criminel de carrière se livrent à un jeu dangereux du chat et de la souris, à travers l'Europe.",
       "releaseInfo": "2026"
     },
@@ -25,6 +34,24 @@
       "poster": "https://image.tmdb.org/t/p/w500/yfUFI7fIDcdA01Ej5Rwfv2OEH8O.jpg",
       "background": "https://image.tmdb.org/t/p/w780/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
       "description": "Après une catastrophe planétaire, une jeune maîtresse de la terre découvre qu'elle est l'Avatar succédant à Korra. Désormais considérée comme un présage de fin du monde, elle se lance dans une course contre-la-montre pour sauver les Sept Refuges.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:231801",
+      "type": "series",
+      "name": "GET JIRO",
+      "poster": "https://image.tmdb.org/t/p/w500/li3TH09EF6JyHPVoTvub4nPOfwU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg",
+      "description": "Sino : Le futur. Los Angeles est sous la coupe de chefs cuisiniers d'élite. Jiro, un maître sushi mêlé à un conflit culinaire sanglant dans l'impitoyable milieu de la restauration cherche à se venger grâce à ses talents de chef.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:318918",
+      "type": "series",
+      "name": "LEGO One Piece",
+      "poster": "https://image.tmdb.org/t/p/w500/hTUHZ337JzqPvRXBQ3lu0GBkOvz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qA8U2ABepV5E2BcNIBcgUaFy4fM.jpg",
+      "description": "Les Chapeaux de paille lèvent l'ancre dans ce programme LEGO en deux parties ! Rejoignez Luffy, Nami, Usopp et l'équipage dans leur périple épique, réinventé brique par brique.",
       "releaseInfo": "2026"
     },
     {
@@ -152,33 +179,6 @@
       "background": "https://image.tmdb.org/t/p/w780/eebiQ5JEaZeVyyxZK1kS9wCoBpb.jpg",
       "description": "Merlin, fils d'une princesse atlante et du barde Taliesin, poursuit la vision de son père d'une Grande-Bretagne unifiée dans la paix. Alors que l'île est sous occupation romaine, Merlin part à la recherche d'un roi capable de ramener l'ordre sur ces terres.",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:224372",
-      "type": "series",
-      "name": "A Knight of the Seven Kingdoms",
-      "poster": "https://image.tmdb.org/t/p/w500/iremK1ulD6WPOvT9ShQDlZuEtL0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
-      "description": "Du monde de Westeros nous vient une histoire improbable centrée sur les aventures d'un duo inattendu : le chevalier Ser Duncan et son écuyer l'Œuf.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:223530",
-      "type": "series",
-      "name": "Star Trek: Starfleet Academy",
-      "poster": "https://image.tmdb.org/t/p/w500/wAxeapp1AUd16UoBc7u8rHZ9emP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rXtSdCGmG07zjAg5h7GR1v52ogX.jpg",
-      "description": "Sous le regard attentif et exigeant de leurs instructeurs, un groupe de jeunes cadets découvre ce qu'il faut pour devenir officiers de Starfleet, tout en naviguant entre amitiés, rivalités, premiers amours et un nouvel ennemi.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:246412",
-      "type": "series",
-      "name": "The Copenhagen Test",
-      "poster": "https://image.tmdb.org/t/p/w500/8H2rtReyIAjfhOh4bZPr4wXjraH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mRVPTh5JpzvXNtgNXppKROOdrzd.jpg",
-      "description": "Lorsqu'un analyste découvre que sa vue et son ouïe sont piratées, il se retrouve entraîné dans un univers contrôlé, conçu par son agence pour faire sortir ses ennemis de l'ombre.",
-      "releaseInfo": "2025"
     }
   ]
 }

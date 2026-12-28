@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:346243",
+      "type": "series",
+      "name": "Breaking Alcatraz: New Evidence",
+      "poster": "https://image.tmdb.org/t/p/w500/pFJNWOb4IsdSkAJfMejtI3BtVwF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3mS61NuI20LPcZlbBju4FAFNK6O.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:335032",
       "type": "series",
       "name": "Secret Life of a Vegas Casino",
@@ -162,14 +170,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/uMEtI3zjgXBvU0rG3h0nyUWBd5U.jpg",
       "background": "https://image.tmdb.org/t/p/w780/i3CzneogOYG4JyNg63yl8zoEZVH.jpg",
       "description": "Mickey Grosman, ancien expert en démolition des forces spéciales, a emmené un groupe d'aventuriers amateurs dans un voyage presque impossible à travers l'Amérique du Sud. Présenté comme un trek de charité pour la sensibilisation au cancer, les participants doivent prendre part à une expédition de 5 000 miles à travers le continent, en passant par les parties les plus sauvages de la jungle amazonienne. Un seul prétend être allé jusqu'au bout... Mickey Grosman.",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:251265",
-      "type": "series",
-      "name": "Mud Madness",
-      "poster": "https://image.tmdb.org/t/p/w500/mj7jEKKksgBg4xb4XR1WaEAm11i.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7A1FbfcMbsyKevIepPWGGES1ssK.jpg",
       "releaseInfo": "2024"
     }
   ]

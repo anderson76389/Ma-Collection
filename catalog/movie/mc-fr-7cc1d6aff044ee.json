@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:1185542",
+      "type": "movie",
+      "name": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
+      "poster": "https://image.tmdb.org/t/p/w500/9N9i5QcWnaH3kmMMeXDDU1e0hmV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aXdAtMBU1ZPisKkGWsA1GzdSndz.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1780060",
       "type": "movie",
       "name": "Snowbody Like You",
@@ -59,6 +67,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/o09Z2TPQLkLg2zE6U9PUF17RmGf.jpg",
       "background": "https://image.tmdb.org/t/p/w780/8ADvnUHcEyt2247A1EL9WK4IdMI.jpg",
       "description": "La première victoire de Michael Schumacher au Championnat du monde reprend vie grâce à des interviews personnelles et des images d'archives de la légendaire saison 1994 de Formule 1.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1477583",
+      "type": "movie",
+      "name": "Corpus Delicti",
+      "poster": "https://image.tmdb.org/t/p/w500/8ErdJXLWWCSjHgDV4hHHkwYfcqG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uwwT0LM9AfpkCj3qvZl1iS1CRjs.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -156,24 +172,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/A47wCptAf4GRsDNaQ6Sf8CNu0Ug.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7GJufEKJT5CdjGJJZ6or9pnXnZ2.jpg",
       "description": "À l'aube de ses 30 ans, Valeska, livreuse à vélo aux amours libres, voit son père débarquer chez elle au moment où elle se découvre enceinte. Une tragi-comédie lumineuse sur la famille, emmenée par un attachant tandem.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1176962",
-      "type": "movie",
-      "name": "Rose",
-      "poster": "https://image.tmdb.org/t/p/w500/tMf5ZBUibksefIjoPmxvHliBgYI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg",
-      "description": "Au lendemain de la guerre de Trente Ans, un mystérieux soldat balafré s’installe dans un village isolé d’Allemagne. À force de labeur et de services rendus, il gagne la confiance des habitants et croit enterrer son secret. Alors que les villageois commencent à le considérer comme l’un des leurs, tout bascule lorsqu’ils se mettent à douter de sa véritable identité.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1635276",
-      "type": "movie",
-      "name": "Mange, prie, aboie",
-      "poster": "https://image.tmdb.org/t/p/w500/DFYs7yHURS7v4xUzN8a5kian1s.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7weSO3kEzMpMgdmte4AasS0tbeV.jpg",
-      "description": "Après avoir adopté un chien pour redorer son image, une politicienne se rend dans un camp de dressage atypique dans les Alpes… mais c'est bien elle qui a le plus à apprendre.",
       "releaseInfo": "2026"
     }
   ]

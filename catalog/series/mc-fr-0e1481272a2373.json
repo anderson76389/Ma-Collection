@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Saltimbanques",
       "poster": "https://image.tmdb.org/t/p/w500/m4TU7ETlG9mrSlWqteLqSV7QNFN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
       "description": "Dans la Corée des années 1960, Min Ja, une jeune femme façonnée par une enfance difficile, rêve de réussir dans l’industrie musicale coréenne. Se jetant à corps perdu à la première occasion d’y entrer, elle est rejointe par ses amis d’enfance Dong Gu et Min Hui, cette dernière ayant toujours entretenu une relation faite d’amour et de haine avec Min Ja.",
       "releaseInfo": "2026"
     },
@@ -16,6 +16,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/1TKAhnnicIIV5k2L8bquwnU1B0s.jpg",
       "background": "https://image.tmdb.org/t/p/w780/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
       "description": "Impératrice de l'Empire de l'Est, la brillante Navier règne en parfaite harmonie avec son époux, l'empereur Sovieshu. Mais leur monde s'écroule quand il introduit au palais Lasta, une esclave en fuite, et la prend comme maîtresse. Alors que son titre et son amour sont menacés, Navier reste stoïque. Seul Heinri, prince du Royaume de l'Ouest de passage pour la Nouvelle Année, devine la force et la solitude derrière son masque. Le jour où Sovieshu promet le trône à Lasta, Navier réalise qu'elle ne peut plus subir. Pour ne pas être une impératrice déchue mais celle qui choisit son destin, elle prend une décision qui changera sa vie à jamais.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:307478",
+      "type": "series",
+      "name": "라이어",
+      "poster": "https://image.tmdb.org/t/p/w500/up1YBgPq6lC0ut2JvjguNwLiXw4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg",
+      "description": "Deux personnes se souviennent de cette même nuit fatidique, mais leurs récits ne concordent pas. Alors qu’une enseignante et un chirurgien cardiaque s’affrontent pour savoir ce qui s’est réellement passé, la vérité se transforme en un jeu dangereux mêlant souvenirs et mensonges.",
       "releaseInfo": "2026"
     },
     {
@@ -166,15 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/7J2jPfh45mOyXTiycPpfoiYQAfv.jpg",
       "background": "https://image.tmdb.org/t/p/w780/bYtQiIibQzvMeXvLMKVcZ5DlT31.jpg",
       "description": "Un écrivain reclus découvre à son réveil que son identité a été volée. Il doit alors s'allier avec un usurier impitoyable pour traquer le Rat, l'inconnu qui a saccagé sa vie.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:291496",
-      "type": "series",
-      "name": "Our Sticky Love",
-      "poster": "https://image.tmdb.org/t/p/w500/ny8zYj40mWGTgKJi1a8hjNFUj9n.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mp2AFsWsuyxCzenJh3DTKw7z4jG.jpg",
-      "description": "Une ambitieuse procureure perd la mémoire et emménage avec un entraîneur de boxe qui prétend être son petit ami... Cette étrange situation laissera-t-elle place à l'amour ?",
       "releaseInfo": "2026"
     }
   ]

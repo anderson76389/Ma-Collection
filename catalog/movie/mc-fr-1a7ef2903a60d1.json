@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1260649",
+      "type": "movie",
+      "name": "Jumanji : Bienvenue dans notre Monde",
+      "poster": "https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "description": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1588626",
       "type": "movie",
       "name": "Un Noël sans fin",
@@ -40,9 +49,9 @@
       "id": "tmdb:1567605",
       "type": "movie",
       "name": "Scrooge",
-      "poster": "https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1P0pCmXLJPb0CeLWEJYqiWVNJDZ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "description": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que par les esprits de Noëls du passé, du présent et du futur.",
+      "description": "Hanté par trois esprits la veille de Noël, Scrooge doit faire face à son passé, son présent et son avenir pour avoir une dernière chance de changer sa façon d’être et de se réconcilier avec ceux à qui il a causé du tort, dans sa quête de rédemption. Découvrez cette version sombre et amusante de l’histoire que vous aimez tant.",
       "releaseInfo": "2026"
     },
     {
@@ -50,8 +59,17 @@
       "type": "movie",
       "name": "Le Chat Chapeauté",
       "poster": "https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "description": "Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînant, eux et le public, dans un voyage fantastique à travers un monde encore jamais vu.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1643567",
+      "type": "movie",
+      "name": "Ghosts: The Possession of Button House",
+      "poster": "https://image.tmdb.org/t/p/w500/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
+      "description": "Long métrage adapté de la série à succès de la BBC « GHOSTS ».  Les résidents fantomatiques de Button House s’adaptent peu à peu à la vie sans Alison et Mike, mais lorsque des manifestants viennent perturber la construction de l’hôtel prévu, les fantômes doivent trouver un moyen de joindre leurs amis vivants.  Lorsqu’une séance de spiritisme amateur tourne mal, Julian saisit l’occasion de quitter les lieux en prenant possession du corps de Jack, un adolescent chasseur de fantômes. Tandis que Julian découvre le monde extérieur pour la première fois depuis des décennies, Jack suit un cours accéléré sur l’au-delà dispensé par les fantômes. Mais ce qui devait n’être qu’un échange temporaire révèle bientôt le risque de conséquences définitives…",
       "releaseInfo": "2026"
     },
     {
@@ -95,7 +113,7 @@
       "type": "movie",
       "name": "Les Ensorceleuses 2",
       "poster": "https://image.tmdb.org/t/p/w500/j1kEkItdsOyNorF32bU0xRgeoHN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nUcauJ000dFBYkgGpxyxJ5aWEH2.jpg",
       "description": "Une famille de sorcières multigénérationnelle, maudite à être sans amour pendant des siècles, tente de briser le sort en affrontant de sombres secrets et en se sacrifiant les uns pour les autres.",
       "releaseInfo": "2026"
     },
@@ -160,24 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/y29AadGlANHW1GXbeXV8c0QHa0c.jpg",
       "background": "https://image.tmdb.org/t/p/w780/qlfqDJ9Piv5ufzYA8j2319mwKZU.jpg",
       "description": "Maintenant que la Reine de cœur est devenue gentille et que Cendrillon est en sécurité, tout semble parfait pour Red et Chloe. Mais elles ignorent qu'en changeant le passé, elles ont créé un nouveau méchant : le Chapelier fou. Quand ce dernier capture la Reine de cœur, Red et Chloe doivent faire équipe avec Pink, la nouvelle sœur de Red, Luis, le fils de Luisa Madrigal, et Max, le fils du Chapelier fou, pour la sauver et secourir le Pays des Merveilles.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1368337",
-      "type": "movie",
-      "name": "L'Odyssée",
-      "poster": "https://image.tmdb.org/t/p/w500/e0WY2Y5ED4KvAY1QXdroyMDHVwu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
-      "description": "Ulysse, roi d'Ithaque, entreprend un périple périlleux pour regagner son royaume après la guerre de Troie. Alors qu'ils traversent la Méditerranée avec ses soldats, ils se retrouvent bientôt à lutter non seulement contre les éléments, mais aussi contre une multitude d'obstacles mortels et de créatures mythiques.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1108427",
-      "type": "movie",
-      "name": "Vaiana, la légende du bout du monde",
-      "poster": "https://image.tmdb.org/t/p/w500/cJ49cTq8TCkoXUqEd9lMDP1INBC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
-      "description": "Répondant à l'appel de l'océan, Vaiana s'aventure pour la première fois par-delà le récif de son île de Motunui. Accompagnée du célèbre demi-dieu Maui, elle embarque pour un voyage inoubliable destiné à permettre à son peuple de retrouver sa prospérité.",
       "releaseInfo": "2026"
     }
   ]

@@ -9,6 +9,23 @@
       "releaseInfo": "2018"
     },
     {
+      "id": "tmdb:81978",
+      "type": "series",
+      "name": "유 퀴즈 온 더 블럭",
+      "poster": "https://image.tmdb.org/t/p/w500/tdGJ2swRbtHT2O3fUXauKVSXNp9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fDSZ9s6QJfgDvqceTBLUFpNB71j.jpg",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tmdb:302987",
+      "type": "series",
+      "name": "Gift",
+      "poster": "https://image.tmdb.org/t/p/w500/w3NxDgY72aQ8AphxUPGGH5rd2RV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg",
+      "description": "Lorsqu'un entraîneur en difficulté se découvre un don étrange pour repérer les talents des joueurs de baseball, il décide de mener une médiocre équipe lycéenne vers la victoire.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:64840",
       "type": "series",
       "name": "Signal",
@@ -18,20 +35,20 @@
       "releaseInfo": "2016"
     },
     {
-      "id": "tmdb:302987",
-      "type": "series",
-      "name": "Gift",
-      "poster": "https://image.tmdb.org/t/p/w500/w3NxDgY72aQ8AphxUPGGH5rd2RV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:80585",
       "type": "series",
       "name": "대탈출",
       "poster": "https://image.tmdb.org/t/p/w500/lQsx7uDIacnkZvPTECCnd5BESC4.jpg",
       "background": "https://image.tmdb.org/t/p/w780/h31wYC7DI1a9290SxW492uRQCqV.jpg",
       "releaseInfo": "2018"
+    },
+    {
+      "id": "tmdb:114565",
+      "type": "series",
+      "name": "벌거벗은 세계사",
+      "poster": "https://image.tmdb.org/t/p/w500/os1S8ncPTiM4TS9ZEg6TTHU8VdJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8B1EtJPj8aHSfwhVLwupEa1Iktx.jpg",
+      "releaseInfo": "2020"
     },
     {
       "id": "tmdb:270746",
@@ -55,22 +72,6 @@
       "name": "보검 매직컬",
       "poster": "https://image.tmdb.org/t/p/w500/ccBj5dmZW02PnSfHfWA6dzbRoq6.jpg",
       "background": "https://image.tmdb.org/t/p/w780/52Cd1W7mrwlQNsCVCV5pabGmtoS.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:299764",
-      "type": "series",
-      "name": "뜨거운 안녕",
-      "poster": "https://image.tmdb.org/t/p/w500/dJa6CReOqtLDsYdwBS0hW8NgDlD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uh1RVXu8o2nQ1WP5Gnl5pO8p6nF.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:340978",
-      "type": "series",
-      "name": "그냥사람친구",
-      "poster": "https://image.tmdb.org/t/p/w500/m7tPU2jmjL58RTWeEIfl0TxNWtP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/t0mlVTdcexJcZkd2fh0zDQhp0j4.jpg",
       "releaseInfo": "2026"
     }
   ]

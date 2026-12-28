@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1801852",
+      "type": "movie",
+      "name": "Fraggle Rock : un cadeau pour les Fêtes",
+      "poster": "https://image.tmdb.org/t/p/w500/dSHsdPFpJHjRc4VBETjvNqtDRNp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/72GEYmf40psyPIQIRkjQKkv3900.jpg",
+      "description": "C’est la période des fêtes à Fraggle Rock, et Wembley n’a qu’une hâte : répandre la bonne humeur en tant que Capitaine de l'âme de la fête. Quand l’esprit des fêtes s’évanouit, il se met en tête de découvrir ce qui rend cette période si magique.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1137888",
       "type": "movie",
       "name": "L'Homme à la hotte",
@@ -168,15 +177,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/usytHtjtcsEp7q3XlALOH0S5s4V.jpg",
       "background": "https://image.tmdb.org/t/p/w780/aJZ33UhVlInyFENbH4GK4s0k6E0.jpg",
       "description": "Alexander, onze ans, alors qu'il part en famille pour des vacances de rêve à Mexico. Mais le voyage tourne mal quand ils découvrent une idole maudite. Toute la famille est mise à l'épreuve et se résigne à ramener l'idole d'où elle vient. Dans cette toute nouvelle comédie familiale, retrouvez Eva Longoria, Jesse Garcia, Paulina Chávez, Rose Portillo, Thom Nemer et Cheech Marin.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:926670",
-      "type": "movie",
-      "name": "Henry Danger : Le Film",
-      "poster": "https://image.tmdb.org/t/p/w500/A0BZ57e4QpNyD5xpKPLwuhPUjBw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/x8Kdi1OJbewkeGuijcSmUWrYyk2.jpg",
-      "description": "Après avoir quitté Swellview, Henry devient le héros local de Dystopia. Alors que la célébrité commence à peser sur lui, il rencontre Missy Martin, une superfan enthousiaste désireuse de combattre le crime à ses côtés. Missy entre en possession d'un appareil capable d'ouvrir des réalités alternatives, entraînant Henry et son meilleur ami Jasper dans une aventure à travers différentes dimensions. Ils doivent trouver un moyen de revenir à Dystopia, sous peine de rester coincés dans une autre dimension pour toujours.",
       "releaseInfo": "2025"
     }
   ]

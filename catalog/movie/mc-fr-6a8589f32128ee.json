@@ -14,7 +14,7 @@
       "type": "movie",
       "name": "Never Surrender",
       "poster": "https://image.tmdb.org/t/p/w500/nkE9esa0p8vBmY38jQasmVVRqoc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bxT6ud2OdlLDn97mb2Ru1mefkes.jpg",
       "description": "Quand un gang meurtrier prend d'assaut sa maison isolée, un vétéran rongé par le remords et ses petits-enfants qu'il connaît à peine unissent leurs forces pour survivre.",
       "releaseInfo": "2026"
     },
@@ -152,20 +152,19 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tmdb:1421634",
+      "type": "movie",
+      "name": "Sukma",
+      "poster": "https://image.tmdb.org/t/p/w500/qL2mNWO116SSL9x40szobFsXlsS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/c0o0jGBu2aIKJvdPV07uRD3pVj8.jpg",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:1393071",
       "type": "movie",
       "name": "Tinggal Meninggal",
       "poster": "https://image.tmdb.org/t/p/w500/9kM6ZlFQpfQDUBwefMAYTX2CiS7.jpg",
       "background": "https://image.tmdb.org/t/p/w780/hzYlLWrKE5nMY40JW6VMF7ywOoq.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1285728",
-      "type": "movie",
-      "name": "A Normal Woman",
-      "poster": "https://image.tmdb.org/t/p/w500/3XNtKiE4jzYi5A9Q3DRTiQsoXID.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/u406tzmoD60CmCqGbSRLE2bifmT.jpg",
-      "description": "Quand une maladie rare vient bouleverser sa vie, une jeune femme aisée doit en percer le mystère... avant de se perdre pour de bon.",
       "releaseInfo": "2025"
     }
   ]

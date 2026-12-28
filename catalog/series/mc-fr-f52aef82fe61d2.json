@@ -1,38 +1,37 @@
 {
   "metas": [
     {
-      "id": "tmdb:37678",
-      "type": "series",
-      "name": "The Voice (États-Unis)",
-      "poster": "https://image.tmdb.org/t/p/w500/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
-      "description": "Les meilleurs chanteurs du pays s’affrontent dans un grand concours de chant, dont le gagnant est couronné « The Voice ». Le programme repose sur un format innovant en quatre étapes : les auditions à l’aveugle, les battles, les épreuves éliminatoires et, les prestations en direct.",
-      "releaseInfo": "2011"
-    },
-    {
-      "id": "tmdb:14658",
-      "type": "series",
-      "name": "Survivor",
-      "poster": "https://image.tmdb.org/t/p/w500/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1oaj0RL4cM0WuUQJUuarpVWrhb0.jpg",
-      "description": "Une aventure dans laquelle un groupe de personnes ont échoué sur une ile isolée. Le dernier survivant de cette aventure repartira chez lui avec la somme d'1 millions de dollars.",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "tmdb:59690",
-      "type": "series",
-      "name": "The Great British Sewing Bee",
-      "poster": "https://image.tmdb.org/t/p/w500/objJLD41VhiEUfyTCiPyrS9SWXR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5WDj9Byf0UKLqlSxsIupvFTMsmP.jpg",
-      "releaseInfo": "2013"
-    },
-    {
       "id": "tmdb:94038",
       "type": "series",
       "name": "Canada's Drag Race : que la meilleure gagne",
       "poster": "https://image.tmdb.org/t/p/w500/dA6hrYQqeni10PdTP35oUewdtFX.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7Iw6wdO2NVW0YbYvUm9H35LFfSe.jpg",
       "description": "Les drag queens mettent en valeur leur charisme, leur caractère unique, leur culot et leur talent canadiens pour devenir la première superstar du drag au Canada et gagner le grand prix de 100 000 $.",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tmdb:87012",
+      "type": "series",
+      "name": "The Great British Bake Off",
+      "poster": "https://image.tmdb.org/t/p/w500/zZBzkM3XXZHOauKlHSv3Vg6e4iZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jRuc6rFAEY6tEV5wc9kopEGJfuo.jpg",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tmdb:77631",
+      "type": "series",
+      "name": "The Great Pottery Throw Down",
+      "poster": "https://image.tmdb.org/t/p/w500/89RRcMbTgELBRmFCD1B9n4wPv39.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bE9xK4FMkIy4FbtZSrtItiGdyYK.jpg",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tmdb:96907",
+      "type": "series",
+      "name": "Mask Singer (Royaume-Uni)",
+      "poster": "https://image.tmdb.org/t/p/w500/vMLKuw9l499nhCjozTQatmx139V.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ffKKwWJLGde7cGiG7okbj1RlLKy.jpg",
+      "description": "Concours de chant dans lequel des célébrités s’affrontent, avec une particularité majeure : leur identité est dissimulée par des masques intégraux. Il s’agit de l’adaptation britannique du succès international.",
       "releaseInfo": "2020"
     }
   ]

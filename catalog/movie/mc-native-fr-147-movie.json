@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1884452",
+      "type": "movie",
+      "name": "Premières traces",
+      "poster": "https://image.tmdb.org/t/p/w500/1lP7yRo5UuGJJMiR6okr9SCU8sW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1OPT9STR8pCw024TptvMQhQEx12.jpg",
+      "description": "Après avoir gravi l'Everest, Inoxtag se lance dans une nouvelle aventure aux côtés de Mike Horn. Dans Premières traces, le jeune créateur de contenu accompagne l'explorateur lors d'une expédition scientifique au cœur d'une zone glaciaire inexplorée de Patagonie. Entre exploration, transmission et dépassement de soi, ce documentaire retrace une aventure humaine hors du commun.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1433157",
       "type": "movie",
       "name": "Nature : pour une réconciliation",
@@ -54,7 +63,7 @@
       "type": "movie",
       "name": "Tchernobyl : Les 48 Heures qui ont changé le Monde",
       "poster": "https://image.tmdb.org/t/p/w500/wyhQSB3aOGDTu59q1v4LjFWqIwF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zQj4RkPuCOjz4hFQgPa9V7bchhk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qLkCYPSdG3fQhETJmp4l1Ipfyd7.jpg",
       "description": "Le 26 avril 1986, le monde est témoin de la catastrophe nucléaire la plus dévastatrice de l'histoire : l'explosion du réacteur n° 4 de la centrale de Tchernobyl. Ce documentaire propose une immersion au cœur des 48 premières heures du désastre : depuis le test de sécurité fatidique qui a conduit à l'explosion jusqu'aux plongeurs héroïques qui ont risqué leur vie pour empêcher une deuxième explosion en passant par l'évacuation de Pripyat, une ville dont les 50 000 habitants ont été contraints de tout abandonner. Le film s'appuie sur les récits de témoins directs, notamment des infirmières et des secouristes de l'hôpital de Pripyat, du chef opérateur du réacteur n°4 de la centrale, ainsi que d'historiens et de professeurs de radiochimie.",
       "releaseInfo": "2026"
     },
@@ -83,6 +92,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/tfFCbPUyCtLclZxnRG0dMPZRweA.jpg",
       "background": "https://image.tmdb.org/t/p/w780/sxeexmsZ16ic8lMHLRdGitdbc7b.jpg",
       "description": "Rien ne prédestinait Bruce Willis à devenir acteur, encore moins de films d’action, et pourtant en quelques années il deviendra l’une des stars les plus rentables de toute l’histoire du cinéma, jusqu’à ce que sa carrière change brutalement de cap. Depuis dix ans, Bruce Willis connaissait un passage à vide, ponctué de dizaines de films bas de gamme. Puis en mars 2022, le choc : Bruce Willis annonçait, via les réseaux sociaux de sa famille, une maladie incurable. Une dégénérescence cérébrale l’obligeant à quitter le cinéma pour toujours. Depuis quand Bruce Willis se savait-il malade et pourquoi sa fin de carrière n’a-t-elle pas été protégée ? Ce documentaire explore l’incroyable trajectoire de Bruce Willis, jusqu’aux derniers secrets les mieux cachés d’Hollywood.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:1478406",
+      "type": "movie",
+      "name": "Noël chez les Loud : Sage ou vilain",
+      "poster": "https://image.tmdb.org/t/p/w500/d9WCDp27buwggp7T7UHPg0b4mtu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7GC7SLfKN6AoEU6SAMMSlTx4nHB.jpg",
+      "description": "Après avoir capturé l'un des lutins du Père Noël, Lincoln Loud découvre qu'il a été inscrit sur la liste des enfants pas sages. Aussitôt, il se met en tête de se faire accepter par le groupe des enfants sages. Mais toutes ses initiatives provoquent d'autres catastrophes et gâchent la fête pour tout le monde.",
       "releaseInfo": "2025"
     },
     {
@@ -154,24 +172,6 @@
       "name": "Santé mentale, nos ados en danger !",
       "poster": "https://image.tmdb.org/t/p/w500/p54RQq0ejbftzhODuamR31n00uJ.jpg",
       "description": "Que se passe-t-il dans la tête de nos ados ? Un jeune Français sur deux souffre d’anxiété ou de symptômes dépressifs. Pendant plus d’un an, nous avons enquêté sur le mal-être de cette génération, en recueillant des témoignages rares. À l’âge où l’on rompt souvent le dialogue avec les adultes, des adolescents ont accepté de se livrer. Invités dans leur chambre d’ados, nous nous sommes plongés dans leur quotidien : une vie hyperconnectée où les écrans et les réseaux sociaux sont devenus incontournables.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1455920",
-      "type": "movie",
-      "name": "Ma version de l'histoire",
-      "poster": "https://image.tmdb.org/t/p/w500/hwRKesvhy25UuovjYlz4EAVjbyB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qK0kXbm3iUhcW9lBUnZwPbH5h3g.jpg",
-      "description": "Ils ont vécu ensemble pendant 20 ans mais ils n’ont pas vécu la même histoire. Valentine et Sam font une thérapie de couple. Sam n’a pas du tout envie d’être là. Valentine pense que c’est essentiel. Elle raconte leur vie. Mais Sam s’insurge : ça ne s’est pas passé comme ça ! Et il se met à raconter sa version de l’histoire. Alors qui a tort ? Qui a raison? À vous de juger...",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1441831",
-      "type": "movie",
-      "name": "Scènes de ménages, les secrets d'un succès",
-      "poster": "https://image.tmdb.org/t/p/w500/v2uOZCSoHCV31Ap3NJWFFMDEh3k.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1NaK8jpgMlu5pzOnUe3FATHd1zw.jpg",
-      "description": "Adaptée de la série espagnole Escenas de Matrimonio, Scènes de Ménages fait rire des millions de téléspectateurs depuis 15 ans. Les couples initiaux Marion et Cédric, Huguette et Raymond ainsi que Liliane et José, dont les tribulations quotidiennes ont connu un immense succès, ont été rejoints par d’autres duos d’amoureux : Emma et Fabien, Camille et Philippe, Leslie et Léo, ou plus récemment Alice et Sofiane. Plongée dans les coulisses de la série avec une immersion dans son quotidien agité et joyeux : du bureau des scénaristes en passant par les plateaux de tournage, les loges costumes ou encore les salles de montage. Au programme également, des interviews exclusives des comédiens principaux, de guest stars et de membres de la production, ainsi que des images inédites, des bêtisiers et des saynètes culte pour un anniversaire inoubliable !",
       "releaseInfo": "2025"
     }
   ]

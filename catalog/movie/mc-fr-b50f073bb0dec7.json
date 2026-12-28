@@ -19,6 +19,15 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1690098",
+      "type": "movie",
+      "name": "Closer 3 : L'un sans l'autre",
+      "poster": "https://image.tmdb.org/t/p/w500/1qgTCXIJusDDYyTQnZhfQ10KjEZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/504d0Q9TpwPFlCTIa4OY0F2DVX.jpg",
+      "description": "Deux ans après leur rupture, Drayton débarque à New York pour lancer sa carrière de quarterback et reconquérir Dallas. Mais celle-ci a refait sa vie, tandis que Drayton doit composer avec une agente particulièrement envahissante !",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1599329",
       "type": "movie",
       "name": "100 % Noël",
@@ -93,7 +102,7 @@
       "type": "movie",
       "name": "Les Ensorceleuses 2",
       "poster": "https://image.tmdb.org/t/p/w500/j1kEkItdsOyNorF32bU0xRgeoHN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nUcauJ000dFBYkgGpxyxJ5aWEH2.jpg",
       "description": "Une famille de sorcières multigénérationnelle, maudite à être sans amour pendant des siècles, tente de briser le sort en affrontant de sombres secrets et en se sacrifiant les uns pour les autres.",
       "releaseInfo": "2026"
     },
@@ -129,7 +138,7 @@
       "type": "movie",
       "name": "Teenage Sex and Death at Camp Miasma",
       "poster": "https://image.tmdb.org/t/p/w500/a5JvHUONtF8RyLL6M5nTlqqMJVE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/d1n2ySWSanU34eEsluRjfrjRq52.jpg",
       "description": "Un cinéaste queer est embauché pour diriger un nouvel épisode d'une franchise Slasher de longue date. Le réalisateur se fixe sur la perspective de lancer la «dernière fille» du film original, et les deux femmes entrent dans une frénésie de manie psychosexuelle.",
       "releaseInfo": "2026"
     },
@@ -166,14 +175,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/gqnv5448y3R5KAelvhapSKtiU5z.jpg",
       "background": "https://image.tmdb.org/t/p/w780/2WU6Y6aonzD6uAaCmNnEFlesxxJ.jpg",
       "description": "Les confessions hilarantes qu'une jeune femme croit envoyer par message vocal à sa sœur décédée finissent sur le répondeur d'un inconnu, qui tombe sous le charme à distance.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1431804",
-      "type": "movie",
-      "name": "40 Dates and 40 Nights",
-      "poster": "https://image.tmdb.org/t/p/w500/lWEhjO801M52CY5Gx6OAwZZ6m7o.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dgleeErFcEHEacYabCTDwr1zAl2.jpg",
       "releaseInfo": "2026"
     }
   ]

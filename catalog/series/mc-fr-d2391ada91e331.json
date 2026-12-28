@@ -1,10 +1,19 @@
 {
   "metas": [
     {
+      "id": "tmdb:224377",
+      "type": "series",
+      "name": "Harry Potter",
+      "poster": "https://image.tmdb.org/t/p/w500/Aahio8n39glkstegtRvMA3qqk2a.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+      "description": "Harry Potter n'a rien de spécial, du moins c'est ce que lui répète sa tante Pétunia. Mais lorsqu'une mystérieuse lettre d'admission à l'école de sorcellerie Poudlard lui parvient, elle lui ouvre les portes d'un monde caché fait de magie, d'amitié et d'aventures. Pourtant, derrière les murs enchantés de Poudlard se dissimulent de sombres secrets. Harry devra trouver le courage de faire ses preuves face au sorcier le plus redoutable de tous.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:328128",
       "type": "series",
-      "name": "Seveso: The Dioxin Disaster",
-      "poster": "https://image.tmdb.org/t/p/w500/t6CYs25xbCJrBjzaSUhB6bnltDJ.jpg",
+      "name": "Seveso : la catastrophe chimique",
+      "poster": "https://image.tmdb.org/t/p/w500/pBcS2pznqyED8c8o9nxIgKFoXOU.jpg",
       "background": "https://image.tmdb.org/t/p/w780/jsxGF4pamTv3OeNtzB2TCZrlphz.jpg",
       "description": "L'histoire vraie et terrifiante de la pire catastrophe environnementale d'Italie et l'une des plus graves au monde, au cours de laquelle un accident industriel survenu dans une usine chimique près de Milan en juillet 1976 a entraîné le rejet de dioxine dans l'air.",
       "releaseInfo": "2026"
@@ -30,9 +39,10 @@
     {
       "id": "tmdb:343835",
       "type": "series",
-      "name": "Expediente Linares",
+      "name": "L'affaire Linares",
       "poster": "https://image.tmdb.org/t/p/w500/6DbOH4vYYeVHs810TAuAcT92Duv.jpg",
       "background": "https://image.tmdb.org/t/p/w780/fK0n4zYn5PDFSuQjJX41hfmF0Dx.jpg",
+      "description": "Ce documentaire revient sur l'affaire paranormale la plus célèbre d'Espagne : les événements mystérieux survenus au palais de Linares, à Madrid.",
       "releaseInfo": "2026"
     },
     {
@@ -168,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/t0pGitCoIMbo9KVtSoSoBuIqyy1.jpg",
       "background": "https://image.tmdb.org/t/p/w780/7JfkmNgRd8POgIUV7Qi9hfs9wRY.jpg",
       "description": "Ce documentaire revient sur les événements du 5 mars 2022, lors du match entre Querétaro et Atlas, en reconstituant le déroulement des faits et en examinant leurs conséquences, les récits contradictoires entourant l'affaire et les questions qui, quatre ans plus tard, restent sans réponse.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:213562",
-      "type": "series",
-      "name": "Crystal Lake",
-      "poster": "https://image.tmdb.org/t/p/w500/v1XEjgqIlHvbjbEG6YSZVGTVUg0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wxiBsKFEOOFK8eQStWOykNORlXY.jpg",
-      "description": "Afin de pouvoir élever son jeune fils Jason, atteint d'une paralysie faciale périphérique depuis sa naissance, Pamela Voorhees abandonne sa carrière de chanteuse et emménage dans la petite ville de Crystal Lake où elle commence à travailler comme cuisinière dans le camp de vacances local.",
       "releaseInfo": "2026"
     }
   ]

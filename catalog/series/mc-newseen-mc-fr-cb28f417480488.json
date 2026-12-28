@@ -1,31 +1,40 @@
 {
   "metas": [
     {
-      "id": "tmdb:117821",
+      "id": "tmdb:343253",
       "type": "series",
-      "name": "WeCrashed",
-      "poster": "https://image.tmdb.org/t/p/w500/bR7M3XGyrRcyDVFrIjN7w4NIPra.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aQfJ1v9M8mvSSIFydpPd1qeDOV0.jpg",
-      "description": "Une série inspirée de faits réels et de l'histoire d'amour au cœur des événements. WeWork était une start-up de bureaux partagés devenue, en moins de dix ans, une marque mondiale d'une valeur de 47 milliards de dollars. Avant de perdre 40 milliards en moins d'un an. Que s'est-il passé ?",
+      "name": "TIMBERLAKE",
+      "poster": "https://image.tmdb.org/t/p/w500/hJuKsrigX79HdvkCcRd0oUK0nqN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
+      "description": "Après 30 ans de succès inégalé et d’exposition médiatique incessante, Justin Timberlake fait le point sur sa vie actuelle, les scandales, les gros titres et les conséquences d’un rythme effréné.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:278624",
+      "type": "series",
+      "name": "Lucky",
+      "poster": "https://image.tmdb.org/t/p/w500/mZD2tsOsW8FTqgS40hOqWic4KkU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mKrhRPB7rMvy0bIU1l1NYhgh1eI.jpg",
+      "description": "Quand un coup de plusieurs millions tourne mal, Lucky, escroc virtuose, prend la fuite pour échapper au FBI et à un trafiquant sans pitié. Elle doit lutter pour sa survie, et pour quitter le métier.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:127641",
+      "type": "series",
+      "name": "Surface",
+      "poster": "https://image.tmdb.org/t/p/w500/xz7FwMYd8GOiZbFAJ54pcEhNCxK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wg4OsmDDA1VxUc4oqiWCPct6IKs.jpg",
+      "description": "Un grave traumatisme crânien a fait perdre la mémoire à Sophie. Dans sa quête pour retrouver les pièces du puzzle - avec l'aide de son mari et de ses amis - Sophie commence à se poser des questions sur la vie un peu trop parfaite qu'elle menait auparavant.",
       "releaseInfo": "2022"
     },
     {
-      "id": "tmdb:155537",
+      "id": "tmdb:245318",
       "type": "series",
-      "name": "Black Bird",
-      "poster": "https://image.tmdb.org/t/p/w500/qxDOHCeuxcPdT5W0IrX5c7cj7lt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o2C222QdW4dmoyd2dgPlnCcI3cW.jpg",
-      "description": "Alors que Jimmy Keene commence à purger une peine de dix ans de prison, on lui propose un marché étonnant : s'il peut obtenir les aveux du tueur présumé Larry Hall, il sera libéré. Accomplir cette mission devient le défi d'une vie.",
-      "releaseInfo": "2022"
-    },
-    {
-      "id": "tmdb:110382",
-      "type": "series",
-      "name": "Pachinko",
-      "poster": "https://image.tmdb.org/t/p/w500/wUTXdmL6oNjhiStGveOaPeuFOYQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vVKlL4HyrQYAcJuaaUW49FrRqY5.jpg",
-      "description": "Les espoirs et les rêves de quatre générations d’une famille d’immigrés Coréens, alors qu’ils quittent leur pays et cherchent inlassablement à survivre et s’épanouir. Racontée du point de vue de Sunja, l’histoire est un pont entre la vie de Sunja, qui commence dans la Corée du Sud du début du XXème siècle, et celle de Solomon, son petit fils, dans les années 1980.",
-      "releaseInfo": "2022"
+      "name": "Margo a des problèmes d'argent",
+      "poster": "https://image.tmdb.org/t/p/w500/vnxkopX2BRNlUbE5xtb6S62eSN6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/r1lGjwTRF0RGYFHzvt3SupArmRy.jpg",
+      "description": "Fille d'une ancienne serveuse chez Hooters et d'un ex-catcheur pro, Margo, écrivaine en herbe, vient d'arrêter ses études. Face à l'arrivée d'un bébé et d'une pile de factures grandissante qu'elle ne peut payer, Margo doit trouver une solution pour s'en sortir.",
+      "releaseInfo": "2026"
     }
   ]
 }

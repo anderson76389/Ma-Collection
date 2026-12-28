@@ -1,38 +1,12 @@
 {
   "metas": [
     {
-      "id": "tmdb:34634",
-      "type": "series",
-      "name": "Alaska : La ruée vers l'or",
-      "poster": "https://image.tmdb.org/t/p/w500/wzsQetFAT5pIMF98MWwE7sq9Hf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7phPrvswZeLQDc0n381q6xmgJGw.jpg",
-      "description": "Des passionnés sont prêts à tout, et surtout à mener une sérieuse compétition, afin d'arriver à extraire et amasser la plus grande quantité d'or possible, au coeur de sites miniers parmi les plus riches en Amérique.",
-      "releaseInfo": "2010"
-    },
-    {
-      "id": "tmdb:46268",
-      "type": "series",
-      "name": "Alcool de contrebande",
-      "poster": "https://image.tmdb.org/t/p/w500/gByx9wYjhQ02RnImgHGsaV8htqN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jH8BWwd1kIfY3N614o9idhW8rOJ.jpg",
-      "description": "\"Alcool de contrebande\" suit le quotidien de bouilleurs d'alcool hors-la-loi qui doivent répondre à une forte demande des clients, tout en évitant l’attention des autorités.",
-      "releaseInfo": "2011"
-    },
-    {
       "id": "tmdb:21665",
       "type": "series",
       "name": "Monsters Inside Me",
       "poster": "https://image.tmdb.org/t/p/w500/njyUjZvngl2MzAMN07WW5qlv4Jl.jpg",
       "background": "https://image.tmdb.org/t/p/w780/zPwurtClWPxo5xlVOGnwzRsd4EI.jpg",
       "releaseInfo": "2009"
-    },
-    {
-      "id": "tmdb:111633",
-      "type": "series",
-      "name": "Secrets in the Ice",
-      "poster": "https://image.tmdb.org/t/p/w500/fL4i7hI0NqdOMlCkYpG2WZmMMnP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bGQ6PDbomri6pFz7g1oKHpqIm9t.jpg",
-      "releaseInfo": "2020"
     },
     {
       "id": "tmdb:274942",

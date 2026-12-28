@@ -37,6 +37,14 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1831438",
+      "type": "movie",
+      "name": "Cuando el Mundo se detiene",
+      "poster": "https://image.tmdb.org/t/p/w500/1AWmdlEOH8QpI1S0CKvToIWB2lY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wYVu6AfTNlkDIwvioGMPxsR1RAM.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1568060",
       "type": "movie",
       "name": "Menteurs Parfaits",
@@ -160,17 +168,9 @@
       "id": "tmdb:1422041",
       "type": "movie",
       "name": "La bola negra",
-      "poster": "https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/qPRSua5y2CvqBgi2w1UhzQWOegw.jpg",
       "background": "https://image.tmdb.org/t/p/w780/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
       "description": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:890216",
-      "type": "movie",
-      "name": "Pacífico",
-      "poster": "https://image.tmdb.org/t/p/w500/nB1Hq2Gz8Q5lUQAGDHNdXbyfoIF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/g8RivCxBNzYeouwqUe15gmKWt3T.jpg",
       "releaseInfo": "2026"
     }
   ]

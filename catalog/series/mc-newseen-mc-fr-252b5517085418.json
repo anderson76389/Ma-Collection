@@ -1,58 +1,94 @@
 {
   "metas": [
     {
-      "id": "tmdb:45783",
+      "id": "tmdb:889",
       "type": "series",
-      "name": "Kuroko's Basket",
-      "poster": "https://image.tmdb.org/t/p/w500/fAzQrphU6I8jLwvVyU63XrIFIpt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fOyOP702oDeGyM2H4I8mQ5pdKne.jpg",
-      "description": "Cinq prodiges du basket se séparent à la fin du collège. À présent, c'est au tour de Tetsuya Kuroko et de l'équipe du lycée Seirin de rentrer dans la légende.",
-      "releaseInfo": "2012"
+      "name": "Eureka Seven",
+      "poster": "https://image.tmdb.org/t/p/w500/5sBthi71D5E11gqIoiuDK29G1gz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nSsfjnb6DePlWuNiygxfkGUMWIL.jpg",
+      "description": "Lors du grand cataclysme connu sous le nom de « Summer Of Love », Adrock Thurston, imminent chercheur, réussi à sauver la planète en y laissant sa propre vie. Renton Thurston, son fils, fut alors élevé par son grand père, mécanicien de son état, et vit banalement en banlieue de la cité de Belforest.\n\nCe qui motive Renton, pré-adolescent d'à peine 14 ans, c'est le « lift », sorte de sport qui consiste a surfer sur des vagues de TraPar.\n\nSouvenir du Summer Of Love, le TraPar (Transparence Light Particule), sorte de courant, invisible comme l'air, présentant des vagues comme un océan, offre à Renton sa principale occupation: lifter de grandes vagues de TraPar et devenir un jour peut-être comme son idole Holland, pro du lift.\n\nMalheureusement pour lui, en plus d'être ennuyante, Belforest, ville natale de Renton ne fait l'objet que de petites vagues de TraPar, pas de quoi réaliser de figures impressionnantes.",
+      "releaseInfo": "2005"
     },
     {
-      "id": "tmdb:35610",
+      "id": "tmdb:30980",
       "type": "series",
-      "name": "InuYasha",
-      "poster": "https://image.tmdb.org/t/p/w500/5pMVrmb6tGmNAH0sX7guM9WbrU3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mVE1ULmLaYhCkBQPt3JC5xZC6T6.jpg",
-      "description": "Kagome, jeune Japonaise de 15 ans, mène une vie paisible au sein de sa famille auprès d’un temple de Tokyo jusqu’au jour où tombant dans un puits, elle fait un bond dans le temps et se retrouve à l’époque Sengoku dans un Japon où monstres et esprits malins abondent. Elle fait alors la rencontre d’Inu-Yasha, un être hybride tenant à la fois de l’humain, du chien et du démon. Celui-ci est à la recherche de la perle de Shikon. A la suite de péripéties, la perle de Shikon est éclatée et Kagome se retrouve en la possession d’un de ses fragments… Kagome et Inu-Yasha vont être contraints de faire équipe pour retrouver les parties manquantes de la perle de Shikon. Sans cesse oscillant entre Japon moderne et Japon féodal, l’aventure peut alors commencer !",
-      "releaseInfo": "2000"
+      "name": "A Certain Magical Index",
+      "poster": "https://image.tmdb.org/t/p/w500/3dvNJsc1qfTuOxTQyl0gzIybWGQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/73uQJImy9J9w93zFEh8JtdQVOQR.jpg",
+      "description": "La Cité académique rassemble des étudiants dotés de pouvoirs extrasensoriels. Parmi eux, Tôma a du mal à trouver sa place car il dispose d'un don lui permettant… d’annuler celui des autres ! De plus, ce don lui cause une poisse inépuisable. Un jour, il croise la route d'Index, une jeune nonne ayant mémorisé 103 000 grimoires interdits. Pourchassée à cause de ses connaissances, elle est sauvée par Tôma qui n'imaginait pas se retrouver impliqué dans un immense complot…",
+      "releaseInfo": "2008"
     },
     {
-      "id": "tmdb:76757",
+      "id": "tmdb:12536",
       "type": "series",
-      "name": "Golden Kamui",
-      "poster": "https://image.tmdb.org/t/p/w500/bLcEsiWoqNGMuUyNVx3cj1JsJHM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rT7DcPq4Fee6uStrl4t9Jv4iOnj.jpg",
-      "description": "Surnommé « l’Immortel », Saichi Sugimoto est un ancien soldat ayant survécu à la guerre meurtrière qui s'est déroulée au début du XXe siècle entre le Japon et la Russie. À présent, il se retrouve seul dans l'immense étendue désertique du nord du pays et il a besoin de beaucoup d'argent pour un but bien précis. La découverte d'une carte l'emmène sur les traces d'un trésor, 75 kilos d’or accumulé par le peuple autochtone des Aïnous…",
-      "releaseInfo": "2018"
-    },
-    {
-      "id": "tmdb:56387",
-      "type": "series",
-      "name": "Ken le survivant",
-      "poster": "https://image.tmdb.org/t/p/w500/mnvcg08ajs73toO8MdwqIAOAwAf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hGRQM3wpjo3zrXN04wBEhWRK3ep.jpg",
-      "description": "L’histoire se déroule dans un futur relativement proche sur une terre ravagée par la guerre nucléaire qui a eu pour conséquence l’évaporation de la plupart des océans et la destruction d’une grande partie de la végétation. Dans cet univers post-apocalyptique, les survivants sont soit d’humbles villageois essayant de survivre, soit des bandits vicieux regroupés en gangs qui s’adonnent aux pillages et à la persécution de ces villageois.\n\nCependant, un artiste martial nommé Kenshiro (Ken), un homme reconnaissable aux sept cicatrices qu’il porte sur le torse, est choisi pour devenir le successeur du légendaire art assassin le Hokuto Shinken (北斗神拳, l’art divin de l’Étoile du nord). Au début de l’aventure, Kenshiro ne cherche pas réellement à aider les villageois, mais au fur et à mesure que son étoile le guide, il se révèle comme étant le sauveur tant attendu par une population au bord du désespoir.\n\nAccompagné dans son périple par deux jeunes enfants nommés Bart et Lynn, Ken affrontera un grand nombre de gangs, allant même jusqu'à affronter ses frères adoptifs, eux aussi disciples de l’art du Hokuto Shinken. Ken se mesurera aussi à certains maitres de l’école Nanto Seiken (南斗聖拳, Le poing sacré de l’étoile du Sud).",
-      "releaseInfo": "1984"
-    },
-    {
-      "id": "tmdb:63164",
-      "type": "series",
-      "name": "Sergent Keroro",
-      "poster": "https://image.tmdb.org/t/p/w500/sVUH4noryqXBUHlXu5oHQXWgRaA.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/A5uC0yDFpZPEWqWcZ6SxJnPhZOb.jpg",
-      "description": "Le Sergent Keroro est le capitaine d'une équipe de force spéciale de cinq aliens (ressemblant à des grenouilles) et provenant de la 58e planète du système nuageux et pluvieux Gamma. Cette équipe a pour mission ultra-secrète d'infiltrer la planète Terre et de ramener avec elle des informations afin de l'envahir. Rapidement, le caractère loufoque de chaque personnage fait échouer la mission et l'équipe est démasquée par les humains, démantelée et capturée.",
+      "name": "Yu-Gi-Oh! GX",
+      "poster": "https://image.tmdb.org/t/p/w500/veMmM3STfZo0IsexmtDZW9zB1RF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1cKV1MXj1D9NJBXS1zlmkEYqGgY.jpg",
+      "description": "Sur une île coupée du monde, se trouve la Duel Academy, une école formant une nouvelle élite de duellistes. Jaden Yuki, un jeune garçon très doué, intègre le prestigieux internat dont il découvre vite l'étrange univers. Ainsi, les étudiants sont répartis en fonction de leurs résultats aux examens : les meilleurs résident à l'Obélisque Bleu, les moyens dans le dortoir Râ Jaune et les duellistes les plus nazes croupissent dans le dortoir Slifer Rouge dans lequel se trouve Jaden.\n\nLes conflits entre les trois groupes risquent de grimer d'un cran. En effet, grâce à l'arrivée du jeune garçon, la domination des bleus est sur le point d'être renversée…",
       "releaseInfo": "2004"
     },
     {
-      "id": "tmdb:46261",
+      "id": "tmdb:97525",
       "type": "series",
-      "name": "Fairy Tail",
-      "poster": "https://image.tmdb.org/t/p/w500/iuRJ2QRRNMIu2VdEIuLIaJvt1PZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bifZUqMGfI2WdPMLKQAiTsJbwCj.jpg",
-      "description": "Dans le pays de Fiore, il existe parmi le commun des mortels des hommes et des femmes qui manipulent la magie : ils sont appelés des mages. Pour mieux les contrôler, des guildes ont été créées et mises sous la responsabilité du conseil des mages. Outre la nécessité de contrôle des mages, ce réseau a une autre utilité, en effet il permet de fournir un large choix de mages au client, et un large choix de missions au mage par le biais des avis. Parmi toutes ces guildes, une en particulier fait beaucoup parler d'elle : bien sûr par les actes réalisés par ses membres, mais aussi (et surtout) pour les dégâts collatéraux provoqués par ces mêmes membres à chaque mission qu’ils effectuent. Cette guilde s’appelle Fairy Tail. L'histoire se focalise notamment sur les missions effectuées par l'une des équipes de mages de Fairy Tail, composée de Natsu, Lucy et Happy, auxquels viendront se greffer assez rapidement Erza et Grey.",
-      "releaseInfo": "2009"
+      "name": "To Your Eternity",
+      "poster": "https://image.tmdb.org/t/p/w500/bohMYRVSIG68md0zQobyWbV4S8e.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fBWZQOPl5CuYxdXRb0uNVX8mgcG.jpg",
+      "description": "Un garçon solitaire errant dans les régions arctiques de l'Amérique du Nord rencontre un loup. Tous deux deviennent rapidement amis, dépendant l'un de l'autre pour survivre dans cet environnement hostile. Mais ce garçon a une histoire et sa rencontre avec ce loup n'est pas fortuite...",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tmdb:98823",
+      "type": "series",
+      "name": "Shadowverse",
+      "poster": "https://image.tmdb.org/t/p/w500/jxHLdfpZfkc7wPEhY6nZz5tr0eu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qsL4S4Wfq3bhECdwRe5bhVYrTys.jpg",
+      "description": "Pendant ses études à l'académie Tensei, Hiiro Ryûgasaki acquiert un mystérieux smartphone sur lequel est installé le très populaire jeu de cartes Shadowverse ! Rencontrer de nouveaux adversaires, participer à des tournois majeurs, tisser des liens avec des amis, Shadowverse entraîne Hiiro vers toutes sortes de nouvelles expériences qui lui permettent ”d'évoluer\"...",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tmdb:61374",
+      "type": "series",
+      "name": "Tokyo Ghoul",
+      "poster": "https://image.tmdb.org/t/p/w500/eKxblpRtHiMHLW5sjq7ZLGsGBOh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jnwRlthXIgJB75Mt9GEl93Dczki.jpg",
+      "description": "Alors que Tokyo est envahie par des créatures amatrices de chair fraîche à l'apparence humaine, Ken, mi-homme mi-goule se retrouve coincé entre deux mondes.",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tmdb:91801",
+      "type": "series",
+      "name": "Welcome to Demon School! Iruma-kun",
+      "poster": "https://image.tmdb.org/t/p/w500/5o1PjfSTASqjUH6giJXiskDbXpj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/d8bAI2EDM7L2q94wDZfjb82KRoh.jpg",
+      "description": "Iruma Sullivan, 14 ans, est un jeune humain qui se retrouve un jour pris au piège dans le monde des démons. De plus, celui qui s'est autoproclamé comme son grand-père adoptif est le proviseur de sa nouvelle école ! Pour survivre, Iruma va devoir affronter un étudiant hautain qui le défie en duel, une fille introvertie et bien d'autres démons tous plus effrayants les uns que les autres ! Mais ce garçon au grand cœur va tenter de surmonter ces épreuves, notamment grâce à sa gentillesse qui désarçonne ses ennemis…",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tmdb:96884",
+      "type": "series",
+      "name": "Dragon Quest : La Quête de Daï",
+      "poster": "https://image.tmdb.org/t/p/w500/tRKGfxFF1z5JNsOBodlmbwquUyJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vp9FfcIS8j2oNkgYlCx3US5te67.jpg",
+      "description": "Daï vit sur l'île de Dermline, et malgré son admiration pour les héros, il suit un entraînement pour devenir mage auprès de son père adoptif, le magimol Brass. Un jour, l'arrivée d'une bande de compagnons menée par un héros à bord d'un bateau remplit Daï d'excitation, mais il s'agissait malheureusement d'un faussaire. Son objectif ? S'emparer d'une créature mythique unique en son genre, le gluant de métal doré, Goméchan.",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tmdb:36046",
+      "type": "series",
+      "name": "Nicky Larson",
+      "poster": "https://image.tmdb.org/t/p/w500/b0FU3xlr0NK0TjdNwxXW3vmO1m2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nyyZ7co7wypIqSwkgoBBMe9jDK4.jpg",
+      "description": "À la station de métro Shinjuku, il suffit d'inscrire « XYZ » sur le tableau d'information pour solliciter l'aide de City Hunter, une agence de détectives privés composée de Ryo Saeba (alias Nicky Larson en VF) et Kaori Makumura (Laura). Kaori n'est autre que la sœur de l'ancien partenaire de Ryo, qu'il s'est promis de protéger après la mort de celui-ci. Alors que Ryo Saeba est extravagant, pervers et exhibitionniste, Kaori est toujours là pour essayer de calmer ses ardeurs envers la gent féminine. Malgré ce comportement, Ryo Saeba traîne toujours sa réputation d'ancien mercenaire derrière lui…",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "tmdb:31724",
+      "type": "series",
+      "name": "Code Geass: Lelouch of the Rebellion",
+      "poster": "https://image.tmdb.org/t/p/w500/x316WCogkeIwNY4JR8zTCHbI2nQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5hS2OIuZSKGkR8R5l3bY5zh04Ce.jpg",
+      "description": "Nous sommes en 2017. Sept ans se sont écoulés depuis que le Nouvel Empire de Britannia a déclaré la guerre au Japon. Ce dernier, n’ayant pu résister aux robots de combat de l’Empire (appelés Nightmares), est devenu un territoire de l’Empire connu sous le nom de Zone 11.\n\nLelouch, jeune étudiant qui se joue des nobles, se retrouve un jour impliqué dans le vol d’une arme chimique, qui s’avère être en réalité une fille.\n\nMalheureusement pour lui, les soldats de l’Armée Impériale le retrouvent, le prennent pour un terroriste et s’apprêtent à le tuer. C’est alors que la fille s’interpose. Avant de mourir, elle parvient à accorder à Lelouch un pouvoir le mettant dans un état second, à partir duquel il a la possibilité de donner un ordre à quiconque. Un pouvoir qui force l’obéissance absolue.\n\nQue se passera-t-il ? D’où vient cette fille ? Qu’adviendra-t-il de Lelouch ?",
+      "releaseInfo": "2006"
     }
   ]
 }

@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tmdb:1273694",
+      "type": "movie",
+      "name": "Битва моторов",
+      "poster": "https://image.tmdb.org/t/p/w500/rzVGksAYeWyqyN7acedRSWBQneU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wg9sEXRKcGAb74Ef2H3ZOTzUrMR.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1259230",
+      "type": "movie",
+      "name": "Девятая планета",
+      "poster": "https://image.tmdb.org/t/p/w500/86glDjzo8CIcOzE8C4jFloo9Trr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rmwu1PqEUznBKNIDtCbJycUV5od.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1513703",
       "type": "movie",
       "name": "Последний богатырь. Колобок",
@@ -146,22 +162,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/tdhqzr7nZQWzQwX6Mue3T4dGpRV.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xWYGs7o0lExX7XzdwyCFLZJ5C1L.jpg",
       "description": "Lorsqu’un sous-marin soviétique disparaît mystérieusement au nord du Groenland, l’état-major décide d’envoyer un nouvel équipage mené par le commandant Limonov à la recherche du submersible. Mais à mesure que la mission s’enfonce dans les eaux hostiles de l’Arctique, l’équipage comprend que la disparition du sous-marin les dépasse… Dans ces eaux menaçantes, aucune puissance militaire n’est prête à affronter ce qui sommeille sous l’océan.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1327683",
-      "type": "movie",
-      "name": "Батя 2: Дед",
-      "poster": "https://image.tmdb.org/t/p/w500/nJXVFPNVnWKqPWBzbAgO8UZaLdk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9NrMvX4nC5Mu0huvOFZRo4TpFwu.jpg",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1382056",
-      "type": "movie",
-      "name": "Царевна-лягушка",
-      "poster": "https://image.tmdb.org/t/p/w500/hkKIXuBmJUXiCyNI22Y4CY89Ntp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3E73IimAzFLCYpDYJMsSwo7kqTk.jpg",
       "releaseInfo": "2025"
     }
   ]

@@ -1,21 +1,21 @@
 {
   "metas": [
     {
+      "id": "tmdb:343816",
+      "type": "series",
+      "name": "Drôles de bêtes",
+      "poster": "https://image.tmdb.org/t/p/w500/kUeHLmnwHs3yENO8Ezdjk4jtvXc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dlMG8mNyWiRQHWfDx7rXL3pspZg.jpg",
+      "description": "Ryan Reynolds raconte les frasques des créatures les plus insolites de la nature. Leurs comportements décalés et surprenants prouvent qu'il existe mille et une façons de s'épanouir dans le monde sauvage.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:345210",
       "type": "series",
       "name": "Furie meurtrière Qu'est-il arrivé à Todd Stermer",
       "poster": "https://image.tmdb.org/t/p/w500/zccrDxyGI2Jb2iVNXRk3wzXHdSm.jpg",
       "background": "https://image.tmdb.org/t/p/w780/AgHgwB0Ma11LOaKuBRHXqKhOKax.jpg",
       "description": "Une famille en plein tumulte. Des soupçons qui surgissent à chaque instant. Un foyer déchiré. Lorsqu’un mari adoré périt brûlé vif, son épouse soutient qu’il s’agit d’un accident ; la famille, quant à elle, se retrouve cruellement divisée quant à la responsabilité du drame.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:306567",
-      "type": "series",
-      "name": "Recap",
-      "poster": "https://image.tmdb.org/t/p/w500/5TGqM00DZDIid21m4d8DvaG5Wg2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5GiUyfZqNuXoaLv2HrqRjSQbO64.jpg",
-      "description": "Dans un monde où personne ne se souvient de son passé, Morley, sa femme Eleanor et leur fils adolescent Kingsley dépendent des vidéos récapitulatives qu’ils enregistrent chaque soir pour se remémorer qui ils sont et comment survivre. Lorsque ces messages commencent à révéler des incohérences troublantes, la famille décide de quitter la sécurité de sa ferme isolée pour s’aventurer dans les bois qui l’entourent en quête de réponses.",
       "releaseInfo": "2026"
     },
     {

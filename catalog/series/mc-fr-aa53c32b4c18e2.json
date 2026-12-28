@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:296244",
+      "type": "series",
+      "name": "Frisco King",
+      "poster": "https://image.tmdb.org/t/p/w500/yw0ugC2tlhjTZUAYrsF7W0ZcsW4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "description": "Après s'être lié d'amitié avec Dwight Manfredi lors des dix années de détention dans une prison fédérale, Russell Lee Washington Jr est envoyé à Tulsa par la famille mafieuse new-yorkaise Renzetti pour éliminer Dwight une bonne fois pour toutes. Mais une fois sur place, Russell est profondément marqué par ce que Dwight a bâti à Tulsa - un empire criminel atypique, bâti sur des règles de loyauté, de respect, et un certain sens de la justice. Inspiré par cette vision d’un nouveau départ, il décide de tourner le dos à sa mission.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:290826",
       "type": "series",
       "name": "DIG",
@@ -120,7 +129,7 @@
       "id": "tmdb:292108",
       "type": "series",
       "name": "Ann Droid",
-      "poster": "https://image.tmdb.org/t/p/w500/3CmZmxldjnY9TuSPQ0R1TUKJz1f.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1gyvIJo4Ew5jqcKVBnYqDy1uKtJ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/deUtNgB5zf7uyAzH7BbkRHF2S80.jpg",
       "releaseInfo": "2026"
     },
@@ -167,15 +176,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/90StjTgxw3TS3GxPn1VYmQmclqt.jpg",
       "background": "https://image.tmdb.org/t/p/w780/1mN5cydNUFqd7MHfOwhcHZzLnvT.jpg",
       "description": "Alice est dévastée quand son meilleur ami Steve fréquente sa fille de 26 ans, Izzy. Elle va perdre son meilleur ami et sa fille d'un coup. Elle décide d'utiliser tous les outils dont elle dispose pour mettre fin à leur relation: des menaces, en passant par la supplication, en allant jusqu'au sabotage de carrière. Malheureusement pour elle, Steve est plus que prêt à l'attaque, et ce qui semblait être une amitié parfaite devient un combat sans fin. Finalement, le mari d'Alice, Daniel, perd patience. Cette situation a fait ressortir les mauvais côtés d'Alice qui lui font peur. Steve sait qu'Izzy est la meilleure chose qui puisse lui arriver et veut tenter sa chance. Mais Alice n'est pas de cet avis.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:229544",
-      "type": "series",
-      "name": "Among Us",
-      "poster": "https://image.tmdb.org/t/p/w500/ourBbG4B1dAjfFUCzuUYEZpR101.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zoa11EvyuasC3j7PmH1QGftrSvf.jpg",
-      "description": "Des membres de votre équipage ont été remplacés par un métamorphe extraterrestre déterminé à semer la confusion, à saboter le vaisseau et à tuer tout le monde. Éliminez l'imposteur ou devenez la victime de ses plans meurtriers.",
       "releaseInfo": "2026"
     }
   ]

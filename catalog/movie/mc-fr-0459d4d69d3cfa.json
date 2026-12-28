@@ -1,11 +1,56 @@
 {
   "metas": [
     {
+      "id": "tmdb:1600653",
+      "type": "movie",
+      "name": "The 12 Dates of Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/f3nQXkU6LjdfXVfIAorm7gRrHwh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
+      "description": "Alors que ses jeunes sœurs se marient avant elle, Christina (Lucy Hale) se lance un défi : enchaîner douze rendez-vous amoureux au cours des douze semaines précédant Noël pour trouver l'homme idéal. Mais ses retrouvailles avec Peter (Ian Harding), son amour de jeunesse, pourraient bien bouleverser ses plans…",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1421903",
+      "type": "movie",
+      "name": "Werwulf : la bête maudite",
+      "poster": "https://image.tmdb.org/t/p/w500/aksIcsrJ3GpmdZOSCc7agbtcFqX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "description": "L’histoire terrifiante d’un homme tourmenté qui lutte contre une malédiction se manifestant à chaque pleine lune. Tout commence dans la campagne anglaise, en 1305, alors qu’un prédateur que personne n’a vu sème la destruction dans un village.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1300926",
+      "type": "movie",
+      "name": "Angry Birds : La grande envolée",
+      "poster": "https://image.tmdb.org/t/p/w500/cnlM205UkaXxgwLNAkmSUyvgJQd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "description": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1260649",
+      "type": "movie",
+      "name": "Jumanji : Bienvenue dans notre Monde",
+      "poster": "https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "description": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1773265",
+      "type": "movie",
+      "name": "Save the Date for Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/u0umSuAH4a94lcpWaXdmJHZK8yZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uzF4Lb0UuucbRyNb0UauSSqyvIG.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1692422",
       "type": "movie",
-      "name": "Rain Catcher",
+      "name": "The Watcher",
       "poster": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zdeAOUIVg5fKrk973ywx3sZQQpX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eND0sgEgZJ2TlnL1txWMazMxqJf.jpg",
+      "description": "Dans un Londres pluvieux et plongé dans l'obscurité, Miles, photographe solitaire et voyeuriste, arpente les rues pour capturer des portraits morbides d'inconnus à leur insu. Sous le pseudonyme de « Rain Catcher », il publie ses clichés sur les réseaux sociaux, où il s'est forgé une certaine notoriété.  Mais sa vie bascule lorsqu'il remarque la présence récurrente d'une mystérieuse femme dans ses photographies. Celle-ci semble le suivre partout et entreprend de saboter progressivement son existence. Alors que sa réputation, sa carrière et ses proches sont menacés, Miles se lance dans une enquête obsessionnelle pour découvrir l'identité de cette étrange poursuivante et comprendre ses véritables motivations.",
       "releaseInfo": "2026"
     },
     {
@@ -52,10 +97,26 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1812061",
+      "type": "movie",
+      "name": "True to the Game: Quadir's Redemption",
+      "poster": "https://image.tmdb.org/t/p/w500/fKJcYjSWRZUgPhkgO5Tx5qwKJr2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b0HcSDZk8c5spezk1Y515Rqr5m7.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1760892",
+      "type": "movie",
+      "name": "Knight and the Snail",
+      "poster": "https://image.tmdb.org/t/p/w500/qINLWAtMa4LkLNigDOttKbDstq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tGIaxofXnM0r9QQdO8GCz81oh1J.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1389765",
       "type": "movie",
       "name": "Batman: Knightfall Part 2: Knightquest",
-      "poster": "https://image.tmdb.org/t/p/w500/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
       "background": "https://image.tmdb.org/t/p/w780/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
       "description": "Batman gît brisé sous les coups du machiavélique Bane. Bruce Wayne, paralysé, ne peut plus protéger Gotham : un successeur s'impose. Jean-Paul Valley, alias Azrael, hérite de la cape du Chevalier Noir. Mais ses méthodes bien plus violentes suffiront-elles à stopper Bane ?",
       "releaseInfo": "2026"
@@ -67,6 +128,23 @@
       "poster": "https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
       "background": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "description": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1822888",
+      "type": "movie",
+      "name": "The Chosen : Les Rois mages",
+      "poster": "https://image.tmdb.org/t/p/w500/E2klv2WemLCUgh1soz5GLRpZ7P.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
+      "description": "Une lumière éclatante, défiant toute explication, surplombe la petite ville de Bethléem et stupéfie jusqu’aux contrées les plus lointaines. Pour trois rois, ce phénomène accomplit une prophétie annonçant la naissance d’un nouveau souverain. Craignant un changement de régime, voire la mort, ils entreprennent un périple périlleux pour rendre hommage au roi nouveau-né. Mais, à leur arrivée, une découverte bouleversante transforme à jamais leur existence et le monde entier.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1773275",
+      "type": "movie",
+      "name": "Noelle Nomads",
+      "poster": "https://image.tmdb.org/t/p/w500/v4fqMKihifRi2u428Thqotjjbj3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/e2oBHpQyjFqLzu2R5R85aUokigg.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -83,7 +161,7 @@
       "type": "movie",
       "name": "Snow Globe Town",
       "poster": "https://image.tmdb.org/t/p/w500/fpAE3b9ec4USGyT7oKRFV0whZpP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pAauIOouJdEp8T4RD3vfTnv4NKJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hXf9HMH92GbprReR455CPGfSkAy.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -92,86 +170,6 @@
       "name": "Super Nick: The First Epik Movie",
       "poster": "https://image.tmdb.org/t/p/w500/8blcTVSJ6S4TkZBjf0dveuwWSsP.jpg",
       "background": "https://image.tmdb.org/t/p/w780/4AOCFdB03NucIfUTBCHQEu8gTMq.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1842604",
-      "type": "movie",
-      "name": "The Eternal Sunshine Diaries : The Making of the Tour",
-      "poster": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vyZFySUnPX2M4gZXyvhxdZYFwQi.jpg",
-      "description": "Ce documentaire suit Ariana Grande durant les 30 jours précédant le coup d'envoi de sa tournée à guichets fermés, capturant les préparatifs intenses menés par elle et son équipe pour donner vie à cette production ambitieuse. Parallèlement à la préparation de la tournée, Ariana finalise son huitième album studio, offrant un aperçu intime de son processus créatif durant une période charnière de sa carrière.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1780021",
-      "type": "movie",
-      "name": "Another Disaster Holiday",
-      "poster": "https://image.tmdb.org/t/p/w500/rrGur7C9yr4FHQeXvLT0VSCJPMN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
-      "description": "Quand ses enfants adoptent le nouveau compagnon de son ex, Joseph, père abonné à la poisse, profite du voyage prénatal de sa femme pour s'incruster dans leurs vacances.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1515392",
-      "type": "movie",
-      "name": "Bad Day",
-      "poster": "https://image.tmdb.org/t/p/w500/jVu8oo7wJutvTMKxxiL2xrzuEvw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
-      "description": "Cameron Diaz incarne Joy dans cette comédie sur une mère célibataire qui, lors du pire jour de sa vie, se bat pour tenir une petite promesse faite à sa fille.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1213643",
-      "type": "movie",
-      "name": "Killing Castro",
-      "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg",
-      "description": "Basé sur des faits réels. En 1960. Peu après avoir remporté la révolution cubaine, Fidel Castro se rend à New York pour prononcer son premier discours devant les Nations unies. Castro rencontre Malcolm X qui l'invite à séjourner au célèbre Hotel Theresa à Harlem. Sous les yeux du monde entier, un agent du FBI, chargé à l'origine d'enquêter sur Malcolm X, devient soudain l'atout le plus précieux du FBI. Il est chargé d'empêcher Castro d'être éliminé par la CIA et la mafia italienne, par tous les moyens.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1532610",
-      "type": "movie",
-      "name": "Tabloïd",
-      "poster": "https://image.tmdb.org/t/p/w500/nJbTPpeu8Y2xlHtwE2gsDeExsr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
-      "description": "Avec une équipe de journalistes aussi talentueux qu'indésirables, ils vont déclencher une révolution de l'information à coups de scandales, de sexe et de faits divers - et faire basculer la presse dans une nouvelle ère...",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1391239",
-      "type": "movie",
-      "name": "Mona",
-      "poster": "https://image.tmdb.org/t/p/w500/6igPcpRqTffhFPodhJbWWWYRFP5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
-      "description": "Lorsque Mona Friedman décroche un petit rôle dans un théâtre de quartier, cette femme au foyer discrète et effacée découvre un espace où, pour la première fois, elle peut exister pleinement. Elle se prend au jeu avec une intensité inattendue, jusqu’à transformer ce petit rôle en véritable combat personnel. Prête à tout pour lui donner du sens et en préserver l’intégrité artistique, elle n’hésite pas à tenir tête à un metteur en scène autoritaire. À mesure qu’elle s’affirme, elle trouve peu à peu sa place dans le monde - et se révèle à elle-même.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1866031",
-      "type": "movie",
-      "name": "Tous en scène : Le concours de danse",
-      "poster": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5tjugOHNlHX3JHew207GG044nsJ.jpg",
-      "description": "Dans ce joyeux court-métrage d'animation qui réunit les personnages des films à succès \"Tous en scène\", un jeune Buster Moon enflamme la piste pour célébrer les fêtes.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:922508",
-      "type": "movie",
-      "name": "Captain Callum: Fallen Universe",
-      "poster": "https://image.tmdb.org/t/p/w500/n1TVnpjkThUC8lXCT2j1jTGFYV4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/79XkQmZWbMvPNLZfRcwwssXGwRj.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1519780",
-      "type": "movie",
-      "name": "Journal d’un dégonflé Noël : Sauve qui peut !",
-      "poster": "https://image.tmdb.org/t/p/w500/dyDgYGS6phGuJvqeJbSnaWu3iDc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg",
-      "description": "Alors que le stress des fêtes approche à grands pas, la famille Heffley – au grand dam de Greg – prend une décision de dernière minute : s'envoler vers un complexe hôtelier « tout compris » sur une île, en quête d'un repos et d'une détente bien mérités. Mais, au fil de péripéties hilarantes, les Heffley découvrent bien vite que le paradis n'est peut-être pas tout à fait ce qu'on leur avait promis.",
       "releaseInfo": "2026"
     }
   ]

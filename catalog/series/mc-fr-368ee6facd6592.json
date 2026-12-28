@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:66893",
+      "type": "series",
+      "name": "The Weekly with Charlie Pickering",
+      "poster": "https://image.tmdb.org/t/p/w500/cw6zR9ZEI3QTyJIdjdNCRvaaoIX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/h69NKWMyaFpBag8R12Vc3ggZFzT.jpg",
+      "releaseInfo": "2015"
+    },
+    {
       "id": "tmdb:75487",
       "type": "series",
       "name": "Hard Quiz",
@@ -23,30 +31,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/z7G5xMyH4PYnpcNVCWc3Uzi9cKe.jpg",
       "background": "https://image.tmdb.org/t/p/w780/3edQ01WhQS5Yhw3WUGnAluRAqHZ.jpg",
       "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:256371",
-      "type": "series",
-      "name": "Austin",
-      "poster": "https://image.tmdb.org/t/p/w500/hgDf5LOkJ9HS2egAitWT2AgEI5v.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ccg8LecjMSPw2YrvCRWoo6NjHd2.jpg",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:337947",
-      "type": "series",
-      "name": "Separated at Birth",
-      "poster": "https://image.tmdb.org/t/p/w500/wwFudKQR7r8DLoAarBBkOSILByH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jBi9d1n3KVnIfmyVyzlzAWm7F4m.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:343638",
-      "type": "series",
-      "name": "Choir of Hard Knocks: A New Chorus",
-      "poster": "https://image.tmdb.org/t/p/w500/v2MgHRn1MQa1BH75VCEK0Pb0FQO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wvhPdGI8jKgksbJ7LO7e9NJ6rOq.jpg",
-      "releaseInfo": "2026"
     }
   ]
 }

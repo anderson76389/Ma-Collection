@@ -50,7 +50,7 @@
       "type": "series",
       "name": "Les Procès de Karen Read",
       "poster": "https://image.tmdb.org/t/p/w500/zK0FwkvFhDUXOIZiZ9vgwExjQLa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nae5Pzd3dQrbyBW2FLAHWSCnH35.jpg",
       "description": "Un accident, une bagarre mortelle ou une mise en scène minutieusement orchestrée ? Cette série documentaire sur des faits réels se penche sur les procès pour meurtre de Karen Read, qui ont suscité des théories du complot devenues virales.",
       "releaseInfo": "2026"
     },
@@ -64,11 +64,20 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:287296",
+      "type": "series",
+      "name": "Honey",
+      "poster": "https://image.tmdb.org/t/p/w500/ozh26eqY9y8z2IEEg09EVnXQNDV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/antJHFOF2jZ2FzO4bBSZAabx830.jpg",
+      "description": "En 1982, Marta, agent secret du MI6, doit échapper à la détection de Friedrich Bauman, le nouveau chef du contre-espionnage de la Stasi, alors qu'elle opérait en territoire hostile pendant la guerre froide.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:254630",
       "type": "series",
       "name": "12 12 12",
       "poster": "https://image.tmdb.org/t/p/w500/awWRxpVXFJGbumYp7OM0slCjzRG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
       "description": "Un braquage prend 12 mois à préparer, 12 heures à mettre à exécution, et un braqueur qui n'est pas arrêté dans les 12 jours ne le sera jamais. Dans un chassé-croisé haletant de trois temporalités, un agent du FBI et un criminel de carrière se livrent à un jeu dangereux du chat et de la souris, à travers l'Europe.",
       "releaseInfo": "2026"
     },
@@ -86,7 +95,7 @@
       "type": "series",
       "name": "The Body",
       "poster": "https://image.tmdb.org/t/p/w500/pi1hkk70TvHSSSenNFkryRPb0nG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
       "description": "Le soir d'Halloween, un rite d'initiation vire au cauchemar, faisant basculer une troupe de danseuses dans la culpabilité catholique, les désirs impies et les visions étranges.",
       "releaseInfo": "2026"
     },
@@ -104,7 +113,7 @@
       "type": "series",
       "name": "Nocturne",
       "poster": "https://image.tmdb.org/t/p/w500/gwoPlr2g3moHYZH05DyRZVgUf6m.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
       "description": "Lorsqu’une victime du célèbre tueur en série Jurek Walter refait surface en vie, l’enquêteur Jonah Lynn entame une course contre la montre pour retrouver sa dernière proie encore portée disparue. Sa protégée Saga Bauer travaille sous couverture pour faire parler le tueur.",
       "releaseInfo": "2026"
     },
@@ -123,6 +132,7 @@
       "name": "It Gets Worse",
       "poster": "https://image.tmdb.org/t/p/w500/xm3NMFDjgPRjgCmH5uo3LuVZYBX.jpg",
       "background": "https://image.tmdb.org/t/p/w780/lwPDW0D2m5GiUSE8MR1sqlIoh4a.jpg",
+      "description": "Après avoir été expulsés de leur logement, Ethan, Abi et Sam, meilleurs amis malgré eux, traversent la vingtaine en tâtonnant, s'accrochant à leur amitié alors que le monde s'écroule.",
       "releaseInfo": "2026"
     },
     {
@@ -168,14 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/dZNBYsSOoXmXI36Cz9Ram6Qy2AJ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/q7VXA2jZ88Dvp7TPbqNVWwR94ik.jpg",
       "description": "Tout juste de retour dans sa ville de North Gap après avoir passé plusieurs années dans la capitale, l’enquêtrice Tig Pollard est chargée de l’affaire d’Edie, une jeune fille de 18 ans retrouvée nue dans un champ de canne à sucre, sans aucun souvenir de la façon dont elle est arrivée là. Ce qui commence comme une affaire d’agression sexuelle prend une tournure de plus en plus sombre, et la quête de vérité de Tig devient personnelle lorsqu’une personne de son passé refait surface, la forçant à affronter des secrets longtemps enfouis de sa propre adolescence.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:303630",
-      "type": "series",
-      "name": "Cupertino",
-      "poster": "https://image.tmdb.org/t/p/w500/70AhJpOqU2oKyQF2paJA764CSje.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
       "releaseInfo": "2026"
     }
   ]

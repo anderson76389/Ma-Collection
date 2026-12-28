@@ -1,37 +1,12 @@
 {
   "metas": [
     {
-      "id": "tmdb:502",
-      "type": "series",
-      "name": "1 Rue Sesame",
-      "poster": "https://image.tmdb.org/t/p/w500/14k9BfZ2p4rQBMeJ5crKTfUZVwD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
-      "description": "Le soleil est là ! Cette version revisitée de la série \"Sesame Street\" réunit les personnages que vous aimez, les séquences préférées des fans et de nouvelles façons de s'amuser.",
-      "releaseInfo": "1969"
-    },
-    {
-      "id": "tmdb:3562",
-      "type": "series",
-      "name": "NOVA",
-      "poster": "https://image.tmdb.org/t/p/w500/giUBXYnDAaJgNqA6iE3BMVE2EHp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6tIHF6spOHL5rQ5HoQ3EVyL5uag.jpg",
-      "releaseInfo": "1974"
-    },
-    {
       "id": "tmdb:4384",
       "type": "series",
       "name": "Frontline",
       "poster": "https://image.tmdb.org/t/p/w500/9hlfC6LHVRJ2ekIWYG8FTttIYmQ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/4Nbq8ARdNjZsurfuPjnCBRRXKnA.jpg",
       "releaseInfo": "1983"
-    },
-    {
-      "id": "tmdb:80715",
-      "type": "series",
-      "name": "Firing Line with Margaret Hoover",
-      "poster": "https://image.tmdb.org/t/p/w500/mlQw5tYmmwJlKWbcrp6En5FKCKp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qtrGIULBsMXXtXP8pyDIKAgIfIh.jpg",
-      "releaseInfo": "2018"
     },
     {
       "id": "tmdb:10478",
@@ -42,12 +17,12 @@
       "releaseInfo": "1967"
     },
     {
-      "id": "tmdb:4591",
+      "id": "tmdb:5467",
       "type": "series",
-      "name": "America's Test Kitchen From Cook's Illustrated",
-      "poster": "https://image.tmdb.org/t/p/w500/g7SsdjJ2RJUu9WpRcg7iNedCqVh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dXSZzDVE6bQ6Y8fwDRijYYaOrob.jpg",
-      "releaseInfo": "2001"
+      "name": "MotorWeek",
+      "poster": "https://image.tmdb.org/t/p/w500/7fcKYElBFrNe3INyI3DiHIqo0e6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/t0t0TrDohzJt87BJipfgOsUKsYK.jpg",
+      "releaseInfo": "1981"
     },
     {
       "id": "tmdb:93645",
@@ -58,39 +33,10 @@
       "releaseInfo": "2017"
     },
     {
-      "id": "tmdb:18940",
-      "type": "series",
-      "name": "Cook's Country",
-      "poster": "https://image.tmdb.org/t/p/w500/vSe1ojqtDBiEvnUiU1c5GFxVuia.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mBV27trF7gkA9RBFwVwnFAepCN6.jpg",
-      "releaseInfo": "2008"
-    },
-    {
-      "id": "tmdb:5467",
-      "type": "series",
-      "name": "MotorWeek",
-      "poster": "https://image.tmdb.org/t/p/w500/7fcKYElBFrNe3INyI3DiHIqo0e6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/t0t0TrDohzJt87BJipfgOsUKsYK.jpg",
-      "releaseInfo": "1981"
-    },
-    {
-      "id": "tmdb:17693",
-      "type": "series",
-      "name": "Off the Record",
-      "poster": "https://image.tmdb.org/t/p/w500/8DK7dBSFcRI2dNb7TZOb9mcbKzI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rkXSvS6qjevaqzJJbYVGVCpPXuD.jpg"
-    },
-    {
       "id": "tmdb:68317",
       "type": "series",
       "name": "Texas Parks and Wildlife",
       "poster": "https://image.tmdb.org/t/p/w500/yQpRwhKoE5KGovG2Ngclo5J1YRz.jpg"
-    },
-    {
-      "id": "tmdb:344848",
-      "type": "series",
-      "name": "Papa Ray’s Vintage Vinyl Roadshow",
-      "releaseInfo": "2025"
     }
   ]
 }

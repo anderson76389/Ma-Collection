@@ -1,6 +1,42 @@
 {
   "metas": [
     {
+      "id": "tmdb:1421903",
+      "type": "movie",
+      "name": "Werwulf : la bête maudite",
+      "poster": "https://image.tmdb.org/t/p/w500/aksIcsrJ3GpmdZOSCc7agbtcFqX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "description": "L’histoire terrifiante d’un homme tourmenté qui lutte contre une malédiction se manifestant à chaque pleine lune. Tout commence dans la campagne anglaise, en 1305, alors qu’un prédateur que personne n’a vu sème la destruction dans un village.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1300926",
+      "type": "movie",
+      "name": "Angry Birds : La grande envolée",
+      "poster": "https://image.tmdb.org/t/p/w500/cnlM205UkaXxgwLNAkmSUyvgJQd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "description": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1260649",
+      "type": "movie",
+      "name": "Jumanji : Bienvenue dans notre Monde",
+      "poster": "https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "description": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1692422",
+      "type": "movie",
+      "name": "The Watcher",
+      "poster": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eND0sgEgZJ2TlnL1txWMazMxqJf.jpg",
+      "description": "Dans un Londres pluvieux et plongé dans l'obscurité, Miles, photographe solitaire et voyeuriste, arpente les rues pour capturer des portraits morbides d'inconnus à leur insu. Sous le pseudonyme de « Rain Catcher », il publie ses clichés sur les réseaux sociaux, où il s'est forgé une certaine notoriété.  Mais sa vie bascule lorsqu'il remarque la présence récurrente d'une mystérieuse femme dans ses photographies. Celle-ci semble le suivre partout et entreprend de saboter progressivement son existence. Alors que sa réputation, sa carrière et ses proches sont menacés, Miles se lance dans une enquête obsessionnelle pour découvrir l'identité de cette étrange poursuivante et comprendre ses véritables motivations.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1831555",
       "type": "movie",
       "name": "Triangle mortel : L'affaire Pamela Smart",
@@ -31,7 +67,7 @@
       "id": "tmdb:1389765",
       "type": "movie",
       "name": "Batman: Knightfall Part 2: Knightquest",
-      "poster": "https://image.tmdb.org/t/p/w500/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
       "background": "https://image.tmdb.org/t/p/w780/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
       "description": "Batman gît brisé sous les coups du machiavélique Bane. Bruce Wayne, paralysé, ne peut plus protéger Gotham : un successeur s'impose. Jean-Paul Valley, alias Azrael, hérite de la cape du Chevalier Noir. Mais ses méthodes bien plus violentes suffiront-elles à stopper Bane ?",
       "releaseInfo": "2026"
@@ -46,12 +82,30 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1822888",
+      "type": "movie",
+      "name": "The Chosen : Les Rois mages",
+      "poster": "https://image.tmdb.org/t/p/w500/E2klv2WemLCUgh1soz5GLRpZ7P.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
+      "description": "Une lumière éclatante, défiant toute explication, surplombe la petite ville de Bethléem et stupéfie jusqu’aux contrées les plus lointaines. Pour trois rois, ce phénomène accomplit une prophétie annonçant la naissance d’un nouveau souverain. Craignant un changement de régime, voire la mort, ils entreprennent un périple périlleux pour rendre hommage au roi nouveau-né. Mais, à leur arrivée, une découverte bouleversante transforme à jamais leur existence et le monde entier.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1841136",
       "type": "movie",
       "name": "the eternal sunshine tour",
       "poster": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
       "background": "https://image.tmdb.org/t/p/w780/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
       "description": "Pour son grand retour sur scène, tant attendu, Ariana Grande nous entraîne à travers l’effondrement de sa réalité, une renaissance cosmique, des retrouvailles avec son enfant intérieur et les souvenirs qui ont façonné son parcours. Elle transforme l’« Eternal Sunshine Tour » en une célébration cinématographique placée sous le signe de la guérison, du lien à autrui et de la musique qui a marqué sa vie.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1780021",
+      "type": "movie",
+      "name": "Another Disaster Holiday",
+      "poster": "https://image.tmdb.org/t/p/w500/rrGur7C9yr4FHQeXvLT0VSCJPMN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
+      "description": "Quand ses enfants adoptent le nouveau compagnon de son ex, Joseph, père abonné à la poisse, profite du voyage prénatal de sa femme pour s'incruster dans leurs vacances.",
       "releaseInfo": "2026"
     },
     {
@@ -67,7 +121,7 @@
       "id": "tmdb:1213643",
       "type": "movie",
       "name": "Killing Castro",
-      "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/yTKwtqWVNWx58x3i6GDHWuEWHZL.jpg",
       "background": "https://image.tmdb.org/t/p/w780/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg",
       "description": "Basé sur des faits réels. En 1960. Peu après avoir remporté la révolution cubaine, Fidel Castro se rend à New York pour prononcer son premier discours devant les Nations unies. Castro rencontre Malcolm X qui l'invite à séjourner au célèbre Hotel Theresa à Harlem. Sous les yeux du monde entier, un agent du FBI, chargé à l'origine d'enquêter sur Malcolm X, devient soudain l'atout le plus précieux du FBI. Il est chargé d'empêcher Castro d'être éliminé par la CIA et la mafia italienne, par tous les moyens.",
       "releaseInfo": "2026"
@@ -77,7 +131,7 @@
       "type": "movie",
       "name": "Tabloïd",
       "poster": "https://image.tmdb.org/t/p/w500/nJbTPpeu8Y2xlHtwE2gsDeExsr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/o7aTuyeSTmmXwYCc2aRRBEDI5V2.jpg",
       "description": "Avec une équipe de journalistes aussi talentueux qu'indésirables, ils vont déclencher une révolution de l'information à coups de scandales, de sexe et de faits divers - et faire basculer la presse dans une nouvelle ère...",
       "releaseInfo": "2026"
     },
@@ -109,74 +163,21 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1455247",
+      "type": "movie",
+      "name": "Je vois des immeubles tomber comme la foudre",
+      "poster": "https://image.tmdb.org/t/p/w500/74i91K9bufHaMJ4LslBWk7CrNbt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hpeJZsjwcySRYOxveHZlETVBwE3.jpg",
+      "description": "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham, les secrets enfouis refont surface.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1379537",
       "type": "movie",
       "name": "The Gallerist",
       "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
       "background": "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
       "description": "Une galeriste désespérée est prête à tout pour relancer sa carrière, allant jusqu’à faire passer un cadavre pour une œuvre d’art contemporaine lors d’Art Basel à Miami...",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1629109",
-      "type": "movie",
-      "name": "Unholy Night",
-      "poster": "https://image.tmdb.org/t/p/w500/81ihdQpZDOfsKCQQrsGYLnGMkhu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qkgrtXdYIdntZmrhz3JolhahXKF.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1408207",
-      "type": "movie",
-      "name": "Année Zéro",
-      "poster": "https://image.tmdb.org/t/p/w500/tZcXKzlSzpZxqPu2iEg8h9Lrmr5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
-      "description": "Un empire qui vacille. Un souverain rongé par la peur. Une étoile qui se lève au-dessus de Bethléem. À la naissance du Christ, la terreur d’Hérode conduit au massacre des innocents.  Pour sauver son enfant, Marie doit fuir et protéger celui que les prophéties annoncent comme le Sauveur du monde. Alors que la violence se propage et que l’espoir s’éteint, la véritable bataille commence - non pour la conquête d’un trône, mais pour sauver l’âme de l’humanité.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1588626",
-      "type": "movie",
-      "name": "Un Noël sans fin",
-      "poster": "https://image.tmdb.org/t/p/w500/5lRUZrPVTwKEfoNmRg5eltL6NQ3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-      "description": "Après avoir commis une énorme bourde sentimentale, une vingtenaire paumée se retrouve prisonnière d'un Noël éternel. Forcée de revivre en boucle le même réveillon dans le chalet familial, elle devra découvrir ce qui la rend vraiment heureuse.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1452168",
-      "type": "movie",
-      "name": "Behemoth!",
-      "poster": "https://image.tmdb.org/t/p/w500/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-      "description": "Violoncelliste de talent, Alex Serian rentre chez lui à Los Angeles après vingt ans de tournée. La musique, fil conducteur et passion dévorante de son existence, entraîne alors Alex dans une aventure qui le transformera à jamais.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1137888",
-      "type": "movie",
-      "name": "L'Homme à la hotte",
-      "poster": "https://image.tmdb.org/t/p/w500/uUiuSLdVS6gLohVdQbdJaUGsmuT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-      "description": "Lorsqu'une elfe rancunière vole la hotte magique du Père Noël à l'approche du réveillon, Noël est menacé. Pour la récupérer sans enfreindre ses propres règles, le Père Noël fait appel à Vance, un voleur figurant sur sa « liste des vilains ». Vance réunit une équipe de marginaux et sa fille pour monter un braquage afin de sauver les fêtes.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1078446",
-      "type": "movie",
-      "name": "Violent Night 2",
-      "poster": "https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-      "description": "Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un père Noël toujours aussi blasé et bagarreur (David Harbour) doit défendre les commerçants terrorisés par un chef de gang (Jared Harris) et ses hommes. Privé de sa magie après avoir perdu l'esprit de Noël, il devra retrouver foi en la bonté humaine et appeler en renfort ultime la redoutable Mère Noël (Kristen Bell).",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:940009",
-      "type": "movie",
-      "name": "Ray Gunn",
-      "poster": "https://image.tmdb.org/t/p/w500/6nk2JzxSHj8AsecBcL9wfQHObsX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-      "description": "À Metropia, une ville tentaculaire dans un futur alternatif vu depuis l'année 1939, le détective privé Raymond Gunn est entraîné dans une affaire impliquant des aliens, des meurtriers et une star des médias nommée Venus Nova.",
       "releaseInfo": "2026"
     }
   ]

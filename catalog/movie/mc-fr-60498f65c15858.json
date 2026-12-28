@@ -1,11 +1,35 @@
 {
   "metas": [
     {
+      "id": "tmdb:1698043",
+      "type": "movie",
+      "name": "Salute!",
+      "poster": "https://image.tmdb.org/t/p/w500/8pyA3EYw0peYDI64l53SvRkUb4G.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/e8zBekBxOyhAbbQBwHAJhlwO2Z5.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1493004",
+      "type": "movie",
+      "name": "Bentornati al Sud",
+      "poster": "https://image.tmdb.org/t/p/w500/ke6Hc1yMzZ45P8mZ73DmatJGJpY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/t8A6jGZygpx09fh6w6LloRYPpBK.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1092934",
       "type": "movie",
       "name": "Il ministero dell’amore",
       "poster": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
       "background": "https://image.tmdb.org/t/p/w780/AgoQV31gcHH7GSzCag8OHU6arP4.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1632174",
+      "type": "movie",
+      "name": "Nella gioia e nel dolore",
+      "poster": "https://image.tmdb.org/t/p/w500/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ugJZz21COQ53EPyI44PVuCA15OG.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -139,30 +163,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/6GisyPsQBvnpgMKXqtPuwJqpZzl.jpg",
       "background": "https://image.tmdb.org/t/p/w780/jsnatGViKLWlW3iqr2wrZNWSrRB.jpg",
       "description": "Durant un orage, Anna se présente à l’improviste dans l’appartement étudiant de sa fille Alice et lui révèle que toute leur histoire familiale repose sur un mensonge qu’elle lui a raconté. Anna affirme avoir passé un pacte avec un mystérieux inconnu pour sauver la jambe d’Alice après un accident survenu vingt ans plus tôt. Ce pacte aurait déclenché un effet domino entraînant des événements terribles au fil des années. Seule Alice peut réparer les choses. Mais à quel prix ?",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1632103",
-      "type": "movie",
-      "name": "La città dei vivi",
-      "poster": "https://image.tmdb.org/t/p/w500/opBholBwfUmPISED5muouubQPq3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1j1nQ4bE2mdBFaQo1RsxGjeBCtn.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1643768",
-      "type": "movie",
-      "name": "Il mio nome è Carlo",
-      "poster": "https://image.tmdb.org/t/p/w500/eUDCOHe5LFSo9Dn6QNXxFiVzpjY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yOkXnvEWxm7TVBeutGXJXWzwdfe.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1594043",
-      "type": "movie",
-      "name": "Nessun dolore",
-      "poster": "https://image.tmdb.org/t/p/w500/kPDyWzS020AvrvrTFDAJfhTgUbU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/w3YeU3KFyRgqbL55XIbbhTGnfsd.jpg",
       "releaseInfo": "2026"
     }
   ]

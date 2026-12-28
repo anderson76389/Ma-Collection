@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tmdb:331466",
+      "type": "series",
+      "name": "Outer Banks: The Official Podcast",
+      "poster": "https://image.tmdb.org/t/p/w500/iQfFUQ7SeTDhI6sCvs0Q0HzIk3h.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/BPr9MNytUJqjvvPgpYYgVVQByK.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:318503",
       "type": "series",
       "name": "Peaky Blinders: The Immortal Man Podcast",

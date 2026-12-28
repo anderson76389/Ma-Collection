@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:346145",
+      "type": "series",
+      "name": "Chasing Shadows",
+      "poster": "https://image.tmdb.org/t/p/w500/jTwFEqWnns6qdUuaFq1Ajev3uGa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg",
+      "description": "Habib est un escroc particulièrement habile qui a fait de la tromperie son mode de vie. Maître dans l'art de changer d'identité et de manipuler son entourage, il parvient toujours à garder une longueur d'avance sur ceux qui tentent de le démasquer. Même derrière les barreaux, il continue d'orchestrer ses prochaines combines.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:330808",
       "type": "series",
       "name": "Au-delà du cercle",
@@ -23,7 +32,7 @@
       "type": "series",
       "name": "Sur une terre étrangère",
       "poster": "https://image.tmdb.org/t/p/w500/4j8mRPcL01QLp78RLpNVzYSeoLC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg",
       "description": "Une mère dévouée est obligée de revenir aux États-Unis avec sa famille à cause d'une maladie et doit affronter des désirs réprimés qui perturbent sa communauté indo-américaine.",
       "releaseInfo": "2026"
     },
@@ -50,7 +59,7 @@
       "type": "series",
       "name": "Saltimbanques",
       "poster": "https://image.tmdb.org/t/p/w500/m4TU7ETlG9mrSlWqteLqSV7QNFN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
       "description": "Dans la Corée des années 1960, Min Ja, une jeune femme façonnée par une enfance difficile, rêve de réussir dans l’industrie musicale coréenne. Se jetant à corps perdu à la première occasion d’y entrer, elle est rejointe par ses amis d’enfance Dong Gu et Min Hui, cette dernière ayant toujours entretenu une relation faite d’amour et de haine avec Min Ja.",
       "releaseInfo": "2026"
     },
@@ -77,7 +86,7 @@
       "type": "series",
       "name": "Nous, les arnaqueurs",
       "poster": "https://image.tmdb.org/t/p/w500/1hR75jjrqyJvuu2MFfAGSHJ1s0i.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lZzdHFrZiExhcKGWLMOjQt3k5Nq.jpg",
       "description": "Lorsqu'un jeune \"Raul\" (terme d'argot qui désigne les escrocs en ligne au mode de vie tape-à-l'œil et ostentatoire) prend de gros risques en se lançant dans un nouveau coup plus lucratif, il est contraint de constituer une véritable équipe d'arnaqueurs pour gérer cette opération, tout en essayant de garder une longueur d'avance sur la police et le crime organisé.",
       "releaseInfo": "2026"
     },
@@ -87,6 +96,7 @@
       "name": "Gift",
       "poster": "https://image.tmdb.org/t/p/w500/w3NxDgY72aQ8AphxUPGGH5rd2RV.jpg",
       "background": "https://image.tmdb.org/t/p/w780/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg",
+      "description": "Lorsqu'un entraîneur en difficulté se découvre un don étrange pour repérer les talents des joueurs de baseball, il décide de mener une médiocre équipe lycéenne vers la victoire.",
       "releaseInfo": "2026"
     },
     {
@@ -94,24 +104,26 @@
       "type": "series",
       "name": "Les brises de décembre",
       "poster": "https://image.tmdb.org/t/p/w500/jU0LAlnkbqEdbHrtSxj7lrh47pX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4Mmzj6FzKNHRGk4awouD9MwRL14.jpg",
       "description": "Côté caraïbe de la Colombie, 1958. Dans une école catholique pour filles, les rêves et les désirs de quatre amies se heurtent aux limites que la société entend leur imposer.",
       "releaseInfo": "2026"
     },
     {
       "id": "tmdb:281722",
       "type": "series",
-      "name": "ओ साथी रे",
+      "name": "O Saathi Re : À tes côtés",
       "poster": "https://image.tmdb.org/t/p/w500/q78xp8RCNfotnRUWPCG4PcJ7Onl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bb4MaEcBfCEXvYw7l1A7ej69V80.jpg",
+      "description": "Quand Karan découvre que sa femme Roshni le trompe, il décide de l'aider et se consacre à son épanouissement, même si cela le détruit.",
       "releaseInfo": "2026"
     },
     {
       "id": "tmdb:233732",
       "type": "series",
-      "name": "Jo Bachay Hain Sang Samait Lo",
+      "name": "Tout l'amour que portent nos cœurs",
       "poster": "https://image.tmdb.org/t/p/w500/4s67urgzQmFGt1h09m9slwLzdyc.jpg",
       "background": "https://image.tmdb.org/t/p/w780/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg",
+      "description": "Sur trois générations, des couples cherchent l'amour, affrontent des crises conjugales et les attentes de leur famille, tandis que leurs choix passés influencent leur bonheur.",
       "releaseInfo": "2026"
     },
     {
@@ -119,7 +131,7 @@
       "type": "series",
       "name": "Empress of Flames",
       "poster": "https://image.tmdb.org/t/p/w500/lGfdmmjT8HEVNhaXm1AvWLvdlii.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gOlp7Cnb5TWwZAoyy4D7Bvq1P2l.jpg",
       "description": "La dynastie des Thipayawongse lui a pris son père et son royaume. Prête à tout pour se venger, la princesse Ananthip ne reculera devant rien pour reconquérir le trône.",
       "releaseInfo": "2026"
     },
@@ -146,7 +158,7 @@
       "type": "series",
       "name": "Le Bon Patron",
       "poster": "https://image.tmdb.org/t/p/w500/jFegOdn5pjSP9eh4XalLSiPwenn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hADu8jTvMUQarFTmSPuf7TNnjCO.jpg",
       "description": "Dans le bastion de l'industrie automobile italienne, le directeur obstiné d'une usine de volants s'efforce de garder le contrôle de l'entreprise familiale… et de sa propre vie.",
       "releaseInfo": "2026"
     },
@@ -155,7 +167,7 @@
       "type": "series",
       "name": "Collect & Praise : Paie ta prière",
       "poster": "https://image.tmdb.org/t/p/w500/sv6XxYblK99shoVkPI3uMa3bA4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pezW0kNDntXW0kX6UPEG6wPNxIx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/idyq1OBSiAXVf8gQEDTirhTXetb.jpg",
       "description": "Un pasteur cupide et son diacre imprévisible font passer la richesse avant la piété, et tentent de parvenir à leurs fins entre chaos, scandale et polémique.",
       "releaseInfo": "2026"
     },
@@ -166,15 +178,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/zP5PIW6Ko6VzJQGDhWKIK4Oaxyt.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
       "description": "Une officière de marine héroïque entame une relation avec le charismatique ministre de la Défense, avant de découvrir qu'il pourrait être au cœur d’une dangereuse conspiration.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:274660",
-      "type": "series",
-      "name": "The melody of love",
-      "poster": "https://image.tmdb.org/t/p/w500/mmioPtggrxb0oIHVz0jekqv5xvM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
-      "description": "Yue Yangyang, un musicien légendaire vivant dans l'ombre, et Shao Yi, un esprit musical infiltré, se retrouvent liés par une alliance improbable dans leur quête visant à rassembler les esprits musicaux sacrés. Alors qu'ils naviguent entre rivalités et dévoilent des secrets, leur périple leur révèle les mélodies légendaires de la partition divine.",
       "releaseInfo": "2026"
     }
   ]

@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tmdb:334919",
+      "type": "series",
+      "name": "Call the Midwife: Sisters in Arms",
+      "poster": "https://image.tmdb.org/t/p/w500/YCH3NPIVeJW9eK2JSnIwv5KEjY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9nWDXHTIAkfVxJzfrb05osMntAL.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:331137",
+      "type": "series",
+      "name": "The Secret Diary of Adrian Mole Aged 13¾",
+      "poster": "https://image.tmdb.org/t/p/w500/rbTCNqVgjANoFfsDjDawEwewfJO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gXsRkaKRNACNSUwzYRkA4aDSfYK.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:340566",
       "type": "series",
       "name": "The Witch Farm",
@@ -21,8 +37,8 @@
       "id": "tmdb:287296",
       "type": "series",
       "name": "Honey",
-      "poster": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ozh26eqY9y8z2IEEg09EVnXQNDV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/antJHFOF2jZ2FzO4bBSZAabx830.jpg",
       "description": "En 1982, Marta, agent secret du MI6, doit échapper à la détection de Friedrich Bauman, le nouveau chef du contre-espionnage de la Stasi, alors qu'elle opérait en territoire hostile pendant la guerre froide.",
       "releaseInfo": "2026"
     },
@@ -94,7 +110,7 @@
       "id": "tmdb:292108",
       "type": "series",
       "name": "Ann Droid",
-      "poster": "https://image.tmdb.org/t/p/w500/3CmZmxldjnY9TuSPQ0R1TUKJz1f.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1gyvIJo4Ew5jqcKVBnYqDy1uKtJ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/deUtNgB5zf7uyAzH7BbkRHF2S80.jpg",
       "releaseInfo": "2026"
     },
@@ -146,22 +162,6 @@
       "name": "Mint",
       "poster": "https://image.tmdb.org/t/p/w500/Ae8jSNjUgdD4re3tNvFTcamQk3k.jpg",
       "background": "https://image.tmdb.org/t/p/w780/4hTvAymL8MBcUXnmydtxNNKMbdm.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:318326",
-      "type": "series",
-      "name": "Shift the Thrift",
-      "poster": "https://image.tmdb.org/t/p/w500/5DEJFzbmaJi79NRram4UXQXbtej.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6V59aiSMCA9Oi3RF4W7Stoo3lgO.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:274403",
-      "type": "series",
-      "name": "Secret Garden",
-      "poster": "https://image.tmdb.org/t/p/w500/jbb8Yb6xRv3VGlatR0gBUnUjpFt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vtlfRVBoBuWqLAhQnMksm4aW4vN.jpg",
       "releaseInfo": "2026"
     }
   ]

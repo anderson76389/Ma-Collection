@@ -1,6 +1,15 @@
 {
   "metas": [
     {
+      "id": "tmdb:1692422",
+      "type": "movie",
+      "name": "The Watcher",
+      "poster": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eND0sgEgZJ2TlnL1txWMazMxqJf.jpg",
+      "description": "Dans un Londres pluvieux et plongé dans l'obscurité, Miles, photographe solitaire et voyeuriste, arpente les rues pour capturer des portraits morbides d'inconnus à leur insu. Sous le pseudonyme de « Rain Catcher », il publie ses clichés sur les réseaux sociaux, où il s'est forgé une certaine notoriété.  Mais sa vie bascule lorsqu'il remarque la présence récurrente d'une mystérieuse femme dans ses photographies. Celle-ci semble le suivre partout et entreprend de saboter progressivement son existence. Alors que sa réputation, sa carrière et ses proches sont menacés, Miles se lance dans une enquête obsessionnelle pour découvrir l'identité de cette étrange poursuivante et comprendre ses véritables motivations.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1813355",
       "type": "movie",
       "name": "La Légende de Derry",
@@ -50,7 +59,7 @@
       "type": "movie",
       "name": "The Good Boy",
       "poster": "https://image.tmdb.org/t/p/w500/e5qRxuVJNfgZHfFAxts0wK2Fubb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6AYl4PU29o2WXUPZzAo56GVQs5r.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zeCuk7kwfhzRZMN2KoYTYODgpU3.jpg",
       "description": "Tommy, jeune délinquant insouciant et impulsif naviguant entre fêtes alcoolisées et violences incontrôlables, se réveille un matin enchaîné dans la cave d’une maison. Il est à la merci de ses occupants, une étrange famille qui s’est donnée pour mission de le remettre dans le droit chemin. Quelqu’en soit le prix.",
       "releaseInfo": "2026"
     },
@@ -167,15 +176,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/yf5VehJTvUh0mIcKVv0mTSWhCkk.jpg",
       "background": "https://image.tmdb.org/t/p/w780/Ak0qjQ4z4CXV0KlkG8nAop9PTZE.jpg",
       "description": "L'émission de télé-réalité préférée d'Hannah prend le dessus sur « Le Cookie Jar ». Lorsque le producteur est retrouvé mort, Hannah et Norman font équipe pour traquer le tueur. Chad invite Hannah au tribunal.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:1242669",
-      "type": "movie",
-      "name": "Mr. K",
-      "poster": "https://image.tmdb.org/t/p/w500/pUX1bc1YPGUcu1RQoCfmVrQvYdE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/n8Vh6cdEvn8XtnmoEeqzomv6SYJ.jpg",
-      "description": "M. K, un magicien itinérant, se retrouve dans un cauchemar kafkaïen lorsqu'il ne trouve pas la sortie de l'hôtel dans lequel il a dormi. Ses tentatives pour sortir ne font que l'entraîner plus profondément, l'emmêlant encore plus avec l'hôtel et ses curieux habitants.",
       "releaseInfo": "2025"
     }
   ]

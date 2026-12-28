@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tmdb:1760714",
+      "type": "movie",
+      "name": "Os Crentes",
+      "poster": "https://image.tmdb.org/t/p/w500/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gRpWVmb5biD2nkBLy9rxnhSvupk.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1873133",
+      "type": "movie",
+      "name": "A Divina Comédia: Inferno",
+      "poster": "https://image.tmdb.org/t/p/w500/f8RoxARtZqIDFHKFsFKLZ9vvcU0.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1664682",
       "type": "movie",
       "name": "La fille indigne",
@@ -16,6 +31,23 @@
       "poster": "https://image.tmdb.org/t/p/w500/j3jheqT8incVBBtB9dTXdvavu2i.jpg",
       "background": "https://image.tmdb.org/t/p/w780/tTevcc0y0EQLeEyg4aMsrGyy7NO.jpg",
       "description": "Un accident mortel. Une mère rongée par la culpabilité. Des familles en deuil. Vicentina veut réparer le mal causé par son fils. Mais est-il trop tard pour obtenir le pardon ?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1260263",
+      "type": "movie",
+      "name": "Os Farofeiros 3",
+      "poster": "https://image.tmdb.org/t/p/w500/8VINm6QWFqh2GgNQxIb9scxxe9w.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1FwuEcVE9xDlljPncsOHBAIE12m.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1487852",
+      "type": "movie",
+      "name": "La Marche du jaguar",
+      "poster": "https://image.tmdb.org/t/p/w500/6c3eZLjyVZhPySYP5unZBcfqMvN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6KASJGfs5bKPHbMeDHUWIQ2HQTB.jpg",
+      "description": "La Marche du jaguar (2026) suit une famille de jaguars dans les marais du Pantanal, au Brésil, qui doit défendre son territoire et sa lignée face aux destructions humaines, aux aléas climatiques (notamment après le feu) et à un mâle rival.",
       "releaseInfo": "2026"
     },
     {
@@ -40,6 +72,15 @@
       "name": "Galinha Pintadinha: O Filme",
       "poster": "https://image.tmdb.org/t/p/w500/pK4g5gMtoOAcKZbVvNvlYfUeS1G.jpg",
       "background": "https://image.tmdb.org/t/p/w780/k0vvY97hz4hSkD2VOKaJ8W0EypD.jpg",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1419806",
+      "type": "movie",
+      "name": "Vertueuses",
+      "poster": "https://image.tmdb.org/t/p/w500/tgoopG4mCZ9Xzgc339IdwIEdYlr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/x4SK7QQPUjDCi9Q95PCR5Ckpip1.jpg",
+      "description": "Ce qui commence comme une retraite VIP pour femmes visant à atteindre la meilleure version d'elles-mêmes se transforme rapidement en un voyage absurde et dangereux.",
       "releaseInfo": "2026"
     },
     {
@@ -125,48 +166,6 @@
       "name": "Rio Dreams",
       "poster": "https://image.tmdb.org/t/p/w500/iPlNmMHwnVxCfCAXmHLi6mujevy.jpg",
       "background": "https://image.tmdb.org/t/p/w780/iHXAcuReN6kCcyT4867oyEVJHjH.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1699414",
-      "type": "movie",
-      "name": "El Salvador: O Dia em que o Medo Mudou de Lado",
-      "poster": "https://image.tmdb.org/t/p/w500/bg4KbU1M53QRFKGtoHOJPjFonbu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o5WFZISFD8rW2K2WVOSiu73Lgf6.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1667493",
-      "type": "movie",
-      "name": "USA 94 : La quatrième étoile de la Seleção",
-      "poster": "https://image.tmdb.org/t/p/w500/7vW1BD3416Ev2rdB7CHKXGnzdGv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cUJBkpXlxjO5ydkyJRo2FGOJEP7.jpg",
-      "description": "Ce documentaire revisite le parcours du Brésil vers la Coupe du monde de football de 1994, avec des interviews et des images inédites tournées par les joueurs eux-mêmes.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1634845",
-      "type": "movie",
-      "name": "Todo Mundo no Rio com Shakira",
-      "poster": "https://image.tmdb.org/t/p/w500/32ncXoyC1MxdGJDqdR1ZvcCFmgZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/j1lK6L1kn74BqaQtWec04U2i3EA.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1479498",
-      "type": "movie",
-      "name": "Zico: O Samurai de Quintino",
-      "poster": "https://image.tmdb.org/t/p/w500/95oWKefFusLwbGC0hShbLm1ijhJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/73Z3k5qfxysVPH4QHj9Tweu2ReF.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1315843",
-      "type": "movie",
-      "name": "Papa panique",
-      "poster": "https://image.tmdb.org/t/p/w500/s99RBLQXE0GaqrlprP1HwV5HOQO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pt9wLsvNywyPT3485P30CPRICU.jpg",
-      "description": "Roberta, épuisée de gérer seule la maison et les enfants, décide de partir en vacances, laissant son mari s'occuper d'eux. Résultat : la maison est sens dessus dessous, Fred tentant de concilier vie de famille et travail. Entre rires et chaos, le film montre comment une famille peut surmonter les difficultés grâce à l'union.",
       "releaseInfo": "2026"
     }
   ]

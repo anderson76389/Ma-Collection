@@ -35,6 +35,15 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tmdb:1478988",
+      "type": "movie",
+      "name": "Ma famille ultraorthodoxe et moi",
+      "poster": "https://image.tmdb.org/t/p/w500/hhTIP5TMmPlqjqqUpMUlUTyGHq1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b0dXE2KXz1zsmmwB9slzrhpV64Q.jpg",
+      "description": "Dix ans après avoir rompu avec les siens, la réalisatrice israélienne Bar Mayer retourne dans le village ultraorthodoxe où elle a grandi. Une émouvante quête identitaire sur les traces de son passé familial.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:1438267",
       "type": "movie",
       "name": "גמד מחמד 4",
@@ -85,15 +94,6 @@
       "background": "https://image.tmdb.org/t/p/w780/9tnjYOnZrcVndFityxR0f4mzmw4.jpg",
       "description": "Le souvenir traumatisant d'un survivant de l'Holocauste entraîne une jeune écolière dans un voyage intérieur, à la recherche de sa propre voie, alors que la frontière entre la nature animale et humaine s'estompe.",
       "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:1245605",
-      "type": "movie",
-      "name": "Supernova: The Music Festival Massacre",
-      "poster": "https://image.tmdb.org/t/p/w500/wzpse4wezfR7j9rZX7T1WaivXRr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nw90MlOQZetyZ580433yOINxLYc.jpg",
-      "description": "Ce film propose une rétrospective des 24 heures du festival Nova à Re'im, à travers le regard de jeunes individus qui ont vécu l'horreur.",
-      "releaseInfo": "2023"
     }
   ]
 }

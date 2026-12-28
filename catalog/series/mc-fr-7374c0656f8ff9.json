@@ -37,20 +37,11 @@
       "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:226688",
-      "type": "series",
-      "name": "BEYBLADE X",
-      "poster": "https://image.tmdb.org/t/p/w500/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/t1OnKzqQDTBZKD0KrUCIIu9PlRp.jpg",
-      "description": "Robin Kazami, blader débutant, s'associe à l'influenceuse Multi Nana-iro et à l'ancien champion Jaxon Cross pour former ce trio improbable, prêt à gravir les échelons du classement The X et à remporter le titre de champion blader !",
-      "releaseInfo": "2023"
-    },
-    {
       "id": "tmdb:216467",
       "type": "series",
       "name": "Mission: Yozakura Family",
       "poster": "https://image.tmdb.org/t/p/w500/glBNKxn7UfZ2bwXfvwGgsbs9yIT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ydMJoY627c69xlG8BqwKqCuGwb1.jpg",
       "description": "Taiyô Asano est un lycéen à la timidité maladive. La seule personne avec qui il arrive à parler normalement est son amie d'enfance Mutsumi Yozakura. Mais cette dernière est la fille d'une famille d'espions qui oeuvre depuis plusieurs générations, et son grand frère, qui lui voue une affection excessive, a décidé d'éliminer Taiyô !",
       "releaseInfo": "2024"
     },
@@ -64,12 +55,39 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:306567",
+      "id": "tmdb:226688",
       "type": "series",
-      "name": "Recap",
-      "poster": "https://image.tmdb.org/t/p/w500/5TGqM00DZDIid21m4d8DvaG5Wg2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5GiUyfZqNuXoaLv2HrqRjSQbO64.jpg",
-      "description": "Dans un monde où personne ne se souvient de son passé, Morley, sa femme Eleanor et leur fils adolescent Kingsley dépendent des vidéos récapitulatives qu’ils enregistrent chaque soir pour se remémorer qui ils sont et comment survivre. Lorsque ces messages commencent à révéler des incohérences troublantes, la famille décide de quitter la sécurité de sa ferme isolée pour s’aventurer dans les bois qui l’entourent en quête de réponses.",
+      "name": "BEYBLADE X",
+      "poster": "https://image.tmdb.org/t/p/w500/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/t1OnKzqQDTBZKD0KrUCIIu9PlRp.jpg",
+      "description": "Robin Kazami, blader débutant, s'associe à l'influenceuse Multi Nana-iro et à l'ancien champion Jaxon Cross pour former ce trio improbable, prêt à gravir les échelons du classement The X et à remporter le titre de champion blader !",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:136342",
+      "type": "series",
+      "name": "Disney Twisted-Wonderland: The Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/fHc2eaef6GArxCwmW4VVwyvKPpO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/27ntwTTA3ygsktcwiJYcximegwb.jpg",
+      "description": "Yuken, un jeune lycéen, se retrouve transporté à Twisted Wonderland, un monde rempli de magie. Il doit désormais affronter des monstres, des apprentis magiciens fantasques et des situations mystérieuses, tout ça, sans posséder de magie. Yu réussira-t-il à retourner dans son monde ?",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:36409",
+      "type": "series",
+      "name": "Kyumei Byoto 24 Ji",
+      "poster": "https://image.tmdb.org/t/p/w500/ndJNopwRr3YAswtSUpcBk2inHhy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2tUbAHofT2jy4IjeF4rGPA280KR.jpg",
+      "description": "Yosuke Eguchi, jeune médecin urgentiste, et Nanako Matsushima, son assistante travaille au service des urgences. Cette série dépeint les membres du personnel de la salle d'urgence, affrontant la vie et donnant de l'espoir et du courage aux gens.",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "tmdb:343816",
+      "type": "series",
+      "name": "Drôles de bêtes",
+      "poster": "https://image.tmdb.org/t/p/w500/kUeHLmnwHs3yENO8Ezdjk4jtvXc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dlMG8mNyWiRQHWfDx7rXL3pspZg.jpg",
+      "description": "Ryan Reynolds raconte les frasques des créatures les plus insolites de la nature. Leurs comportements décalés et surprenants prouvent qu'il existe mille et une façons de s'épanouir dans le monde sauvage.",
       "releaseInfo": "2026"
     },
     {

@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:153312",
-      "type": "series",
-      "name": "Tulsa King",
-      "poster": "https://image.tmdb.org/t/p/w500/oyovexqrZRbafJNlNb5Sxgp9exQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-      "description": "Dwight Manfredi, surnommé « Le Général », vient de sortir de prison où il a passé 25 ans. Cet ancien membre de la mafia new-yorkaise est cependant contraint de s'exiler à Tulsa dans l'Oklahoma. Il va y rassembler sa propre « famille » pour développer un empire criminel.",
-      "releaseInfo": "2022"
-    },
-    {
       "id": "tmdb:259909",
       "type": "series",
       "name": "Dexter: Resurrection",
@@ -37,22 +28,22 @@
       "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:202297",
+      "id": "tmdb:239334",
       "type": "series",
-      "name": "Fire Country : Pompiers sur Appel",
-      "poster": "https://image.tmdb.org/t/p/w500/2qhBMwFtQIUQId8nhaywVqKTPLw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
-      "description": "En quête de rédemption et d'une peine de prison raccourcie, le jeune condamné Bode Donovan rejoint un programme de lutte contre les incendies qui le ramène dans sa petite ville natale du nord de la Californie, où lui et d'autres détenus travaillent aux côtés de pompiers d'élite pour éteindre d'énormes incendies dans la région.",
-      "releaseInfo": "2022"
+      "name": "Frenchie Shore",
+      "poster": "https://image.tmdb.org/t/p/w500/AjnQUAy49iz7BMMve0ZKIfAWxFi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/d99UTsCA3kOGW64a0hRkz4UaQ2T.jpg",
+      "description": "Dans la lignée de Jersey Shore et Geordie Shore, les dix plus grands fêtards de France sont réunis au Cap d'Agde pour des vacances de rêve.",
+      "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:203489",
+      "id": "tmdb:153246",
       "type": "series",
-      "name": "Mike Judge's Beavis and Butt-Head",
-      "poster": "https://image.tmdb.org/t/p/w500/75am8jsmRHHcpIPkm4RyrMn851A.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
-      "description": "Deux adolescents fans de musique heavy-metal font parfois des choses idiotes parce qu'ils s'ennuient. Pour eux, tout est \"cool\" ou \"nul\".",
-      "releaseInfo": "2022"
+      "name": "Germany Shore",
+      "poster": "https://image.tmdb.org/t/p/w500/6yNwf8hvO0dmsHWtfukqaTcNGq9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9hg7CnKOwNTpCWPDqQFlnuzHr8c.jpg",
+      "description": "Germany Shore envoie des filles et des garçons dans le sud, où ils vont participer à la fête de leur vie. Ils sont tous jeunes, sexy et prêts à faire la fête ! Les habitants vivent pendant 2 semaines dans une villa de rêve où ils font la fête.",
+      "releaseInfo": "2021"
     }
   ]
 }

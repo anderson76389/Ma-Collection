@@ -1,40 +1,58 @@
 {
   "metas": [
     {
-      "id": "tmdb:250307",
+      "id": "tmdb:224377",
       "type": "series",
-      "name": "The Pitt",
-      "poster": "https://image.tmdb.org/t/p/w500/ooDM829kQlPz6czq6Jd7PfwUJ7R.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
-      "description": "Dans l'Amérique d'aujourd'hui, les professionnels de la santé sont confrontés à de nombreux défis au sein d'un hôpital de Pittsburgh, en Pennsylvanie.",
-      "releaseInfo": "2025"
+      "name": "Harry Potter",
+      "poster": "https://image.tmdb.org/t/p/w500/Aahio8n39glkstegtRvMA3qqk2a.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+      "description": "Harry Potter n'a rien de spécial, du moins c'est ce que lui répète sa tante Pétunia. Mais lorsqu'une mystérieuse lettre d'admission à l'école de sorcellerie Poudlard lui parvient, elle lui ouvre les portes d'un monde caché fait de magie, d'amitié et d'aventures. Pourtant, derrière les murs enchantés de Poudlard se dissimulent de sombres secrets. Harry devra trouver le courage de faire ses preuves face au sorcier le plus redoutable de tous.",
+      "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:2612",
+      "id": "tmdb:2190",
       "type": "series",
-      "name": "Péril en Haute Mer",
-      "poster": "https://image.tmdb.org/t/p/w500/8gh7igLtJdzcbRGYIjRqTW55Ryc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qdVdWLUAj9Xxrx0OIT76gWVI4fg.jpg",
-      "description": "Si vous avez toujours rêvé d'aller pêcher des crabes en Alaska (c'est tout de même assez peu probable), \"Péril en haute mer\" (Deadliest Catch) devrait vous en décourager... Deadliest Catch est un documentaire diffusé sur Discovery Chanel sur les pêcheurs de crabes (King crab) dans la Mer de Bering en Alaska. Cette pêche ne dure que quelques jours dans des conditions extrêmes : mer déchaînée, icebergs, froid, et erreurs humaines mortelles. Chaque année de nombreux pêcheurs périssent durant cette pêche, y compris durant le tournage...",
-      "releaseInfo": "2005"
+      "name": "South Park",
+      "poster": "https://image.tmdb.org/t/p/w500/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg",
+      "description": "La petite ville de South Park dans le Colorado est le théâtre des aventures de Cartman, Stan, Kyle et Kenny, quatre enfants au langage quelque peu... décalé !",
+      "releaseInfo": "1997"
     },
     {
-      "id": "tmdb:46648",
+      "id": "tmdb:85552",
       "type": "series",
-      "name": "True Detective",
-      "poster": "https://image.tmdb.org/t/p/w500/v1pOP44wChdvxoGhnjSmhnzyDje.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/v8YFr8BbU9qsO8PYIulzTeM6Qk.jpg",
-      "description": "Série d'anthologie dans laquelle les enquêtes policières mettent au jour les secrets personnels et professionnels des personnes impliquées, tant à l'intérieur qu'à l'extérieur de la loi.",
-      "releaseInfo": "2014"
+      "name": "Euphoria",
+      "poster": "https://image.tmdb.org/t/p/w500/y2Oydc1hoN8aV1ObovRoweL5msE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mez2Z3WqlPKNXpi7mWoiiE5guE9.jpg",
+      "description": "À 17 ans, Rue Bennett, fraîchement sortie de désintox, cherche à donner un sens à son existence. Elle se lie très vite à Jules Vaughn, une fille trans récemment arrivée en ville après le divorce de ses parents. Dans leur sillage gravitent Nate Jacobs, un sportif dont les problèmes de colère masquent des complexes sexuels ; Maddy Perez, la petite amie de Nate ; Chris McKay, star de l'équipe de football qui peine à suivre les cours ; Cassie Howard, dont le passif sexuel continue de la poursuivre ; Lexi Howard, jeune sœur de Cassie et amie d'enfance de Rue ; et Kat Hernandez, en pleine exploration de sa sexualité.",
+      "releaseInfo": "2019"
     },
     {
-      "id": "tmdb:2530",
+      "id": "tmdb:76331",
       "type": "series",
-      "name": "Mr Bean : La série animée",
-      "poster": "https://image.tmdb.org/t/p/w500/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/b5c4ZWXOTcXD8RV7OoZb8HjIJ1i.jpg",
-      "description": "Cette série met en scène Mr Bean, un homme simplet et caricatural, se plaçant volontairement ou non dans des situations plus ou moins cocasses. Avec une absence presque totale de dialogue, ses aventures reposent sur ses prouesses comiques.",
-      "releaseInfo": "2002"
+      "name": "Succession",
+      "poster": "https://image.tmdb.org/t/p/w500/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg",
+      "description": "La riche et puissante famille Roy, composée du patriarche Logan et de ses quatres enfants, contrôle l'un des plus gros conglomérats de médias du monde. Alors que leur père vieillissant se retire peu à peu de la compagnie, Connor, Kendall, Roman et Siobhan contemplent le futur de l'entreprise sans lui...",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tmdb:100088",
+      "type": "series",
+      "name": "The Last of Us",
+      "poster": "https://image.tmdb.org/t/p/w500/4pMd9VAdqm96KA2W4X8yetgc7EF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lY2DhbA7Hy44fAKddr06UrXWWaQ.jpg",
+      "description": "Vingt ans après la destruction de la civilisation moderne, Joel, un survivant endurci, est engagé pour faire sortir Ellie, une jeune fille de 14 ans, d'une zone de quarantaine oppressante. Ce qui n'est au départ qu'un petit travail se transforme rapidement en un voyage brutal et époustouflant, alors que dans ce duo improbable, chacun dépend de l'autre pour sa survie.",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:1621",
+      "type": "series",
+      "name": "Boardwalk Empire",
+      "poster": "https://image.tmdb.org/t/p/w500/3IKbPI1uQFcT7gNHi3la7uwOnsN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gNYLylxp5EzopGtIb4XqIzbLtNJ.jpg",
+      "description": "La chronique sombre et violente du développement d'Atlantic City dans les années 20, lors de l'émergence des premiers casinos dans un climat de Prohibition, qui donnera naissance à la Pègre. Nucky Thompson, le trésorier du parti Républicain -qui dirige la ville- est en réalité celui qui tire toutes les ficelles et qui joue sur plus d'un tableau à la fois pour arriver à ses fins. Argent sale et corruption sont au rendez-vous, en passant par Chicago et New York...",
+      "releaseInfo": "2010"
     }
   ]
 }

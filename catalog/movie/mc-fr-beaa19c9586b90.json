@@ -58,7 +58,7 @@
       "type": "movie",
       "name": "Mickey, Noël seul à la maison",
       "poster": "https://image.tmdb.org/t/p/w500/tzsYZNwqSGsU2k26Cudv6pnAJ0r.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pP46ZQ9o8ibKMmopr4cIBlIX9x9.jpg",
       "description": "Mickey se réjouissait de passer Noël à la maison, mais ses plans changent lorsque Minnie lui fait, à lui et à sa bande, la surprise de billets pour passer les fêtes dans un célèbre palais de glace. Dans la cohue du matin pour sortir à temps, Mickey et Pluto sont laissés derrière et se retrouvent seuls à la maison. Ils doivent alors protéger leur domicile de deux vilains coriaces, un raton laveur et une belette, qui en veulent à leur souper de Noël, pendant que Minnie et la bande tentent désespérément de rentrer chez eux.",
       "releaseInfo": "2026"
     },
@@ -110,7 +110,7 @@
     {
       "id": "tmdb:1731694",
       "type": "movie",
-      "name": "LEGO Star Wars : The Mandalorian",
+      "name": "LEGO Star Wars: The Mandalorian",
       "poster": "https://image.tmdb.org/t/p/w500/x3HEvYXWOW6WHqsHmg2MUVy3SLm.jpg",
       "background": "https://image.tmdb.org/t/p/w780/upecGaCuQOIbSpdz85mrJ395UMg.jpg",
       "description": "Le Mandalorien et Grogu retrouvent leurs alliés improbables lors d’une fête épique pour célébrer leur héroïsme. Alors que leurs amis racontent leurs aventures à un public enthousiaste, une attaque de pirates menace.",
@@ -175,6 +175,7 @@
       "name": "Mickey Mouse Clubhouse+: Mickey's Country Farm",
       "poster": "https://image.tmdb.org/t/p/w500/p5wANcxHKhSfLs4JkRenRpvaVic.jpg",
       "background": "https://image.tmdb.org/t/p/w780/dRjWfwmbtcJjwgDf6XGoKLfxBpk.jpg",
+      "description": "À la ferme de Mickey, toute la bande utilise ses nouveaux véhicules agricoles pour préparer et organiser une grande foire champêtre. Entre travaux des champs, entraînement musical et entraide, Mickey et ses amis mettent tout en œuvre pour réussir l'événement et impressionner Lasso Lucy, la célèbre cowgirl admirée par Daisy.",
       "releaseInfo": "2026"
     }
   ]

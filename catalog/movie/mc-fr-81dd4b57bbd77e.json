@@ -1,12 +1,29 @@
 {
   "metas": [
     {
+      "id": "tmdb:1145110",
+      "type": "movie",
+      "name": "King",
+      "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "description": "Un tueur à gages redoutable évolue dans le milieu de la pègre tout en étant confronté à des conflits émotionnels déchirants et à une histoire d'amour.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1417487",
       "type": "movie",
       "name": "De haut vol 2",
       "poster": "https://image.tmdb.org/t/p/w500/6XyqqjgKVB0qLNnQSPqYtTKpkp4.jpg",
       "background": "https://image.tmdb.org/t/p/w780/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
       "description": "Acculée et en cavale, la voleuse de génie Neha affronte des ennemis vengeurs qui la font chanter pour la forcer à un braquage impossible en croisière : dérober une couronne royale.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1322273",
+      "type": "movie",
+      "name": "ఆకాశం లో ఒక తార",
+      "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -32,7 +49,7 @@
       "type": "movie",
       "name": "Ramayana : L'avènement d'une légende",
       "poster": "https://image.tmdb.org/t/p/w500/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
       "description": "Une épopée ancienne suit un jeune prince et une jeune princesse dont le mariage et l'exil qui a suivi marquent le début d'un voyage légendaire. Leur histoire d'amour, de devoir et de destin ouvre la voie à de nouveaux défis.",
       "releaseInfo": "2026"
     },
@@ -43,6 +60,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/e4N7M52cBbyi24xLga8yI6yt1u1.jpg",
       "background": "https://image.tmdb.org/t/p/w780/8I4YFWgi9IZW4VUi398A0BqLnm.jpg",
       "description": "À New Delhi, Ajay Dikshit, un policier corrompu, voit ses projets de gains faciles voler en éclats lorsqu'une jeune femme grièvement blessée est jetée d'une voiture en marche. Déterminé à découvrir son identité, il se retrouve malgré lui au cœur d'une vaste conspiration aux ramifications internationales. Au fil d'une nuit particulièrement mouvementée, chaque décision l'entraîne un peu plus dans un engrenage dangereux, le contraignant à choisir entre ses intérêts personnels et son devoir de policier.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:1375156",
+      "type": "movie",
+      "name": "उड़ता तीर",
+      "poster": "https://image.tmdb.org/t/p/w500/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kh8Fh3Dj77L3O0LHZeBrisH8jKv.jpg",
       "releaseInfo": "2026"
     },
     {
@@ -66,7 +91,7 @@
       "id": "tmdb:1389379",
       "type": "movie",
       "name": "రణబాలి",
-      "poster": "https://image.tmdb.org/t/p/w500/7nSzaAYx3CyqU7TtA2X91AGXTvB.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/rMg3BFUKs8IaekSJgMT1IYmypk.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xpImgnsxuqb3VOp0QRtXTS5uBRi.jpg",
       "releaseInfo": "2026"
     },
@@ -128,44 +153,19 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:1215889",
+      "type": "movie",
+      "name": "दायरा",
+      "poster": "https://image.tmdb.org/t/p/w500/eAsR8oCZGCOqaxDVt0c0WrRFjrn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rbwmf04kpX1o3zbbOS6Y7woF2Ku.jpg",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1654566",
       "type": "movie",
       "name": "वाइब",
       "poster": "https://image.tmdb.org/t/p/w500/y6S1EYJvM8r2kz11RmPa72XLe8S.jpg",
       "background": "https://image.tmdb.org/t/p/w780/40Ta26H37lc67c5HXjD8TyDo3CM.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1465943",
-      "type": "movie",
-      "name": "மண்டாடி",
-      "poster": "https://image.tmdb.org/t/p/w500/jLVMvJAmnVRo2lzbqtGiecLzPLy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xO0YZ1zKFSSpM7dIsvssWKabp6J.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1317872",
-      "type": "movie",
-      "name": "சர்தார் 2",
-      "poster": "https://image.tmdb.org/t/p/w500/muGsRtsNrG1gnlF2fPYrBa4TGlr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/i39M5xz57fEkPLtuiAXqWwMNMyN.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1661926",
-      "type": "movie",
-      "name": "Les Éléphants dans la brume",
-      "poster": "https://image.tmdb.org/t/p/w500/fp3zTVnbK8jFbXYYUQdkRKty2ns.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hvVIS83R92hstmUzqA3WVofyUQ1.jpg",
-      "description": "Dans un village népalais niché au cœur d’une forêt peuplée d’éléphants sauvages vit une communauté kinnar aussi vénérée que crainte pour ses pouvoirs de bénédiction et de malédiction. Pirati, l'une des mères de la communauté, rêve de s’échapper avec l’homme qu’elle aime. Mais lorsqu’une de ses filles disparaît, elle se doit mener l'enquête et choisir entre son désir de liberté et ses responsabilités envers sa communauté.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:1378537",
-      "type": "movie",
-      "name": "मिर्ज़ापुर: द मूवी",
-      "poster": "https://image.tmdb.org/t/p/w500/tCyTNhOv8NB1iK3U95spJdCaQED.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nTkQBI8ldvPByIkxsemGxtKlr8E.jpg",
       "releaseInfo": "2026"
     }
   ]
