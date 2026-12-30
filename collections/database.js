@@ -33008,18 +33008,6 @@ window.NUVIO_DATABASE = [
             "name": "A Quiet Place Collection"
           },
           {
-            "title": "Eastrail 177 Trilogy",
-            "sortBy": "original",
-            "tmdbId": 1701237,
-            "filters": {},
-            "provider": "tmdb",
-            "mediaType": "MOVIE",
-            "tmdbSourceType": "COLLECTION",
-            "id": "src-ESTRL177",
-            "genre": "Eastrail 177 Trilogy",
-            "name": "Eastrail 177 Trilogy"
-          },
-          {
             "title": "The Jack Ryan Collection",
             "sortBy": "original",
             "tmdbId": 192492,
@@ -34419,31 +34407,6 @@ window.NUVIO_DATABASE = [
         "catalogSources": [],
         "focusGifEnabled": false,
         "heroBackdropUrl": "https://ma-art-images-static.mailpromahe.workers.dev/media/imkaptain.github.io/123848168cfb6deba68285bc.webp"
-      },
-      {
-        "title": "Eastrail 177 Trilogy",
-        "tileShape": "POSTER",
-        "hideTitle": true,
-        "focusGifEnabled": false,
-        "coverImageUrl": "https://ma-art-images-static.mailpromahe.workers.dev/media/raw.githubusercontent.com/2d64e2c709020ae1d46f2afa.jpg",
-        "titleLogoUrl": "https://ma-art-images-static.mailpromahe.workers.dev/media/raw.githubusercontent.com/8711fb08bf66a1bfd7492ca7.png",
-        "heroBackdropUrl": "https://ma-art-images-static.mailpromahe.workers.dev/media/raw.githubusercontent.com/b6ecd841955ff7b794660241.jpg",
-        "sources": [
-          {
-            "title": "Eastrail 177 Trilogy",
-            "sortBy": "original",
-            "tmdbId": 1701237,
-            "filters": {},
-            "provider": "tmdb",
-            "mediaType": "MOVIE",
-            "tmdbSourceType": "COLLECTION",
-            "id": "src-RH170JXD",
-            "genre": "Eastrail 177 Trilogy",
-            "name": "Eastrail 177 Trilogy"
-          }
-        ],
-        "id": "folder-R1WHDLHR",
-        "catalogSources": []
       },
       {
         "id": "folder-76513F64",

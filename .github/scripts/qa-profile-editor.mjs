@@ -18,7 +18,7 @@ try {
   assert.equal(await root.locator('[data-profile-update]').getAttribute('open'),'');
   // Use the local catalogue with its existing export, without external sign-in.
   await root.locator('[data-profile-action="selection"]').click();
-  await page.waitForFunction(()=>document.querySelector('[data-profile-summary]')?.textContent.includes('756 dossiers'));
+  await page.waitForFunction(()=>document.querySelector('[data-profile-summary]')?.textContent.includes('755 dossiers'));
   // Le Canvas représente les vrais dossiers du brouillon, sans dupliquer les sources.
   const canvas=root.locator('[data-profile-canvas]');
   await canvas.locator('summary').click();
