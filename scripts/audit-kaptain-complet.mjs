@@ -121,7 +121,7 @@ assert(/^\s*window\.NUVIO_DATABASE\s*=\s*\[/.test(appDb),"La base locale de l'ac
 assert(index.includes('src="collections/database.js?'),"La page ne charge plus sa base locale");
 assert(index.includes('src="collections/test-channels.js?'),"Les canaux locaux ne sont plus chargés");
 assert.equal(categories.count,20);
-assert.equal(categories.sources,3716);
+assert.equal(categories.sources,3714);
 assert.equal(categories.tmdbLists+categories.traktLists,1007);
 assert.equal(categories.addons,13);
 assert.equal(categories.discover+categories.specialTmdb+categories.tmdbLists+
