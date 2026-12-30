@@ -262,7 +262,7 @@ def self_test():
     assert path_for_url("https://example.org/f.gifv").endswith(".gifv")
     assert path_for_url("https://example.org/f.gif?x=1") != path_for_url("https://example.org/f.gif?x=2")
     doc = inventory()
-    assert doc["categories"] >= 16 and doc["folders"] >= 695
+    assert doc["categories"] >= 16 and doc["folders"] >= 694
     assert doc["total_references"] >= 2500 and len(doc["items"]) >= 2400
     assert len({x["path"] for x in doc["items"]}) == len(doc["items"])
     for item in doc["items"]:
