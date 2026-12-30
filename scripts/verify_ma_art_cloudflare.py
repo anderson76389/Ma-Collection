@@ -25,6 +25,8 @@ COLLECTIONS = (
     "kids_and_family", "legendary_directors", "moods_vibes", "networks", "reality_tv",
     "spotlight", "streaming_services", "studios", "trending_new",
 )
+# Retraits voulus : sagas supprimées par TMDB. Tout autre retrait reste refusé.
+REMOVED_COLLECTIONS = {1701237}  # Eastrail 177
 ROOT = Path(__file__).resolve().parents[1]
 
 def expected_url(original):
@@ -62,6 +64,21 @@ def collect_own(node, field=None):
             collect_own(v, field)
     elif field in FIELDS and isinstance(node, str) and node.startswith((BASE + "/", STATIC + "/")):
         all_own_urls.add(node)
+
+def without_removed(categories):
+    """Ancienne version sans les sagas retirées, ni les dossiers qui ne contenaient qu'elles."""
+    for category in categories:
+        folders = []
+        for folder in category["folders"]:
+            before = folder.get("sources") or []
+            after = [s for s in before if not (
+                s.get("tmdbSourceType") == "COLLECTION" and s.get("tmdbId") in REMOVED_COLLECTIONS)]
+            if len(after) != len(before):
+                folder["sources"] = after
+            if after or not before:
+                folders.append(folder)
+        category["folders"] = folders
+    return categories
 
 def compare(old, new, location="", field=None):
     if old == new:
@@ -114,7 +131,7 @@ def probe(url):
 def main():
     paths = [f"collections/{name}.json" for name in COLLECTIONS] + ["collections/database.js"]
     for path in paths:
-        old = load(path, read_previous(path))
+        old = without_removed(load(path, read_previous(path)))
         new = load(path, (ROOT/path).read_text(encoding="utf8"))
         compare(old, new, path)
         collect_own(new)

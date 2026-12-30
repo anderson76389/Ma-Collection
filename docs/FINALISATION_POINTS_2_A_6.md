@@ -6,7 +6,7 @@ changement du visuel général du site.
 
 ## 2. Dernières dépendances externes
 
-Le [site public](https://anderson76389.github.io/Ma-Collection/) affiche **18 collections et 756 dossiers**. L’inventaire du dépôt comprend aussi les fichiers hors de cette sélection et couvre 20 catégories, 767 dossiers et 3 716 sources.
+Le [site public](https://anderson76389.github.io/Ma-Collection/) affiche **18 collections et 755 dossiers**. L’inventaire du dépôt comprend aussi les fichiers hors de cette sélection et couvre 20 catégories, 767 dossiers et 3 716 sources.
 
 Le [service de secours](https://ma-collection.mailpromahe.workers.dev/health) répond pour 262 listes TMDB. Il conserve 261 instantanés vérifiés auprès de TMDB et une sélection locale pour la liste 8690687 des Wachowski. Huit films sur les neuf annoncés sont connus. Le neuvième reste à identifier sur une source vérifiable. Les 364 références Trakt et les 13 références à des extensions restent externes.
 Pour chaque source non contrôlée, le rapport mentionne désormais le fichier, la

@@ -95,7 +95,7 @@ test('vraie archive versionnée: les listes conservées et leurs empreintes sont
   assert.equal(index.entries.size,retained);
   assert.equal(index.recovery.coverage.tmdb_unique,262);
   assert.deepEqual([...index.blockers.keys()],expectedMissing);
-  assert.equal(index.recovery.coverage.sources,3716);
+  assert.equal(index.recovery.coverage.sources,3714);
   assert.equal(index.recovery.coverage.trakt_references,364);
 });
 

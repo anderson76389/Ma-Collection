@@ -51,8 +51,8 @@ const currentAio=JSON.parse(read("Ma_Collection_AIO_Template.json"));
 assert(Array.isArray(currentAio)&&currentAio.length===4764,"Modèle AIO Ma-Collection incomplet");
 assert(currentAio.every(x=>x&&x.instId&&x.metadata?.author!=="Kaptain"),"Modèle AIO non autonome");
 const merged=JSON.parse(read("collections/nuvio_mega_collection.json"));
-assert(merged.length===18 && merged.reduce((n,c)=>n+c.folders.length,0)===756,"Mega Collection modifiée");
-assert(merged.reduce((n,c)=>n+c.folders.reduce((v,f)=>v+(f.sources||[]).length,0),0)===3538,"Sources Mega Collection modifiées");
+assert(merged.length===18 && merged.reduce((n,c)=>n+c.folders.length,0)===755,"Mega Collection modifiée");
+assert(merged.reduce((n,c)=>n+c.folders.reduce((v,f)=>v+(f.sources||[]).length,0),0)===3536,"Sources Mega Collection modifiées");
 for(const c of merged)for(const f of c.folders){
   for(const field of ["coverImageUrl","focusGifUrl","heroBackdropUrl","titleLogoUrl","backdropImageUrl"]){
     const url=f[field];
@@ -121,7 +121,7 @@ assert(/^\s*window\.NUVIO_DATABASE\s*=\s*\[/.test(appDb),"La base locale de l'ac
 assert(index.includes('src="collections/database.js?'),"La page ne charge plus sa base locale");
 assert(index.includes('src="collections/test-channels.js?'),"Les canaux locaux ne sont plus chargés");
 assert.equal(categories.count,20);
-assert.equal(categories.sources,3716);
+assert.equal(categories.sources,3714);
 assert.equal(categories.tmdbLists+categories.traktLists,1007);
 assert.equal(categories.addons,13);
 assert.equal(categories.discover+categories.specialTmdb+categories.tmdbLists+

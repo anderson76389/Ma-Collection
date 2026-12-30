@@ -58,6 +58,6 @@ La commande génère seulement database.media-stage.js. Elle refuse un manifeste
 ## Exclusions
 
 - Les affiches dynamiques du cache preview_posters.js sont déjà régénérées quotidiennement à partir de TMDB.
-- Les vingt bannières de collection-cards du dépôt nuvio-art ne sont pas référencées dans la base des 695 dossiers et ne sont donc pas incluses dans cet inventaire.
+- Les vingt bannières de collection-cards du dépôt nuvio-art ne sont pas référencées dans la base des 694 dossiers et ne sont donc pas incluses dans cet inventaire.
 - Copier les médias une fois ne reproduit pas l'actualisation artistique de l'auteur. Cela fige les fichiers à la date de la sauvegarde.
 - Certains fichiers GIFV correspondent en réalité à des vidéos : vérifier le type MIME après hébergement.
